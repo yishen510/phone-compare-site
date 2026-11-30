@@ -144,6 +144,32 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     ok(m.hidden, 'Esc 关闭详情');
   }
 
+  /* ⑦ 价格来源：有价必带源，且来源类型必须标出来 */
+  console.log('\n⑦ 价格来源');
+  {
+    const priced = (w.PHONE_DATA || []).filter(r => r.priceType === 'official_starting_price');
+    ok(priced.length > 0, '库内存在官方起售价机型', `${priced.length} 台`);
+    const noSrc = priced.filter(r => !r.priceSource || r.priceSource.slice(0,8) !== 'https://');
+    ok(noSrc.length === 0, '每台有价机型都带 https 来源', noSrc.map(r => r.id).join(',') || '全部带源');
+
+    /* 详情里的链接必须写明来源类型，否则用户会默认它是官方定价页 */
+    const sub = new JSDOM(H, {
+      runScripts: 'dangerously', url: 'https://x.test/?model=' + priced[0].id, pretendToBeVisual: true,
+      beforeParse(w2) {
+        w2.matchMedia = w2.matchMedia || (q => ({ matches: false, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} }));
+        w2.requestIdleCallback = cb => setTimeout(() => cb({ timeRemaining: () => 8 }), 0);
+        w2.scrollTo = () => {}; w2.HTMLElement.prototype.scrollIntoView = function () {}; shim(w2);
+      },
+    });
+    await sleep(2200);
+    const link = sub.window.document.querySelector('#detailModal .quote-link');
+    ok(!!link && /（厂商官网|媒体报道）|厂商官网|媒体报道/.test(link.textContent), '来源链接标注了类型', link ? link.textContent.trim() : '无链接');
+
+    const priceBox = sub.window.document.querySelector('#detailModal .price-now') || sub.window.document.querySelector('#detailModal .price-sub');
+    ok(priceBox && !/第三方核验|价格字段/.test(priceBox.textContent), '价格区不再把核验方式写成来源', priceBox ? priceBox.textContent.trim().slice(0,26) : '无价格区');
+    sub.window.close();
+  }
+
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   dom.window.close();
   process.exit(fail ? 1 : 0);

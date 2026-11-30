@@ -94,6 +94,17 @@ for r in targets:
         if len(ev) < 8:
             errors.append(prefix + f"{f.get('field')} 标为 verified 但证据文字过短：{ev!r}")
 
+    # 页面展示的价格来源必须就是审计记录的那条。
+    # 这两者一旦分叉，用户点开的"价格来源"就不是审核依据，"可追溯"变成摆设。
+    pfield = next((f for f in fields if f.get("field") == "官方首发起售价"), None)
+    if pfield:
+        src_a = str(r.get("priceSource") or "").strip()
+        src_b = str(pfield.get("sourceUrl") or "").strip()
+        # 只拦"展示的来源弱于审计依据"这一种：审计是厂商页面、页面却指向媒体，
+        # 等于用户点开的链接并不能支撑那个价格。同为官网（产品页 vs 新闻稿）不算问题。
+        if src_a and src_b and src_a != src_b and _is_official(src_b) and not _is_official(src_a):
+            errors.append(prefix + f"页面价格来源弱于审计来源（审计=厂商页，展示=非厂商）：{src_a}")
+
     # —— 二级：逻辑自洽 ——
     price = r.get("priceCN")
     ptype = r.get("priceType")
