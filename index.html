@@ -2454,7 +2454,10 @@ function scoreFor(p,priorities){
  const hw=hwOf(p),size=recScreen(p),mp=recMp(p),watt=recCharge(p);
  const rear=String(specFind(p,'后置摄像头')+' '+specFind(p,'变焦')+' '+(p.camera||''));
  const hasTele=/长焦|潜望/.test(rear);
- const ram=specNum(specFind(p,'RAM容量'),/(\d{1,2})\s*GB/);
+ /* specs 已拆到详情文件，首屏 specFind 永远读不到「RAM容量」，
+    导致运存加分对所有机型恒为 0。storage 字段还在，"12GB+256GB" 里就能取。 */
+ const ramM=String(p.storage||'').match(/(\d{1,2})\s*GB\s*\+/);
+ const ram=ramM?Number(ramM[1]):specNum(specFind(p,'RAM容量'),/(\d{1,2})\s*GB/);
  const scores={};
  priorities.forEach(t=>{
   let s=40;
@@ -2548,8 +2551,10 @@ function recommendForNeeds(){
     无论选「拍照」还是「续航」，出来的都是同样 4 台——选需求就失去意义了。 */
  const restRaw=yearPool.filter(p=>!gatedIds.has(p.id));
  const restPool=budget?restRaw.filter(p=>Number.isFinite(Number(p.priceCN))&&Number(p.priceCN)<=budget):restRaw;
+ /* 同分时按官方起售价升序；没有官方价的排最后——Number(null)===0 会把它顶到第一位 */
+ const pv=x=>Number.isFinite(Number(x.priceCN))?Number(x.priceCN):Infinity;
  const ranked=(list,limit)=>list.map(p=>({p,s:scoreFor(p,priorities)}))
-  .sort((a,b)=>b.s.score-a.s.score||Number(a.p.priceCN)-Number(b.p.priceCN)).slice(0,limit);
+  .sort((a,b)=>b.s.score-a.s.score||pv(a.p)-pv(b.p)).slice(0,limit);
  const gatedFold=collapseSeries(ranked(gatedPool,8));
  const gatedRanked=gatedFold.list;
  /* 预算卡死时，参考段退回不限预算并在标题里说明，别让用户以为没结果 */

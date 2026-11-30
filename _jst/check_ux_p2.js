@@ -325,6 +325,12 @@ function makeDom(opts = {}) {
     ok(/WIN2/.test(await topOf('游戏性能')), '游戏首位是第六代骁龙那台');
     ok(/超能版/.test(await topOf('续航')), '续航首位是 11000mAh 那台');
 
+    /* 分数不能退化成"所有机型同一个数"——运存加分曾经因为读不到 specs 恒为 0，
+       表现就是同一需求下 6 台分数完全一致。 */
+    const scoreSet = new Set([...box.querySelectorAll('.rec-tags span')]
+      .map(x => x.textContent.trim().split(/\s+/).pop()));
+    ok(scoreSet.size >= 3, '同一需求下分数有区分度', `${scoreSet.size} 种取值`);
+
     const yf = doc.getElementById('recYearFrom'), yt = doc.getElementById('recYearTo');
     yf.value = '2024'; yt.value = '2024';
     yf.dispatchEvent(new window.Event('change', { bubbles: true }));
