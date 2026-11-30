@@ -151,8 +151,14 @@ const ok = (cond, name, detail) => {
   console.log('\n③ 对比弹层');
   /* 一次点击后网格会重绘，旧节点被摘掉；第二次必须重新查询，
      否则点的是游离节点，事件根本不会冒泡到 document。 */
-  await evalJs(`document.querySelectorAll('#phoneGrid [data-compare]')[0].click();return 1`);
-  await sleep(400);
+  await evalJs(`
+    const b=document.querySelectorAll('#phoneGrid [data-compare]')[0];
+    window.__cmpId=b.dataset.compare; b.focus(); b.click(); return 1;
+  `);
+  await sleep(700);
+  /* 加入对比会重绘网格，旧按钮被销毁；不恢复的话焦点掉回 body，键盘用户每次操作都丢位置 */
+  ok(await evalJs(`const a=document.activeElement;return a.dataset&&a.dataset.compare===window.__cmpId&&a.getClientRects().length>0`),
+    '加入对比后焦点仍在该卡片的对比按钮', await evalJs(`const a=document.activeElement;return a.tagName+'/'+(a.dataset?a.dataset.compare:'')`));
   await evalJs(`document.querySelectorAll('#phoneGrid [data-compare]')[1].click();return 1`);
   await sleep(500);
   ok(await evalJs(`return Number((document.getElementById('dockCount')||{}).textContent)>=2`),

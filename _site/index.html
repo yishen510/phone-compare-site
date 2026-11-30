@@ -2324,6 +2324,18 @@ function render(){
    不做的话 Tab 会跑到遮罩后面的页面上，而 aria-modal="true" 又让读屏器跳过背景，两边打架。 */
 const FOCUS_SEL='a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
 let lastFocused=null;
+/* 加入对比会触发网格重绘，被点的按钮随旧节点一起销毁，焦点掉回 body。
+   键盘用户每操作一次就丢一次位置，所以重绘完把焦点还给同一张卡的同名按钮。
+   用轮询而不是 rAF：paintGrid 是分批渲染，节点出现时间不确定。 */
+function refocusAfterPaint(selector){
+ let tries=0;
+ const tick=()=>{
+  const el=document.querySelector(selector);
+  if(el&&document.contains(el)){el.focus({preventScroll:true});return;}
+  if(++tries<25)setTimeout(tick,40);
+ };
+ setTimeout(tick,0);
+}
 function focusableIn(root){
  return [...root.querySelectorAll(FOCUS_SEL)].filter(el=>!el.hasAttribute('hidden')&&!el.closest('[hidden]')&&el.getAttribute('aria-hidden')!=='true');
 }
@@ -3109,7 +3121,7 @@ if(t.dataset.dcmpr){const _id=t.dataset.dcmpr;const _b=state.compare.includes(_i
 if(t.dataset.dlRetry){const id=t.dataset.dlRetry;DETAIL_FAILED.delete(id);DETAIL_LOADED.delete(id);
  const hint=setTimeout(()=>toast('正在重新载入规格…'),400);
  loadDetail([id]).then(()=>{clearTimeout(hint);detail(id);});return;}
-if(t.dataset.detail)detail(t.dataset.detail);if(t.dataset.compare)toggleCompare(t.dataset.compare);if(t.dataset.remove){toggleCompare(t.dataset.remove);if(!$('compareModal')?.hidden){if(state.compare.length>=2)compare();else closeModal();}}if(t.dataset.export==='csv'){const items=state.compare.map(id=>phones.find(p=>p.id===id)).filter(Boolean);if(items.length<2){toast('至少加入 2 款手机再导出');return;}const d=new Date();const stamp=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;downloadText(`compare-${stamp}.csv`,buildCompareCsv(items));toast('已导出对比 CSV');return;}if(t.dataset.diffOnly){state.compareDiffOnly=!state.compareDiffOnly;compare();}if(t.hasAttribute('data-close')||t.id==='modalBackdrop')closeModal();if(t.dataset.view){state.view=t.dataset.view;document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b===t));render();}if(t.dataset.years){const y=t.dataset.years;const now=2026;if(y==='all'){if($('yearFrom'))$('yearFrom').value='2021';if($('yearTo'))$('yearTo').value='2026';}else{if($('yearFrom'))$('yearFrom').value=String(now-Number(y)+1);if($('yearTo'))$('yearTo').value='2026';}document.querySelectorAll('[data-years]').forEach(b=>b.classList.toggle('active',b===t));render();}if(t.dataset.priority){const p=t.dataset.priority;if(state.priorities.has(p)){state.priorities.delete(p);}else if(state.priorities.size<3){state.priorities.add(p);}else{toast('已选满 3 项，先取消一个才能再选');syncPriorityChips();return;}syncPriorityChips();}if(t.id==='resetFilters'||t.id==='emptyReset')reset();if(t.id==='heroRecommend'){if($('recommendPanel'))$('recommendPanel').hidden=false;$('recommendPanel')?.scrollIntoView({behavior:'smooth',block:'center'});}if(t.id==='closeRecommend'){if($('recommendPanel'))$('recommendPanel').hidden=true;}if(t.id==='applyRecommend'){recommendForNeeds();}if(t.id==='recOnlyBtn'){state.onlyIds=new Set(state.recommendIds||[]);render();toast('已只显示候选机型');}if(t.id==='headerCompare'||t.id==='openCompare')compare();if(t.id==='clearCompare'){state.compare=[];render();}});
+if(t.dataset.detail)detail(t.dataset.detail);if(t.dataset.compare){const cid=t.dataset.compare;toggleCompare(cid);refocusAfterPaint('[data-compare="'+cid+'"]');}if(t.dataset.remove){toggleCompare(t.dataset.remove);if(!$('compareModal')?.hidden){if(state.compare.length>=2)compare();else closeModal();}}if(t.dataset.export==='csv'){const items=state.compare.map(id=>phones.find(p=>p.id===id)).filter(Boolean);if(items.length<2){toast('至少加入 2 款手机再导出');return;}const d=new Date();const stamp=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;downloadText(`compare-${stamp}.csv`,buildCompareCsv(items));toast('已导出对比 CSV');return;}if(t.dataset.diffOnly){state.compareDiffOnly=!state.compareDiffOnly;compare();}if(t.hasAttribute('data-close')||t.id==='modalBackdrop')closeModal();if(t.dataset.view){state.view=t.dataset.view;document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b===t));render();}if(t.dataset.years){const y=t.dataset.years;const now=2026;if(y==='all'){if($('yearFrom'))$('yearFrom').value='2021';if($('yearTo'))$('yearTo').value='2026';}else{if($('yearFrom'))$('yearFrom').value=String(now-Number(y)+1);if($('yearTo'))$('yearTo').value='2026';}document.querySelectorAll('[data-years]').forEach(b=>b.classList.toggle('active',b===t));render();}if(t.dataset.priority){const p=t.dataset.priority;if(state.priorities.has(p)){state.priorities.delete(p);}else if(state.priorities.size<3){state.priorities.add(p);}else{toast('已选满 3 项，先取消一个才能再选');syncPriorityChips();return;}syncPriorityChips();}if(t.id==='resetFilters'||t.id==='emptyReset')reset();if(t.id==='heroRecommend'){if($('recommendPanel'))$('recommendPanel').hidden=false;$('recommendPanel')?.scrollIntoView({behavior:'smooth',block:'center'});}if(t.id==='closeRecommend'){if($('recommendPanel'))$('recommendPanel').hidden=true;}if(t.id==='applyRecommend'){recommendForNeeds();}if(t.id==='recOnlyBtn'){state.onlyIds=new Set(state.recommendIds||[]);render();toast('已只显示候选机型');}if(t.id==='headerCompare'||t.id==='openCompare')compare();if(t.id==='clearCompare'){state.compare=[];render();}});
 /* 年份是手打数字，每敲一位就全量重排一次太浪费；排序/仅国行/预算是离散选择，立即生效才不显迟钝 */
 let yearTimer=0;
 const renderYear=()=>{clearTimeout(yearTimer);yearTimer=setTimeout(render,180);};
