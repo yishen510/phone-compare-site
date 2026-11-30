@@ -98,6 +98,52 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   ok(Number(doc.getElementById('favCount').textContent || 0) === ids.length, '非法文件被拒绝且不改变收藏');
   ok(errs.length === 0, '全程无脚本报错', errs.slice(0, 2).join(' | '));
 
+  /* ⑤ 深链与状态还原：复制链接按钮承诺"打开直达详情"，这条路径必须自己验一遍 */
+  console.log('\n⑤ 深链还原');
+  {
+    const cases = [
+      ['?model=honor-magic9', d => {
+        const m = d.getElementById('detailModal');
+        return !m.hidden && /Magic9/.test(m.textContent);
+      }, '?model= 直达详情'],
+      ['?model=no-such-model', d => d.getElementById('detailModal').hidden, '错误 model 不弹层、不报错'],
+      ['?q=Magic9&view=table', d => d.getElementById('resultCount').textContent === '3'
+        && d.querySelectorAll('#phoneGrid table.phone-table').length === 1, '?q + ?view 同时还原'],
+    ];
+    for (const [qs, check, name] of cases) {
+      const sub = new JSDOM(H, {
+        runScripts: 'dangerously', url: 'https://x.test/' + qs, pretendToBeVisual: true,
+        beforeParse(w2) {
+          w2.matchMedia = w2.matchMedia || (q => ({ matches: false, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} }));
+          w2.requestIdleCallback = cb => setTimeout(() => cb({ timeRemaining: () => 8 }), 0);
+          w2.scrollTo = () => {};
+          w2.HTMLElement.prototype.scrollIntoView = function () {};
+          shim(w2);
+        },
+      });
+      for (let i = 0; i < 40; i++) {
+        await sleep(120);
+        const g = sub.window.document.getElementById('phoneGrid');
+        if (g && g.dataset.painting === '0') break;
+      }
+      await sleep(400);
+      ok(check(sub.window.document), name, qs);
+      sub.window.close();
+    }
+  }
+
+  /* ⑥ Esc 关闭详情 */
+  {
+    const first = grid.querySelector('[data-detail]');
+    first.click();
+    await sleep(700);
+    const m = doc.getElementById('detailModal');
+    ok(!m.hidden, 'Esc 用例：详情已打开');
+    doc.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    await sleep(300);
+    ok(m.hidden, 'Esc 关闭详情');
+  }
+
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   dom.window.close();
   process.exit(fail ? 1 : 0);
