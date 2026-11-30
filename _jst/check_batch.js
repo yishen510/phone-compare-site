@@ -1,6 +1,6 @@
 const fs=require('fs');const installFetchShim = require('./fetch_shim');
 const {JSDOM}=require('jsdom');
-const html=fs.readFileSync('index.html','utf8');
+const html=fs.readFileSync(process.argv[2]||'index.html','utf8');
 const errs=[];
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://x.test/',pretendToBeVisual:true,
  beforeParse(w){

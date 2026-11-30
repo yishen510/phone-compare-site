@@ -1,6 +1,6 @@
 /* 详情页新功能回归：收藏/对比按钮（就地切换并刷新文案）+ 同价位替代（3 款、可跳转） */
 const fs=require('fs');const {JSDOM}=require('jsdom');
-const html=fs.readFileSync('index.html','utf8');
+const html=fs.readFileSync(process.argv[2]||'index.html','utf8');
 const errs=[];
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://x.test/',pretendToBeVisual:true,
  beforeParse(w){

@@ -9,7 +9,7 @@
    8) 表格视图下同样分页，且表头「全选」标签写明只覆盖已显示行 */
 const fs = require('fs');
 const { JSDOM } = require('jsdom');
-const html = fs.readFileSync('index.html', 'utf8');
+const html = fs.readFileSync(process.argv[2]||'index.html', 'utf8');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let ok = 0, bad = 0;
 const chk = (n, c, extra = '') => { c ? ok++ : bad++; console.log(`${c ? 'PASS' : 'FAIL'}  ${n}${extra ? '  → ' + extra : ''}`); };

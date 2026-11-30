@@ -1,7 +1,7 @@
 /* 新功能回归：键盘快捷键（t/f/c/?）+ 表格批量选择（全选/批量对比/批量收藏/清空）
    验证的是「交互效率」功能的可观测结果，不依赖内部实现细节。 */
 const fs=require('fs');const {JSDOM}=require('jsdom');
-const html=fs.readFileSync('index.html','utf8');
+const html=fs.readFileSync(process.argv[2]||'index.html','utf8');
 const errs=[];
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://x.test/',pretendToBeVisual:true,
  beforeParse(w){

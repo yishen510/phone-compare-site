@@ -1,6 +1,6 @@
 /* 对比页新功能回归：页内添加机型、d 切换只看差异、最优值标记（含充电最快） */
 const fs=require('fs');const {JSDOM}=require('jsdom');
-const html=fs.readFileSync('index.html','utf8');
+const html=fs.readFileSync(process.argv[2]||'index.html','utf8');
 const errs=[];
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://x.test/',pretendToBeVisual:true,
  beforeParse(w){

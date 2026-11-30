@@ -1,6 +1,6 @@
 /* UX 改进回归：空状态量化 + 定向清除、表格横滑提示、toast 撤销、卡片补充电、审核标签文案 */
 const fs=require('fs');const {JSDOM}=require('jsdom');
-const html=fs.readFileSync('index.html','utf8');
+const html=fs.readFileSync(process.argv[2]||'index.html','utf8');
 const errs=[];
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://x.test/',pretendToBeVisual:true,
  beforeParse(w){

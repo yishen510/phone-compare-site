@@ -2,7 +2,7 @@
 const fs = require('fs');
 const { JSDOM } = require('jsdom');
 
-const H = fs.readFileSync('index.html', 'utf8');
+const H = fs.readFileSync(process.argv[2]||'index.html', 'utf8');
 const errs = [];
 const dom = new JSDOM(H, {
   runScripts: 'dangerously', url: 'https://x.test/', pretendToBeVisual: true,

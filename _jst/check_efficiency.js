@@ -1,7 +1,7 @@
 /* 提效功能回归：搜索历史（记录/聚焦展示/点击复用/清空）+ 筛选方案（保存/重置/恢复/删除）
    全部按「用户可见结果」断言，不依赖内部变量。 */
 const fs=require('fs');const {JSDOM}=require('jsdom');
-const html=fs.readFileSync('index.html','utf8');
+const html=fs.readFileSync(process.argv[2]||'index.html','utf8');
 const errs=[];
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://x.test/',pretendToBeVisual:true,
  beforeParse(w){

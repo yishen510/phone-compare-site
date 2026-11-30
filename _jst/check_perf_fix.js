@@ -5,7 +5,7 @@
    4) relScore 预计算后，搜索相关性（首条）不变
    5) ensureDetailList 复用 lastArr 后，详情翻页仍正常 */
 const fs=require('fs');const {JSDOM}=require('jsdom');
-const html=fs.readFileSync('index.html','utf8');
+const html=fs.readFileSync(process.argv[2]||'index.html','utf8');
 const errs=[];
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://x.test/',pretendToBeVisual:true,
  beforeParse(w){

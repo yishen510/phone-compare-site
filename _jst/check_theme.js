@@ -4,7 +4,7 @@
    用法：node _jst/check_theme.js */
 const fs = require('fs');
 
-const html = fs.readFileSync('index.html', 'utf8');
+const html = fs.readFileSync(process.argv[2]||'index.html', 'utf8');
 const css = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
 
 function block(selector) {
