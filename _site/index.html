@@ -46,7 +46,7 @@
   --ink:#dae2ec;
   --ink-strong:#f2f7fd;
   --muted:rgba(218,226,236,.74);
-  --faint:rgba(218,226,236,.56);
+  --faint:rgba(218,226,236,.62);
   --line:rgba(255,255,255,.085);
   --line-strong:rgba(255,255,255,.16);
   /* 三层实色表面：卡片 / 悬浮 / 下沉。不用半透明，避免层层叠出灰雾；
@@ -111,7 +111,7 @@ html[data-theme="light"]{
   --ink:#141f33;
   --ink-strong:#0e1b2b;
   --muted:rgba(26,42,62,.72);
-  --faint:rgba(26,42,62,.66);
+  --faint:rgba(26,42,62,.70);
   --line:rgba(28,64,140,.10);
   --line-strong:rgba(28,64,140,.18);
   --glass:#ffffff;
@@ -470,7 +470,7 @@ html[data-theme="light"] .phone-back{
 }
 .stat:hover{transform:translateY(-3px);border-color:rgba(59,102,159,.34)}
 .stat-label{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
-.stat strong{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat strong{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--accent-text);font-variant-numeric:tabular-nums}
 .stat strong small{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--faint);margin-left:4px}
 .stat small{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
 .stat-note strong{display:flex;align-items:center;gap:8px;font-size:16px;letter-spacing:-.01em}
@@ -540,7 +540,7 @@ html[data-theme="light"] .phone-back{
 .brand-option input{position:absolute;opacity:0;pointer-events:none}
 .brand-option span{
   display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;
-  font-size:13px;color:var(--muted);border:1px solid var(--line);background:#fff;
+  font-size:13px;color:var(--muted);border:1px solid var(--line);background:var(--glass-hi);
   transition:all .2s var(--ease);cursor:pointer;white-space:nowrap;
 }
 .brand-option span::before{content:"";width:0;height:0;border-radius:50%;background:var(--accent);transition:all .2s var(--ease);margin-right:0}
@@ -773,7 +773,7 @@ html[data-theme="light"] .rec-year select{background:#fff}
   display:inline-flex;align-items:center;
   padding:3px 9px;border-radius:999px;
   font-family:var(--font-sans);font-size:11px;font-weight:650;letter-spacing:.02em;
-  color:var(--accent);background:var(--accent-soft);
+  color:var(--accent-text);background:var(--accent-soft);
 }
 .card-top-right{display:inline-flex;align-items:center;gap:8px}
 .card-year{font-family:var(--font-mono);font-size:11px;color:var(--faint);letter-spacing:.06em}
@@ -1270,6 +1270,13 @@ html[data-theme="light"] .toast-undo:hover{background:rgba(0,0,0,.06)}
   .phone-card{content-visibility:visible}
 }
 @media(hover:none){
+  /* 触控设备上把图标按钮放大到好点的尺寸：34/26px 是桌面鼠标习惯，
+     手指点 26px 的收藏心很容易点偏。WCAG 2.2 只要求 24px，但那是下限不是目标。 */
+  .theme-toggle{width:40px;height:40px}
+  .install-btn{min-height:40px;padding:10px 16px}
+  .fav-btn{width:36px;height:36px}
+  .button-small{min-height:40px;padding-top:10px;padding-bottom:10px}
+
   .phone-card:hover{transform:none}
   .phone-card::before{display:none}
 }
