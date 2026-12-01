@@ -92,7 +92,13 @@ function makeDom(opts = {}) {
     const { window } = dom, doc = window.document;
     window.__failDetail = true;                     // 先让所有详情请求失败
 
-    const first = doc.querySelector('#phoneGrid [data-detail]');
+    /* 榜单初始化会预取过审机型的规格，这些机器再打开不会发请求。
+       要验"请求失败→重试"，得挑一台没被预取过的（非过审机型）。 */
+    const gatedIds = new Set((window.PHONE_DATA || [])
+      .filter(p => window.PhoneEligibility && window.PhoneEligibility.modelPassed(p))
+      .map(p => p.id));
+    const cards = [...doc.querySelectorAll('#phoneGrid [data-detail]')];
+    const first = cards.find(el => !gatedIds.has(el.getAttribute('data-detail'))) || cards[0];
     const id = first.getAttribute('data-detail');
     first.click();
     await sleep(900);

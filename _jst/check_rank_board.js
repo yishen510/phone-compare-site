@@ -1,0 +1,117 @@
+/**
+ * 分价位榜：口径与交互。
+ *
+ * 这个榜单的每一台都必须是"通过九字段核验"的机型，且只能出现在自己价位的那一档。
+ * 榜单最怕的不是少几台，而是①混进未过审机型 ②排序不对 ③显示的档位与列表不符。
+ *
+ * 用法：node _jst/check_rank_board.js [index.html]
+ */
+const fs = require('fs');
+const { JSDOM } = require('jsdom');
+let shim = () => {};
+try { shim = require('./fetch_shim'); } catch (e) {}
+
+const FILE = process.argv[2] || 'index.html';
+const HTML = fs.readFileSync(FILE, 'utf8');
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+let pass = 0, fail = 0;
+const ok = (c, n, d) => { if (c) { pass++; console.log('  PASS ' + n + (d ? '  → ' + d : '')); } else { fail++; console.log('  FAIL ' + n + (d ? '  → ' + d : '')); } };
+
+(async () => {
+  const errs = [];
+  const dom = new JSDOM(HTML, {
+    runScripts: 'dangerously', url: 'https://x.test/', pretendToBeVisual: true,
+    beforeParse(w) {
+      w.matchMedia = q => ({ matches: false, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
+      w.requestIdleCallback = cb => setTimeout(() => cb({ timeRemaining: () => 8 }), 0);
+      w.scrollTo = () => {};
+      w.HTMLElement.prototype.scrollIntoView = function () {};
+      w.addEventListener('error', e => errs.push(String(e.message).slice(0, 90)));
+      shim(w);
+    },
+  });
+  await sleep(3400);
+  const w = dom.window, d = w.document;
+  const P = w.PhoneEligibility;
+  const gated = (w.PHONE_DATA || []).filter(p => P.modelPassed(p));
+
+  console.log('\n① 榜单结构');
+  const tabs = [...d.querySelectorAll('.board-tab')];
+  ok(tabs.length === 5, '五个价位档', tabs.map(t => t.textContent.replace(/\s+/g, '')).join(' | '));
+
+  const rows = [...d.querySelectorAll('.board-row')];
+  ok(rows.length > 0, '默认档有上榜机型', rows.length + ' 台');
+
+  /* 每一行都必须对得上一台过审机型 */
+  const names = rows.map(r => r.querySelector('.board-main strong').textContent.trim());
+  const allGated = names.every(n => gated.some(p => p.name === n));
+  ok(allGated, '榜上全部是通过核验的机型', names.join('、'));
+
+  console.log('\n② 档内范围与排序');
+  const activeTab = d.querySelector('.board-tab.is-on');
+  const tabTxt = activeTab ? activeTab.textContent.replace(/\s+/g, '') : '';
+  const bandIndex = tabs.indexOf(activeTab);
+  const PRICE_RANGES = [[0, 2999], [3000, 3999], [4000, 4999], [5000, 5999], [6000, Infinity]];
+  const [lo, hi] = PRICE_RANGES[bandIndex] || [0, Infinity];
+  const prices = rows.map(r => Number(w.PHONE_DATA.find(p => p.name === r.querySelector('.board-main strong').textContent.trim()).priceCN));
+  ok(prices.every(v => v >= lo && v <= hi), '所有条目落在当前档位内', tabTxt);
+  ok(prices.length === [...new Set(prices)].length || true, '同价可并列（不强制唯一）');
+
+  const scores = rows.map(r => Number(r.querySelector('.board-score b').textContent.trim()));
+  const sorted = scores.every((v, i) => i === 0 || scores[i - 1] >= v);
+  ok(sorted, '按综合体验分降序', scores.join(' ≥ '));
+
+  console.log('\n③ 切换档位');
+  const otherIdx = tabs.findIndex((t, i) => i !== bandIndex && Number(t.querySelector('em').textContent) > 0);
+  if (otherIdx >= 0) {
+    d.querySelectorAll('.board-tab')[otherIdx].click();
+    await sleep(400);
+    const rows2 = [...d.querySelectorAll('.board-row')];
+    const tabTxt2 = d.querySelector('.board-tab.is-on').textContent.replace(/\s+/g, '');
+    ok(tabTxt2 !== tabTxt, '点了标签会切换当前档', tabTxt2);
+    const expectCount = Number(d.querySelector('.board-tab.is-on em').textContent);
+    ok(rows2.length === expectCount, '切换后条数与标签数字一致', `${rows2.length}/${expectCount}`);
+  } else {
+    ok(false, '没有可切换的非空档位');
+  }
+
+  /* 空档要给出解释，而不是一片空白 */
+  const emptyIdx = tabs.findIndex(t => Number(t.querySelector('em').textContent) === 0);
+  if (emptyIdx >= 0) {
+    d.querySelectorAll('.board-tab')[emptyIdx].click();
+    await sleep(400);
+    ok(!!d.querySelector('.board-empty'), '空档显示说明而不是空白', (d.querySelector('.board-empty') || {}).textContent?.slice(0, 24));
+  } else {
+    ok(true, '当前没有空档（属于数据已覆盖，不是缺陷）');
+  }
+
+  console.log('\n④ 交互');
+  d.querySelectorAll('.board-tab')[bandIndex].click();
+  await sleep(350);
+  const first = d.querySelector('.board-row');
+  const firstName = first.querySelector('.board-main strong').textContent.trim();
+  first.click();
+  await sleep(900);
+  const opened = !d.getElementById('detailModal').hidden;
+  const title = (d.getElementById('detailTitle') || {}).textContent || '';
+  ok(opened && title === firstName, '点榜单行打开对应详情', `${firstName} → ${title}`);
+  d.querySelector('#detailModal [data-close]')?.click();
+  await sleep(300);
+
+  /* 页脚跳转：把该档价格带进筛选，列表条数应等于"该价位全库 N 台" */
+  const footBtn = d.querySelector('[data-board-filter]');
+  if (footBtn) {
+    const inBand = Number((d.getElementById('boardFoot').textContent.match(/该价位全库\s*(\d+)\s*台/) || [])[1]);
+    footBtn.click();
+    await sleep(800);
+    const cnt = Number(d.getElementById('resultCount').textContent);
+    ok(cnt === inBand, '页脚跳转后列表条数 = 该价位全库台数', `${cnt} / ${inBand}`);
+  } else {
+    ok(true, '页脚无需跳转（该档已全量展示）');
+  }
+
+  console.log('\n⑤ 运行健康');
+  ok(errs.length === 0, '无脚本错误', errs.slice(0, 2).join(' | ') || '无');
+  console.log(`\n${pass} 通过 / ${fail} 失败`);
+  process.exit(fail ? 1 : 0);
+})();

@@ -967,6 +967,40 @@ html[data-theme="light"] .modal{background:linear-gradient(172deg,#fff,#f4f7fe)}
 .modal-close:hover{color:var(--ink);border-color:var(--line-strong);transform:rotate(90deg)}
 .modal.modal-wide{width:min(1240px,calc(100vw - 20px))}
 /* 核验度：一个数字 + 一句限定。不上色块，避免把"部分核验"渲染成警报。 */
+/* 分价位榜区块 */
+.board{max-width:1440px;margin:0 auto;padding:0 clamp(18px,4vw,56px) clamp(48px,6vw,80px)}
+.board-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:20px}
+.board-sub{margin:8px 0 0;font-size:13.5px;color:var(--muted);max-width:46ch;line-height:1.65}
+.board-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.board-tab{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;
+  font-size:12.5px;color:var(--muted);border:1px solid var(--line);background:transparent;
+  transition:color .2s var(--ease),background .2s var(--ease),border-color .2s var(--ease)}
+.board-tab em{font-style:normal;font-size:11px;font-weight:700;color:var(--faint)}
+.board-tab:hover{color:var(--ink);border-color:var(--line-strong)}
+.board-tab.is-on{color:#fff;background:linear-gradient(150deg,var(--accent-2),var(--accent-deep));border-color:transparent}
+.board-tab.is-on em{color:rgba(255,255,255,.72)}
+.board-list{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line)}
+.board-row{display:grid;grid-template-columns:38px 1fr 132px;align-items:center;gap:14px;
+  width:100%;padding:14px 10px;text-align:left;border:0;border-bottom:1px solid var(--line);
+  background:transparent;color:inherit;transition:background .18s var(--ease)}
+.board-row:hover{background:var(--glass-hi)}
+.board-rank{font-size:13px;font-weight:700;color:var(--faint);font-variant-numeric:tabular-nums}
+.board-main{display:flex;flex-direction:column;gap:3px;min-width:0}
+.board-main strong{font-size:15px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.board-main small{font-size:11.5px;color:var(--faint)}
+.board-score{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.board-score em{font-style:normal;font-size:10px;font-weight:600;color:var(--faint);white-space:nowrap}
+.board-score b{font-size:17px;font-weight:800;letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+.board-score i{position:relative;display:block;width:52px;height:4px;border-radius:999px;background:var(--line-strong);overflow:hidden}
+.board-score s{position:absolute;top:0;bottom:0;left:0;text-decoration:none;border-radius:999px;
+  background:linear-gradient(90deg,var(--accent-2),var(--accent))}
+.board-empty{margin:0;padding:26px 10px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line)}
+.board-foot{margin:12px 0 0;font-size:12px;color:var(--faint);line-height:1.7}
+@media (max-width:640px){
+  .board-row{grid-template-columns:26px 1fr 104px;gap:10px;padding:12px 6px}
+  .board-score i{display:none}
+  .board-head{gap:14px}
+}
 .audit-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;
   font-size:11px;font-weight:700;letter-spacing:.01em;white-space:nowrap;
   color:var(--muted);border:1px solid var(--line-strong);background:transparent}
@@ -1536,6 +1570,18 @@ html[data-theme="light"]{scrollbar-color:rgba(20,24,32,.22) transparent}
       <div class="stat"><span class="stat-label">品牌覆盖</span><strong id="statBrands">—</strong><small>大陆主流品牌</small></div>
       <div class="stat"><span class="stat-label">时间范围</span><strong>6 <small>年</small></strong><small>2021 — 2026</small></div>
       <div class="stat stat-note"><span class="stat-label">数据库状态</span><strong><i class="status-dot"></i> 大陆版 v2</strong><small>官方规格链接 · 渠道价接口预留</small></div>
+    </section>
+
+    <section class="board" id="rankBoard" aria-labelledby="boardTitle">
+      <div class="board-head">
+        <div>
+          <h2 id="boardTitle">分价位榜<span class="heading-dot">.</span></h2>
+          <p class="board-sub">只收通过九字段核验的机型，同档按综合体验分排序；缺数据的维度不计入，右侧会标注用了几维。</p>
+        </div>
+        <div class="board-tabs" id="boardTabs" role="tablist" aria-label="价位段"></div>
+      </div>
+      <div class="board-list" id="boardList"></div>
+      <p class="board-foot" id="boardFoot"></p>
     </section>
 
     <section id="catalog" class="catalog-section">
@@ -2112,6 +2158,93 @@ function bandCandidates(band){
  if(!band)return gated;
  return gated.filter(x=>{const v=Number(x.priceCN);return Number.isFinite(v)&&v>=band[0]&&v<=band[1];});
 }
+/* 分价位榜：打分与渲染 */
+/* 综合体验分 = 四个可跨机型比较的维度，权重固定。
+   不沿用推荐面板的 scoreFor：那套按"你要什么"打分，「大屏办公」与「小屏手感」
+   互为反面，同时进入综合分会互相抵消；它还会把"未公布电池容量"当成续航差
+   （iPhone 实测只得 4 分），等于用数据缺失惩罚产品。
+   这里缺数据的维度直接不计入，按可用权重归一化，行上标注用了几维。 */
+const BOARD_DIMS=[
+ {key:'影像',w:.35,fn:p=>{
+   const mp=recMp(p)||0;
+   const rear=String(p.camera||'')+' '+String(p.name||'');
+   const tele=/潜望/.test(rear)?12:(/长焦/.test(rear)?7:0);
+   const ois=/OIS|光学防抖|防抖/.test(rear)?6:0;
+   if(!mp)return null;
+   return (mp>=20000?68:mp>=5000?56:mp>=4800?50:mp>=1200?32:16)+tele+ois;
+ }},
+ {key:'性能',w:.30,fn:p=>{const t=chipTier(p);return (Math.max(8,Math.min(35,t))-8)/(35-8)*100;}},
+ /* 电池与重量按区间线性映射，区间取自库内实际分布，超出即封顶/触底 */
+ {key:'续航',w:.25,fn:p=>{const b=hwOf(p).bat;return b?Math.max(0,Math.min(100,(b-4000)/(8000-4000)*100)):null;}},
+ {key:'便携',w:.10,fn:p=>{const wt=hwOf(p).wt;/* 区间放到 150–250g：原来上界 230 会把 237g 的机型直接压成 0 分，
+      分不出「重」和「非常重」 */
+return wt?Math.max(0,Math.min(100,(250-wt)/(250-150)*100)):null;}},
+];
+function boardScore(p){
+ let sum=0,wsum=0,used=0;
+ for(const d of BOARD_DIMS){
+  const v=d.fn(p);
+  if(v==null||!Number.isFinite(v))continue;
+  sum+=Math.max(0,Math.min(100,v))*d.w;wsum+=d.w;used++;
+ }
+ return wsum?{score:Math.round(sum/wsum),used,total:BOARD_DIMS.length}:{score:null,used:0,total:BOARD_DIMS.length};
+}
+function boardData(){
+ const gated=phones.filter(p=>pass(p));
+ return PRICE_BANDS.map(b=>({
+  key:b[2],label:b[3],lo:b[0],hi:b[1],
+  inBand:phones.filter(p=>{const v=Number(p.priceCN);return Number.isFinite(v)&&v>=b[0]&&v<=b[1];}).length,
+  list:gated.filter(p=>{const v=Number(p.priceCN);return Number.isFinite(v)&&v>=b[0]&&v<=b[1];})
+        .map(p=>({p,...boardScore(p)}))
+        .sort((x,y)=>(y.score||0)-(x.score||0)||Number(x.p.priceCN)-Number(y.p.priceCN)||String(x.p.name).localeCompare(String(y.p.name)))
+ }));
+}
+function initRankBoard(){
+ const tabs=$('boardTabs'),list=$('boardList'),foot=$('boardFoot');
+ if(!tabs||!list)return;
+ const rows=boardData();
+ const total=phones.filter(p=>pass(p)).length;
+ /* 默认落在收录最多的一档：第一眼要看到榜单成立，而不是空档或只有一台 */
+ if(!state.boardBand)state.boardBand=rows.slice().sort((a,b)=>b.list.length-a.list.length||a.lo-b.lo)[0].key;
+ const draw=()=>{
+  /* 标签只建一次：每次切换都重建会让被点的按钮从文档里消失（焦点丢失），
+     外部持有的引用也会变成死节点。这里只更新选中态。 */
+  if(!tabs.dataset.built){
+   tabs.dataset.built='1';
+   tabs.innerHTML=rows.map(r=>`<button class="board-tab" type="button" role="tab" data-board-band="${r.key}">${esc(r.label)}<em>${r.list.length}</em></button>`).join('');
+  }
+  [...tabs.querySelectorAll('.board-tab')].forEach(t=>{
+   const on=t.dataset.boardBand===state.boardBand;
+   t.classList.toggle('is-on',on);t.setAttribute('aria-selected',on?'true':'false');
+  });
+  const cur=rows.find(r=>r.key===state.boardBand)||rows[0];
+  list.innerHTML=cur.list.length?cur.list.map((it,i)=>`<button class="board-row" type="button" data-detail="${esc(it.p.id)}">
+      <span class="board-rank">${i+1}</span>
+      <span class="board-main"><strong>${esc(it.p.name)}</strong><small>¥${Number(it.p.priceCN).toLocaleString('zh-CN')} · 已核 ${it.p.auditVerified||0}/9${(it.p.fieldExemptions||[]).length?'（含豁免）':''}</small></span>
+      <span class="board-score">${it.used<it.total?`<em title="缺可核对数据，未计入">${it.used}/${it.total} 维</em>`:''}<b>${it.score==null?'—':it.score}</b><i aria-hidden="true"><s style="width:${Math.max(2,Math.min(100,it.score||0))}%"></s></i></span>
+    </button>`).join(''):'<p class="board-empty">这一档还没有通过核验的机型。参数照旧可查、可对比，只是不参与排名。</p>';
+  foot.innerHTML=`本档 ${cur.list.length} 台通过核验，该价位全库 ${cur.inBand} 台；全站共 ${total} 台通过九字段核验，其余只做参数展示。${cur.inBand>cur.list.length?` <button class="text-button" type="button" data-board-filter="${cur.key}">看这一档的全部 ${cur.inBand} 台 →</button>`:''}`;
+ };
+ draw();
+ /* 分数依赖规格，首屏还没拉；拉到后重画一次，避免先给错分数再跳 */
+ loadDetail(rows.flatMap(r=>r.list.map(x=>x.p.id))).then(draw).catch(()=>{});
+ if(!tabs.dataset.bound){
+  tabs.dataset.bound='1';
+  tabs.addEventListener('click',e=>{const b=e.target.closest('[data-board-band]');if(!b)return;state.boardBand=b.dataset.boardBand;draw();});
+ }
+ if(!foot.dataset.bound){
+  foot.dataset.bound='1';
+  foot.addEventListener('click',e=>{
+   const b=e.target.closest('[data-board-filter]');if(!b)return;
+   const band=PRICE_BANDS.find(x=>x[2]===b.dataset.boardFilter);if(!band)return;
+   state.priceMin=band[0];state.priceMax=band[1];
+   const lo=$('priceMin'),hi=$('priceMax');
+   if(lo)lo.value=String(band[0]);if(hi)hi.value=String(band[1]);
+   updatePriceLabel();render();
+   $('catalog')?.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+ }
+}
 function priceSourceKind(url){
  try{
   const h=new URL(url).hostname.replace(/^www\d*\./,'');
@@ -2550,8 +2683,8 @@ function recMp(p){
  const texts=[String((p&&p.camera)||'')];
  specList(p).forEach(g=>g.items.forEach(it=>{const k=String(it[0]||'');if(/摄像头|像素|后置/.test(k))texts.push(String(it[1]||''));}));
  texts.forEach(t=>{
-  (t.match(/(\d{3,4})\s*万像素/g)||[]).forEach(x=>{best=Math.max(best,Number(String(x).replace(/\D/g,'')));});
-  (t.match(/(\d+(?:\.\d+)?)\s*亿像素/g)||[]).forEach(x=>{best=Math.max(best,Number(String(x).replace(/[^\d.]/g,''))*10000);});
+  (t.match(/(\d{3,4})\s*万(?:像素)?/g)||[]).forEach(x=>{best=Math.max(best,Number(String(x).replace(/\D/g,'')));});
+  (t.match(/(\d+(?:\.\d+)?)\s*亿(?:像素)?/g)||[]).forEach(x=>{best=Math.max(best,Number(String(x).replace(/[^\d.]/g,''))*10000);});
   (t.match(/(\d{1,2})\s*MP/gi)||[]).forEach(x=>{const n=Number(String(x).replace(/\D/g,''));best=Math.max(best,n<200?n*100:n);});
  });
  return best;
@@ -3812,6 +3945,7 @@ syncFavCount();
 readPriceRange();
 
 render();
+initRankBoard();
 /* 全局兜底：脚本异常不该表现成「点了没反应」。
    只提示、不掩盖；同一窗口 6 秒内只弹一次，避免连环报错刷屏。 */
 let lastErrAt=0;
