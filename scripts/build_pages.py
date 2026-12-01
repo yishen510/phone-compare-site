@@ -38,6 +38,12 @@ def main() -> None:
         if not path.is_file():
             raise SystemExit(f"FAIL: {name} missing")
         shutil.copy2(path, OUT / name)
+    # 爬虫与分享：robots / sitemap 缺了站点就只有主页一个入口
+    for name in ("robots.txt", "sitemap.xml"):
+        path = ROOT / name
+        if path.is_file():
+            shutil.copy2(path, OUT / name)
+
     # PWA：manifest / service worker / 图标，缺一个就不能"装到主屏"
     for name in ("manifest.webmanifest", "sw.js"):
         path = ROOT / name

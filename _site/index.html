@@ -7,7 +7,25 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
   <link rel="manifest" href="manifest.webmanifest" />
   <meta name="theme-color" content="#eef4fb" />
-  <meta name="description" content="面向中国大陆市场的旗舰手机数据库：官方参数、存储版本、上市时间、透明评分与渠道查价入口。" />
+  <meta name="description" content="面向中国大陆市场的旗舰手机数据库：官方参数、存储版本、上市时间、透明评分与渠道查价入口。" /><meta name="description" content="面向中国大陆市场的旗舰手机数据库：官方参数、存储版本、上市时间、透明评分与渠道查价入口。" />
+  <link rel="canonical" href="https://yishen510.github.io/phone-compare-site/" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <!-- 社交分享：微信/飞书/Twitter 等抓的是这一组；没有它们，链接发出去只有一行裸 URL -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="机选 · PHONE INDEX" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="机选 · 493 台机型，参数核准后才推荐" />
+  <meta property="og:description" content="面向中国大陆市场的旗舰手机数据库：只把通过九字段核验的机型放进榜单，分数、价格、日期都能点开看来源。" />
+  <meta property="og:url" content="https://yishen510.github.io/phone-compare-site/" />
+  <meta property="og:image" content="https://yishen510.github.io/phone-compare-site/icons/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="机选：先把参数核准，再谈推荐" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="机选 · 493 台机型，参数核准后才推荐" />
+  <meta name="twitter:description" content="只把通过九字段核验的机型放进榜单，每个数字都能点开看来源。" />
+  <meta name="twitter:image" content="https://yishen510.github.io/phone-compare-site/icons/og-cover.png" />
+
   <title>机选 · 中国大陆旗舰手机选购指南</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1237,6 +1255,7 @@ footer{
 footer p{margin:0;font-size:12px;color:var(--faint);flex:1;min-width:200px}
 .footer-mark{margin:0}
 .footer-date{font-family:var(--font-mono);font-size:10px;letter-spacing:.18em;color:var(--faint)}
+.footer-legal{margin:6px 0 0;font-size:11.5px;line-height:1.7;color:var(--faint);max-width:52ch}
 
 /* ---------- ⑬ 新增功能组件 ---------- */
 .back-to-top{
@@ -1546,6 +1565,15 @@ html[data-theme="light"]{scrollbar-color:rgba(20,24,32,.22) transparent}
  @page{margin:12mm}
 }
 </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite",
+   "name":"机选 · PHONE INDEX",
+   "alternateName":"机选手机参数库",
+   "url":"https://yishen510.github.io/phone-compare-site/",
+   "inLanguage":"zh-CN",
+   "description":"面向中国大陆市场的旗舰手机参数库：只把通过九字段核验的机型放进榜单，分数、价格、日期可逐条溯源。",
+   "publisher":{"@type":"Organization","name":"机选 · PHONE INDEX"}}
+  </script>
 </head>
 <body>
 <noscript>
@@ -1672,7 +1700,7 @@ html[data-theme="light"]{scrollbar-color:rgba(20,24,32,.22) transparent}
     <section id="sources" class="sources-section"><div><h2>把首发价和当前价分开。</h2><p>每款机型尽量保留厂商中国大陆规格页与发布信息。卡片中的首发参考价仅用于理解产品当年定位；“京东、天猫/淘宝、拼多多、苏宁”入口可打开相应商品搜索。当前未接入可核验的实时报价接口，也不展示人工快照。因此站内只展示「官方起售价」，它不等于当前成交价；第三方参考价不再展示，需要现价请通过厂商或平台入口自行核价。</p></div><div id="priceApiStatus" class="price-api-status is-neutral"><strong>报价 API 状态：等待服务器响应</strong><span>正在检查 API 授权；无授权时尝试使用限期人工商品页快照。</span></div><div class="source-meta"><span><i class="source-check"></i> 厂商大陆页面已关联</span><span><i class="source-review"></i> 部分历史参数待二次核验</span><span><i class="source-price"></i> 首发起售价与当前成交价独立</span></div></section>
   </main>
 
-  <footer><a class="brandmark footer-mark" href="#top"><span class="brand-icon">机</span><span>机选<span class="brand-sub">PHONE INDEX</span></span></a><p>做更清楚的选择，而不是追逐参数的数字游戏。</p><span class="footer-date">MAINLAND CATALOGUE · OCT 2026</span><button class="text-button footer-link" type="button" id="dataNotesBtn">数据说明</button></footer>
+  <footer><a class="brandmark footer-mark" href="#top"><span class="brand-icon">机</span><span>机选<span class="brand-sub">PHONE INDEX</span></span></a><p>做更清楚的选择，而不是追逐参数的数字游戏。</p><span class="footer-date">MAINLAND CATALOGUE · DEC 2026</span><p class="footer-legal">数据取自厂商公开规格页与官方发布稿，逐字段可溯源；不构成购买建议，价格与库存以厂商页面为准。</p><button class="text-button footer-link" type="button" id="dataNotesBtn">数据说明</button></footer>
 
   <div id="compareDock" class="compare-dock" hidden><div class="dock-inner"><div class="dock-label"><strong>正在对比 <span id="dockCount">0</span>/4</strong><small>最多选择 4 款旗舰</small></div><div id="dockItems" class="dock-items"></div><div class="dock-actions"><button id="clearCompare" class="text-button">清空</button><button id="openCompare" class="button button-dark button-small">开始对比 <span>↗</span></button></div></div></div>
 
