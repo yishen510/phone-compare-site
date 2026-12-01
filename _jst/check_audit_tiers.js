@@ -125,6 +125,48 @@ const boot = (url) => new JSDOM(HTML, {
     dom.window.close();
   }
 
+  /* ④ 豁免：允许，但不能滥用 */
+  console.log('\n④ 字段豁免');
+  {
+    const dom = boot('https://x.test/');
+    await sleep(2600);
+    const w = dom.window, P = w.PhoneEligibility;
+    const data = w.PHONE_DATA || [];
+    const ex = data.find(x => (x.fieldExemptions || []).length > 0);
+    ok(!!ex, '存在登记了豁免的机型', ex ? ex.name : '无');
+    if (ex) {
+      ok(P.modelPassed(ex), '合法豁免的机型通过准入', `${ex.auditVerified}/9 已核 + ${ex.fieldExemptions.length} 项豁免`);
+      const noEx = { ...ex, fieldExemptions: [] };
+      ok(!P.modelPassed(noEx), '去掉豁免后不再通过（说明豁免是必要条件而非装饰）');
+      const core = { ...ex, fieldExemptions: [{ field: '屏幕', reason: '厂商没有写屏幕参数所以无法核对', decidedAt: '2026-12-01' }] };
+      ok(!P.modelPassed(core), '核心字段（屏幕）不可豁免');
+      const vague = { ...ex, fieldExemptions: [{ field: '正式发布/开售日期', reason: '没查到', decidedAt: '2026-12-01' }] };
+      ok(!P.modelPassed(vague), '理由过短的豁免不被承认');
+    }
+    dom.window.close();
+  }
+
+  /* ⑤ 界面文案：8+1 不能写成"9 项全核" */
+  console.log('\n⑤ 豁免在界面上的说法');
+  {
+    const dom0 = boot('https://x.test/');
+    await sleep(2400);
+    const exId = ((dom0.window.PHONE_DATA || []).find(x => (x.fieldExemptions || []).length > 0) || {}).id;
+    dom0.window.close();
+    if (exId) {
+      const dom = boot('https://x.test/?model=' + exId);
+      await sleep(2800);
+      const d = dom.window.document;
+      const okBox = d.querySelector('.modal-warning.is-ok');
+      const txt = okBox ? okBox.textContent.replace(/\s+/g, '') : '';
+      ok(/按豁免处理/.test(txt), '过审提示写明豁免项', txt.slice(0, 40));
+      ok(!/9项关键参数均已核验/.test(txt), '不把 8+1 说成 9 项全核');
+      const line = (d.querySelector('.audit-line') || {}).textContent.replace(/\s+/g, '') || '';
+      ok(/按豁免处理/.test(line), '标题下也标出豁免', line.slice(0, 30));
+      dom.window.close();
+    } else ok(false, '未找到豁免样本，跳过界面断言');
+  }
+
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   process.exit(fail ? 1 : 0);
 })().catch(e => { console.log('探针异常', e && e.message); process.exit(1); });

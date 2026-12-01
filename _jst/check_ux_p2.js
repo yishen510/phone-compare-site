@@ -321,7 +321,14 @@ function makeDom(opts = {}) {
       const g = box.querySelector('.rec-group h4');
       return g ? g.textContent : '';
     };
-    ok(/Pro Max/.test(await topOf('拍照视频')), '拍照首位是潜望长焦那台');
+    /* 按特征而非机型名断言：新增过审机型会改变首位（Pura X View 2 亿潜望已超过 Pro Max） */
+    {
+      /* 卡片不展示影像字段，只能拿首位机型名回数据里核对 */
+      const raw = await topOf('拍照视频');
+      const name = raw.replace(/^\s*\d+\s*/, '').trim();
+      const rec = (window.PHONE_DATA || []).find(p => p.name === name);
+      ok(!!rec && /潜望|长焦/.test(String(rec.camera || '')), '拍照首位是带潜望长焦的机型', name.slice(0, 24));
+    }
     ok(/WIN2/.test(await topOf('游戏性能')), '游戏首位是第六代骁龙那台');
     ok(/超能版/.test(await topOf('续航')), '续航首位是 11000mAh 那台');
 

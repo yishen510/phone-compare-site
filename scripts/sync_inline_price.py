@@ -24,7 +24,9 @@ DATA = ROOT / "data" / "phones.json"
 FIELDS = ["priceCN", "priceType", "priceText", "priceSource",
           # 准入是显式签核：三个标志必须和审计字段一起同步，否则页面显示"9/9"
           # 但排名 API 仍认为没过审，两套判断打架。
-          "auditStatus", "verified", "eligibleForRanking", "eligibleForRecommendation"]
+          "auditStatus", "verified", "eligibleForRanking", "eligibleForRecommendation",
+          # 豁免要跟着走，否则前端按"缺项"处理，页面显示已通过但准入判不过
+          "fieldExemptions"]
 MARK = "window.PHONE_DATA="
 
 def main():

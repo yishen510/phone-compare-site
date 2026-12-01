@@ -114,10 +114,35 @@ for r in targets:
         errors.append(prefix + f"priceCN={price} 但 priceType={ptype}（价格待核就不该有价）")
 
     verified_n = sum(1 for f in fields if f.get("status") == VERIFIED)
+
+    # —— 豁免：厂商确实不公开的字段可以登记豁免，但必须合法且可见 ——
+    EXEMPTABLE = {"正式发布/开售日期", "充电", "重量"}
+    exemptions = r.get("fieldExemptions") or []
+    ok_ex = []
+    for ex in exemptions:
+        fld = str(ex.get("field") or "")
+        reason = str(ex.get("reason") or "").strip()
+        when = str(ex.get("decidedAt") or "")
+        if fld not in EXEMPTABLE:
+            errors.append(prefix + f"字段「{fld}」不可豁免（只允许日期/充电/重量）")
+        elif len(reason) < 12:
+            errors.append(prefix + f"字段「{fld}」豁免理由过短，无法追溯")
+        elif not __import__("re").match(r"^\d{4}-\d{2}-\d{2}$", when):
+            errors.append(prefix + f"字段「{fld}」豁免缺少决定日期")
+        else:
+            ok_ex.append(fld)
+
     is_verified = r.get("auditStatus") == "verified"
     dual = (r.get("eligibleForRanking") is True) and (r.get("eligibleForRecommendation") is True)
-    if is_verified and not (dual and verified_n == 9 and r.get("verified") is True):
-        errors.append(prefix + "auditStatus=verified 但资格/标志不齐全")
+    exempt_n = len(ok_ex)
+    if is_verified:
+        # 这些下限只约束"声称已过审"的记录；全库 400+ 台本来就没核几项，不该报错
+        if exempt_n > 2:
+            errors.append(prefix + f"豁免字段过多（{exempt_n} 项），最多 2 项")
+        if verified_n < 7:
+            errors.append(prefix + f"已核字段仅 {verified_n} 项，低于 7 项下限")
+        if not (dual and verified_n + exempt_n == 9 and r.get("verified") is True):
+            errors.append(prefix + "auditStatus=verified 但资格/标志不齐全")
     if not is_verified and dual:
         errors.append(prefix + f"auditStatus={r.get('auditStatus')} 却开了排名/推荐资格")
 
