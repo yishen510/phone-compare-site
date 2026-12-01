@@ -36,7 +36,8 @@ def main():
     if args and len(args) % 2 == 0:
         pairs = [(int(args[i]), int(args[i + 1])) for i in range(0, len(args), 2)]
     else:
-        pairs = [(3000, 3999), (5000, 5999)]
+        # 默认覆盖全部价位段：榜单要能回答"任何预算买什么"
+        pairs = [(0, 2999), (3000, 3999), (4000, 4999), (5000, 5999), (6000, 999999)]
 
     rows = json.loads(DATA.read_text(encoding="utf-8"))
     lines = ["# 待补核验清单", "",
@@ -53,7 +54,10 @@ def main():
         scored.sort(key=lambda x: (-x[0], float(x[2]["priceCN"])))
         need = max(0, TARGET_PER_BAND - len(gated))
 
-        title = f"¥{lo:,}–{hi:,}"
+        if hi >= 999999:
+            title = f"¥{lo:,} 以上" if lo else "全部价位"
+        else:
+            title = f"¥{lo:,}–{hi:,}"
         lines += [f"## {title}", "",
                   f"库内 {len(band)} 台，已过审 {len(gated)} 台，距目标（{TARGET_PER_BAND} 台）还差 **{need} 台**。", ""]
         if gated:

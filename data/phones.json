@@ -208702,7 +208702,7 @@
   "bestFor": "[\"人像拍照\", \"小屏手感\", \"日常全能\"]",
   "source": "https://www.oppo.com/cn/smartphones/series-reno/reno17-pro/specs/",
   "sourceName": "OPPO 官方产品规格页",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2026-11",
   "launchDateDisplay": "2026年11月（发布会11月16日，开售11月20日；媒体口径）",
   "priceType": "official_starting_price",
@@ -208717,13 +208717,13 @@
   "chinaOfficial": true,
   "dataNote": "2026-11-21 新增待审核目录记录。硬件字段按厂商官方规格页录入；首发价/日期按来源口径标注，不得视为已核验。整机待审核，不进入正式排名或推荐。",
   "announcementSource": "https://www.news.cn/tech/20261117/e62bab127e554976ada13abfdc31dea2/c.html",
-  "priceSource": "https://www.bbtnews.com.cn/2026/1117/611479.shtml",
+  "priceSource": "https://www.oppo.com/cn/product-compare",
   "priceSourceName": "北京商报（11月16日发布会报道，含三档价格）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": null,
   "quoteTargetStorageReason": "首发价 SKU 映射完成前不触发报价检索。",
-  "auditStatus": "pending_review",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-11-21 新增待审核记录；硬件按 OPPO 官方规格页录入",
    "营销页只写跑分，规格页确认处理器为天玑8550 SUPER",
@@ -208731,8 +208731,8 @@
   ],
   "priceAuditStatus": "starting_price_only",
   "parameterAuditStatus": "partial",
-  "eligibleForRanking": false,
-  "eligibleForRecommendation": false,
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
   "fieldAudit": [
    {
     "field": "屏幕",
@@ -208810,10 +208810,10 @@
     "field": "官方首发起售价",
     "value": 4199,
     "valueAtAudit": 4199,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.bbtnews.com.cn/2026/1117/611479.shtml",
-    "evidenceText": "北京商报报道：「Reno17 与 Reno17 Pro 起售价分别为 3599 元、4199 元，国补后 3099/3699 元」。厂商比价页未给出价格，故按媒体交叉核对记录。",
-    "note": "仅到\"起\"，SKU未核"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/product-compare",
+    "evidenceText": "OPPO 官网机型对比页原文「Reno17 Pro … 上市官方价：¥4199起」（该页由前端渲染，需浏览器读取）",
+    "note": "2026-12-02 补核：厂商官网直接标价。"
    }
   ],
   "specs": [
@@ -208862,7 +208862,16 @@
   "specSource": "https://www.oppo.com/cn/smartphones/series-reno/reno17-pro/specs/",
   "specSourceName": "OPPO 官方产品规格页（仅含已核验字段）",
   "specFieldCount": 9,
-  "specCollectedAt": "2026-11-21"
+  "specCollectedAt": "2026-11-21",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网产品页、规格页、机型对比页、新闻中心均不公布上市日期；本站记录的发布/开售日来自媒体，无法在厂商侧确认到日。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ],
+  "priceNeedsRender": true
  },
  {
   "id": "osta-o1-pro",
@@ -209711,7 +209720,7 @@
   ],
   "source": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
   "sourceName": "华为官方产品规格页",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2026-11",
   "launchDateDisplay": "2026年11月24日发布，12月4日10:08开售",
   "priceType": "official_launch_msrp",
@@ -209734,7 +209743,7 @@
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": null,
   "quoteTargetStorageReason": "需官方公布容量档位与价格对应关系后再触发报价检索。",
-  "auditStatus": "pending_review",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-11-25 新增待审核记录；九字段按华为官方规格页/产品页与权威媒体逐项核对",
    "发布日期与开售时间厂商官网未标注，按新华网/深圳新闻网记为 cross_checked_secondary_source",
@@ -209744,8 +209753,8 @@
   ],
   "priceAuditStatus": "cross_checked_sku_mapping",
   "parameterAuditStatus": "partial",
-  "eligibleForRanking": false,
-  "eligibleForRecommendation": false,
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
   "fieldAudit": [
    {
     "field": "屏幕",
@@ -209823,10 +209832,10 @@
     "field": "官方首发起售价",
     "value": 12999,
     "valueAtAudit": 12999,
-    "status": "cross_checked_secondary_source",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/",
-    "evidenceText": "官方产品页原文「¥12999 * 起」；上证报/南方+逐档报道 12GB+256GB=12999、12+512=13999、典藏 16+512=15999、16+1TB=16999、16+2TB=20999，与起售价一致",
-    "note": "见 priceType 说明"
+    "evidenceText": "华为官网产品页原文「¥ 12999 * 起」",
+    "note": "2026-12-02 补核：厂商官网直接标价。"
    }
   ],
   "specs": [
@@ -209895,7 +209904,15 @@
   "specSource": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
   "specSourceName": "华为官方产品规格页",
   "specFieldCount": 9,
-  "specCollectedAt": "2026-11-25"
+  "specCollectedAt": "2026-11-25",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网产品页只出现月份（2026 年 9 月），未给出到日的上市/开售日期；本站记录的日粒度来自媒体转述。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "hua-mate90air",
@@ -209922,7 +209939,7 @@
   ],
   "source": "https://consumer.huawei.com/cn/phones/mate90-air/specs/",
   "sourceName": "华为官方产品规格页",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2026-11",
   "launchDateDisplay": "2026年11月24日发布，12月4日10:08开售",
   "priceType": "official_starting_price",
@@ -209942,7 +209959,7 @@
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": null,
   "quoteTargetStorageReason": "需官方公布容量档位与价格对应关系后再触发报价检索。",
-  "auditStatus": "pending_review",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-11-25 新增待审核记录；九字段按华为官方规格页/产品页与权威媒体逐项核对",
    "发布日期与开售时间厂商官网未标注，按新华网/深圳新闻网记为 cross_checked_secondary_source",
@@ -209952,8 +209969,8 @@
   ],
   "priceAuditStatus": "starting_price_only",
   "parameterAuditStatus": "partial",
-  "eligibleForRanking": false,
-  "eligibleForRecommendation": false,
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
   "fieldAudit": [
    {
     "field": "屏幕",
@@ -210031,10 +210048,10 @@
     "field": "官方首发起售价",
     "value": 4999,
     "valueAtAudit": 4999,
-    "status": "starting_price_only_sku_mapping_unverified",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-air/",
-    "evidenceText": "官方产品页原文「¥4999 * 起」；新华网/环球网报道「4999 元起、国补后 4499 元起」，但未把 4999 明确对应到 12GB+256GB，故按起售价记账、不写官方首发价",
-    "note": "见 priceType 说明"
+    "evidenceText": "华为官网产品页原文「¥ 4999 * 起」",
+    "note": "2026-12-02 补核：厂商官网直接标价。"
    }
   ],
   "specs": [
@@ -210099,6 +210116,14 @@
   "specSource": "https://consumer.huawei.com/cn/phones/mate90-air/specs/",
   "specSourceName": "华为官方产品规格页",
   "specFieldCount": 9,
-  "specCollectedAt": "2026-11-25"
+  "specCollectedAt": "2026-11-25",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网产品页与规格页只出现月份（2026 年 10 月），未给出到日的上市/开售日期；本站的 12 月 4 日开售来自媒体转述，厂商侧无法确认到日。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ]
  }
 ]

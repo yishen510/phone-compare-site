@@ -289,10 +289,15 @@ function makeDom(opts = {}) {
     /* 两段式：正式候选只装准入样本，参考排序保留全库——否则选什么需求都是同几台 */
     const g1 = box.querySelector('.rec-group');
     const g1Names = g1 ? [...g1.querySelectorAll('h4')].map(h => h.textContent) : [];
+    const g1Cards = g1 ? g1.querySelectorAll('.rec-card').length : 0;
     ok(g1 && /正式候选/.test(g1.querySelector('h5').textContent), '第一段是「正式候选」');
     /* 同系列会折叠：展示数 + 折叠数 必须等于准入样本总数，一台都不能凭空消失 */
     const foldN = Number((g1.querySelector('h5 span').textContent.match(/另有\s*(\d+)\s*款/) || [])[1] || 0);
-    ok(g1Names.length + foldN === cands.length, '正式候选 = 展示 + 同系列折叠', `${g1Names.length}+${foldN}`);
+    /* 标称款数 + 折叠款数 = 准入总数；再核渲染出的卡片数与标称是否一致。
+       之前用标题节点数当"展示数"，卡片结构一改就会误报。 */
+    const headN = Number((g1.querySelector('h5 span').textContent.match(/·\s*(\d+)\s*款/) || [])[1] || 0);
+    ok(headN + foldN === cands.length, '正式候选 = 标称 + 同系列折叠', `${headN}+${foldN} / ${cands.length}`);
+    ok(g1Cards === headN, '渲染卡片数与标称一致', `${g1Cards}/${headN}`);
     ok(g1Names.every(n => cands.some(p => p.name === n)), '展示的都是准入样本');
     ok(box.querySelectorAll('.rec-group').length === 2, '第二段是参考排序');
 
