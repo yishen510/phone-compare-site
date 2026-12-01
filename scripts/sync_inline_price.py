@@ -21,7 +21,10 @@ DATA = ROOT / "data" / "phones.json"
 # 只同步页面真正渲染的四个价格字段。
 # fieldAudit 不能整块搬：内联里绝大多数记录已被裁剪成空数组（省体积），
 # 整块写回会把 927KB 的页面撑到 2.3MB（实测过，已回滚）。
-FIELDS = ["priceCN", "priceType", "priceText", "priceSource"]
+FIELDS = ["priceCN", "priceType", "priceText", "priceSource",
+          # 准入是显式签核：三个标志必须和审计字段一起同步，否则页面显示"9/9"
+          # 但排名 API 仍认为没过审，两套判断打架。
+          "auditStatus", "verified", "eligibleForRanking", "eligibleForRecommendation"]
 MARK = "window.PHONE_DATA="
 
 def main():
@@ -42,6 +45,14 @@ def main():
             if k in src and rec.get(k) != src.get(k):
                 rec[k] = src.get(k)
                 changed.append((rec["id"], k))
+        # 准入机型必须在首屏内联里带完整 fieldAudit：
+        # 排名判定 modelPassed 要逐字段查证据，缺了就只能在打开过详情后才有资格，
+        # 表现为"首屏推荐里没有它、点过详情后又出现"这种不确定行为。
+        if src.get("auditStatus") == "verified" and src.get("fieldAudit"):
+            if rec.get("fieldAudit") != src["fieldAudit"]:
+                rec["fieldAudit"] = src["fieldAudit"]
+                changed.append((rec["id"], "fieldAudit(准入必需)"))
+
         # 内联若保留了审计条目（只有准入机型才留），同步价格那一条的来源与状态
         src_fa = [f for f in (src.get("fieldAudit") or []) if "价" in str(f.get("field", ""))]
         if src_fa and isinstance(rec.get("fieldAudit"), list):

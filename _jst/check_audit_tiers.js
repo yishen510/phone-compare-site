@@ -64,7 +64,20 @@ const boot = (url) => new JSDOM(HTML, {
   /* ②③ 详情说明与筛选闭环 */
   console.log('\n② 未通过准入的详情说明');
   {
-    const dom = boot('https://x.test/?model=osta-o1-pro');
+    /* 样本动态选：取一台"核了一部分但没过审"的机型。
+       写死某台会在它被补齐后失效（osta-o1-pro 就是这么变成 9/9 的）。 */
+    let partialId = null;
+    {
+      const probe = boot('https://x.test/');
+      await sleep(2400);
+      const data = probe.window.PHONE_DATA || [];
+      const cand = data.find(x => (x.auditVerified || 0) > 0 && (x.auditVerified || 0) < 9
+        && x.auditStatus !== 'verified' && x.priceCN);
+      partialId = cand ? cand.id : null;
+      probe.window.close();
+    }
+    ok(!!partialId, '找到部分核验的样本机型', partialId || '无（可能已全部补齐）');
+    const dom = boot('https://x.test/?model=' + (partialId || 'honor-magic9'));
     await sleep(2900);
     const w = dom.window, d = w.document;
     const badge = d.querySelector('.audit-line .audit-badge');

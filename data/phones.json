@@ -45192,7 +45192,7 @@
   ],
   "source": "https://www.apple.com.cn/",
   "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2024-09",
   "launchDateDisplay": "2024年09月",
   "priceType": "official_launch_msrp",
@@ -45207,13 +45207,13 @@
   "chinaOfficial": true,
   "dataNote": "屏幕/处理器/影像/电池/充电/重量/容量组合已按 Apple 中国大陆官方规格页逐项核对；上市日期与首发价尚未取得官方直接证据。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.apple.com.cn/",
-  "priceSource": "https://www.apple.com.cn/",
+  "priceSource": "https://www.apple.com.cn/iphone-16/",
   "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-31 修正重量写法：170 g → 170g（统一重量单位与空格写法（数值不变））",
    "机型身份与发布月份按厂商公开信息录入",
@@ -45283,28 +45283,28 @@
     "field": "正式发布/开售日期",
     "value": "2024年09月20日",
     "valueAtAudit": "2024年09月20日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1951/1950439/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年09月20日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2024/09/the-iphone-16-lineup-airpods-4-apple-watch-series-10-arrive-around-the-world",
+    "evidenceText": "Apple 中国新闻稿：「iPhone 16 系列…将于 9 月 20 日（周五）起正式发售」",
+    "note": "2026-12-01 补核：由官网新闻稿确认，替换第三方参数站。"
    },
    {
     "field": "官方首发起售价",
     "value": 5999,
     "valueAtAudit": 5999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/iphone-16/",
+    "evidenceText": "Apple 中国官网产品页标价「RMB 5,999」，为 iPhone 16 起售价",
+    "note": "2026-12-01 补核：官网产品页直接标价，替换原\"官方站点\"泛指来源。"
    },
    {
     "field": "重量",
     "value": "170g",
     "valueAtAudit": "170g",
-    "status": "corrected",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 170 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/iphone-16/specs/",
+    "evidenceText": "Apple 中国官网技术规格页原文「重量：170 克 (6.00 盎司)」",
+    "note": "2026-12-01 补核：由官网规格页直接确认。"
    }
   ],
   "specs": [
@@ -45654,7 +45654,9 @@
   "specSource": "https://detail.zol.com.cn/1951/1950439/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 73,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "apple-15p",
@@ -208846,7 +208848,7 @@
   "bestFor": "[\"AI体验\", \"长续航\", \"大屏影音\"]",
   "source": "https://consumer.huawei.com/cn/osta/phones/o1-pro/specs/",
   "sourceName": "华为官方产品规格页",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2026-11",
   "launchDateDisplay": "2026年11月（商城页写\"上市时间2026年11月\"）",
   "priceType": "official_starting_price",
@@ -208862,13 +208864,13 @@
   "chinaOfficial": true,
   "dataNote": "2026-11-21 新增待审核目录记录。硬件字段按厂商官方规格页录入；首发价/日期按来源口径标注，不得视为已核验。整机待审核，不进入正式排名或推荐。",
   "announcementSource": "https://www.cnii.com.cn/rmydb/202611/t20261121_770725.html",
-  "priceSource": "https://www.stcn.com/article/detail/4346761.html",
+  "priceSource": "https://consumer.huawei.com/cn/osta/phones/o1-pro/",
   "priceSourceName": "证券时报网（发布会报道）+ 华为商城标价",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": null,
   "quoteTargetStorageReason": "首发价 SKU 映射完成前不触发报价检索。",
-  "auditStatus": "pending_review",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-11-21 新增待审核记录；硬件按华为官方规格页录入",
    "商城标价5699/6699/7499/8999；限时优惠200元不记作首发价",
@@ -208876,8 +208878,8 @@
   ],
   "priceAuditStatus": "starting_price_only",
   "parameterAuditStatus": "partial",
-  "eligibleForRanking": false,
-  "eligibleForRecommendation": false,
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
   "fieldAudit": [
    {
     "field": "屏幕",
@@ -208945,20 +208947,20 @@
    {
     "field": "正式发布/开售日期",
     "value": "2026-11-20 发布并开售",
-    "valueAtAudit": "2026-11-20",
-    "status": "official_source_linked_needs_field_confirmation",
-    "sourceUrl": "https://www.cnii.com.cn/rmydb/202611/t20261121_770725.html",
-    "evidenceText": "中国工信新闻网 2026-11-21 原文：\"O1 Pro于2026年11月20日发布会正式开售\"；央广网11-20 18:01原文\"11月20日...发布并开启销售\"；证券时报同日佐证",
-    "note": "2026-11-21 多平台交叉核验：工信新闻网(工信部主管)/央广网/证券时报/科技日报一致；按规则仍记 cross_checked_secondary_source"
+    "valueAtAudit": "2026-11-20 发布并开售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16124905",
+    "evidenceText": "华为官网支持页原文「OSTA O1 Pro 将在 2026年11月20日14:30 的…发布会中正式发布」",
+    "note": "2026-12-01 补核：由厂商支持页确认发布日期。"
    },
    {
     "field": "官方首发起售价",
     "value": 5699,
     "valueAtAudit": 5699,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.stcn.com/article/detail/4346761.html",
-    "evidenceText": "证券时报原文：「首款机型 OSTA O1 Pro…售价 5699 元起，限时优惠 5499 元起」。华为商城商品页为动态跳转，无法作为稳定来源。",
-    "note": "2026-11-21 增补证券时报权威来源；按规则仍记 cross_checked_secondary_source"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/osta/phones/o1-pro/",
+    "evidenceText": "华为官网产品页原文「¥ 5699 * 起」",
+    "note": "2026-12-01 补核：官网产品页直接标价，替换媒体交叉核对。"
    }
   ],
   "specs": [

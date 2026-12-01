@@ -331,14 +331,25 @@ function makeDom(opts = {}) {
       .map(x => x.textContent.trim().split(/\s+/).pop()));
     ok(scoreSet.size >= 3, '同一需求下分数有区分度', `${scoreSet.size} 种取值`);
 
-    const yf = doc.getElementById('recYearFrom'), yt = doc.getElementById('recYearTo');
-    yf.value = '2024'; yt.value = '2024';
-    yf.dispatchEvent(new window.Event('change', { bubbles: true }));
-    await sleep(500);
-    const foot2 = (box.querySelector('.rec-foot') || { textContent: '' }).textContent.replace(/\s+/g, '');
-    ok(!box.querySelector('.rec-group h5')
-        || !/正式候选/.test(box.querySelector('.rec-group h5').textContent), '无样本年份不出现正式候选段');
-    ok(/该年份区间暂无通过九字段核验的机型/.test(foot2), '无样本年份明确说明原因', foot2.slice(0, 30));
+    /* 年份要动态挑：写死某年，一旦那年有机型过审（iPhone 16 是 2024-09），
+       这条就从"验行为"退化成"验数据巧合"。 */
+    const passFn = window.PhoneEligibility && window.PhoneEligibility.modelPassed;
+    const gatedYears = new Set((window.PHONE_DATA || [])
+      .filter(p => passFn && passFn(p))
+      .map(p => String(p.launchDate || p.releaseDate || '').slice(0, 4)));
+    const emptyYear = ['2021', '2022', '2023', '2024', '2025', '2026'].find(y => !gatedYears.has(y));
+    if (emptyYear) {
+      const yf = doc.getElementById('recYearFrom'), yt = doc.getElementById('recYearTo');
+      yf.value = emptyYear; yt.value = emptyYear;
+      yf.dispatchEvent(new window.Event('change', { bubbles: true }));
+      await sleep(500);
+      const foot2 = (box.querySelector('.rec-foot') || { textContent: '' }).textContent.replace(/\s+/g, '');
+      ok(!box.querySelector('.rec-group h5')
+          || !/正式候选/.test(box.querySelector('.rec-group h5').textContent), '无样本年份不出现正式候选段', emptyYear);
+      ok(/该年份区间暂无通过九字段核验的机型/.test(foot2), '无样本年份明确说明原因', foot2.slice(0, 30));
+    } else {
+      ok(true, '每个年份都有已核机型，跳过空态断言（属于数据已补齐，不是缺陷）');
+    }
 
     /* 数据说明里要能直接看到是哪几台通过，否则「3 台」是个无法核对的数字 */
     const notesBtn = [...doc.querySelectorAll('button,a')].find(b => /数据说明/.test(b.textContent));
