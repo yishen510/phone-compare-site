@@ -760,6 +760,24 @@ html[data-theme="light"] .rec-year select{background:#fff}
 .recommend-controls label{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--faint)}
 .recommend-disclaimer{margin:14px 0 0;font-size:11px;line-height:1.7;color:var(--faint)}
 
+/* 筛选后的前三名：用户把范围缩到几台之后，仍然要自己挑；这里直接给一个次序 */
+.shortlist{margin:0 0 18px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--glass-1)}
+.sl-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.sl-head b{font-size:13px;font-weight:750;color:var(--ink)}
+.sl-head span{font-size:11.5px;color:var(--faint)}
+.sl-row{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.sl-row:first-of-type{border-top:0}
+.sl-rank{width:18px;font-size:11px;font-weight:700;color:var(--faint);font-variant-numeric:tabular-nums}
+.sl-name{flex:1;min-width:0;font-size:13.5px;font-weight:650;color:var(--ink);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  /* text-button 默认是居中的 inline-flex，这里必须改成左对齐并占满整行 */
+  display:block;text-align:left;justify-content:flex-start}
+.sl-meta{font-size:11.5px;color:var(--faint);white-space:nowrap}
+.sl-score{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink);min-width:34px;text-align:right}
+.sl-acts{display:flex;gap:6px}
+.sl-acts .text-button{font-size:11.5px;color:var(--accent-text)}
+@media (max-width:640px){.sl-meta{display:none}}
+
 /* ---------- ⑧ 卡片 ---------- */
 .phone-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:16px}
 .phone-grid.is-compact{grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:12px}
@@ -1671,7 +1689,8 @@ html[data-theme="light"]{scrollbar-color:rgba(20,24,32,.22) transparent}
           </div>
           <div id="batchBar" class="batch-bar" hidden><span class="batch-count">已选 <b id="batchCount">0</b> 项</span><button class="text-button" type="button" data-batch="compare">加入对比</button><button class="text-button" type="button" data-batch="fav">收藏</button><button class="text-button" type="button" data-batch="export">导出选中</button><button class="text-button" type="button" data-batch="clear">清空选择</button></div>
           <div id="unknownHint" class="unknown-hint" hidden></div>
-          <div id="phoneGrid" class="phone-grid" aria-live="off">
+          <div id="shortlist" class="shortlist" hidden></div>
+      <div id="phoneGrid" class="phone-grid" aria-live="off">
             <div class="skeleton-grid" aria-hidden="true">
               <div class="skeleton-card"><div class="sk-line sk-title"></div><div class="sk-line sk-sub"></div><div class="sk-line sk-row"></div><div class="sk-line sk-row w70"></div><div class="sk-line sk-row w45"></div></div>
               <div class="skeleton-card"><div class="sk-line sk-title"></div><div class="sk-line sk-sub"></div><div class="sk-line sk-row"></div><div class="sk-line sk-row w70"></div><div class="sk-line sk-row w45"></div></div>
@@ -2313,7 +2332,7 @@ function initRankBoard(){
   presetsEl.addEventListener('click',e=>{
    const b=e.target.closest('[data-preset]');if(!b)return;
    const preset=BOARD_PRESETS.find(x=>x.key===b.dataset.preset);if(!preset)return;
-   BOARD_W={...preset.w};saveBoardWeights();syncWeightUI();draw();
+   BOARD_W={...preset.w};saveBoardWeights();syncWeightUI();draw();renderShortlist(state.lastArr||[]);
   });
  }
  if(grid&&!grid.dataset.built){
@@ -2325,14 +2344,14 @@ function initRankBoard(){
   const onInput=e=>{
    const el=e.target.closest('[data-w]');if(!el)return;
    BOARD_W[el.dataset.w]=Number(el.value);
-   saveBoardWeights();syncWeightUI();draw();
+   saveBoardWeights();syncWeightUI();draw();renderShortlist(state.lastArr||[]);
   };
   grid.addEventListener('input',onInput);
   grid.addEventListener('change',onInput);
  }
  if(resetBtn&&!resetBtn.dataset.bound){
   resetBtn.dataset.bound='1';
-  resetBtn.addEventListener('click',()=>{resetBoardWeights();syncWeightUI();draw();toast('权重已恢复默认');});
+  resetBtn.addEventListener('click',()=>{resetBoardWeights();syncWeightUI();draw();renderShortlist(state.lastArr||[]);toast('权重已恢复默认');});
  }
  function syncWeightUI(){
   BOARD_DIMS.forEach(d=>{
@@ -2689,6 +2708,29 @@ function renderResults(arr,paged,shown){
  syncBatchBar();  // 勾选可能因筛选变化而失效，渲染后同步一次
 }
 
+/* 筛选后的前三名：把范围缩到几台之后，用户仍然要自己挑；
+   这里只对"已过审"机型排序，口径与分价位榜一致（同一套权重），
+   结果集太大时不显示——那是在浏览，不是在决策。 */
+function renderShortlist(arr){
+ const box=$('shortlist');if(!box)return;
+ const list=Array.isArray(arr)?arr:[];
+ const gated=list.filter(p=>pass(p));
+ /* 结果少于 4 台时，前三甲和下面的列表完全重复，只增加噪音 */
+ const show=gated.length>=2&&list.length>=4&&list.length<=30;
+ if(!show){box.hidden=true;box.innerHTML='';return;}
+ const top=gated.map(p=>({p,...boardScore(p)})).filter(x=>x.score!=null)
+   .sort((a,b)=>b.score-a.score||(priceNum(a.p.priceCN)??Infinity)-(priceNum(b.p.priceCN)??Infinity)).slice(0,3);
+ if(top.length<2){box.hidden=true;box.innerHTML='';return;}
+ box.hidden=false;
+ box.innerHTML=`<div class="sl-head"><b>这几台已经过核验</b><span>按当前权重排序 · 共 ${gated.length} 台可排序</span></div>`
+  +top.map((it,i)=>`<div class="sl-row">
+     <span class="sl-rank">${i+1}</span>
+     <button class="text-button sl-name" type="button" data-detail="${esc(it.p.id)}">${esc(it.p.name)}</button>
+     <span class="sl-meta">¥${Number(it.p.priceCN).toLocaleString('zh-CN')} · 已核 ${it.p.auditVerified||0}/9</span>
+     <span class="sl-score">${it.score}</span>
+     <span class="sl-acts"><button class="text-button" type="button" data-compare="${esc(it.p.id)}">加入对比</button></span>
+    </div>`).join('');
+}
 function renderEmptyState(arr){
  const es=$('emptyState');if(!es)return;
  es.hidden=arr.length!==0;
@@ -2715,6 +2757,8 @@ function render(){
  renderResultMeta(arr);
  const {paged,shown}=pageResults(arr);
  renderResults(arr,paged,shown);
+ state.lastArr=arr;
+ renderShortlist(arr);
  renderEmptyState(arr);
  const grid=$('phoneGrid');
  if(grid){grid.hidden=arr.length===0;grid.classList.toggle('is-compact',state.density==='compact');}

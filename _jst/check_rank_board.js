@@ -182,7 +182,57 @@ const ok = (c, n, d) => { if (c) { pass++; console.log('  PASS ' + n + (d ? '  �
     ok(onTabs.length === 1, '只有当前标签可 Tab 聚焦（roving tabindex）', onTabs.length + ' 个');
   }
 
-  console.log('\n⑦ 运行健康');
+  console.log('\n⑦ 筛选结果里的前三名');
+  {
+    const box = d.getElementById('shortlist');
+    ok(!!box, '存在结果三甲区块');
+    ok(box.hidden, '全库视图下隐藏（493 台不需要排序建议）');
+
+    /* 前面的用例留下过价格筛选，先清空，否则搜索会被限制在旧价位里 */
+    const lo = d.getElementById('priceMin'), hi = d.getElementById('priceMax');
+    lo.value = ''; hi.value = '';
+    lo.dispatchEvent(new w.Event('input', { bubbles: true }));
+    await sleep(500);
+
+    const q = d.getElementById('searchInput');
+    /* 用「Magic」而不是「Magic9」：3 台结果时三甲与列表完全重复，按设计不显示 */
+    q.value = 'Magic';
+    q.dispatchEvent(new w.Event('input', { bubbles: true }));
+    await sleep(900);
+    ok(!box.hidden, '缩小到少量结果后出现', d.getElementById('resultCount').textContent + ' 台');
+    const rows = [...box.querySelectorAll('.sl-row')];
+    ok(rows.length >= 2 && rows.length <= 3, '给出 2–3 台', rows.length + ' 行');
+    const sc = rows.map(r => Number(r.querySelector('.sl-score').textContent));
+    ok(sc.every((v, i) => i === 0 || sc[i - 1] >= v), '按综合分降序', sc.join(' ≥ '));
+    const names = rows.map(r => r.querySelector('.sl-name').textContent.trim());
+    ok(names.every(n => gated.some(g => g.name === n)), '只列已过审机型', names.join('、'));
+
+    /* 加入对比应生效 */
+    /* 直接读对比清单的计数文案，比数 DOM 节点稳 */
+    const cnt = () => Number(String((d.getElementById('dockCount') || {}).textContent || '').replace(/\D/g, '')) || 0;
+    const before = cnt();
+    rows[0].querySelector('[data-compare]').click();
+    await sleep(500);
+    const after = cnt();
+    ok(after > before, '点「加入对比」进入对比清单', `${before} → ${after}`);
+
+    /* 权重变化应同步分数 */
+    const firstScore = Number(rows[0].querySelector('.sl-score').textContent);
+    const sl = d.getElementById('bw-续航');
+    sl.value = '100';
+    sl.dispatchEvent(new w.Event('input', { bubbles: true }));
+    await sleep(500);
+    const newScore = Number(box.querySelector('.sl-row .sl-score').textContent);
+    ok(newScore !== firstScore, '调权重后三甲分数随之更新', `${firstScore} → ${newScore}`);
+
+    /* 清空搜索后隐藏 */
+    q.value = '';
+    q.dispatchEvent(new w.Event('input', { bubbles: true }));
+    await sleep(900);
+    ok(box.hidden, '回到全库后再次隐藏');
+  }
+
+  console.log('\n⑧ 运行健康');
   ok(errs.length === 0, '无脚本错误', errs.slice(0, 2).join(' | ') || '无');
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   process.exit(fail ? 1 : 0);
