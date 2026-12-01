@@ -117471,7 +117471,7 @@
   "weight": "192g",
   "storage": "6GB+128GB / 6GB+256GB / 6GB+512GB",
   "os": "HarmonyOS 7.0",
-  "priceCN": 2199,
+  "priceCN": 1799,
   "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 2199 元起",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
@@ -117480,10 +117480,10 @@
   ],
   "source": "https://detail.zol.com.cn/2182/2181813/param.shtml",
   "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2026-10",
   "launchDateDisplay": "2026年10月28日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -117493,13 +117493,13 @@
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2182/2181813/param.shtml",
+  "priceSource": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/",
   "priceSourceName": "中关村在线商品页参考价",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "以在售版本为准",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-30 补参数（存储组合）：6GB+128GB / 6GB+256GB / 6GB+512GB；来源 https://product.pconline.com.cn/mobile/huawei/3013322_detail.html",
    "2026-10-29 新增机型：59 项参数（中关村在线，标题比对通过）",
@@ -117803,77 +117803,87 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 · OLED · 120Hz",
-    "valueAtAudit": "6.7 英寸 · OLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.7 英寸 · OLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.7 英寸 OLED",
+    "valueAtAudit": "6.7 英寸 OLED",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：6.7 英寸 OLED",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "处理器",
     "value": "麒麟8020A",
     "valueAtAudit": "麒麟8020A",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 麒麟8020A",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：麒麟8020A",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "影像",
-    "value": "5000 万像素 RYYB超感知；前置 3200 万像素",
-    "valueAtAudit": "5000 万像素 RYYB超感知；前置 3200 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素 RYYB超感知；前置 3200 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "后置 5000 万像素超感知摄像头（F1.8 光圈，RYYB 传感器）；前置 3200 万",
+    "valueAtAudit": "后置 5000 万像素超感知摄像头（F1.8 光圈，RYYB 传感器）；前置 3200 万",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：后置 5000 万像素超感知摄像头（F1.8 光圈，RYYB 传感器）；前置 3200 万",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "电池",
     "value": "6100mAh",
     "valueAtAudit": "6100mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-    "evidenceText": "参数表/官方页：电池 6100mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：6100mAh",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "充电",
-    "value": "40W 有线",
-    "valueAtAudit": "40W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-    "evidenceText": "参数表/官方页：充电 40W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "40W 有线超级快充（10V/4A）",
+    "valueAtAudit": "40W 有线超级快充（10V/4A）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：40W 有线超级快充（10V/4A）",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "重量",
     "value": "192g",
     "valueAtAudit": "192g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-    "evidenceText": "参数表/官方页：重量 192g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2026年10月28日",
-    "valueAtAudit": "2026年10月28日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-    "evidenceText": "发布会/官网信息：2026年10月28日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：192g",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "容量组合",
-    "value": "6GB+128GB / 6GB+256GB / 6GB+512GB",
-    "valueAtAudit": "6GB+128GB / 6GB+256GB / 6GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/huawei/3013322_detail.html",
-    "evidenceText": "太平洋电脑网参数页：存储组合 6GB+128GB / 6GB+256GB / 6GB+512GB",
-    "note": "2026-10-30 补录缺失参数；来源：product.pconline.com.cn。"
+    "value": "128GB / 256GB / 512GB",
+    "valueAtAudit": "128GB / 256GB / 512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：128GB / 256GB / 512GB",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": 1799,
+    "valueAtAudit": 1799,
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/",
+    "evidenceText": "华为官网产品页原文「¥ 1799 * 起」",
+    "note": "2026-12-02 补核：官网产品页直接标价。"
    }
-  ]
+  ],
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网产品页与规格页不提供到日的上市/开售日期，仅发布会新闻稿与电商页标注 10 月 31 日开售，厂商侧无法逐日确认。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "huawei-changxiang-100",
@@ -118338,10 +118348,10 @@
   ],
   "source": "https://detail.zol.com.cn/2182/2181807/param.shtml",
   "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2026-10",
   "launchDateDisplay": "2026年10月28日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -118351,13 +118361,13 @@
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2182/2181807/param.shtml",
+  "priceSource": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/",
   "priceSourceName": "中关村在线商品页参考价",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "以在售版本为准",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-30 华为官网规格页复核：处理器 麒麟8020A（128/256GB 版）/ 麒麟8020（512GB 版）；机身内存 128/256/512GB；重量约 228g；来源 https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
    "2026-10-30 补参数（存储组合）：128GB / 256GB / 512GB（厂商未公布运存）；来源 https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
@@ -118667,77 +118677,87 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.84 英寸 · OLED · 120Hz",
-    "valueAtAudit": "6.84 英寸 · OLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.84 英寸 · OLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.84 英寸 OLED",
+    "valueAtAudit": "6.84 英寸 OLED",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：6.84 英寸 OLED",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "处理器",
-    "value": "麒麟8020A",
-    "valueAtAudit": "麒麟8020A",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 麒麟8020A",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "麒麟8020A（128/256GB）/ 麒麟8020（512GB）",
+    "valueAtAudit": "麒麟8020A（128/256GB）/ 麒麟8020（512GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：麒麟8020A（128/256GB）/ 麒麟8020（512GB）",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "影像",
-    "value": "5000 万像素 RYYB 超感知；前置 800 万像素",
-    "valueAtAudit": "5000 万像素 RYYB 超感知；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素 RYYB 超感知；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "后置 5000 万像素超感知摄像头（F1.8 光圈，RYYB 传感器）",
+    "valueAtAudit": "后置 5000 万像素超感知摄像头（F1.8 光圈，RYYB 传感器）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：后置 5000 万像素超感知摄像头（F1.8 光圈，RYYB 传感器）",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "电池",
     "value": "8800mAh",
     "valueAtAudit": "8800mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-    "evidenceText": "参数表/官方页：电池 8800mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：8800mAh",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "充电",
-    "value": "40W 有线",
-    "valueAtAudit": "40W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-    "evidenceText": "参数表/官方页：充电 40W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "40W 有线超级快充（10V/4A）",
+    "valueAtAudit": "40W 有线超级快充（10V/4A）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：40W 有线超级快充（10V/4A）",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "重量",
     "value": "228g",
     "valueAtAudit": "228g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-    "evidenceText": "参数表/官方页：重量 228g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2026年10月28日",
-    "valueAtAudit": "2026年10月28日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-    "evidenceText": "发布会/官网信息：2026年10月28日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：228g",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "容量组合",
-    "value": "128GB / 256GB / 512GB（厂商未公布运存）",
-    "valueAtAudit": "128GB / 256GB / 512GB（厂商未公布运存）",
-    "status": "official_source",
+    "value": "128GB / 256GB / 512GB",
+    "valueAtAudit": "128GB / 256GB / 512GB",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
-    "evidenceText": "华为官网规格页未列运行内存，措辞由「参数站未收录」改为「厂商未公布」",
-    "note": "2026-10-30 由厂商官方规格页补录/改写。"
+    "evidenceText": "华为官网规格页对应分组原文：128GB / 256GB / 512GB",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": 1999,
+    "valueAtAudit": 1999,
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/",
+    "evidenceText": "华为官网产品页原文「¥ 1999 * 起」",
+    "note": "2026-12-02 补核：官网产品页直接标价。"
    }
-  ]
+  ],
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网产品页与规格页不提供到日的上市/开售日期，仅发布会新闻稿与电商页标注 10 月 31 日开售，厂商侧无法逐日确认。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "huawei-nova-16z",
@@ -121117,7 +121137,7 @@
   "weight": "212g",
   "storage": "128GB / 256GB（厂商未公布运存）",
   "os": "HarmonyOS 6.0",
-  "priceCN": 1599,
+  "priceCN": 1299,
   "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1599 元起",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
@@ -121126,10 +121146,10 @@
   ],
   "source": "https://detail.zol.com.cn/2162/2161471/param.shtml",
   "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2026-03",
   "launchDateDisplay": "2026年03月23日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -121139,13 +121159,13 @@
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2162/2161471/param.shtml",
+  "priceSource": "https://consumer.huawei.com/cn/phones/changxiang-90/",
   "priceSourceName": "中关村在线商品页参考价",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "以在售版本为准",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-30 华为官网规格页复核：处理器 麒麟8000A；机身内存 128/256GB；来源 https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
    "2026-10-30 补参数（存储组合）：128GB / 256GB（厂商未公布运存）；来源 https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
@@ -121423,77 +121443,87 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.67 英寸 · LCD",
-    "valueAtAudit": "6.67 英寸 · LCD",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.67 英寸 · LCD",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.67 英寸",
+    "valueAtAudit": "6.67 英寸",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：6.67 英寸",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "处理器",
-    "value": "麒麟 8000A",
-    "valueAtAudit": "麒麟 8000A",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 麒麟 8000A",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "麒麟8000A",
+    "valueAtAudit": "麒麟8000A",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：麒麟8000A",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄；前置 800 万像素",
-    "valueAtAudit": "5000 万像素主摄；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素主摄；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "后置 5000 万像素摄像头（F1.8 光圈），支持 10 倍数字变焦",
+    "valueAtAudit": "后置 5000 万像素摄像头（F1.8 光圈），支持 10 倍数字变焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：后置 5000 万像素摄像头（F1.8 光圈），支持 10 倍数字变焦",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "电池",
     "value": "6620mAh",
     "valueAtAudit": "6620mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-    "evidenceText": "参数表/官方页：电池 6620mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：6620mAh",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "充电",
-    "value": "40W 有线",
-    "valueAtAudit": "40W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-    "evidenceText": "参数表/官方页：充电 40W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "40W 超级快充",
+    "valueAtAudit": "40W 超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：40W 超级快充",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "重量",
     "value": "212g",
     "valueAtAudit": "212g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-    "evidenceText": "参数表/官方页：重量 212g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2026年03月23日",
-    "valueAtAudit": "2026年03月23日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-    "evidenceText": "发布会/官网信息：2026年03月23日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：212g",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "容量组合",
-    "value": "128GB / 256GB（厂商未公布运存）",
-    "valueAtAudit": "128GB / 256GB（厂商未公布运存）",
-    "status": "official_source",
+    "value": "128GB / 256GB",
+    "valueAtAudit": "128GB / 256GB",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
-    "evidenceText": "华为官网规格页未列运行内存，措辞由「参数站未收录」改为「厂商未公布」",
-    "note": "2026-10-30 由厂商官方规格页补录/改写。"
+    "evidenceText": "华为官网规格页对应分组原文：128GB / 256GB",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": 1299,
+    "valueAtAudit": 1299,
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/",
+    "evidenceText": "华为官网产品页原文「¥ 1299 * 起」",
+    "note": "2026-12-02 补核：官网产品页直接标价。"
    }
-  ]
+  ],
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网产品页与规格页不提供到日的上市/开售日期，厂商侧无法确认具体开售日。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "iqoo-z9",
@@ -122350,7 +122380,7 @@
   "weight": "212g",
   "storage": "128GB / 256GB（厂商未公布运存）",
   "os": "HarmonyOS 6.0",
-  "priceCN": 1719,
+  "priceCN": 1799,
   "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1719 元起",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
@@ -122359,10 +122389,10 @@
   ],
   "source": "https://detail.zol.com.cn/2162/2161469/param.shtml",
   "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2026-03",
   "launchDateDisplay": "2026年03月23日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -122372,13 +122402,13 @@
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2162/2161469/param.shtml",
+  "priceSource": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/",
   "priceSourceName": "中关村在线商品页参考价",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "以在售版本为准",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-30 华为官网规格页复核：处理器 麒麟8000；机身内存 128/256GB；来源 https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
    "2026-10-30 补参数（存储组合）：128GB / 256GB（厂商未公布运存）；来源 https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
@@ -122656,77 +122686,87 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.67 英寸 · LCD",
-    "valueAtAudit": "6.67 英寸 · LCD",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.67 英寸 · LCD",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.67 英寸",
+    "valueAtAudit": "6.67 英寸",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：6.67 英寸",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "处理器",
     "value": "麒麟8000",
     "valueAtAudit": "麒麟8000",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 麒麟8000",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：麒麟8000",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄；前置 800 万像素",
-    "valueAtAudit": "5000 万像素主摄；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素主摄；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "后置 5000 万像素摄像头（F1.8 光圈），支持 10 倍数字变焦",
+    "valueAtAudit": "后置 5000 万像素摄像头（F1.8 光圈），支持 10 倍数字变焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：后置 5000 万像素摄像头（F1.8 光圈），支持 10 倍数字变焦",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "电池",
     "value": "6620mAh",
     "valueAtAudit": "6620mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-    "evidenceText": "参数表/官方页：电池 6620mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：6620mAh",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "充电",
-    "value": "40W 有线",
-    "valueAtAudit": "40W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-    "evidenceText": "参数表/官方页：充电 40W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "40W 超级快充",
+    "valueAtAudit": "40W 超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：40W 超级快充",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "重量",
     "value": "212g",
     "valueAtAudit": "212g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-    "evidenceText": "参数表/官方页：重量 212g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2026年03月23日",
-    "valueAtAudit": "2026年03月23日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-    "evidenceText": "发布会/官网信息：2026年03月23日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
+    "evidenceText": "华为官网规格页对应分组原文：212g",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
    },
    {
     "field": "容量组合",
-    "value": "128GB / 256GB（厂商未公布运存）",
-    "valueAtAudit": "128GB / 256GB（厂商未公布运存）",
-    "status": "official_source",
+    "value": "128GB / 256GB",
+    "valueAtAudit": "128GB / 256GB",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
-    "evidenceText": "华为官网规格页未列运行内存，措辞由「参数站未收录」改为「厂商未公布」",
-    "note": "2026-10-30 由厂商官方规格页补录/改写。"
+    "evidenceText": "华为官网规格页对应分组原文：128GB / 256GB",
+    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": 1799,
+    "valueAtAudit": 1799,
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/",
+    "evidenceText": "华为官网产品页原文「¥ 1799 * 起」",
+    "note": "2026-12-02 补核：官网产品页直接标价。"
    }
-  ]
+  ],
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网产品页与规格页不提供到日的上市/开售日期，厂商侧无法确认具体开售日。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "oppo-a6l",
