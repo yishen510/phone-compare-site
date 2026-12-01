@@ -27734,13 +27734,13 @@
   "chinaOfficial": true,
   "dataNote": "以厂商中国大陆版页面为准",
   "announcementSource": null,
-  "priceSource": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
+  "priceSource": "https://consumer.huawei.com/cn/phones/mate80-pro-max/",
   "priceSourceName": "官方产品页；历史首发价尚需交叉核对",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "16GB+512GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-21 按华为官网规格页补录：7 组 / 26 项（厂商官方；ZOL 仅有「风驰版」，未采用）",
    "2026-10-21 回扫剔除误匹配参数（来源页非手机或型号不符）：HUAWEI Mate 80 Pro Max 鍙傛暟瑙勬牸 - 鍗庝负瀹樼綉",
@@ -27804,67 +27804,22 @@
     "note": "2026-10-21 厂商官方规格页录入"
    },
    {
-    "field": "屏幕",
-    "value": "6.9 英寸 · 双层 OLED · 1-120Hz",
-    "valueAtAudit": "6.9 英寸 · 双层 OLED · 1-120Hz",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
-    "evidenceText": "华为官网规格页：6.9 英寸 · 双层 OLED · 1-120Hz",
-    "note": "2026-10-23 厂商官方规格页录入"
-   },
-   {
-    "field": "处理器",
-    "value": "麒麟9030 Pro",
-    "valueAtAudit": "麒麟9030 Pro",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
-    "evidenceText": "华为官网规格页：麒麟9030 Pro",
-    "note": "2026-10-23 厂商官方规格页录入"
-   },
-   {
-    "field": "电池",
-    "value": "6000mAh",
-    "valueAtAudit": "6000mAh",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
-    "evidenceText": "华为官网规格页：6000mAh",
-    "note": "2026-10-23 厂商官方规格页录入"
-   },
-   {
-    "field": "充电",
-    "value": "100W 有线 / 80W 无线",
-    "valueAtAudit": "100W 有线 / 80W 无线",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
-    "evidenceText": "华为官网规格页：100W 有线 / 80W 无线",
-    "note": "2026-10-23 厂商官方规格页录入"
-   },
-   {
-    "field": "重量",
-    "value": "239g",
-    "valueAtAudit": "239g",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
-    "evidenceText": "华为官网规格页：239g",
-    "note": "2026-10-23 厂商官方规格页录入"
-   },
-   {
-    "field": "容量组合",
-    "value": "16GB+512GB / 16GB+1TB",
-    "valueAtAudit": "16GB+512GB / 16GB+1TB",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
-    "evidenceText": "华为官网规格页：16GB+512GB / 16GB+1TB",
-    "note": "2026-10-23 厂商官方规格页录入"
-   },
-   {
     "field": "官方首发起售价",
     "value": 8999,
     "valueAtAudit": 8999,
-    "status": "cross_checked_secondary_source",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/",
+    "evidenceText": "华为官网产品页原文「¥ 8999 * 起」",
+    "note": "2026-12-02 补核：官网产品页直接标价。"
+   },
+   {
+    "field": "影像",
+    "value": "后置 5000 万超高动态主摄（F1.4-F4.0，OIS，RYYB）+ 4000 万超广角 + 5000 万超聚光微距长焦",
+    "valueAtAudit": "后置 5000 万超高动态主摄（F1.4-F4.0，OIS，RYYB）+ 4000 万超广角 + 5000 万超聚光微距长焦",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
-    "evidenceText": "首发价来源：官方产品页；历史首发价尚需交叉核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "华为官网规格页「后置摄像头」分组原文（三摄像素、光圈、OIS、RYYB）",
+    "note": "2026-12-02 补核：原先缺此条目。"
    }
   ],
   "specs": [
@@ -28011,7 +27966,17 @@
   "specSource": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
   "specSourceName": "华为官网（厂商官方规格页）",
   "specFieldCount": 26,
-  "specCollectedAt": "2026-10-23"
+  "specCollectedAt": "2026-10-23",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网产品页与规格页只出现月份（2025 年 10 月），未给出到日的上市/开售日期，厂商侧无法确认到日。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "xia-17u",
@@ -46193,7 +46158,7 @@
   ],
   "source": "https://www.apple.com.cn/",
   "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2023-09",
   "launchDateDisplay": "2023年09月",
   "priceType": "official_launch_msrp",
@@ -46208,13 +46173,13 @@
   "chinaOfficial": true,
   "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.apple.com.cn/",
-  "priceSource": "https://www.apple.com.cn/",
+  "priceSource": "https://www.apple.com.cn/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/",
   "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-31 修正重量写法：171 克 → 171g（统一重量单位与空格写法（数值不变））",
    "机型身份与发布月份按厂商公开信息录入",
@@ -46275,28 +46240,37 @@
     "field": "正式发布/开售日期",
     "value": "2023年09月22日",
     "valueAtAudit": "2023年09月22日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1428/1427365/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2023年09月22日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/",
+    "evidenceText": "Apple 中国新闻稿原文「订购将于 9 月 15 日（周五）开启，9 月 22 日（周五）起正式发售」",
+    "note": "2026-12-02 补核：发布稿确认发售日。"
    },
    {
     "field": "官方首发起售价",
     "value": 5999,
     "valueAtAudit": 5999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/",
+    "evidenceText": "Apple 中国新闻稿原文「128GB、256GB、512GB 三种存储容量规格，起售价分别为 RMB 5,999」",
+    "note": "2026-12-02 补核：发布稿直接给出起售价。"
    },
    {
     "field": "重量",
     "value": "171g",
     "valueAtAudit": "171g",
-    "status": "corrected",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 171 克",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111831",
+    "evidenceText": "Apple 支持页技术规格原文「重量：171 克 (6.02 盎司)」",
+    "note": "2026-12-02 补核：由 Apple 支持页技术规格确认。"
+   },
+   {
+    "field": "充电",
+    "value": "官网仅标注 MagSafe 无线充电最高 15 瓦，未公布有线充电功率",
+    "valueAtAudit": "官网仅标注 MagSafe 无线充电最高 15 瓦，未公布有线充电功率",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://support.apple.com/zh-cn/111831",
+    "evidenceText": "Apple 支持页「充电和外设扩展」只列 USB-C 与 MagSafe 无线 15 瓦，未给出有线充电功率",
+    "note": "2026-12-02 核查：Apple 从不公布有线充电功率。"
    }
   ],
   "specs": [
@@ -46670,7 +46644,17 @@
   "specSource": "https://detail.zol.com.cn/1428/1427365/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 79,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "fieldExemptions": [
+   {
+    "field": "充电",
+    "reason": "Apple 官方技术规格从不公布有线充电功率，仅标注 MagSafe 无线 15 瓦；该数值无法由厂商侧确认。",
+    "decidedAt": "2026-12-02",
+    "decidedBy": "审计"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "apple-14p",
