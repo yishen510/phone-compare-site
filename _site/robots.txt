@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# 详情页数据是按需拉取的 JSON，不需要被单独索引
+Disallow: /data/detail/
+
+Sitemap: https://yishen510.github.io/phone-compare-site/sitemap.xml
