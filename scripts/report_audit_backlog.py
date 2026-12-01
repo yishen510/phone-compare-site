@@ -63,7 +63,9 @@ def main():
         if gated:
             lines += ["已过审：" + "、".join(r["name"] for r in gated), ""]
 
-        pick = [s for s in scored if s[0] > 0][:8]
+        # 只列"还没过审"的：已过审机型（含豁免放行的）再列进候选表，
+        # 会让人以为它还差几项，其实已经能上榜了。
+        pick = [s for s in scored if s[0] > 0 and s[2].get("auditStatus") != "verified"][:8]
         lines += ["| 机型 | 价格 | 已核 | 缺项 | 建议 |", "| --- | --- | --- | --- | --- |"]
         for n, miss, r in pick:
             if n == 9:
@@ -74,7 +76,11 @@ def main():
                 advice = "次批"
             else:
                 advice = "成本高"
-            miss_txt = "、".join(SHORT[m] for m in miss)
+            exempt = {e.get("field") for e in (r.get("fieldExemptions") or [])}
+            parts = []
+            for m in miss:
+                parts.append(SHORT[m] + ("(豁免)" if m in exempt else ""))
+            miss_txt = "、".join(parts) or "—"
             lines.append(f"| {r['name']} | ¥{int(float(r['priceCN'])):,} | {n}/9 | {miss_txt} | {advice} |")
         lines.append("")
         summary.append((title, len(band), len(gated), need, pick[:3]))
