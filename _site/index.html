@@ -2415,7 +2415,14 @@ function buildSpecBlockHtml(p){
  return html;
 }
 function buildSpecRowsHtml(items,sections,diffOnly){return (sections||[]).map(sec=>{const labels=diffOnly?sec.labels.filter(l=>specGroupDiffers(items,sec.group,l)):sec.labels;if(!labels.length)return '';return `<tr class="compare-group-row"><th colspan="${(items||[]).length+1}">${esc(sec.group)}</th></tr>`+labels.map(l=>`<tr class="${specGroupDiffers(items,sec.group,l)?'is-different':'is-same'}"><th>${esc(l)}${specGroupDiffers(items,sec.group,l)?'<span class="difference-tag">有差异</span>':''}</th>${items.map(p=>`<td>${esc(specValueOf(p,sec.group,l))}</td>`).join('')}</tr>`).join('');}).join('');}
-function csvCell(v){const s=String(v??'').replace(/\r?\n/g,' ');return /[",]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
+function csvCell(v){
+ const s=String(v??'').replace(/\r?\n/g,' ');
+ /* 以 = + - @ 开头会被 Excel/WPS 当成公式执行（CSV 注入）。
+     数据虽是自己整理的，但表里混进一条以 = 开头的字段，打开表格就会执行。
+     前置一个单引号让它按文本处理——这是 OWASP 对 CSV 导出的标准做法。 */
+ const guarded=/^[=+\-@\t]/.test(s)?"'"+s:s;
+ return /[",]/.test(guarded)?'"'+guarded.replace(/"/g,'""')+'"':guarded;
+}
 /* 当前筛选结果的导出：一行一台机，列与卡片/表格字段对齐，Excel 直接可读 */
 function buildCatalogCsv(arr){
  const head=['机型','品牌','年份','定位','屏幕','处理器','影像','电池','充电','重量','存储','系统','官方起售价(元)','整机审核'];
@@ -3398,6 +3405,13 @@ function readPriceRange(){
  state.priceMax=Number.isFinite(b)?Math.max(0,b):null;
  if(state.priceMin!=null&&state.priceMax!=null&&state.priceMin>state.priceMax){
   const t=state.priceMin;state.priceMin=state.priceMax;state.priceMax=t;
+  /* 交换只发生在内部的话，输入框还显示反的那个区间，
+     用户会以为筛选没生效（实测：填 8000–3000，列表出的是 3000–8000 的结果）。
+     把纠正后的值写回输入框，并提示一次；写回本身不会再触发 input 事件，不会循环。 */
+  const lo=$('priceMin'),hi=$('priceMax');
+  if(lo&&lo.value!==String(state.priceMin))lo.value=String(state.priceMin);
+  if(hi&&hi.value!==String(state.priceMax))hi.value=String(state.priceMax);
+  toast(`价格区间已按 ¥${state.priceMin.toLocaleString('zh-CN')}–¥${state.priceMax.toLocaleString('zh-CN')} 处理`);
  }
  updatePriceLabel();
 }

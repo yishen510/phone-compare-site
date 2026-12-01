@@ -170,6 +170,34 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     sub.window.close();
   }
 
+  /* ⑧ 边界处理：区间颠倒、导出公式注入 */
+  console.log('\n⑧ 边界处理');
+  {
+    const lo = doc.getElementById('priceMin'), hi = doc.getElementById('priceMax');
+    lo.value = '8000'; lo.dispatchEvent(new w.Event('input', { bubbles: true }));
+    hi.value = '3000'; hi.dispatchEvent(new w.Event('change', { bubbles: true }));
+    await sleep(700);
+    ok(lo.value === '3000' && hi.value === '8000', '区间填反后输入框被纠正', `${lo.value}–${hi.value}`);
+    const label = (doc.getElementById('priceRangeLabel') || {}).textContent || '';
+    ok(/3,000/.test(label) && /8,000/.test(label), '区间标签与实际筛选一致', label);
+    lo.value = ''; hi.value = ''; lo.dispatchEvent(new w.Event('input', { bubbles: true }));
+    await sleep(500);
+
+    /* CSV 注入：字段以 = 开头时导出必须前置单引号，否则 Excel 会当公式执行 */
+    const target = w.PHONE_DATA.find(x => x.id === 'honor-magic9');
+    const oldName = target.name;
+    target.name = '=1+1';
+    let blob = null;
+    w.URL.createObjectURL = b => { blob = b; return 'blob:x'; };
+    w.URL.revokeObjectURL = () => {};
+    doc.getElementById('exportCatalogBtn').click();
+    await sleep(600);
+    const csv = blob && blob.text ? await blob.text() : '';
+    const firstCell = (csv.split('\r\n').find(l => l.includes('1+1')) || ',').split(',')[0];
+    ok(firstCell === "'=1+1", '导出对 = 开头字段做了转义', firstCell);
+    target.name = oldName;
+  }
+
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   dom.window.close();
   process.exit(fail ? 1 : 0);
