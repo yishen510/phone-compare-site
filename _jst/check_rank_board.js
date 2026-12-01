@@ -110,7 +110,37 @@ const ok = (c, n, d) => { if (c) { pass++; console.log('  PASS ' + n + (d ? '  �
     ok(true, '页脚无需跳转（该档已全量展示）');
   }
 
-  console.log('\n⑤ 运行健康');
+  console.log('\n⑤ 自定义权重');
+  {
+    const grid = d.getElementById('bwGrid');
+    const sliders = [...d.querySelectorAll('#bwGrid input[type=range]')];
+    ok(sliders.length === 4, '四个维度各一个滑块', sliders.map(x => x.dataset.w).join('/'));
+    const defVals = sliders.map(x => Number(x.value)).join('/');
+    ok(defVals === '35/30/25/10', '默认权重为 35/30/25/10', defVals);
+    ok(d.getElementById('bwReset').hidden, '默认状态下不显示「恢复默认」');
+
+    const order0 = [...d.querySelectorAll('.board-row')].map(r => r.querySelector('strong').textContent).join('>');
+    const score0 = d.querySelector('.board-row .board-score b').textContent;
+    const setW = (k, v) => { const el = d.getElementById('bw-' + k); el.value = String(v); el.dispatchEvent(new w.Event('input', { bubbles: true })); };
+    setW('续航', 100); setW('影像', 0);
+    await sleep(400);
+    const order1 = [...d.querySelectorAll('.board-row')].map(r => r.querySelector('strong').textContent).join('>');
+    const score1 = d.querySelector('.board-row .board-score b').textContent;
+    ok(order1 !== order0 || score1 !== score0, '调权后排序或分数发生变化', `${score0} → ${score1}`);
+    ok(Number(score1) !== Number(score0), '分数随权重重算', `${score0} → ${score1}`);
+    ok(!d.getElementById('bwReset').hidden, '自定义后出现「恢复默认」');
+    ok(/自定义权重/.test(d.getElementById('boardFoot').textContent), '页脚标明当前是自定义排序');
+    ok(!!w.localStorage.getItem('phoneindex.board.weights.v1'), '权重写入本地存储');
+
+    d.getElementById('bwReset').click();
+    await sleep(400);
+    const order2 = [...d.querySelectorAll('.board-row')].map(r => r.querySelector('strong').textContent).join('>');
+    ok(order2 === order0, '恢复默认后排序回到初始', order2.slice(0, 30));
+    ok(d.getElementById('bwReset').hidden, '恢复默认后按钮再次隐藏');
+    ok(d.getElementById('bw-影像').value === '35', '滑块值也回到默认', d.getElementById('bw-影像').value);
+  }
+
+  console.log('\n⑥ 运行健康');
   ok(errs.length === 0, '无脚本错误', errs.slice(0, 2).join(' | ') || '无');
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   process.exit(fail ? 1 : 0);

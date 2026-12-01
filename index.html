@@ -979,6 +979,17 @@ html[data-theme="light"] .modal{background:linear-gradient(172deg,#fff,#f4f7fe)}
 .board-tab:hover{color:var(--ink);border-color:var(--line-strong)}
 .board-tab.is-on{color:#fff;background:linear-gradient(150deg,var(--accent-2),var(--accent-deep));border-color:transparent}
 .board-tab.is-on em{color:rgba(255,255,255,.72)}
+.board-weights{margin:0 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--glass-1)}
+.bw-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;
+  font-size:12.5px;color:var(--muted)}
+.bw-head .text-button{font-size:12px;color:var(--accent-text);font-weight:650}
+.bw-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 20px}
+.bw-item{display:flex;flex-direction:column;gap:6px;min-width:0}
+.bw-item label{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:12px;color:var(--ink)}
+.bw-item label b{font-variant-numeric:tabular-nums;font-weight:700;color:var(--muted);font-size:11.5px}
+.bw-item input[type=range]{width:100%;height:18px;accent-color:var(--accent);cursor:pointer}
+.bw-item input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+@media (max-width:820px){.bw-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .board-list{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line)}
 .board-row{display:grid;grid-template-columns:38px 1fr 132px;align-items:center;gap:14px;
   width:100%;padding:14px 10px;text-align:left;border:0;border-bottom:1px solid var(--line);
@@ -1580,6 +1591,10 @@ html[data-theme="light"]{scrollbar-color:rgba(20,24,32,.22) transparent}
         </div>
         <div class="board-tabs" id="boardTabs" role="tablist" aria-label="价位段"></div>
       </div>
+      <div class="board-weights" id="boardWeights" aria-label="打分权重">
+        <div class="bw-head"><span>按你在意的调整权重 · 数值越高越重要，按下表按比例折算</span><button class="text-button" type="button" id="bwReset" hidden>恢复默认</button></div>
+        <div class="bw-grid" id="bwGrid"></div>
+      </div>
       <div class="board-list" id="boardList"></div>
       <p class="board-foot" id="boardFoot"></p>
     </section>
@@ -2159,13 +2174,16 @@ function bandCandidates(band){
  return gated.filter(x=>{const v=Number(x.priceCN);return Number.isFinite(v)&&v>=band[0]&&v<=band[1];});
 }
 /* 分价位榜：打分与渲染 */
-/* 综合体验分 = 四个可跨机型比较的维度，权重固定。
+/* 综合体验分 = 四个可跨机型比较的维度。
    不沿用推荐面板的 scoreFor：那套按"你要什么"打分，「大屏办公」与「小屏手感」
    互为反面，同时进入综合分会互相抵消；它还会把"未公布电池容量"当成续航差
    （iPhone 实测只得 4 分），等于用数据缺失惩罚产品。
    这里缺数据的维度直接不计入，按可用权重归一化，行上标注用了几维。 */
+const BOARD_W_DEFAULT={影像:35,性能:30,续航:25,便携:10};
+const BOARD_W_KEY='phoneindex.board.weights.v1';
+let BOARD_W={...BOARD_W_DEFAULT};
 const BOARD_DIMS=[
- {key:'影像',w:.35,fn:p=>{
+ {key:'影像',fn:p=>{
    const mp=recMp(p)||0;
    const rear=String(p.camera||'')+' '+String(p.name||'');
    const tele=/潜望/.test(rear)?12:(/长焦/.test(rear)?7:0);
@@ -2173,21 +2191,38 @@ const BOARD_DIMS=[
    if(!mp)return null;
    return (mp>=20000?68:mp>=5000?56:mp>=4800?50:mp>=1200?32:16)+tele+ois;
  }},
- {key:'性能',w:.30,fn:p=>{const t=chipTier(p);return (Math.max(8,Math.min(35,t))-8)/(35-8)*100;}},
+ {key:'性能',fn:p=>{const t=chipTier(p);return (Math.max(8,Math.min(35,t))-8)/(35-8)*100;}},
  /* 电池与重量按区间线性映射，区间取自库内实际分布，超出即封顶/触底 */
- {key:'续航',w:.25,fn:p=>{const b=hwOf(p).bat;return b?Math.max(0,Math.min(100,(b-4000)/(8000-4000)*100)):null;}},
- {key:'便携',w:.10,fn:p=>{const wt=hwOf(p).wt;/* 区间放到 150–250g：原来上界 230 会把 237g 的机型直接压成 0 分，
-      分不出「重」和「非常重」 */
-return wt?Math.max(0,Math.min(100,(250-wt)/(250-150)*100)):null;}},
+ {key:'续航',fn:p=>{const b=hwOf(p).bat;return b?Math.max(0,Math.min(100,(b-4000)/(8000-4000)*100)):null;}},
+ {key:'便携',fn:p=>{const wt=hwOf(p).wt;/* 150–250g：原来上界 230 会把 237g 直接压成 0 分 */
+   return wt?Math.max(0,Math.min(100,(250-wt)/(250-150)*100)):null;}},
 ];
+function loadBoardWeights(){
+ try{
+  const o=JSON.parse(localStorage.getItem(BOARD_W_KEY)||'null');
+  if(o)for(const k in BOARD_W_DEFAULT){
+   const v=Number(o[k]);
+   if(Number.isFinite(v)&&v>=0&&v<=100)BOARD_W[k]=v;
+  }
+ }catch(e){}
+}
+function saveBoardWeights(){try{localStorage.setItem(BOARD_W_KEY,JSON.stringify(BOARD_W));}catch(e){}}
+function resetBoardWeights(){BOARD_W={...BOARD_W_DEFAULT};saveBoardWeights();}
+function weightsAreDefault(){return BOARD_DIMS.every(d=>BOARD_W[d.key]===BOARD_W_DEFAULT[d.key]);}
 function boardScore(p){
- let sum=0,wsum=0,used=0;
+ let sum=0,wsum=0,used=0,equalSum=0;
+ const usedDims=[];
  for(const d of BOARD_DIMS){
   const v=d.fn(p);
   if(v==null||!Number.isFinite(v))continue;
-  sum+=Math.max(0,Math.min(100,v))*d.w;wsum+=d.w;used++;
+  const val=Math.max(0,Math.min(100,v));
+  const w=(BOARD_W[d.key]??BOARD_W_DEFAULT[d.key])/100;
+  sum+=val*w;wsum+=w;used++;equalSum+=val;usedDims.push(d.key);
  }
- return wsum?{score:Math.round(sum/wsum),used,total:BOARD_DIMS.length}:{score:null,used:0,total:BOARD_DIMS.length};
+ if(!used)return {score:null,used:0,total:BOARD_DIMS.length};
+ /* 用户把权重全拖到 0 时退回等权，而不是给 0 分或 NaN */
+ const score=wsum>0?sum/wsum:equalSum/used;
+ return {score:Math.round(score),used,total:BOARD_DIMS.length,usedDims};
 }
 function boardData(){
  const gated=phones.filter(p=>pass(p));
@@ -2200,13 +2235,43 @@ function boardData(){
  }));
 }
 function initRankBoard(){
- const tabs=$('boardTabs'),list=$('boardList'),foot=$('boardFoot');
+ const tabs=$('boardTabs'),list=$('boardList'),foot=$('boardFoot'),grid=$('bwGrid'),resetBtn=$('bwReset');
  if(!tabs||!list)return;
- const rows=boardData();
+ loadBoardWeights();
+ let rows=boardData();
  const total=phones.filter(p=>pass(p)).length;
  /* 默认落在收录最多的一档：第一眼要看到榜单成立，而不是空档或只有一台 */
  if(!state.boardBand)state.boardBand=rows.slice().sort((a,b)=>b.list.length-a.list.length||a.lo-b.lo)[0].key;
+
+ /* 权重面板：只建一次，之后只更新数值与按钮可见性 */
+ if(grid&&!grid.dataset.built){
+  grid.dataset.built='1';
+  grid.innerHTML=BOARD_DIMS.map(d=>`<div class="bw-item">
+     <label for="bw-${d.key}">${d.key}<b id="bwv-${d.key}">${BOARD_W[d.key]}%</b></label>
+     <input id="bw-${d.key}" type="range" min="0" max="100" step="5" value="${BOARD_W[d.key]}" data-w="${d.key}" aria-label="${d.key}权重 ${BOARD_W[d.key]}%">
+    </div>`).join('');
+  const onInput=e=>{
+   const el=e.target.closest('[data-w]');if(!el)return;
+   BOARD_W[el.dataset.w]=Number(el.value);
+   saveBoardWeights();syncWeightUI();draw();
+  };
+  grid.addEventListener('input',onInput);
+  grid.addEventListener('change',onInput);
+ }
+ if(resetBtn&&!resetBtn.dataset.bound){
+  resetBtn.dataset.bound='1';
+  resetBtn.addEventListener('click',()=>{resetBoardWeights();syncWeightUI();draw();toast('权重已恢复默认');});
+ }
+ function syncWeightUI(){
+  BOARD_DIMS.forEach(d=>{
+   const v=$('bwv-'+d.key),inp=$('bw-'+d.key);
+   if(v)v.textContent=BOARD_W[d.key]+'%';
+   if(inp){inp.value=String(BOARD_W[d.key]);inp.setAttribute('aria-label',d.key+'权重 '+BOARD_W[d.key]+'%');}
+  });
+  if(resetBtn)resetBtn.hidden=weightsAreDefault();
+ }
  const draw=()=>{
+  rows=boardData();
   /* 标签只建一次：每次切换都重建会让被点的按钮从文档里消失（焦点丢失），
      外部持有的引用也会变成死节点。这里只更新选中态。 */
   if(!tabs.dataset.built){
@@ -2223,8 +2288,9 @@ function initRankBoard(){
       <span class="board-main"><strong>${esc(it.p.name)}</strong><small>¥${Number(it.p.priceCN).toLocaleString('zh-CN')} · 已核 ${it.p.auditVerified||0}/9${(it.p.fieldExemptions||[]).length?'（含豁免）':''}</small></span>
       <span class="board-score">${it.used<it.total?`<em title="缺可核对数据，未计入">${it.used}/${it.total} 维</em>`:''}<b>${it.score==null?'—':it.score}</b><i aria-hidden="true"><s style="width:${Math.max(2,Math.min(100,it.score||0))}%"></s></i></span>
     </button>`).join(''):'<p class="board-empty">这一档还没有通过核验的机型。参数照旧可查、可对比，只是不参与排名。</p>';
-  foot.innerHTML=`本档 ${cur.list.length} 台通过核验，该价位全库 ${cur.inBand} 台；全站共 ${total} 台通过九字段核验，其余只做参数展示。${cur.inBand>cur.list.length?` <button class="text-button" type="button" data-board-filter="${cur.key}">看这一档的全部 ${cur.inBand} 台 →</button>`:''}`;
+  foot.innerHTML=`本档 ${cur.list.length} 台通过核验，该价位全库 ${cur.inBand} 台；全站共 ${total} 台通过九字段核验，其余只做参数展示。${weightsAreDefault()?'':'（当前为<strong>自定义权重</strong>下的排序）'}${cur.inBand>cur.list.length?` <button class="text-button" type="button" data-board-filter="${cur.key}">看这一档的全部 ${cur.inBand} 台 →</button>`:''}`;
  };
+ syncWeightUI();
  draw();
  /* 分数依赖规格，首屏还没拉；拉到后重画一次，避免先给错分数再跳 */
  loadDetail(rows.flatMap(r=>r.list.map(x=>x.p.id))).then(draw).catch(()=>{});
