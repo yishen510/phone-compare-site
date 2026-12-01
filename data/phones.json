@@ -45648,7 +45648,7 @@
   ],
   "source": "https://www.apple.com.cn/",
   "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2023-09",
   "launchDateDisplay": "2023年09月",
   "priceType": "official_launch_msrp",
@@ -45664,13 +45664,13 @@
   "chinaOfficial": true,
   "dataNote": "屏幕/处理器/影像/电池/充电/重量/容量组合已按 Apple 中国大陆官方规格页逐项核对；上市日期与首发价尚未取得官方直接证据。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.apple.com.cn/",
-  "priceSource": "https://www.apple.com.cn/",
+  "priceSource": "https://www.apple.com.cn/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/",
   "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-31 修正重量写法：187 g → 187g（统一重量单位与空格写法（数值不变））",
    "机型身份与发布月份按厂商公开信息录入",
@@ -45740,28 +45740,28 @@
     "field": "正式发布/开售日期",
     "value": "2023年09月22日",
     "valueAtAudit": "2023年09月22日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1428/1427368/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2023年09月22日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/",
+    "evidenceText": "Apple 中国新闻稿原文「预购将于 9 月 15 日（周五）开启，9 月 22 日（周五）起正式发售」",
+    "note": "2026-12-02 补核：发布稿确认发售日。"
    },
    {
     "field": "官方首发起售价",
     "value": 7999,
     "valueAtAudit": 7999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/",
+    "evidenceText": "Apple 中国新闻稿原文「iPhone 15 Pro 的起售价保持不变，仍为 RMB 7,999 或每月 RMB 333」",
+    "note": "2026-12-02 补核：发布稿给出起售价。"
    },
    {
     "field": "重量",
-    "value": "187g",
-    "valueAtAudit": "187g",
-    "status": "corrected",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 187 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "187 克 (6.60 盎司)",
+    "valueAtAudit": "187 克 (6.60 盎司)",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111829",
+    "evidenceText": "Apple 支持页技术规格原文「重量：187 克 (6.60 盎司)」",
+    "note": "2026-12-02 补核：由 Apple 支持页确认。"
    }
   ],
   "specs": [
@@ -46131,7 +46131,9 @@
   "specSource": "https://detail.zol.com.cn/1428/1427368/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 78,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "apple-15",
@@ -46681,7 +46683,7 @@
   ],
   "source": "https://www.apple.com.cn/",
   "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "verified": true,
   "launchMonth": "2022-09",
   "launchDateDisplay": "2022年09月",
   "priceType": "official_launch_msrp",
@@ -46697,13 +46699,13 @@
   "chinaOfficial": true,
   "dataNote": "屏幕/处理器/影像/电池/充电/重量/容量组合已按 Apple 中国大陆官方规格页逐项核对；上市日期与首发价尚未取得官方直接证据。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.apple.com.cn/",
-  "priceSource": "https://www.apple.com.cn/",
+  "priceSource": "https://www.apple.com.cn/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/",
   "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
    "2026-10-31 修正重量写法：206 g → 206g（统一重量单位与空格写法（数值不变））",
    "机型身份与发布月份按厂商公开信息录入",
@@ -46773,28 +46775,28 @@
     "field": "正式发布/开售日期",
     "value": "2022年09月16日",
     "valueAtAudit": "2022年09月16日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1389/1388430/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2022年09月16日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/",
+    "evidenceText": "Apple 中国新闻稿原文「9 月 16 日（周五）起正式发售」",
+    "note": "2026-12-02 补核：发布稿确认发售日。"
    },
    {
     "field": "官方首发起售价",
     "value": 7999,
     "valueAtAudit": 7999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/",
+    "evidenceText": "Apple 中国新闻稿原文「以 24 期每月支付 RMB 333 起的方式或以 RMB 7,999 起的折抵前原价购买 iPhone 14 Pro」",
+    "note": "2026-12-02 补核：发布稿给出起售价。"
    },
    {
     "field": "重量",
-    "value": "206g",
-    "valueAtAudit": "206g",
-    "status": "corrected",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 206 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "206 克 (7.27 盎司)",
+    "valueAtAudit": "206 克 (7.27 盎司)",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111849",
+    "evidenceText": "Apple 支持页技术规格原文「重量：206 克 (7.27 盎司)」",
+    "note": "2026-12-02 补核：由 Apple 支持页确认。"
    }
   ],
   "specs": [
@@ -47172,7 +47174,9 @@
   "specSource": "https://detail.zol.com.cn/1389/1388430/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 80,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "sam-24",
@@ -117861,7 +117865,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "6GB+128GB / 6GB+256GB / 6GB+512GB",
     "valueAtAudit": "6GB+128GB / 6GB+256GB / 6GB+512GB",
     "status": "cross_checked_secondary_source",
@@ -118300,7 +118304,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "6GB+128GB / 6GB+256GB",
     "valueAtAudit": "6GB+128GB / 6GB+256GB",
     "status": "cross_checked_secondary_source",
@@ -118725,7 +118729,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "128GB / 256GB / 512GB（厂商未公布运存）",
     "valueAtAudit": "128GB / 256GB / 512GB（厂商未公布运存）",
     "status": "official_source",
@@ -121481,7 +121485,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "128GB / 256GB（厂商未公布运存）",
     "valueAtAudit": "128GB / 256GB（厂商未公布运存）",
     "status": "official_source",
@@ -122714,7 +122718,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "128GB / 256GB（厂商未公布运存）",
     "valueAtAudit": "128GB / 256GB（厂商未公布运存）",
     "status": "official_source",
@@ -124527,7 +124531,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "128GB / 256GB / 512GB（运存未收录）",
     "valueAtAudit": "128GB / 256GB / 512GB（运存未收录）",
     "status": "cross_checked_secondary_source",
@@ -125338,7 +125342,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "256GB / 512GB（厂商未公布运存）",
     "valueAtAudit": "256GB / 512GB（厂商未公布运存）",
     "status": "official_source",
@@ -129389,7 +129393,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "128GB / 256GB / 512GB（厂商未公布运存）",
     "valueAtAudit": "128GB / 256GB / 512GB（厂商未公布运存）",
     "status": "official_source",
@@ -131280,7 +131284,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "256GB / 512GB（厂商未公布运存）",
     "valueAtAudit": "256GB / 512GB（厂商未公布运存）",
     "status": "official_source",
@@ -170597,7 +170601,7 @@
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    },
    {
-    "field": "存储组合",
+    "field": "容量组合",
     "value": "256GB / 512GB / 1TB（运存未收录）",
     "valueAtAudit": "256GB / 512GB / 1TB（运存未收录）",
     "status": "cross_checked_secondary_source",
