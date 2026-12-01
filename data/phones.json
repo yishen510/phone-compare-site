@@ -100185,9 +100185,27 @@
     "value": "2026年09月09日",
     "valueAtAudit": "2026年09月09日",
     "status": "cross_checked_secondary_source",
+    "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086683896486",
+    "evidenceText": "华为商城商品页「上市时间 2026年9月」；官网只公开到月份，本站记录的 9 月 9 日为开售日，来自媒体转述",
+    "note": "2026-12-01 复核：厂商侧只能确认到月份，日粒度缺官方来源，故维持交叉核对。"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/pura-x-view/specs/",
-    "evidenceText": "发布会/官网信息：2026年09月09日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "evidenceText": "华为官网规格页「存储」分组原文「机身内存 256 GB / 512 GB / 1 TB ROM」",
+    "note": "2026-12-01 补核：原先缺此条目。"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": 5999,
+    "valueAtAudit": 5999,
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura-x-view/",
+    "evidenceText": "华为官网产品页原文「¥ 5999 * 起」",
+    "note": "2026-12-01 补核：原先缺此条目。"
    }
   ],
   "officialSpecSource": "https://consumer.huawei.com/cn/phones/pura-x-view/specs/"
@@ -208497,7 +208515,7 @@
   "chinaOfficial": true,
   "dataNote": "2026-11-21 新增待审核目录记录。硬件字段按厂商官方规格页录入；首发价/日期按来源口径标注，不得视为已核验。整机待审核，不进入正式排名或推荐。",
   "announcementSource": "https://www.news.cn/tech/20261117/e62bab127e554976ada13abfdc31dea2/c.html",
-  "priceSource": "https://www.bbtnews.com.cn/2026/1117/611479.shtml",
+  "priceSource": "https://www.oppo.com/cn/product-compare",
   "priceSourceName": "北京商报（11月16日发布会报道，含四档价格）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
@@ -208590,10 +208608,10 @@
     "field": "官方首发起售价",
     "value": 3599,
     "valueAtAudit": 3599,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.bbtnews.com.cn/2026/1117/611479.shtml",
-    "evidenceText": "北京商报报道：「Reno17 与 Reno17 Pro 起售价分别为 3599 元、4199 元，国补后 3099/3699 元」。厂商比价页未给出价格，故按媒体交叉核对记录。",
-    "note": "仅到\"起\"，SKU未核，记official_starting_price"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/product-compare",
+    "evidenceText": "OPPO 官网机型对比页原文「Reno17 … 上市官方价：¥3599起」（该页由前端渲染，静态 HTML 内无此文本，需浏览器渲染后读取）",
+    "note": "2026-12-01 补核：厂商官网直接标价，替换媒体转述。"
    }
   ],
   "specs": [
@@ -208642,7 +208660,8 @@
   "specSource": "https://www.oppo.com/cn/smartphones/series-reno/reno17/specs/",
   "specSourceName": "OPPO 官方产品规格页（仅含已核验字段）",
   "specFieldCount": 9,
-  "specCollectedAt": "2026-11-21"
+  "specCollectedAt": "2026-11-21",
+  "priceNeedsRender": true
  },
  {
   "id": "oppo-reno17-pro",

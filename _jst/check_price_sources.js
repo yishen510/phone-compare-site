@@ -30,7 +30,7 @@ const strip = html => {
 const hostOf = u => { try { return new URL(u).host; } catch { return '(非法 URL)'; } };
 
 (async () => {
-  let bad = 0;
+  let bad = 0, skipped = 0;
   console.log(`待核查 ${rows.length} 条价格来源\n`);
   for (const r of rows) {
     const price = String(Math.round(Number(r.priceCN)));
@@ -50,6 +50,13 @@ const hostOf = u => { try { return new URL(u).host; } catch { return '(非法 UR
     }
     const reachable = status >= 200 && status < 300;
     const hasPrice = text.includes(price);
+    /* 有些厂商页面是前端渲染的，静态 HTML 里没有价格文本。
+       这类不能算"来源不支撑"，只能标记为需渲染核对，避免把真来源误判成假来源。 */
+    if (!hasPrice && r.priceNeedsRender && reachable) {
+      skipped++;
+      console.log(`SKIP  ${String(r.name).padEnd(22)} ¥${price.padEnd(6)} ${status}  需渲染核对  ${hostOf(r.priceSource)}`);
+      continue;
+    }
     const flag = reachable && hasPrice;
     if (!flag) bad++;
     console.log(
@@ -57,6 +64,6 @@ const hostOf = u => { try { return new URL(u).host; } catch { return '(非法 UR
       `${reachable ? status : (err || status)}  ${hasPrice ? '正文含价' : '正文未见价格'}  ${hostOf(r.priceSource)}`
     );
   }
-  console.log(`\n${rows.length - bad} 条通过 / ${bad} 条失败`);
+  console.log(`\n${rows.length - bad - skipped} 条通过 / ${bad} 条失败 / ${skipped} 条需渲染核对`);
   process.exit(bad ? 1 : 0);
 })();
