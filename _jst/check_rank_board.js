@@ -140,7 +140,49 @@ const ok = (c, n, d) => { if (c) { pass++; console.log('  PASS ' + n + (d ? '  �
     ok(d.getElementById('bw-影像').value === '35', '滑块值也回到默认', d.getElementById('bw-影像').value);
   }
 
-  console.log('\n⑥ 运行健康');
+  console.log('\n⑥ 预设与键盘');
+  {
+    const presets = [...d.querySelectorAll('.bw-preset')];
+    ok(presets.length === 4, '四个预设', presets.map(b => b.textContent.trim()).join('/'));
+    ok(presets.some(b => b.classList.contains('is-on')), '默认高亮「均衡」', (d.querySelector('.bw-preset.is-on') || {}).textContent);
+
+    const topScoreBefore = d.querySelector('.board-row .board-score b').textContent;
+    const before = [...d.querySelectorAll('.board-row')].map(r => r.querySelector('strong').textContent.trim()).join('>');
+    d.querySelector('[data-preset="battery"]').click();
+    await sleep(400);
+    const after = [...d.querySelectorAll('.board-row')].map(r => r.querySelector('strong').textContent.trim()).join('>');
+    const topScoreAfter = d.querySelector('.board-row .board-score b').textContent;
+    ok(d.querySelector('.bw-preset.is-on').textContent.trim() === '续航优先', '点预设后高亮切换');
+    /* 排序可能不变，但分数一定会重算——只断言"排序变了"会漏掉权重没生效的情况 */
+    ok(topScoreBefore !== topScoreAfter || before !== after, '预设确实改变了评分结果', `${topScoreBefore} → ${topScoreAfter}`);
+    ok(d.getElementById('bw-续航').value === '60', '预设把滑块同步到新值', d.getElementById('bw-续航').value);
+
+    /* 名次变化：把影像归零、续航拉满，这个组合一定会让位次发生变化 */
+    d.querySelector('[data-preset="balanced"]').click();
+    await sleep(300);
+    const setW2 = (k, v) => { const el = d.getElementById('bw-' + k); el.value = String(v); el.dispatchEvent(new w.Event('input', { bubbles: true })); };
+    setW2('影像', 0); setW2('续航', 100);
+    await sleep(400);
+    ok(d.querySelectorAll('.board-delta').length > 0, '自定义权重后出现名次变化标记', d.querySelectorAll('.board-delta').length + ' 个');
+
+    d.getElementById('bwReset').click();
+    await sleep(350);
+    ok(d.querySelectorAll('.board-delta').length === 0, '回到默认后不再显示名次箭头');
+
+    /* 键盘：左右方向键切换标签 */
+    const activeTab = d.querySelector('.board-tab.is-on');
+    const beforeBand = activeTab.dataset.boardBand;
+    activeTab.focus();
+    activeTab.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true }));
+    await sleep(350);
+    const afterBand = d.querySelector('.board-tab.is-on').dataset.boardBand;
+    ok(afterBand !== beforeBand, '方向键可切换档位', `${beforeBand} → ${afterBand}`);
+    ok(d.activeElement && d.activeElement.classList.contains('board-tab'), '切换后焦点留在标签上');
+    const onTabs = [...d.querySelectorAll('.board-tab')].filter(t => t.tabIndex === 0);
+    ok(onTabs.length === 1, '只有当前标签可 Tab 聚焦（roving tabindex）', onTabs.length + ' 个');
+  }
+
+  console.log('\n⑦ 运行健康');
   ok(errs.length === 0, '无脚本错误', errs.slice(0, 2).join(' | ') || '无');
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   process.exit(fail ? 1 : 0);

@@ -982,7 +982,15 @@ html[data-theme="light"] .modal{background:linear-gradient(172deg,#fff,#f4f7fe)}
 .board-weights{margin:0 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--glass-1)}
 .bw-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px;
   font-size:12.5px;color:var(--muted)}
-.bw-head .text-button{font-size:12px;color:var(--accent-text);font-weight:650}
+.bw-head .text-button{font-size:12px;color:var(--accent-text);font-weight:650;white-space:nowrap}
+.bw-presets{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.bw-preset{padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:transparent;
+  font-size:12px;color:var(--muted);transition:color .2s var(--ease),border-color .2s var(--ease),background .2s var(--ease)}
+.bw-preset:hover{color:var(--ink);border-color:var(--line-strong)}
+.bw-preset.is-on{color:var(--ink);background:var(--glass-hi);border-color:var(--line-strong);font-weight:650}
+.board-delta{font-size:10.5px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.board-delta.up{color:var(--ok-text)}
+.board-delta.down{color:var(--warn)}
 .bw-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 20px}
 .bw-item{display:flex;flex-direction:column;gap:6px;min-width:0}
 .bw-item label{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:12px;color:var(--ink)}
@@ -1592,7 +1600,8 @@ html[data-theme="light"]{scrollbar-color:rgba(20,24,32,.22) transparent}
         <div class="board-tabs" id="boardTabs" role="tablist" aria-label="价位段"></div>
       </div>
       <div class="board-weights" id="boardWeights" aria-label="打分权重">
-        <div class="bw-head"><span>按你在意的调整权重 · 数值越高越重要，按下表按比例折算</span><button class="text-button" type="button" id="bwReset" hidden>恢复默认</button></div>
+        <div class="bw-head"><span>按你在意的调整权重 · 数值越高越重要，按比例折算</span><button class="text-button" type="button" id="bwReset" hidden>恢复默认</button></div>
+        <div class="bw-presets" id="bwPresets" aria-label="常用权重预设"></div>
         <div class="bw-grid" id="bwGrid"></div>
       </div>
       <div class="board-list" id="boardList"></div>
@@ -2181,6 +2190,13 @@ function bandCandidates(band){
    这里缺数据的维度直接不计入，按可用权重归一化，行上标注用了几维。 */
 const BOARD_W_DEFAULT={影像:35,性能:30,续航:25,便携:10};
 const BOARD_W_KEY='phoneindex.board.weights.v1';
+/* 预设：让不想拖滑块的人一键切换口径 */
+const BOARD_PRESETS=[
+ {key:'balanced',label:'均衡',w:{影像:35,性能:30,续航:25,便携:10}},
+ {key:'photo',label:'拍照优先',w:{影像:60,性能:20,续航:15,便携:5}},
+ {key:'battery',label:'续航优先',w:{影像:20,性能:15,续航:60,便携:5}},
+ {key:'light',label:'轻薄优先',w:{影像:25,性能:20,续航:20,便携:35}},
+];
 let BOARD_W={...BOARD_W_DEFAULT};
 const BOARD_DIMS=[
  {key:'影像',fn:p=>{
@@ -2201,22 +2217,25 @@ function loadBoardWeights(){
  try{
   const o=JSON.parse(localStorage.getItem(BOARD_W_KEY)||'null');
   if(o)for(const k in BOARD_W_DEFAULT){
-   const v=Number(o[k]);
-   if(Number.isFinite(v)&&v>=0&&v<=100)BOARD_W[k]=v;
+   const v=o[k];
+   /* 必须是真数字：Number(null)===0、Number([])===0，
+      只判 Number.isFinite 会让本地存储里的 null/[] 把该维度悄悄归零。 */
+   if(typeof v==='number'&&Number.isFinite(v)&&v>=0&&v<=100)BOARD_W[k]=v;
   }
  }catch(e){}
 }
 function saveBoardWeights(){try{localStorage.setItem(BOARD_W_KEY,JSON.stringify(BOARD_W));}catch(e){}}
 function resetBoardWeights(){BOARD_W={...BOARD_W_DEFAULT};saveBoardWeights();}
 function weightsAreDefault(){return BOARD_DIMS.every(d=>BOARD_W[d.key]===BOARD_W_DEFAULT[d.key]);}
-function boardScore(p){
+function boardScore(p,W){
+ const wts=W||BOARD_W;
  let sum=0,wsum=0,used=0,equalSum=0;
  const usedDims=[];
  for(const d of BOARD_DIMS){
   const v=d.fn(p);
   if(v==null||!Number.isFinite(v))continue;
   const val=Math.max(0,Math.min(100,v));
-  const w=(BOARD_W[d.key]??BOARD_W_DEFAULT[d.key])/100;
+  const w=(wts[d.key]??BOARD_W_DEFAULT[d.key])/100;
   sum+=val*w;wsum+=w;used++;equalSum+=val;usedDims.push(d.key);
  }
  if(!used)return {score:null,used:0,total:BOARD_DIMS.length};
@@ -2224,13 +2243,13 @@ function boardScore(p){
  const score=wsum>0?sum/wsum:equalSum/used;
  return {score:Math.round(score),used,total:BOARD_DIMS.length,usedDims};
 }
-function boardData(){
+function boardData(W){
  const gated=phones.filter(p=>pass(p));
  return PRICE_BANDS.map(b=>({
   key:b[2],label:b[3],lo:b[0],hi:b[1],
   inBand:phones.filter(p=>{const v=Number(p.priceCN);return Number.isFinite(v)&&v>=b[0]&&v<=b[1];}).length,
   list:gated.filter(p=>{const v=Number(p.priceCN);return Number.isFinite(v)&&v>=b[0]&&v<=b[1];})
-        .map(p=>({p,...boardScore(p)}))
+        .map(p=>({p,...boardScore(p,W)}))
         .sort((x,y)=>(y.score||0)-(x.score||0)||Number(x.p.priceCN)-Number(y.p.priceCN)||String(x.p.name).localeCompare(String(y.p.name)))
  }));
 }
@@ -2244,6 +2263,16 @@ function initRankBoard(){
  if(!state.boardBand)state.boardBand=rows.slice().sort((a,b)=>b.list.length-a.list.length||a.lo-b.lo)[0].key;
 
  /* 权重面板：只建一次，之后只更新数值与按钮可见性 */
+ const presetsEl=$('bwPresets');
+ if(presetsEl&&!presetsEl.dataset.built){
+  presetsEl.dataset.built='1';
+  presetsEl.innerHTML=BOARD_PRESETS.map(p=>`<button class="bw-preset" type="button" data-preset="${p.key}">${p.label}</button>`).join('');
+  presetsEl.addEventListener('click',e=>{
+   const b=e.target.closest('[data-preset]');if(!b)return;
+   const preset=BOARD_PRESETS.find(x=>x.key===b.dataset.preset);if(!preset)return;
+   BOARD_W={...preset.w};saveBoardWeights();syncWeightUI();draw();
+  });
+ }
  if(grid&&!grid.dataset.built){
   grid.dataset.built='1';
   grid.innerHTML=BOARD_DIMS.map(d=>`<div class="bw-item">
@@ -2269,6 +2298,11 @@ function initRankBoard(){
    if(inp){inp.value=String(BOARD_W[d.key]);inp.setAttribute('aria-label',d.key+'权重 '+BOARD_W[d.key]+'%');}
   });
   if(resetBtn)resetBtn.hidden=weightsAreDefault();
+  if(presetsEl)[...presetsEl.querySelectorAll('.bw-preset')].forEach(btn=>{
+   const preset=BOARD_PRESETS.find(x=>x.key===btn.dataset.preset);
+   const on=preset&&BOARD_DIMS.every(d=>BOARD_W[d.key]===preset.w[d.key]);
+   btn.classList.toggle('is-on',!!on);btn.setAttribute('aria-pressed',on?'true':'false');
+  });
  }
  const draw=()=>{
   rows=boardData();
@@ -2280,14 +2314,22 @@ function initRankBoard(){
   }
   [...tabs.querySelectorAll('.board-tab')].forEach(t=>{
    const on=t.dataset.boardBand===state.boardBand;
-   t.classList.toggle('is-on',on);t.setAttribute('aria-selected',on?'true':'false');
+   t.classList.toggle('is-on',on);t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;
   });
   const cur=rows.find(r=>r.key===state.boardBand)||rows[0];
-  list.innerHTML=cur.list.length?cur.list.map((it,i)=>`<button class="board-row" type="button" data-detail="${esc(it.p.id)}">
+  /* 名次变化只在自定义权重下显示：拿默认权重下的名次作参照 */
+  const baseRow=(boardData(BOARD_W_DEFAULT).find(r=>r.key===cur.key)||{list:[]}).list;
+  const baseRank=new Map(baseRow.map((it,i)=>[it.p.id,i+1]));
+  list.innerHTML=cur.list.length?cur.list.map((it,i)=>{
+    const moved=!weightsAreDefault()&&baseRank.has(it.p.id)?baseRank.get(it.p.id)-(i+1):0;
+    const delta=moved?`<span class="board-delta ${moved>0?'up':'down'}" title="相对默认权重：${moved>0?'上升':'下降'} ${Math.abs(moved)} 位">${moved>0?'▲':'▼'}${Math.abs(moved)}</span>`:'';
+    return `<button class="board-row" type="button" data-detail="${esc(it.p.id)}">
       <span class="board-rank">${i+1}</span>
-      <span class="board-main"><strong>${esc(it.p.name)}</strong><small>¥${Number(it.p.priceCN).toLocaleString('zh-CN')} · 已核 ${it.p.auditVerified||0}/9${(it.p.fieldExemptions||[]).length?'（含豁免）':''}</small></span>
+      <span class="board-main"><strong>${esc(it.p.name)}${delta}</strong><small>¥${Number(it.p.priceCN).toLocaleString('zh-CN')} · 已核 ${it.p.auditVerified||0}/9${(it.p.fieldExemptions||[]).length?'（含豁免）':''}</small></span>
       <span class="board-score">${it.used<it.total?`<em title="缺可核对数据，未计入">${it.used}/${it.total} 维</em>`:''}<b>${it.score==null?'—':it.score}</b><i aria-hidden="true"><s style="width:${Math.max(2,Math.min(100,it.score||0))}%"></s></i></span>
-    </button>`).join(''):'<p class="board-empty">这一档还没有通过核验的机型。参数照旧可查、可对比，只是不参与排名。</p>';
+    </button>`;
+   }).join(''):'<p class="board-empty">这一档还没有通过核验的机型。参数照旧可查、可对比，只是不参与排名。</p>';
+
   foot.innerHTML=`本档 ${cur.list.length} 台通过核验，该价位全库 ${cur.inBand} 台；全站共 ${total} 台通过九字段核验，其余只做参数展示。${weightsAreDefault()?'':'（当前为<strong>自定义权重</strong>下的排序）'}${cur.inBand>cur.list.length?` <button class="text-button" type="button" data-board-filter="${cur.key}">看这一档的全部 ${cur.inBand} 台 →</button>`:''}`;
  };
  syncWeightUI();
@@ -2297,6 +2339,23 @@ function initRankBoard(){
  if(!tabs.dataset.bound){
   tabs.dataset.bound='1';
   tabs.addEventListener('click',e=>{const b=e.target.closest('[data-board-band]');if(!b)return;state.boardBand=b.dataset.boardBand;draw();});
+  /* 标签是 role=tab，键盘也应该能左右切换——只支持点击对键盘用户是死路 */
+  tabs.addEventListener('keydown',e=>{
+   const keys=['ArrowLeft','ArrowRight','Home','End'];
+   if(keys.indexOf(e.key)<0)return;
+   const btns=[...tabs.querySelectorAll('[data-board-band]')];
+   const curIdx=btns.findIndex(b=>b.dataset.boardBand===state.boardBand);
+   let next=curIdx;
+   if(e.key==='ArrowLeft')next=(curIdx-1+btns.length)%btns.length;
+   else if(e.key==='ArrowRight')next=(curIdx+1)%btns.length;
+   else if(e.key==='Home')next=0;
+   else next=btns.length-1;
+   e.preventDefault();
+   state.boardBand=btns[next].dataset.boardBand;
+   draw();
+   const el=tabs.querySelector('[data-board-band="'+state.boardBand+'"]');
+   if(el)el.focus();
+  });
  }
  if(!foot.dataset.bound){
   foot.dataset.bound='1';
