@@ -120,6 +120,30 @@ function boot(pre) {
   const n2 = w2.document.querySelectorAll('#phoneGrid .phone-card').length;
   chk('记住「全部展开」选择，下次访问首屏即全量', n2 === total, `${n2} / ${total} 张`);
 
+  /* —— 排序口径：价格排序必须与展示口径一致 —— */
+  {
+    const { dom } = boot();
+    await sleep(2600);
+    const doc = dom.window.document;
+    const sel = doc.getElementById('sortSelect');
+    const prices = () => [...doc.querySelectorAll('#phoneGrid .phone-card')]
+      .slice(0, 6).map(c => (c.querySelector('.card-price strong') || {}).textContent.trim());
+    sel.value = 'priceAsc';
+    sel.dispatchEvent(new dom.window.Event('input', { bubbles: true }));
+    await sleep(900);
+    const asc = prices();
+    chk('价格升序首位不是「未公布」', !/未公布/.test(asc[0]), asc.join(' | '));
+    const nums = asc.map(t => Number(String(t).replace(/[^\d]/g, ''))).filter(n => n > 0);
+    chk('价格升序前若干项确实递增', nums.every((v, i) => i === 0 || nums[i - 1] <= v), nums.join(' ≤ '));
+
+    sel.value = 'priceDesc';
+    sel.dispatchEvent(new dom.window.Event('input', { bubbles: true }));
+    await sleep(900);
+    const desc = prices();
+    chk('价格降序首位不是「未公布」', !/未公布/.test(desc[0]), desc.join(' | '));
+    dom.window.close();
+  }
+
   console.log(`\n${ok} 通过 / ${bad} 失败`);
   process.exit(bad ? 1 : 0);
 })();

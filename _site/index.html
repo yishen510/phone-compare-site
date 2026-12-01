@@ -1799,6 +1799,9 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 /* 实测（_jst/bench_micro.js）：Map 缓存比直接 toLocaleString 慢 6.5%（V8 已缓存 Intl 格式器）。保持原实现。 */
 /* 外链只认 http/https：esc() 只处理字符，挡不住 javascript: 这类伪协议。
    数据是我们自己整理的，但一条录错的来源不该变成可执行的链接。 */
+/* 取价：null/空串要返回 null，不能交给 Number()——Number(null)===0，
+   会把"未公布价格"当成 0 元，混进最低价位档、并排在价格升序最前。 */
+const priceNum=v=>{if(v===null||v===undefined||v==='')return null;const n=Number(v);return Number.isFinite(n)?n:null;};
 const safeUrl=u=>{const v=String(u??'').trim();return /^https?:\/\//i.test(v)?v:'#';};
 const money=n=>n!==null&&n!==undefined&&n!==''&&Number.isFinite(Number(n))?'¥'+Number(n).toLocaleString('zh-CN'):'待核实';
 const hasQuote=p=>!!p&&["verified","api_candidate"].includes(p.livePriceStatus)&&Number.isFinite(Number(p.livePrice));
@@ -2086,7 +2089,16 @@ function filtered(){
   return d||nameA.localeCompare(nameB);
  };
  /* 缺价要当 null 处理：Number(null)===0 会把「价格待核」当成 0 元排到最前 */
- const priceOf=p=>{const v=p&&p.priceCN;return (v===null||v===undefined||v===''||!Number.isFinite(Number(v)))?null:Number(v);};
+ /* 排序口径必须与展示口径一致：卡片对"第三方参考价"显示「未公布」，
+   若排序仍按那个数字排，用户按「首发价从低到高」会看到一屏"未公布"排在最前。
+   这里用 /^official_/ 直接判类型，不引用后面才初始化的常量表（会撞 TDZ）。 */
+ const priceOf=p=>{
+  const v=p&&p.priceCN;
+  if(v===null||v===undefined||v==='')return null;
+  const n=Number(v);
+  if(!Number.isFinite(n))return null;
+  return /^official_/.test(String(p.priceType||''))?n:null;
+ };
  /* 电池/重量两列按「单元格里能看到的数字」排序：与文案保持一致，
     文案没写数值（如「官方未按 mAh 公布」）视为未知，两个方向都排最后 */
  const cellNum=(text,re)=>{const m=String(text||'').match(re);return m?Number(m[1]):null;};
@@ -2183,7 +2195,7 @@ function realText(v){const t=v==null?'':String(v).trim();return (t&&!PLACEHOLDER
    第三方参考价（173 台）不再展示——它既不是厂商定价、也不是当前成交价，
    摆在卡片上容易被当成官方价。数据仍保留在库里，需要时可单独出页。 */
 const OFFICIAL_PRICE_TYPES=['official_launch_msrp','official_starting_price','official_retail_msrp'];
-function hasOfficialPrice(p){return !!p&&OFFICIAL_PRICE_TYPES.indexOf(p.priceType)>=0&&Number.isFinite(Number(p.priceCN));}
+function hasOfficialPrice(p){return !!p&&OFFICIAL_PRICE_TYPES.indexOf(p.priceType)>=0&&priceNum(p.priceCN)!=null;}
 /* 标签恒为「官方起售价」：没有官方定价时数字位写「未公布」，
    比一个孤零零的破折号更像"信息缺失"而不是"渲染失败"。 */
 function priceTagText(){return '官方起售价';}
@@ -2211,7 +2223,7 @@ function bandOfPrice(v){const n=Number(v);if(!Number.isFinite(n))return null;ret
 function bandCandidates(band){
  const gated=phones.filter(x=>pass(x));
  if(!band)return gated;
- return gated.filter(x=>{const v=Number(x.priceCN);return Number.isFinite(v)&&v>=band[0]&&v<=band[1];});
+ return gated.filter(x=>{const v=priceNum(x.priceCN);return v!=null&&v>=band[0]&&v<=band[1];});
 }
 /* 分价位榜：打分与渲染 */
 /* 综合体验分 = 四个可跨机型比较的维度。
@@ -2278,8 +2290,8 @@ function boardData(W){
  const gated=phones.filter(p=>pass(p));
  return PRICE_BANDS.map(b=>({
   key:b[2],label:b[3],lo:b[0],hi:b[1],
-  inBand:phones.filter(p=>{const v=Number(p.priceCN);return Number.isFinite(v)&&v>=b[0]&&v<=b[1];}).length,
-  list:gated.filter(p=>{const v=Number(p.priceCN);return Number.isFinite(v)&&v>=b[0]&&v<=b[1];})
+  inBand:phones.filter(p=>{const v=priceNum(p.priceCN);return v!=null&&v>=b[0]&&v<=b[1];}).length,
+  list:gated.filter(p=>{const v=priceNum(p.priceCN);return v!=null&&v>=b[0]&&v<=b[1];})
         .map(p=>({p,...boardScore(p,W)}))
         .sort((x,y)=>(y.score||0)-(x.score||0)||Number(x.p.priceCN)-Number(y.p.priceCN)||String(x.p.name).localeCompare(String(y.p.name)))
  }));
@@ -2806,7 +2818,7 @@ function exportCatalogCsv(){
  downloadText(`phone-index-${stamp}-${arr.length}.csv`,buildCatalogCsv(arr));
  toast(`已导出 ${arr.length} 款机型（CSV）`);
 }
-function buildCompareCsv(items){const base=[['屏幕','display'],['处理器','chip'],['影像','camera'],['电池','battery'],['充电','charging'],['重量','weight'],['存储','storage'],['首发参考价','priceCN']];const lines=[['对比项目',...items.map(p=>p.name)]];base.forEach(([label,key])=>lines.push([label,...items.map(p=>key==='priceCN'?(Number.isFinite(Number(p.priceCN))?String(p.priceCN):'待核验'):String(p[key]??''))]));specUnion(items).forEach(sec=>{lines.push([`【${sec.group}】`,...items.map(()=>'')]);sec.labels.forEach(l=>lines.push([l,...items.map(p=>specValueOf(p,sec.group,l))]));});return lines.map(r=>r.map(csvCell).join(',')).join('\r\n');}
+function buildCompareCsv(items){const base=[['屏幕','display'],['处理器','chip'],['影像','camera'],['电池','battery'],['充电','charging'],['重量','weight'],['存储','storage'],['首发参考价','priceCN']];const lines=[['对比项目',...items.map(p=>p.name)]];base.forEach(([label,key])=>lines.push([label,...items.map(p=>key==='priceCN'?(priceNum(p.priceCN)!=null?String(p.priceCN):'待核验'):String(p[key]??''))]));specUnion(items).forEach(sec=>{lines.push([`【${sec.group}】`,...items.map(()=>'')]);sec.labels.forEach(l=>lines.push([l,...items.map(p=>specValueOf(p,sec.group,l))]));});return lines.map(r=>r.map(csvCell).join(',')).join('\r\n');}
 function fallbackCopy(text,done){
  try{const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
 }
@@ -2947,7 +2959,7 @@ function recommendForNeeds(){
     两者在标题上明确区分，不能把参考排序说成正式推荐。 */
  const gatedAll=window.PhoneEligibility?window.PhoneEligibility.recommendationCandidates(phones):[];
  const gatedYear=gatedAll.filter(p=>inRecYear(p,from,to));
- const gatedPool=budget?gatedYear.filter(p=>Number.isFinite(Number(p.priceCN))&&Number(p.priceCN)<=budget):gatedYear;
+ const gatedPool=budget?gatedYear.filter(p=>{const v=priceNum(p.priceCN);return v!=null&&v<=budget;}):gatedYear;
  const usingGated=gatedPool.length>0;
  const yearPool=phones.filter(p=>inRecYear(p,from,to));
  const el=$('recommendResults');if(!el)return;
@@ -2957,9 +2969,9 @@ function recommendForNeeds(){
     为什么必须把它留下来：准入样本目前只有 4 台，如果推荐池只装它们，
     无论选「拍照」还是「续航」，出来的都是同样 4 台——选需求就失去意义了。 */
  const restRaw=yearPool.filter(p=>!gatedIds.has(p.id));
- const restPool=budget?restRaw.filter(p=>Number.isFinite(Number(p.priceCN))&&Number(p.priceCN)<=budget):restRaw;
+ const restPool=budget?restRaw.filter(p=>{const v=priceNum(p.priceCN);return v!=null&&v<=budget;}):restRaw;
  /* 同分时按官方起售价升序；没有官方价的排最后——Number(null)===0 会把它顶到第一位 */
- const pv=x=>Number.isFinite(Number(x.priceCN))?Number(x.priceCN):Infinity;
+ const pv=x=>priceNum(x.priceCN)??Infinity;
  const ranked=(list,limit)=>list.map(p=>({p,s:scoreFor(p,priorities)}))
   .sort((a,b)=>b.s.score-a.s.score||pv(a.p)-pv(b.p)).slice(0,limit);
  /* 正式候选不截断：这些是通过审核的机型，少一台就是"过审了却看不到"。
@@ -3245,7 +3257,7 @@ function compare(){
  }
  syncUrlState();
  if(state.compareSort&&state.compareSort!=='default'){
-  const keyOf=state.compareSort==='battery'?(p=>hwOf(p).bat):state.compareSort==='weight'?(p=>hwOf(p).wt):(p=>Number.isFinite(Number(p.priceCN))?Number(p.priceCN):null);
+  const keyOf=state.compareSort==='battery'?(p=>hwOf(p).bat):state.compareSort==='weight'?(p=>hwOf(p).wt):(p=>priceNum(p.priceCN));
   const desc=state.compareSort==='battery';
   items=[...items].sort((a,b)=>{const x=keyOf(a),y=keyOf(b);if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;return desc?(y-x):(x-y);});
   state.compare=items.map(p=>p.id);
@@ -3258,7 +3270,7 @@ function compare(){
  /* 最优值标记：价格最低、电池最大、重量最轻、充电最快；少于两款有值或全部相同就不标 */
  const chargeW=p=>{const m=String((p&&p.charging)||'').match(/(\d{2,3})\s*[wW]/);return m?Number(m[1]):null;};
  const bestMap={};['priceCN','battery','weight','charging'].forEach(k=>{
-  const get=k==='priceCN'?(p=>Number.isFinite(Number(p.priceCN))?Number(p.priceCN):null)
+  const get=k==='priceCN'?(p=>priceNum(p.priceCN))
    :k==='battery'?(p=>hwOf(p).bat)
    :k==='weight'?(p=>hwOf(p).wt)
    :chargeW;
