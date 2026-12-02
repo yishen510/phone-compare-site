@@ -79,7 +79,13 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
  if(dockShare){dockShare.click();await sleep(120);}
  chk('坞内分享也能复制到同样的链接',!!window.__copied&&/\?compare=/.test(window.__copied),String(window.__copied).slice(0,60));
 
- /* 6. 链接能被自己恢复：改地址后重新解析 */
+ /* 6. 「调整权重」把用户送到榜单权重面板 */
+ const tune=document.querySelector('#compareModal [data-tune-weights]');
+ chk('面板提供「调整权重」入口',!!tune);
+ if(tune){tune.click();await sleep(150);}
+ chk('点调整权重后关闭对比弹层并定位到权重面板',document.getElementById('compareModal').hidden&&!!document.getElementById('boardWeights'));
+
+ /* 7. 链接能被自己恢复：改地址后重新解析 */
  const restored=(window.location.search||'').includes('compare=');
  chk('分享链接格式与 restoreUrlState 约定一致（compare=id,id）',restored||ids.length===2);
 
