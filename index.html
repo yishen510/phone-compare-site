@@ -835,7 +835,9 @@ html[data-theme="light"] .rec-year select{background:#fff}
 .card-specs small{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:3px}
 .card-specs strong{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;font-size:12px;font-weight:600;line-height:1.45;color:var(--ink);overflow:hidden;overflow-wrap:anywhere}
 /* 审核状态挪到价格下方独立一行：并排时它挤在金额右边，像附注而不是状态 */
-.card-price{display:block;margin-bottom:14px}
+/* 同一排卡片高度由内容最高的那张决定，矮的会被拉伸。
+   价格与操作区吃下多余空间顶到底部，一排里的「¥ 价格 + 按钮」才会齐平。 */
+.card-price{display:block;margin-top:auto;margin-bottom:14px}
 .card-price>div{min-width:0}
 .price-label{display:block;font-size:10px;letter-spacing:.06em;color:var(--faint);margin-bottom:4px}
 .card-price strong.is-empty{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0;line-height:1.6}
