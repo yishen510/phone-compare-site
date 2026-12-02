@@ -952,7 +952,7 @@ html[data-theme="light"] .phone-table thead th{background:rgba(255,255,255,.94)}
 /* ---------- ⑩ 对比 ---------- */
 /* 对比栏是 fixed 定位，显示时给 body 预留底部空间，否则会盖住最后几张卡片与页脚 */
 body.has-dock{padding-bottom:96px}
-@media (max-width:760px){body.has-dock{padding-bottom:120px}}
+@media (max-width:760px){body.has-dock{padding-bottom:136px}}
 .compare-dock{
   position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:70;
   width:min(1080px,calc(100vw - 32px));
@@ -1385,6 +1385,9 @@ html[data-theme="light"] .toast-undo:hover{background:rgba(0,0,0,.06)}
   .back-to-top{right:14px;bottom:14px}
   .toast{left:16px;right:16px;transform:translate(0,14px);bottom:84px}
   .toast.show{transform:none}
+  /* 手机上对比栏有两行（105px），提示条原本落在栏体上，两者文字直接叠一起。
+     有对比栏时把提示条抬到栏顶之上。 */
+  body.has-dock .toast{bottom:136px}
 }
 @media(max-width:420px){
   .phone-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -3732,7 +3735,7 @@ document.addEventListener('click',e=>{
  if(b.dataset.batch==='clear'){
   state.selected.clear();document.querySelectorAll('.row-check,#selectAllRows').forEach(c=>c.checked=false);syncBatchBar();return;
  }
- if(!ids.length){toast('先用左侧复选框勾选机型');return;}
+ if(!ids.length){toast('先勾选要对比的机型');return;}
  if(b.dataset.batch==='compare'){
   if(ids.length>4){toast(`批量对比最多 4 款，当前勾了 ${ids.length} 款`);return;}
   state.compare=ids.slice(0,4);updateCompare();render();toast(`已加入对比 ${state.compare.length} 款`);return;
@@ -3812,7 +3815,7 @@ document.addEventListener('click',e=>{
  persistFavs();syncFavCount();
  if(state.favOnly)render();
  else if(on){const fid=id;toast('已取消收藏',{undo:()=>{state.favs.add(fid);persistFavs();syncFavCount();render();toast('已恢复收藏');}});}
- else toast('已收藏，可在左侧「我的收藏」筛选');
+ else toast('已收藏，可在「我的收藏」里找到');
 });
 $('favOnly')?.addEventListener('change',e=>{state.favOnly=e.target.checked;render();});
 
