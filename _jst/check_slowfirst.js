@@ -79,12 +79,17 @@ const ok = (c, n, d) => { if (c) { pass++; console.log('  PASS ' + n + (d ? '  �
   let cards = 0, fcp = null, sawSkeleton = false;
   for (let i = 0; i < 27; i++) {
     await sleep(1500);
-    const s = JSON.parse(await ev(`
+    /* 导航过程中执行上下文会被销毁，这一拍 evaluate 拿不到值。
+       以前直接 JSON.parse(undefined) 会把整条测试判成"探针异常"，
+       这里如实记成"未就绪"继续采样，别把加载慢当成脚本崩溃。 */
+    const raw = await ev(`
       const n = document.querySelectorAll('#phoneGrid .phone-card').length;
       const sk = document.querySelectorAll('.sk-line,.skeleton,.phone-card.is-skeleton').length;
       const txt = (document.body.innerText || '').trim().length;
       return JSON.stringify({n, sk, txt});
-    `));
+    `);
+    if (!raw) { marks.push(`${Math.round((Date.now() - t0) / 1000)}s: 未就绪`); continue; }
+    const s = JSON.parse(raw);
     cards = s.n;
     if (s.sk > 0) sawSkeleton = true;
     if (fcp === null && s.txt > 40) fcp = Date.now() - t0;

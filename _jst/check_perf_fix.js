@@ -25,7 +25,9 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
  const chk=(n,c,extra='')=>{c?ok++:bad++;console.log(`${c?'PASS':'FAIL'}  ${n}${extra?'  → '+extra:''}`);};
  async function waitPaint(){for(let i=0;i<400;i++){const g=document.getElementById('phoneGrid');if(g&&g.dataset.painting==='0')break;await sleep(20);}}
  const byName=new Map(data.map(p=>[p.name,p]));
- const priceNum=p=>{const v=p&&p.priceCN;return (v===null||v===undefined||v===''||!Number.isFinite(Number(v)))?null:Number(v);};
+ /* 与页面排序口径保持一致：只有官方价（priceType 以 official_ 开头）参与排序，
+   第三方参考价不算价格，否则"列表显示的价"和"按价排序"会对不上。 */
+const priceNum=p=>{const v=p&&p.priceCN;if(v===null||v===undefined||v==='')return null;const n=Number(v);if(!Number.isFinite(n))return null;return /^official_/.test(String(p.priceType||''))?n:null;};
  const cardNames=()=>[...document.querySelectorAll('#phoneGrid .phone-card h3')].map(h=>h.textContent);
  /* 列表已改为可逐页展示（默认只画一页）。本文件验证的是「性能改动前后行为不变」，
     所有断言都必须在全量数据上跑，所以先点「全部展开」。 */
@@ -50,8 +52,11 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
  let names=cardNames();
  let prices=names.map(n=>priceNum(byName.get(n)));
  let nn=prices.filter(x=>x!==null);
+/* 缺价/缺值的判定：从第一个 null 起，后面必须全是 null。
+   （不能拿"非空数量"去切尾，只要有一个空值提前出现就会误判） */
+const tailAllNull=a=>{const i=a.indexOf(null);return i===-1||a.slice(i).every(x=>x===null);};
  chk('价格升序：非空价格单调不减', nn.length>0&&nn.every((v,i)=>i===0||nn[i-1]<=v), nn.slice(0,3).join(',')+' …');
- chk('价格升序：缺价排在最后', prices.slice(nn.length).every(x=>x===null), prices.slice(-3).join(','));
+ chk('价格升序：缺价排在最后', tailAllNull(prices), prices.slice(-3).join(','));
 
  /* 4. 电池降序：非空单调不增、缺值最后 */
  setSort('batteryDesc'); await sleep(300); await waitPaint();
@@ -59,7 +64,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
  const batNum=n=>{const p=byName.get(n);const m=String((p&&p.battery)||'').match(/(\d{3,5})\s*mAh/i);return m?Number(m[1]):null;};
  const bats=names.map(batNum); const bn=bats.filter(x=>x!==null);
  chk('电池降序：数值单调不增', bn.length>0&&bn.every((v,i)=>i===0||bn[i-1]>=v));
- chk('电池降序：缺值排在最后', bats.slice(bn.length).every(x=>x===null));
+ chk('电池降序：缺值排在最后', tailAllNull(bats));
 
  /* 5. 搜索相关性（relScore 预计算后首条不变） */
  const q=document.getElementById('searchInput');
