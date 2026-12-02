@@ -279,8 +279,10 @@ function makeDom(opts = {}) {
       const i = doc.getElementById('searchInput');
       i.value = 'Magic9'; i.dispatchEvent(new window.Event('input', { bubbles: true }));
       await sleep(450);
-      const el = doc.querySelector(`[data-detail="${id}"]`);
-      return el ? el.closest('.phone-card').querySelector('.audit-pill').textContent.trim() : '';
+      /* 前三名区块也有 data-detail，必须限定在列表网格里，否则会拿到卡片外的按钮 */
+      const el = doc.querySelector(`#phoneGrid [data-detail="${id}"]`);
+      const card = el && el.closest('.phone-card');
+      return card ? card.querySelector('.audit-pill').textContent.trim() : '';
     };
     ok((await cardPill('honor-magic9')) === '审核通过', '卡片显示「审核通过」');
 
@@ -340,7 +342,13 @@ function makeDom(opts = {}) {
       const rec = (window.PHONE_DATA || []).find(p => p.name === name);
       ok(!!rec && /潜望|长焦/.test(String(rec.camera || '')), '拍照首位是带潜望长焦的机型', name.slice(0, 24));
     }
-    ok(/WIN2/.test(await topOf('游戏性能')), '游戏首位是第六代骁龙那台');
+    /* 同理按芯片档位断言：新增过审机型（如天玑 9500 / 骁龙 8 至尊版）会改变首位 */
+    {
+      const raw = await topOf('游戏性能');
+      const name = raw.replace(/^\s*\d+\s*/, '').trim();
+      const rec = (window.PHONE_DATA || []).find(p => p.name === name);
+      ok(!!rec && /至尊|Elite|天玑\s*9[45]00/.test(String(rec.chip || '')), '游戏首位是旗舰芯片机型', name.slice(0, 24));
+    }
     ok(/超能版/.test(await topOf('续航')), '续航首位是 11000mAh 那台');
 
     /* 分数不能退化成"所有机型同一个数"——运存加分曾经因为读不到 specs 恒为 0，
