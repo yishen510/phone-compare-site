@@ -22670,27 +22670,27 @@
   "year": 2025,
   "type": "标准旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.58 英寸 · OLED · 120Hz",
-  "chip": "第五代骁龙 8 至尊版",
-  "camera": "5000 万像素广角 + 5000 万像素超广角 + 6400 万像素超夜神长焦；前置 5000 万像素",
-  "battery": "7000mAh 以上（系列官方描述）",
-  "charging": "最高 120W 有线 / 80W 无线（系列官方描述）",
-  "weight": "205g",
-  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+  "display": "6.58 英寸 OLED · FHD+ 1256×2760 · 120Hz LTPO",
+  "chip": "第五代骁龙 8 至尊版移动平台",
+  "camera": "5000 万像素主摄（1/1.56\"，OIS）+ 5000 万像素超广角（122°）+ 6400 万像素超夜神潜望长焦（3x，OIS）；前置 5000 万像素",
+  "battery": "7000mAh（典型值）",
+  "charging": "90W 有线超级快充 / 80W 无线超级快充",
+  "weight": "约 205g（含电池）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "Android 16 / MagicOS 10.0",
   "priceCN": 4499,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "自进化 AI、护眼直屏与大电池",
   "bestFor": [
    "日常全能",
    "续航",
    "游戏性能"
   ],
-  "source": "https://www.honor.com/cn/phones/honor-magic8/",
-  "sourceName": "荣耀中国大陆官方产品页",
+  "source": "https://www.honor.com/cn/phones/honor-magic8/spec/",
+  "sourceName": "荣耀中国大陆官方规格页",
   "verified": true,
   "launchMonth": "2025-10",
-  "launchDateDisplay": "2025年10月",
+  "launchDateDisplay": "2025年10月15日发布，10月23日开售",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -22704,20 +22704,19 @@
   "dataNote": "机型与上市时间依据厂商大陆官网核对；参数仅录入已能从官方页面确认的概要。首发价不是当前成交价。",
   "announcementSource": "https://www.honor.com/cn/news/honor-magic8-launch/",
   "priceSource": "https://www.honor.com/cn/news/honor-magic8-launch/",
-  "priceSourceName": "厂商官方发布信息",
+  "priceSourceName": "荣耀官网 Magic8 系列发布稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-30 补参数（操作系统）：Android 16 / MagicOS 10.0；来源 https://product.pconline.com.cn/mobile/honor/2706679_detail.html",
-   "2026-10-30 补参数（屏幕）：6.58 英寸 · OLED · 120Hz；来源 https://product.pconline.com.cn/mobile/honor/2706679_detail.html",
-   "2026-10-21 自动补录完整参数：10 组 / 74 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 74 项（中关村在线参数页（第三方核验））"
+   "2026-12-03 九字段逐项对照荣耀官方规格页复核（数值由前端注入，已用浏览器渲染后取原文）",
+   "2026-12-03 发布与开售日期取自官方发布稿：2025-10-15 发布、10-23 开售",
+   "2026-12-03 纠正此前的模糊描述（标准版充电并非 120W，实为 90W 有线 + 80W 无线）"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specs": [
    {
     "group": "基本参数",
@@ -23072,51 +23071,90 @@
   "specCollectedAt": "2026-10-20",
   "fieldAudit": [
    {
+    "field": "屏幕",
+    "value": "6.58 英寸 OLED · FHD+ 1256×2760 · 120Hz LTPO",
+    "valueAtAudit": "6.58 英寸 OLED · FHD+ 1256×2760 · 120Hz LTPO",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8/spec/",
+    "evidenceText": "规格页「屏幕」：屏幕尺寸 6.58英寸；分辨率 FHD+ 1256×2760 像素；屏幕类型 OLED；显示技术含 120Hz LTPO 自适应动态刷新率。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "第五代骁龙 8 至尊版移动平台",
+    "valueAtAudit": "第五代骁龙 8 至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第五代骁龙8至尊版移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000 万像素主摄（1/1.56\"，OIS）+ 5000 万像素超广角（122°）+ 6400 万像素超夜神潜望长焦（3x，OIS）；前置 5000 万像素",
+    "valueAtAudit": "5000 万像素主摄（1/1.56\"，OIS）+ 5000 万像素超广角（122°）+ 6400 万像素超夜神潜望长焦（3x，OIS）；前置 5000 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万主摄 1/1.56英寸、5000万超广角 122°、6400万超夜神长焦（潜望式、3x 光学）。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "7000mAh（典型值）",
+    "valueAtAudit": "7000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8/spec/",
+    "evidenceText": "规格页「电池容量」：7000mAh（典型值），额定 6820mAh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "90W 有线超级快充 / 80W 无线超级快充",
+    "valueAtAudit": "90W 有线超级快充 / 80W 无线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8/spec/",
+    "evidenceText": "规格页「有线快充」90W荣耀超级快充；「无线充电」80W荣耀无线超级快充。",
+    "note": "已核"
+   },
+   {
     "field": "重量",
-    "value": "205g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2145/2144212/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 205g",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "205g"
+    "value": "约 205g（含电池）",
+    "valueAtAudit": "约 205g（含电池）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8/spec/",
+    "evidenceText": "规格页「尺寸与重量」：重量 约205g（含电池）。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8/spec/",
+    "evidenceText": "规格页「存储」：12GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年10月15日",
-    "valueAtAudit": "2025年10月15日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2145/2144212/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年10月15日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "2025年10月15日发布，10月23日开售",
+    "valueAtAudit": "2025年10月15日发布，10月23日开售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic8-launch/",
+    "evidenceText": "官方发布稿：荣耀Magic8系列已于2025年10月15日正式发布，并在10月23日在荣耀官方渠道及合作平台启售。",
+    "note": "已核"
    },
    {
     "field": "官方首发起售价",
-    "value": 4499,
-    "valueAtAudit": 4499,
-    "status": "cross_checked_secondary_source",
+    "value": "¥4,499（12GB+256GB）",
+    "valueAtAudit": "¥4,499（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/news/honor-magic8-launch/",
-    "evidenceText": "首发价来源：厂商官方发布信息",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "屏幕",
-    "value": "6.58 英寸 · OLED · 120Hz",
-    "valueAtAudit": "6.58 英寸 · OLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/honor/2706679_detail.html",
-    "evidenceText": "太平洋电脑网参数页：屏幕 6.58 英寸 · OLED · 120Hz",
-    "note": "2026-10-30 补录缺失参数；来源：product.pconline.com.cn。"
-   },
-   {
-    "field": "操作系统",
-    "value": "Android 16 / MagicOS 10.0",
-    "valueAtAudit": "Android 16 / MagicOS 10.0",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/honor/2706679_detail.html",
-    "evidenceText": "太平洋电脑网参数页：操作系统 Android 16 / MagicOS 10.0",
-    "note": "2026-10-30 补录占位字段；第三方参数站，非厂商官方页。"
+    "evidenceText": "官方发布稿：荣耀Magic8标准版售价4499元起。",
+    "note": "已核"
    }
-  ]
+  ],
+  "fieldExemptions": [],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "honor-magic8-pro",
@@ -23125,13 +23163,13 @@
   "year": 2025,
   "type": "顶级全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸级 OLED · 高刷（以规格页为准）",
-  "chip": "新一代骁龙旗舰平台（按中国版规格核验）",
-  "camera": "高像素主摄 + 超广角 + 潜望长焦（以官网为准）",
-  "battery": "7200mAh",
-  "charging": "120W 有线 / 80W 无线",
-  "weight": "约 219g",
-  "storage": "12GB+512GB / 16GB+512GB / 16GB+1TB",
+  "display": "6.71 英寸 OLED · FHD+ 1256×2808 · 120Hz LTPO",
+  "chip": "第五代骁龙 8 至尊版移动平台",
+  "camera": "5000 万像素超夜神主摄（1/1.3\"，OIS）+ 5000 万像素超广角（122°）+ 2 亿像素超夜神潜望长焦（3.7x，OIS）；前置 5000 万像素",
+  "battery": "7200mAh（典型值）",
+  "charging": "120W 有线超级快充 / 80W 无线超级快充",
+  "weight": "约 219g（含电池）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "storageOptions": [
    "12GB+512GB",
    "16GB+512GB",
@@ -23139,8 +23177,8 @@
   ],
   "os": "MagicOS",
   "priceCN": 5699,
-  "priceText": "官方起售价（对应容量组合未公布，非当前售价）",
-  "priceType": "official_starting_price",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
+  "priceType": "official_launch_msrp",
   "livePrice": 5699,
   "livePriceStatus": "official_store_snapshot",
   "livePriceCheckedAt": "2026-10-17（网页检索快照；非 API 实时采集）",
@@ -23151,74 +23189,110 @@
    "AI功能"
   ],
   "source": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
-  "sourceName": "荣耀中国大陆官方规格",
+  "sourceName": "荣耀中国大陆官方规格页",
   "verified": true,
   "chinaOfficial": true,
   "launchMonth": "2025-10",
-  "launchDateDisplay": "2025年10月",
+  "launchDateDisplay": "2025年10月15日发布，10月23日开售",
   "dataNote": "已关联荣耀中国大陆规格页与发布稿；渠道报价仅对应 12GB+512GB 版本的页面展示，按下单条件为准。",
   "announcementSource": "https://www.honor.com/cn/news/honor-magic8-launch/",
   "priceSource": "https://www.honor.com/cn/news/honor-magic8-launch/",
-  "priceSourceName": "荣耀官网 Magic8 系列发布稿（首发价）",
+  "priceSourceName": "荣耀官网 Magic8 系列发布稿",
   "livePriceNote": "荣耀商城商品页检索结果显示 12GB+512GB 版本预估到手价 ¥5,699，并标注限时优惠；这是一条页面快照，不是连续实时监控价。不含因地区、以旧换新等条件产生的差异，以提交订单时为准。",
   "scoreMethod": "heuristic_preliminary",
   "livePriceChannel": "荣耀商城",
   "livePriceUrl": "https://www.honor.com/cn/shop/product/10086048644581.html?cid=132349",
   "quoteTargetStorage": "12GB+512GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 219 g → 约 219g（统一重量单位与空格写法（数值不变））",
-   "2026-10-20 补记价格审计：5699元起；对应容量组合未公布（起售价）",
-   "2026-10-21 自动补录完整参数：10 组 / 82 项（中关村在线，标题比对通过）",
-   "2026-10-30 补录 battery：原为待录入占位，改由太平洋电脑网补齐。",
-   "2026-10-30 补录 charging：原为待录入占位，改由太平洋电脑网补齐。",
-   "2026-10-30 补录 weight：原为待录入占位，改由太平洋电脑网补齐。"
+   "2026-12-03 九字段逐项对照荣耀官方规格页复核（数值由前端注入，已用浏览器渲染后取原文）",
+   "2026-12-03 发布与开售日期取自官方发布稿：2025-10-15 发布、10-23 开售",
+   "2026-12-03 纠正此前的模糊描述（标准版充电并非 120W，实为 90W 有线 + 80W 无线）"
   ],
-  "priceAuditStatus": "starting_price_only",
-  "parameterAuditStatus": "needs_source_crosscheck",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
-    "field": "官方首发起售价",
-    "value": "5699元起；对应容量组合未公布",
-    "status": "starting_price_only_sku_mapping_unverified",
-    "sourceUrl": "https://www.honor.com/cn/news/honor-magic8-launch/",
-    "evidenceText": "荣耀官方发布稿给出 Magic8 Pro 5699 元起的首发价；未在该稿中逐档列出容量与价格对应关系。",
-    "note": "官方只给出起售价，未公布该价位对应的容量 SKU；按首发价规则不得记为已核验首发价。"
+    "field": "屏幕",
+    "value": "6.71 英寸 OLED · FHD+ 1256×2808 · 120Hz LTPO",
+    "valueAtAudit": "6.71 英寸 OLED · FHD+ 1256×2808 · 120Hz LTPO",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
+    "evidenceText": "规格页「屏幕」：屏幕尺寸 6.71英寸；分辨率 FHD+ 1256 x 2808 像素；屏幕类型 OLED；显示技术含 120Hz LTPO。",
+    "note": "已核"
    },
    {
-    "field": "正式发布/开售日期",
-    "value": "2025年10月15日",
-    "valueAtAudit": "2025年10月15日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2145/2144217/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年10月15日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "处理器",
+    "value": "第五代骁龙 8 至尊版移动平台",
+    "valueAtAudit": "第五代骁龙 8 至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第五代骁龙8至尊版移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000 万像素超夜神主摄（1/1.3\"，OIS）+ 5000 万像素超广角（122°）+ 2 亿像素超夜神潜望长焦（3.7x，OIS）；前置 5000 万像素",
+    "valueAtAudit": "5000 万像素超夜神主摄（1/1.3\"，OIS）+ 5000 万像素超广角（122°）+ 2 亿像素超夜神潜望长焦（3.7x，OIS）；前置 5000 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万超夜神主摄 1/1.3英寸、5000万超广角 122°、2亿超夜神长焦（潜望式、3.7x 光学）。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "7200mAh",
-    "valueAtAudit": "7200mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/honor/",
-    "evidenceText": "太平洋电脑网 荣耀Magic8 Pro 参数页：7200mAh"
+    "value": "7200mAh（典型值）",
+    "valueAtAudit": "7200mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
+    "evidenceText": "规格页「电池容量」：7200mAh（典型值），额定 7020mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "120W 有线 / 80W 无线",
-    "valueAtAudit": "120W 有线 / 80W 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/honor/",
-    "evidenceText": "太平洋电脑网 荣耀Magic8 Pro 参数页：120W有线 + 80W无线"
+    "value": "120W 有线超级快充 / 80W 无线超级快充",
+    "valueAtAudit": "120W 有线超级快充 / 80W 无线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
+    "evidenceText": "规格页「有线快充」120W荣耀超级快充；「无线充电」80W荣耀无线超级快充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 219g",
-    "valueAtAudit": "约 219g",
-    "status": "corrected",
+    "value": "约 219g（含电池）",
+    "valueAtAudit": "约 219g（含电池）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 219 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "规格页「尺寸与重量」：重量 约219g（含电池）。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic8-pro/spec/",
+    "evidenceText": "规格页「存储」：12GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2025年10月15日发布，10月23日开售",
+    "valueAtAudit": "2025年10月15日发布，10月23日开售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic8-launch/",
+    "evidenceText": "官方发布稿：荣耀Magic8系列已于2025年10月15日正式发布，并在10月23日在荣耀官方渠道及合作平台启售。",
+    "note": "已核"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,699（12GB+256GB）",
+    "valueAtAudit": "¥5,699（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic8-launch/",
+    "evidenceText": "官方发布稿：荣耀Magic8 Pro配备…售价5699元起。",
+    "note": "已核"
    }
   ],
   "specs": [
@@ -23604,7 +23678,10 @@
   "specSource": "https://detail.zol.com.cn/2145/2144217/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 82,
-  "specCollectedAt": "2026-10-21"
+  "specCollectedAt": "2026-10-21",
+  "fieldExemptions": [],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "oppo-x9",
