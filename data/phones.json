@@ -6,26 +6,26 @@
   "year": 2025,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.2 英寸 Dynamic AMOLED 2X · 1–120Hz",
-  "chip": "骁龙 8 Elite for Galaxy",
-  "camera": "5000 万像素广角 + 1200 万像素超广角 + 1000 万像素光学变焦；前置 1200 万像素",
-  "battery": "4000mAh",
-  "charging": "有线快充 / 无线充电",
-  "weight": "约 162g",
+  "display": "6.2 英寸（直角）/ 6.0 英寸（圆角）· 第二代动态 AMOLED · 2340×1080 · 120Hz",
+  "chip": "骁龙 8 至尊版移动平台（for Galaxy）",
+  "camera": "5000 万像素广角 + 1000 万像素长焦（3x 光学）+ 1200 万像素超广角；前置 1200 万像素",
+  "battery": "4000mAh（典型值）",
+  "charging": "官方未公布充电功率",
+  "weight": "162g",
   "storage": "12GB+256GB / 12GB+512GB",
   "os": "Android / One UI",
   "priceCN": 5999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方建议零售价（12GB+256GB），非当前售价",
   "selling": "标准尺寸全能旗舰，Galaxy AI",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-  "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-  "verified": false,
-  "launchMonth": "2025-01",
-  "launchDateDisplay": "2025年01月",
+  "source": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+  "sourceName": "三星中国官网 Galaxy S25 规格页",
+  "verified": true,
+  "launchMonth": "2025-02",
+  "launchDateDisplay": "2025年2月11日发布，2月14日开售",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -38,23 +38,19 @@
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
   "priceSource": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-  "priceSourceName": "官方发布稿/官方产品资料；价格仍需二次核对",
+  "priceSourceName": "三星中国新闻中心 Galaxy S25 系列发布稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "partial_verified",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4000 mAh → 4000mAh（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：约 162 g → 约 162g（统一重量单位与空格写法（数值不变））",
-   "已核实该机型在目标年份发布/上市及来源页",
-   "价格/参数仅按 source 与 priceSource 字段所列来源录入",
-   "标记“待复核”的字段尚未完成逐项交叉核验",
-   "2026-10-21 自动补录完整参数：8 组 / 38 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：8 组 / 38 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 八字段逐项对照三星中国官网规格页与发布稿复核（规格页数值为前端注入，渲染后核对）",
+   "2026-12-04 充电功率官方不公布（规格页无充电条目），按可豁免字段处理并记录理由",
+   "2026-12-04 价格与开售日期取自官方发布稿：5,999 元起，2025-02-11 发布 / 02-14 开售"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specs": [
    {
     "group": "基本参数",
@@ -255,33 +251,97 @@
   "specCollectedAt": "2026-10-20",
   "fieldAudit": [
    {
-    "field": "官方首发起售价",
-    "value": 5999,
-    "valueAtAudit": 5999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-    "evidenceText": "首发价来源：官方发布稿/官方产品资料；价格仍需二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "field": "屏幕",
+    "value": "6.2 英寸（直角）/ 6.0 英寸（圆角）· 第二代动态 AMOLED · 2340×1080 · 120Hz",
+    "valueAtAudit": "6.2 英寸（直角）/ 6.0 英寸（圆角）· 第二代动态 AMOLED · 2340×1080 · 120Hz",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+    "evidenceText": "规格页「显示屏」：尺寸 6.2英寸(直角)/6.0英寸(圆角)；分辨率 2340 x 1080 (FHD+)；类型 第二代动态AMOLED；最高刷新率 120 Hz。",
+    "note": "已核"
    },
    {
-    "field": "重量",
-    "value": "约 162g",
-    "valueAtAudit": "约 162g",
-    "status": "corrected",
+    "field": "处理器",
+    "value": "骁龙 8 至尊版移动平台（for Galaxy）",
+    "valueAtAudit": "骁龙 8 至尊版移动平台（for Galaxy）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 162 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "发布稿：Galaxy S25 系列全系搭载骁龙8至尊版移动平台（for Galaxy）。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000 万像素广角 + 1000 万像素长焦（3x 光学）+ 1200 万像素超广角；前置 1200 万像素",
+    "valueAtAudit": "5000 万像素广角 + 1000 万像素长焦（3x 光学）+ 1200 万像素超广角；前置 1200 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+    "evidenceText": "规格页「摄像头」：后置分辨率 5000万像素+1000万像素+1200万像素；OIS 支持；光学变焦 3 倍；前置 1200 万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "4000mAh",
-    "valueAtAudit": "4000mAh",
-    "status": "corrected",
+    "value": "4000mAh（典型值）",
+    "valueAtAudit": "4000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+    "evidenceText": "规格页「电池」：电池容量 (mAh, 典型值) 4000。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "162g",
+    "valueAtAudit": "162g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+    "evidenceText": "规格页「重量」：重量 (g) 162。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4000 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "发布稿：Galaxy S25 提供 12GB+256GB 和 12GB+512GB 两种存储规格；规格页「存储/内存」列出内存 12GB、存储 256GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2025年2月11日发布，2月14日开售",
+    "valueAtAudit": "2025年2月11日发布，2月14日开售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
+    "evidenceText": "发布稿：2025年2月11日正式推出 Galaxy S25 系列；2月14日全渠道正式开售。",
+    "note": "已核"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,999（12GB+256GB）",
+    "valueAtAudit": "¥5,999（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
+    "evidenceText": "发布稿：Galaxy S25 建议零售价 5,999 元起。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "官方未公布充电功率",
+    "valueAtAudit": "官方未公布充电功率",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+    "evidenceText": "三星中国官网规格页整页无「充电/快充」条目，发布稿亦未给出有线或无线充电功率，仅有电池容量。",
+    "note": "官方未公布，按可豁免字段处理"
    }
-  ]
+  ],
+  "fieldExemptions": [
+   {
+    "field": "充电",
+    "reason": "三星中国官网规格页与发布稿均不公布充电功率（无「充电/快充」条目），仅标注电池容量；该数值无法由厂商侧确认。",
+    "decidedAt": "2026-12-04",
+    "decidedBy": "审计"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "sam-25p",
@@ -8858,26 +8918,26 @@
   "year": 2025,
   "type": "折叠屏旗舰",
   "market": "中国大陆正式销售",
-  "display": "7.95 英寸 · 主：全面屏 · 120Hz",
-  "chip": "骁龙 8 至尊版",
-  "camera": "全焦段三摄；最高 6400 万像素",
-  "battery": "6100mAh",
-  "charging": "66W 有线 / 50W 无线",
-  "weight": "约 217g",
-  "storage": "12GB+256GB",
+  "display": "内屏 7.95 英寸 2352×2172 / 外屏 6.43 英寸 2376×1060 · OLED",
+  "chip": "骁龙 8 至尊版移动平台",
+  "camera": "5000 万像素广角（f/1.6）+ 5000 万像素超广角（f/2.0）+ 6400 万像素潜望式长焦（f/2.5，激光对焦）",
+  "battery": "5820mAh（典型，12GB+256GB / 16GB+512GB）/ 6100mAh（16GB+1TB）",
+  "charging": "66W 有线超级快充 / 50W 无线超级快充",
+  "weight": "约 217g（暖白色）/ 约 222g（其他颜色）",
+  "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
   "os": "MagicOS",
   "priceCN": 8999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "轻薄大折叠旗舰",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
-  "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+  "sourceName": "荣耀中国大陆官方规格页",
+  "verified": true,
   "launchMonth": "2025-07",
-  "launchDateDisplay": "2025年07月",
+  "launchDateDisplay": "2025年7月2日发布，7月4日开售",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -8887,23 +8947,19 @@
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
   "priceSource": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
-  "priceSourceName": "官方发布稿/官方产品资料；价格仍需二次核对",
+  "priceSourceName": "荣耀官网 Magic V5 发布稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": null,
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "partial_verified",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正电池写法：6100 mAh → 6100mAh（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：约 217 g → 约 217g（统一重量单位与空格写法（数值不变））",
-   "已核实该机型在目标年份发布/上市及来源页",
-   "价格/参数仅按 source 与 priceSource 字段所列来源录入",
-   "标记“待复核”的字段尚未完成逐项交叉核验",
-   "2026-10-21 自动补录完整参数：9 组 / 69 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 69 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 九字段逐项对照荣耀官方规格页复核（数值前端注入，渲染后核对）",
+   "2026-12-04 电池容量按存储版本区分：16GB+1TB 为 6100mAh，其余 5820mAh",
+   "2026-12-04 价格与日期取自官方发布稿：8999 元起，2025-07-02 发布 / 07-04 开售"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specs": [
    {
     "group": "基本参数",
@@ -9234,59 +9290,89 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "7.95 英寸 · 主：全面屏 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2132/2131995/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 7.95 英寸 · 主：全面屏 · 120Hz",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "7.95 英寸 · 主：全面屏 · 120Hz"
+    "value": "内屏 7.95 英寸 2352×2172 / 外屏 6.43 英寸 2376×1060 · OLED",
+    "valueAtAudit": "内屏 7.95 英寸 2352×2172 / 外屏 6.43 英寸 2376×1060 · OLED",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+    "evidenceText": "规格页「屏幕」：内屏 7.95英寸 2352x2172像素；外屏 6.43英寸 2376x1060像素。",
+    "note": "已核"
    },
    {
-    "field": "容量组合",
-    "value": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2132/2131995/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 12GB+256GB",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "12GB+256GB"
+    "field": "处理器",
+    "value": "骁龙 8 至尊版移动平台",
+    "valueAtAudit": "骁龙 8 至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 骁龙8至尊版移动平台。",
+    "note": "已核"
    },
    {
-    "field": "正式发布/开售日期",
-    "value": "2025年07月02日",
-    "valueAtAudit": "2025年07月02日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2132/2131995/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年07月02日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 8999,
-    "valueAtAudit": 8999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
-    "evidenceText": "首发价来源：官方发布稿/官方产品资料；价格仍需二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "重量",
-    "value": "约 217g",
-    "valueAtAudit": "约 217g",
-    "status": "corrected",
-    "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 217 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "field": "影像",
+    "value": "5000 万像素广角（f/1.6）+ 5000 万像素超广角（f/2.0）+ 6400 万像素潜望式长焦（f/2.5，激光对焦）",
+    "valueAtAudit": "5000 万像素广角（f/1.6）+ 5000 万像素超广角（f/2.0）+ 6400 万像素潜望式长焦（f/2.5，激光对焦）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万像素广角 f/1.6、5000万像素超广角 f/2.0、6400万像素潜望式长焦 f/2.5。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "6100mAh",
-    "valueAtAudit": "6100mAh",
-    "status": "corrected",
+    "value": "5820mAh（典型，12GB+256GB / 16GB+512GB）/ 6100mAh（16GB+1TB）",
+    "valueAtAudit": "5820mAh（典型，12GB+256GB / 16GB+512GB）/ 6100mAh（16GB+1TB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+    "evidenceText": "规格页「电池容量」：16GB+1TB 版本 6100mAh，其他版本 5820mAh（均为典型值）。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "66W 有线超级快充 / 50W 无线超级快充",
+    "valueAtAudit": "66W 有线超级快充 / 50W 无线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+    "evidenceText": "规格页「有线快充」66W荣耀超级快充；「无线充电」50W荣耀无线超级快充。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约 217g（暖白色）/ 约 222g（其他颜色）",
+    "valueAtAudit": "约 217g（暖白色）/ 约 222g（其他颜色）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+    "evidenceText": "规格页「尺寸与重量」：暖白色版本约217克，其他颜色版本约222克（均含电池）。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v5/spec/",
+    "evidenceText": "规格页「存储」：12GB+256GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2025年7月2日发布，7月4日开售",
+    "valueAtAudit": "2025年7月2日发布，7月4日开售",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 6100 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "发布稿：2025年7月2日举办新品发布会；荣耀Magic V5 将于7月4日正式开售。",
+    "note": "已核"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥8,999（12GB+256GB）",
+    "valueAtAudit": "¥8,999（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
+    "evidenceText": "发布稿：荣耀Magic V5 售价8999元起。",
+    "note": "已核"
    }
-  ]
+  ],
+  "fieldExemptions": [],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "honor-v6",
@@ -205636,28 +205722,28 @@
   "year": 2025,
   "type": "游戏性能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.82 英寸 · AMOLED（BOE Q10+） · 144Hz",
-  "chip": "骁龙 8 Elite",
-  "camera": "5000 万像素主摄 + 800 万像素超广角；前置 1600 万像素",
-  "battery": "7500mAh",
-  "charging": "100W 有线",
-  "weight": "210g",
-  "storage": "12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+  "display": "6.82 英寸 AMOLED · 3168×1440 · 最高 144Hz",
+  "chip": "骁龙 8 至尊版移动平台",
+  "camera": "5000 万像素超防抖 LYT700V 索尼大底主摄 + 800 万像素超广角；前置 1600 万像素",
+  "battery": "7500mAh（典型，单电芯）",
+  "charging": "100W 闪充（官方页未列无线充电）",
+  "weight": "210g（疾影黑）/ 215g（驰光白、像素方橙）/ 216g（面对疾风）",
+  "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "Android 16 / OriginOS 6",
-  "priceCN": 3099,
-  "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
+  "priceCN": 3599,
+  "priceText": "官方建议零售价（12GB+256GB），非当前售价",
   "selling": "骁龙 8 Elite + 7500mAh，6.82 英寸 144Hz 电竞屏",
   "bestFor": [
    "游戏性能",
    "续航",
    "性价比"
   ],
-  "source": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+  "sourceName": "vivo 官方 iQOO Neo11 规格参数页",
+  "verified": true,
   "launchMonth": "2025-10",
-  "launchDateDisplay": "2025年10月30日",
-  "priceType": "third_party_reference",
+  "launchDateDisplay": "2025年10月",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -205670,18 +205756,20 @@
   "chinaOfficial": true,
   "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
   "announcementSource": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2146/2146218/",
-  "priceSourceName": "中关村在线商品页（站内参考报价）",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+  "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 新增机型：71 项参数（中关村在线，标题比对通过）"
+   "2026-12-04 九字段逐项对照 vivo 官方参数页复核，来源与原文证据写入 fieldAudit",
+   "2026-12-04 价格由第三方参考价改为官方建议零售价：3099 → 3599",
+   "2026-12-04 官方页未列无线充电，充电字段按「有线功率 + 官方页未列无线」如实记录"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2146/2146218/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 71,
@@ -206020,77 +206108,89 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.82 英寸 · AMOLED（BOE Q10+） · 144Hz",
-    "valueAtAudit": "6.82 英寸 · AMOLED（BOE Q10+） · 144Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 6.82 英寸 · AMOLED（BOE Q10+） · 144Hz",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "6.82 英寸 AMOLED · 3168×1440 · 最高 144Hz",
+    "valueAtAudit": "6.82 英寸 AMOLED · 3168×1440 · 最高 144Hz",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.82英寸；分辨率 3168x1440；屏幕材质 AMOLED；刷新率 最高支持144Hz。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙 8 Elite",
-    "valueAtAudit": "骁龙 8 Elite",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-    "evidenceText": "中关村在线参数页：处理器 骁龙 8 Elite",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "骁龙 8 至尊版移动平台",
+    "valueAtAudit": "骁龙 8 至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「处理器」：CPU型号 骁龙8至尊版移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄 + 800 万像素超广角；前置 1600 万像素",
-    "valueAtAudit": "5000 万像素主摄 + 800 万像素超广角；前置 1600 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-    "evidenceText": "中关村在线参数页：影像 5000 万像素主摄 + 800 万像素超广角；前置 1600 万像素",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "5000 万像素超防抖 LYT700V 索尼大底主摄 + 800 万像素超广角；前置 1600 万像素",
+    "valueAtAudit": "5000 万像素超防抖 LYT700V 索尼大底主摄 + 800 万像素超广角；前置 1600 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「拍摄功能」：后置为 5000 万像素超防抖 LYT700V 索尼大底主摄 + 800 万像素超广角；前置 1600 万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "7500mAh",
-    "valueAtAudit": "7500mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 7500mAh",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "7500mAh（典型，单电芯）",
+    "valueAtAudit": "7500mAh（典型，单电芯）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「电池信息」：典型容量 7500mAh（3.75V）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 有线",
-    "valueAtAudit": "100W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 100W 有线",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "100W 闪充（官方页未列无线充电）",
+    "valueAtAudit": "100W 闪充（官方页未列无线充电）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「充电规格」：100W 闪充；同页未列出无线充电规格。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "210g",
-    "valueAtAudit": "210g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 210g",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "210g（疾影黑）/ 215g（驰光白、像素方橙）/ 216g（面对疾风）",
+    "valueAtAudit": "210g（疾影黑）/ 215g（驰光白、像素方橙）/ 216g（面对疾风）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「物理规格」：重量 疾影黑 210g、驰光白/像素方橙 215g、面对疾风 216g。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "16GB+1TB",
-    "valueAtAudit": "16GB+1TB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 16GB+1TB",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「建议零售价」按容量列出五种组合。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年10月30日",
-    "valueAtAudit": "2025年10月30日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2146218/param.shtml",
-    "evidenceText": "中关村在线参数页上市日期：2025年10月30日",
-    "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+    "value": "2025年10月",
+    "valueAtAudit": "2025年10月",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「上市时间」：2025年10月。",
+    "note": "已核"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,599（12GB+256GB）",
+    "valueAtAudit": "¥3,599（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo11",
+    "evidenceText": "参数页「建议零售价」：12GB+256GB 3599.00元（原库 3099 为第三方报价，已纠正）。",
+    "note": "已核"
    }
-  ]
+  ],
+  "fieldExemptions": [],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "iqoo-neo12",
