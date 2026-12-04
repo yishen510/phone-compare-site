@@ -1723,7 +1723,7 @@ html[data-theme="light"]{scrollbar-color:rgba(20,24,32,.22) transparent}
       <div class="board-head">
         <div>
           <h2 id="boardTitle">分价位榜<span class="heading-dot">.</span></h2>
-          <p class="board-sub">只收通过九字段核验的机型，同档按综合体验分排序；缺数据的维度不计入，右侧会标注用了几维。</p>
+          <p class="board-sub">只收通过九字段核验的机型（价格为媒体口径的单列标注「媒体价」），同档按综合体验分排序；缺数据的维度不计入，右侧会标注用了几维。</p>
         </div>
         <div class="board-tabs" id="boardTabs" role="tablist" aria-label="价位段"></div>
       </div>
@@ -3443,7 +3443,7 @@ function compareScoreBlock(items){
     <span class="cs-weight">权重 ${d.wgt}%</span>
    </li>`).join('')||'<li><span class="cs-dim">—</span><span class="cs-impactbar"><i style="width:0"></i></span><span class="cs-impact"><b>—</b><small>无数据</small></span><span class="cs-weight"></span></li>'}</ul>
   <p class="cs-conclusion">${conclusion}</p>
-  ${anyRef?'<p class="cs-note">标「未过审 · 参考分」的机型只用已收录参数估算，仅供对比参考；榜单与自动推荐仍只收通过九字段核验的机型。</p>':''}
+  ${anyRef?'<p class="cs-note">标「未过审 · 参考分」的机型只用已收录参数估算，仅供对比参考；榜单与自动推荐只收通过九字段核验的机型；价格为媒体口径的会在榜单单独标注。</p>':''}
  </div>
 </section>`;
 }
