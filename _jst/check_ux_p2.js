@@ -428,6 +428,53 @@ function makeDom(opts = {}) {
     dom.window.close();
   }
 
+  /* ================= ⑩ 媒体价要真的显示出来 ================= */
+  /* 媒体价机型曾经「标签写媒体口径首发价、数字位写未公布」，自相矛盾还丢信息；
+     另外排序按 /^official_/ 把媒体价当缺值，会出现「卡片有数字、排序当它没有」。
+     这两处口径必须共用 hasDisplayablePrice，谁改单边都会被这里拦下。 */
+  console.log('\n⑩ 媒体价的展示与排序');
+  {
+    const dom = makeDom();
+    await sleep(2400);
+    const { window } = dom, doc = window.document;
+    const input = doc.getElementById('searchInput');
+    input.value = 'Pura 80';
+    input.dispatchEvent(new window.Event('input', { bubbles: true }));
+    await sleep(320);
+    const nums = [...doc.querySelectorAll('#phoneGrid .phone-card .card-price strong')]
+      .map(e => e.textContent.trim());
+    ok(nums.length === 4 && nums.every(t => /^¥[\d,]+$/.test(t)),
+      '媒体价机型卡片数字位写具体金额', nums.join(' | '));
+
+    /* 注意：搜索过滤状态下结果按相关度排，不理会排序下拉，所以排序检查要先清空搜索。
+       降序首页应当是全场最贵的那几张；媒体价若仍被当成缺值，会掉到「未公布」那一段里。 */
+    input.value = '';
+    input.dispatchEvent(new window.Event('input', { bubbles: true }));
+    const sel = doc.getElementById('sortSelect');
+    sel.value = 'priceDesc';
+    sel.dispatchEvent(new window.Event('input', { bubbles: true }));
+    await sleep(500);
+    const cards = [...doc.querySelectorAll('#phoneGrid .phone-card')];
+    const seq = cards.map(c => c.querySelector('.card-price strong').textContent.trim());
+    const top = parseFloat(seq[0].replace(/[^\d.]/g, ''));
+    ok(seq.every(t => { const n = parseFloat(t.replace(/[^\d.]/g, '')); return !isFinite(n) || n <= top; }),
+      '价格降序：首页首张即最高价', seq[0]);
+    const pressUnknown = cards.filter(c => /媒体价/.test(c.textContent)
+      && c.querySelector('.card-price strong').textContent.trim() === '未公布');
+    ok(pressUnknown.length === 0, '媒体价机型不会掉进「未公布」那一段', `${pressUnknown.length} 张`);
+
+    let blob = null;
+    window.URL.createObjectURL = b => { blob = b; return 'blob:x'; };
+    window.URL.revokeObjectURL = () => {};
+    doc.getElementById('exportCatalogBtn').click();
+    await sleep(400);
+    const csv = blob && blob.text ? await blob.text() : '';
+    ok(/媒体口径首发价\(元\)/.test(csv), '导出单独列出「媒体口径首发价(元)」列');
+    const row = csv.split('\r\n').find(l => l.startsWith('HUAWEI Pura 80,'));
+    ok(/,,4699,已通过$/.test(row || ''), '媒体价机型：官方列留空、媒体列写 4699', (row || '').slice(-24));
+    dom.window.close();
+  }
+
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   process.exit(fail ? 1 : 0);
 })();

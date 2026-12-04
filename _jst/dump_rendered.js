@@ -26,6 +26,10 @@ const get = u => new Promise((res,rej)=>{http.get(u,r=>{let b='';r.on('data',d=>
   await call('Emulation.setDeviceMetricsOverride',{width:1366,height:900,deviceScaleFactor:1,mobile:false});
   await call('Page.navigate',{url:URL_});
   await sleep(waitMs);
+  await call("Runtime.evaluate",{expression:"window.scrollTo(0, document.body.scrollHeight)"});
+  await sleep(2500);
+  await call("Runtime.evaluate",{expression:"window.scrollTo(0, 0)"});
+  await sleep(800);
   const r = await call('Runtime.evaluate',{expression:`document.body.innerText||''`,returnByValue:true});
   const text = (r.result && r.result.value) || '';
   fs.writeFileSync(OUT, text, 'utf8');

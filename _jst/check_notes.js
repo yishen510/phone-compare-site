@@ -52,7 +52,9 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     const rows = [...document.querySelectorAll('#detailModal .detail-row')];
     const row = rows.find(r => r.querySelector('span') && r.querySelector('span').textContent.trim() === label);
     const got = row ? row.querySelector('b').textContent.trim() : 'NONE';
-    const pass = got.includes(want);
+    /* 比较时忽略空白：华为官网写「麒麟9020」，站内有的条目写成「麒麟 9020」，
+       这是排版差异不是事实差异。除此之外逐字比对，不放宽其它容错。 */
+    const pass = got.replace(/\s+/g, '').includes(want.replace(/\s+/g, ''));
     console.log(`  ${pass ? 'PASS' : 'FAIL'} ${id} ${label}: ${got}${pass ? '' : `（期望包含 ${want}）`}`);
     pass ? ok++ : bad++;
     document.querySelector('[data-close]')?.click();
