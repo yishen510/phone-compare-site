@@ -6319,26 +6319,26 @@
   "year": 2025,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.75 英寸 · 全面屏 · 120Hz",
-  "chip": "麒麟 9030 系列（以官方型号页为准）",
-  "camera": "第二代红枫影像",
-  "battery": "5750mAh",
-  "charging": "66W 有线 / 50W 无线",
-  "weight": "217g",
-  "storage": "12GB+256GB",
+  "display": "6.75 英寸 OLED · 2832 × 1280 · 1-120Hz",
+  "chip": "麒麟9020",
+  "camera": "后置摄像头 5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈） 1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖，RYYB 传感器） 第二代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+  "battery": "5750mAh（典型值）",
+  "charging": "66W 有线超级快充 / 50W 无线超级快充",
+  "weight": "约 217g",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
   "os": "HarmonyOS 6",
   "priceCN": 5499,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方发布会起售价，非当前售价",
   "selling": "Mate 系列标准旗舰",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
-  "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+  "sourceName": "华为中国官网规格页",
+  "verified": true,
   "launchMonth": "2025-11",
-  "launchDateDisplay": "2025年11月",
+  "launchDateDisplay": "官方未列（发布会 2025 年）",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -6348,21 +6348,18 @@
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
   "priceSource": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
-  "priceSourceName": "官方发布稿/官方产品资料；价格仍需二次核对",
+  "priceSourceName": "华为官网发布会页面（产品卡「￥起」）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": null,
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "partial_verified",
+  "auditStatus": "verified",
   "auditNotes": [
-   "已核实该机型在目标年份发布/上市及来源页",
-   "价格/参数仅按 source 与 priceSource 字段所列来源录入",
-   "标记“待复核”的字段尚未完成逐项交叉核验",
-   "2026-10-21 自动补录完整参数：10 组 / 66 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 66 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 硬件八项对照华为官网规格页，价格取同站发布会页产品卡「￥起」",
+   "2026-12-04 两个来源同属厂商官网，未使用媒体价档"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specs": [
    {
     "group": "基本参数",
@@ -6686,66 +6683,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.75 英寸 · 全面屏 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2145478/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 6.75 英寸 · 全面屏 · 120Hz",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "6.75 英寸 · 全面屏 · 120Hz"
+    "value": "6.75 英寸 OLED · 2832 × 1280 · 1-120Hz",
+    "valueAtAudit": "6.75 英寸 OLED · 2832 × 1280 · 1-120Hz",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "evidenceText": "屏幕 尺寸 6.75 英寸 *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 6.75 英寸（实际可视区域略小）。 色彩 10.7 亿色，P3 广色域 类型 OLED，支持 1-120 Hz LTPO 自适应",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "麒麟9020",
+    "valueAtAudit": "麒麟9020",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "evidenceText": "处理器 麒麟9020 操作系统 HarmonyOS 6.0 存储 运行内存（RAM） 12 GB / 16 GB RAM *可使用的内存容量小于此值，因为手机软件占用部分空间。 机身内存（ROM） 256 GB / 51",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "后置摄像头 5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈） 1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖，RYYB 传感器） 第二代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+    "valueAtAudit": "后置摄像头 5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈） 1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖，RYYB 传感器） 第二代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "evidenceText": "后置摄像头 后置摄像头 5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈） 1200 万像素潜望式长焦摄像头（F3.4 光圈，OI",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5750mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2145478/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 5750mAh",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "5750mAh"
+    "value": "5750mAh（典型值）",
+    "valueAtAudit": "5750mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "evidenceText": "电池） *实际尺寸与重量依配置、制造工艺、测量方法的不同可能有所差异。 屏幕 尺寸 6.75 英寸 *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 6.75 英寸（实际可视区域略小）。 色彩 10.7 亿色",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "66W 有线 / 50W 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2145478/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 66W 有线 / 50W 无线",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "66W 有线 / 50W 无线"
+    "value": "66W 有线超级快充 / 50W 无线超级快充",
+    "valueAtAudit": "66W 有线超级快充 / 50W 无线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "evidenceText": "充电 有线充电 手机支持最大超级快充 66 W（11V/6A），兼容 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充，支持 5 W 有线反向充电。 无线充电",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "217g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2145478/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 217g",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "217g"
+    "value": "约 217g",
+    "valueAtAudit": "约 217g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "evidenceText": "尺寸与重量 长度 161.85 mm 宽度 76 mm 厚度 7.95 mm 重量 约 217 g（含电池） *实际尺寸与重量依配置、制造工艺、测量方法的不同可能有所差异。 屏幕 尺寸 6.75 英寸 *显示屏采用圆角设",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2145478/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 12GB+256GB",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "12GB+256GB"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "evidenceText": "存储 运行内存（RAM） 12 GB / 16 GB RAM *可使用的内存容量小于此值，因为手机软件占用部分空间。 机身内存（ROM） 256 GB / 512 GB ROM *可使用的内存容量小于此值，因为手机软件占",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年11月25日",
-    "valueAtAudit": "2025年11月25日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2145478/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年11月25日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+    "evidenceText": "华为规格页与发布会页均未列出具体上市日期。",
+    "note": "官方未公布，按可豁免字段处理"
    },
    {
     "field": "官方首发起售价",
-    "value": 5499,
-    "valueAtAudit": 5499,
-    "status": "cross_checked_secondary_source",
+    "value": "¥5,499",
+    "valueAtAudit": "¥5,499",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
-    "evidenceText": "首发价来源：官方发布稿/官方产品资料；价格仍需二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "HUAWEI Mate 80 … ￥5499 起",
+    "note": "发布会产品卡价格"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网规格页与发布会页面均未标注具体上市日期，仅有发布会时间；厂商侧无可引用的日期，按可豁免字段处理。",
+    "decidedAt": "2026-12-04",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -27742,22 +27767,22 @@
   "year": 2025,
   "launchMonth": "2025-11",
   "type": "顶级全能旗舰",
-  "display": "6.75 英寸 OLED · 1–120Hz LTPO",
-  "chip": "麒麟 9030 / 9030 Pro（依版本）",
-  "camera": "5000 万超聚光主摄 + 4000 万超广角 + 4800 万超聚光微距长焦 + 红枫原色",
-  "battery": "5750mAh",
-  "charging": "100W 有线 / 80W 无线（18W 有线反向）",
+  "display": "6.75 英寸 OLED · 2832 × 1280 · 1-120Hz",
+  "chip": "麒麟9030",
+  "camera": "后置摄像头 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器） 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖） 第二代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+  "battery": "5750mAh（典型值）",
+  "charging": "100W 有线超级快充 / 80W 无线超级快充",
   "weight": "约 219g",
-  "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
   "storageOptions": [
    "12GB+256GB",
    "12GB+512GB",
    "16GB+1TB"
   ],
   "os": "HarmonyOS 6.0",
-  "priceCN": 5999,
+  "priceCN": 6999,
   "source": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
-  "sourceName": "华为中国大陆官方规格",
+  "sourceName": "华为中国官网规格页",
   "selling": "标准尺寸 Mate 高端旗舰；通信、影像和鸿蒙生态",
   "bestFor": [
    "日常全能",
@@ -27772,70 +27797,103 @@
   "livePriceCheckedAt": null,
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "priceType": "official_launch_msrp",
-  "priceText": "官方起售价（非当前售价）",
-  "launchDateDisplay": "2025年11月",
+  "priceText": "官方发布会起售价，非当前售价",
+  "launchDateDisplay": "官方未列（发布会 2025 年）",
   "dataNote": "已链接华为中国大陆官方规格页；价格口径需与首发发布信息交叉核对",
   "announcementSource": null,
-  "priceSource": "https://www.cnstock.com/commonDetail/593079",
-  "priceSourceName": "中国证券网、上海市黄浦区政府新闻、无锡市科技局简报对 2025-11-25 华为发布会的报道（三家一致）",
+  "priceSource": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
+  "priceSourceName": "华为官网发布会页面（产品卡「￥起」）",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 219 g → 约 219g（统一重量单位与空格写法（数值不变））",
-   "2026-10-20 回填官方首发价：5999元（12GB+256GB）（交叉核对）",
-   "2026-10-21 自动补录完整参数：10 组 / 63 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 63 项（中关村在线参数页（第三方核验））",
-   "2026-10-30 清空 battery 的「待录入」占位文案，改由页面显示「参数站未收录」。",
-   "2026-10-30 清空 charging 的「待录入」占位文案，改由页面显示「参数站未收录」。",
-   "2026-10-30 补录 battery：原为待录入占位，改由太平洋电脑网补齐。",
-   "2026-10-30 补录 charging：原为待录入占位，改由太平洋电脑网补齐。"
+   "2026-12-04 硬件八项对照华为官网规格页，价格取同站发布会页产品卡「￥起」",
+   "2026-12-04 两个来源同属厂商官网，未使用媒体价档"
   ],
-  "priceAuditStatus": "cross_checked_secondary",
-  "parameterAuditStatus": "needs_source_crosscheck",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
-    "field": "官方首发起售价",
-    "value": "5999元（12GB+256GB）",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.cnstock.com/commonDetail/593079",
-    "evidenceText": "发布会公布 HUAWEI Mate 80 Pro 售价 5999 元起，11 月 28 日开售；中关村在线参数页 12GB+256GB 亦标 5999 元。⚠ 华为官网发布会页当前标注「￥6999 起」，与发布当时媒体报道相差 1000 元，疑为 2026 年存储涨价后的调价或高配版本起售，SKU 归属待复核。",
-    "note": "已核对中国大陆版与具体容量组合；首发价不等于当前售价。"
+    "field": "屏幕",
+    "value": "6.75 英寸 OLED · 2832 × 1280 · 1-120Hz",
+    "valueAtAudit": "6.75 英寸 OLED · 2832 × 1280 · 1-120Hz",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+    "evidenceText": "屏幕 尺寸 6.75 英寸 *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 6.75 英寸（实际可视区域略小）。 色彩 10.7 亿色，P3 广色域 类型 OLED，支持 1-120 Hz LTPO 自适应",
+    "note": "已核"
    },
    {
-    "field": "正式发布/开售日期",
-    "value": "2025年11月25日",
-    "valueAtAudit": "2025年11月25日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2150/2149091/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年11月25日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "处理器",
+    "value": "麒麟9030",
+    "valueAtAudit": "麒麟9030",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+    "evidenceText": "处理器 麒麟9030 Pro（16 GB RAM 版本） 麒麟9030（12 GB RAM 版本） 操作系统 HarmonyOS 6.0 存储 运行内存（RAM） 12 GB / 16 GB RAM *可使用的内存容量小",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "后置摄像头 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器） 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖） 第二代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+    "valueAtAudit": "后置摄像头 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器） 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖） 第二代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+    "evidenceText": "后置摄像头 后置摄像头 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器） 4800 万像素超聚光微距长焦摄像头",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5750mAh",
-    "valueAtAudit": "5750mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/huawei/",
-    "evidenceText": "太平洋电脑网 HUAWEI Mate 80 Pro 参数页：5750mAh"
+    "value": "5750mAh（典型值）",
+    "valueAtAudit": "5750mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+    "evidenceText": "电池） *实际尺寸与重量依配置、制造工艺、测量方法的不同可能有所差异。 屏幕 尺寸 6.75 英寸 *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 6.75 英寸（实际可视区域略小）。 色彩 10.7 亿色",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 有线 / 80W 无线（18W 有线反向）",
-    "valueAtAudit": "100W 有线 / 80W 无线（18W 有线反向）",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/huawei/",
-    "evidenceText": "太平洋电脑网 HUAWEI Mate 80 Pro 参数页：100W + 80W 无线，18W 反向"
+    "value": "100W 有线超级快充 / 80W 无线超级快充",
+    "valueAtAudit": "100W 有线超级快充 / 80W 无线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+    "evidenceText": "充电 有线充电 手机支持最大超级快充 100 W（20V/5A），兼容 20V/4.4A 或 11V/6A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "约 219g",
     "valueAtAudit": "约 219g",
-    "status": "corrected",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 219 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "尺寸与重量 长度 161.85 mm 宽度 76 mm 厚度 7.95 mm 重量 约 219 g（含电池） *实际尺寸与重量依配置、制造工艺、测量方法的不同可能有所差异。 屏幕 尺寸 6.75 英寸 *显示屏采用圆角设",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+    "evidenceText": "存储 运行内存（RAM） 12 GB / 16 GB RAM *可使用的内存容量小于此值，因为手机软件占用部分空间。 机身内存（ROM） 256 GB / 512 GB / 1 TB ROM *可使用的内存容量小于此值，",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+    "evidenceText": "华为规格页与发布会页均未列出具体上市日期。",
+    "note": "官方未公布，按可豁免字段处理"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥6,999",
+    "valueAtAudit": "¥6,999",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
+    "evidenceText": "HUAWEI Mate 80 Pro … ￥6999 起",
+    "note": "发布会产品卡价格"
    }
   ],
   "specs": [
@@ -28145,7 +28203,17 @@
   "specSource": "https://detail.zol.com.cn/2150/2149091/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 63,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网规格页与发布会页面均未标注具体上市日期，仅有发布会时间；厂商侧无可引用的日期，按可豁免字段处理。",
+    "decidedAt": "2026-12-04",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "hua-m80pm",

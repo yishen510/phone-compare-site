@@ -1,0 +1,290 @@
+{
+ "hua-pura80": {
+  "url": "https://consumer.huawei.com/cn/phones/pura80/specs/",
+  "name": "HUAWEI Pura 80",
+  "price": 4699,
+  "parsed": {
+   "size": "6.6",
+   "res": "2760 × 1256",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖） 1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖） 1300 万像素超广角摄像头（F2.2 光圈） 150 万多光谱通道红枫原色摄像头 *不同模式的照片和视频像素可能有差异，请以实际为准。",
+   "front": "1300 万像素超广角摄像头（F2.0 光圈，自动对焦） *不同模式的照片和视频像素可能有差异，",
+   "bat": "5600",
+   "wire": "66",
+   "wireless": "50",
+   "wt": null
+  }
+ },
+ "hua-pura80p": {
+  "url": "https://consumer.huawei.com/cn/phones/pura80-pro/specs/",
+  "name": "HUAWEI Pura 80 Pro",
+  "price": 6499,
+  "parsed": {
+   "size": "6.8",
+   "res": "2848 × 1276",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头 5000 万像素一英寸摄像头（F1.6-F4.0 光圈，OIS 光学防抖） 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖） 4000 万像素超广角摄像头（F2.2 光圈） 150 万多光谱通道红枫原色摄像头 *不同模式的照片和视频像素可能有差异，请以实际为准。",
+   "front": "1300 万像素超广角摄像头（F2.0 光圈，自动对焦） *不同模式的照片和视频像素可能有差异，",
+   "bat": "5700",
+   "wire": "100",
+   "wireless": "80",
+   "wt": null
+  }
+ },
+ "hua-pura80pp": {
+  "url": "https://consumer.huawei.com/cn/phones/pura80-pro/specs/",
+  "name": "HUAWEI Pura 80 Pro+",
+  "price": 7999,
+  "parsed": {
+   "size": "6.8",
+   "res": "2848 × 1276",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头 5000 万像素一英寸摄像头（F1.6-F4.0 光圈，OIS 光学防抖） 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖） 4000 万像素超广角摄像头（F2.2 光圈） 150 万多光谱通道红枫原色摄像头 *不同模式的照片和视频像素可能有差异，请以实际为准。",
+   "front": "1300 万像素超广角摄像头（F2.0 光圈，自动对焦） *不同模式的照片和视频像素可能有差异，",
+   "bat": "5700",
+   "wire": "100",
+   "wireless": "80",
+   "wt": null
+  }
+ },
+ "hua-mate80": {
+  "url": "https://consumer.huawei.com/cn/phones/mate80/specs/",
+  "name": "HUAWEI Mate 80",
+  "price": 5499,
+  "parsed": {
+   "size": "6.75",
+   "res": "2832 × 1280",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": "麒麟9020",
+   "ram": "12 GB / 16 GB RAM *可使用的内存容量小于此值，因为手机软件占用部分空间。",
+   "rom": "256 GB / 512 GB ROM *可使用的内存容量小于此值，因为手机软件占用部分空间。 **不支持存储卡扩展。",
+   "rear": "后置摄像头 5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈） 1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖，RYYB 传感器） 第二代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+   "front": "1300 万像素超广角摄像头（F2.0 光圈，自动对焦） 3D 深感摄像头 *不同拍照模式的照片",
+   "bat": "5750",
+   "wire": "66",
+   "wireless": "50",
+   "wt": "217",
+   "_missing": []
+  }
+ },
+ "hua-matex7": {
+  "url": "https://consumer.huawei.com/cn/phones/mate-x7/specs/",
+  "name": "HUAWEI Mate X7",
+  "price": 12999,
+  "parsed": {
+   "size": null,
+   "res": null,
+   "type": null,
+   "hz": "1-120Hz",
+   "chip": "麒麟9030",
+   "ram": null,
+   "rom": null,
+   "rear": "HUAWEI Mate X7 典藏版 后置摄像头像素配置 5000 万像素超高动态摄像头（F1.49-F4.0 十档物理可变光圈，RYYB，OIS 光学防抖） 4000 万像素超广角摄像头（F2.2 光圈，RYYB） 5000 万像素长焦微距摄像头（F2.2 光圈，RYYB，OIS 光学防抖） 第二代红枫原色摄像头 *不同模式的照片和视频像素可能有差异，请以实际为准。 后置闪光灯 LED 闪光灯",
+   "front": null,
+   "bat": "5600",
+   "wire": "66",
+   "wireless": "50",
+   "wt": "236"
+  }
+ },
+ "hua-pura80u": {
+  "url": "https://consumer.huawei.com/cn/phones/pura80-ultra/specs/",
+  "name": "HUAWEI Pura 80 Ultra",
+  "price": 9999,
+  "parsed": {
+   "size": "6.8",
+   "res": "2848 × 1276",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头 5000 万像素一英寸超高动态摄像头（F1.6-F4.0 光圈，OIS 光学防抖） 5000 万像素超大底长焦摄像头（F2.4 光圈，传感器位移防抖） 1250 万像素大底超长焦摄像头（F3.6 光圈，传感器位移防抖） 4000 万像素超广角摄像头（F2.2 光圈） 150 万多光谱通道红枫原色摄像头 *不同模式的照片和视频像素可能有差异，请以实际为准。",
+   "front": "1300 万像素超广角摄像头（F2.0 光圈，自动对焦） *不同模式的照片和视频像素可能有差异，",
+   "bat": "5700",
+   "wire": "100",
+   "wireless": "80",
+   "wt": null
+  }
+ },
+ "hua-mate80p": {
+  "url": "https://consumer.huawei.com/cn/phones/mate80-pro/specs/",
+  "name": "HUAWEI Mate 80 Pro",
+  "price": 5999,
+  "parsed": {
+   "size": "6.75",
+   "res": "2832 × 1280",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": "麒麟9030",
+   "ram": "12 GB / 16 GB RAM *可使用的内存容量小于此值，因为手机软件占用部分空间。",
+   "rom": "256 GB / 512 GB / 1 TB ROM *可使用的内存容量小于此值，因为手机软件占用部分空间。 **不支持存储卡扩展。",
+   "rear": "后置摄像头 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器） 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖） 第二代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+   "front": "1300 万像素超广角摄像头（F2.0 光圈，自动对焦） 3D 深感摄像头 *不同拍照模式的照片",
+   "bat": "5750",
+   "wire": "100",
+   "wireless": "80",
+   "wt": "219",
+   "_missing": []
+  }
+ },
+ "hua-mate70p": {
+  "url": "https://consumer.huawei.com/cn/phones/mate70-pro/specs/",
+  "name": "HUAWEI Mate 70 Pro",
+  "price": 6499,
+  "parsed": {
+   "size": "6.9",
+   "res": "2832 × 1316",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": null,
+   "ram": "12 GB / 16 GB RAM *可使用的内存容量小于此值，因为手机软件占用部分空间。",
+   "rom": "256 GB / 512 GB / 1 TB ROM *可使用的内存容量小于此值，因为手机软件占用部分空间。 **不支持存储卡扩展。",
+   "rear": "后置摄像头 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖） 4000 万像素超广角摄像头（F2.2 光圈） 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖） 150 万多光谱通道红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+   "front": "1300 万像素超广角摄像头（F2.4 光圈） 3D 深感摄像头 *不同拍照模式的照片像素可能有",
+   "bat": "5500",
+   "wire": "100",
+   "wireless": "80",
+   "wt": "221",
+   "_missing": [
+    "chip"
+   ]
+  }
+ },
+ "hua-mate70": {
+  "url": "https://consumer.huawei.com/cn/phones/mate70/specs/",
+  "name": "HUAWEI Mate 70",
+  "price": 5499,
+  "parsed": {
+   "size": "6.7",
+   "res": "2688 × 1216",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": null,
+   "ram": "12 GB RAM *可使用的内存容量小于此值，因为手机软件占用部分空间。",
+   "rom": "256 GB / 512 GB / 1 TB ROM *可使用的内存容量小于此值，因为手机软件占用部分空间。 **不支持存储卡扩展。",
+   "rear": "后置摄像头 5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖） 4000 万像素超广角摄像头（F2.2 光圈） 1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖） 150 万多光谱通道红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+   "front": "1300 万像素超广角摄像头（F2.4 光圈） *不同拍照模式的照片像素可能有差异，请以实际为准",
+   "bat": "5300",
+   "wire": "66",
+   "wireless": "50",
+   "wt": "203",
+   "_missing": [
+    "chip"
+   ]
+  }
+ },
+ "hua-nova16": {
+  "url": "https://consumer.huawei.com/cn/phones/nova16/specs/",
+  "name": "HUAWEI nova 16",
+  "price": 2999,
+  "parsed": {
+   "size": "6.68",
+   "res": "2800 × 1280",
+   "type": "OLED",
+   "hz": "120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头配置 5000 万像素超高清镜头（F1.9 光圈） 5000 万像素 RYYB 潜望长焦镜头（F2.6 光圈，OIS 光学防抖） 红枫原色镜头 *不同拍照模式的照片像素可能有差异，请以实际为准。",
+   "front": null,
+   "bat": null,
+   "wire": "100",
+   "wireless": null,
+   "wt": null
+  }
+ },
+ "hua-pura90": {
+  "url": "https://consumer.huawei.com/cn/phones/pura90/specs/",
+  "name": "HUAWEI Pura 90",
+  "price": 4699,
+  "parsed": {
+   "size": "6.8",
+   "res": "2856 × 1320",
+   "type": "OLED",
+   "hz": "1-120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头 5000 万像素超聚光摄像头（F1.8 光圈，OIS 光学防抖） 1250 万像素超广角摄像头（F2.2 光圈） 5000 万像素超聚光潜望长焦摄像头（F2.2 光圈，OIS 光学防抖） 红枫原色摄像头 *不同模式的照片和视频像素可能有差异，请以实际为准。",
+   "front": "5000 万像素超聚光人像摄像头（F2.0 光圈，自动对焦） 红枫原色摄像头 *不同模式的照片和",
+   "bat": "6500",
+   "wire": "100",
+   "wireless": "50",
+   "wt": "210"
+  }
+ },
+ "huawei-nova-14-huoli": {
+  "url": "https://consumer.huawei.com/cn/phones/nova14/specs/",
+  "name": "HUAWEI nova 14 活力版",
+  "price": 2148,
+  "parsed": {
+   "size": "6.7",
+   "res": "2412 × 1084",
+   "type": "OLED",
+   "hz": "120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头配置 5000 万像素 RYYB 超感知镜头（F1.9 光圈） 1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖） 800 万像素超广角微距镜头（F2.2 光圈） *不同拍照模式的照片像素可能有差异，请以实际为准。",
+   "front": "5000 万像素超清人像镜头（F2.4 光圈） *不同拍照模式的照片像素可能有差异，请以实际为准",
+   "bat": "5500",
+   "wire": "100",
+   "wireless": null,
+   "wt": null
+  }
+ },
+ "huawei-nova-15": {
+  "url": "https://consumer.huawei.com/cn/phones/nova15/specs/",
+  "name": "HUAWEI nova 15",
+  "price": 2849,
+  "parsed": {
+   "size": "6.7",
+   "res": "2412 × 1084",
+   "type": "OLED",
+   "hz": "120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头配置 5000 万像素超高清镜头（F1.9 光圈） 1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖，RYYB 传感器） 150 万多光谱通道红枫原色镜头（F2.4 光圈） *不同拍照模式的照片像素可能有差异，请以实际为准。",
+   "front": "5000 万像素超清人像镜头（F2.4 光圈） *不同拍照模式的照片像素可能有差异，请以实际为准",
+   "bat": "6000",
+   "wire": "100",
+   "wireless": null,
+   "wt": null
+  }
+ },
+ "hua-nova14": {
+  "url": "https://consumer.huawei.com/cn/phones/nova14/specs/",
+  "name": "HUAWEI nova 14",
+  "price": 2149,
+  "parsed": {
+   "size": "6.7",
+   "res": "2412 × 1084",
+   "type": "OLED",
+   "hz": "120Hz",
+   "chip": null,
+   "ram": null,
+   "rom": null,
+   "rear": "后置摄像头配置 5000 万像素 RYYB 超感知镜头（F1.9 光圈） 1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖） 800 万像素超广角微距镜头（F2.2 光圈） *不同拍照模式的照片像素可能有差异，请以实际为准。",
+   "front": "5000 万像素超清人像镜头（F2.4 光圈） *不同拍照模式的照片像素可能有差异，请以实际为准",
+   "bat": "5500",
+   "wire": "100",
+   "wireless": null,
+   "wt": null
+  }
+ }
+}
