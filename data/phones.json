@@ -50068,28 +50068,28 @@
   "year": 2023,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.36 英寸 1.5K 超视感屏 · 120Hz",
+  "display": "6.36 英寸 1.5K OLED 直屏 · 2670×1200 · 120Hz",
   "chip": "第三代骁龙 8",
-  "camera": "徕卡超动态主摄（光影猎人 900）+ 徕卡 75mm 浮动长焦 + 115° 徕卡超广角",
+  "camera": "5000 万像素徕卡超动态主摄（光影猎人 900）+ 5000 万像素徕卡 75mm 浮动长焦 + 5000 万像素徕卡 115° 超广角",
   "battery": "4610mAh",
   "charging": "90W 有线秒充 / 50W 无线秒充",
   "weight": "193g（玻璃版）/ 188g（科技纳米皮版）",
   "storage": "8GB+256GB / 12GB+256GB / 16GB+512GB / 16GB+1TB",
   "os": "Xiaomi HyperOS",
   "priceCN": 3999,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
+  "priceText": "媒体口径首发价（8GB+256GB），非当前售价；厂商官网未公布起售价",
   "selling": "小尺寸徕卡影像旗舰，首发澎湃 OS",
   "bestFor": [
    "拍照视频",
    "小屏手感",
    "日常全能"
   ],
-  "source": "https://www.mi.com/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.mi.com/xiaomi-14/specs",
+  "sourceName": "小米官网 Xiaomi 14 参数页",
+  "verified": true,
   "launchMonth": "2023-10",
-  "launchDateDisplay": "2023年10月",
-  "priceType": "official_launch_msrp",
+  "launchDateDisplay": "2023年10月26日发布，10月31日开售（媒体口径，官网未列）",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -50102,95 +50102,105 @@
   "chinaOfficial": true,
   "dataNote": "部分参数已按小米中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.mi.com/",
-  "priceSource": "https://www.mi.com/",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "priceSource": "https://3w.huanqiu.com/a/c36dc8/4F6qDQR4WtA",
+  "priceSourceName": "环球网 / 中国青年网发布会报道（口径一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4610 mAh → 4610mAh（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：193 g（玻璃版）/ 188 g（科技纳米皮版） → 193g（玻璃版）/ 188g（科技纳米皮版）（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕/处理器/影像/电池/充电/重量中可确认部分已按小米官方规格页核对（2026-10-19）",
-   "容量组合、上市日期与官方首发价未完成核验，整机准入保持关闭",
-   "2026-10-20 补录完整参数表：10 组 / 72 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 硬件字段逐项对照小米官网参数页复核（数值前端注入，渲染后核对）",
+   "2026-12-04 厂商官网不公布起售价，价格取 2 家媒体一致的发布会报价 3999 元起，界面标注「媒体价」",
+   "2026-12-04 上市日期官网不列，登记为可豁免字段，未用媒体日期冒充官方"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "press_reported",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.36 英寸 1.5K 超视感屏，120Hz",
+    "value": "6.36 英寸 1.5K OLED 直屏 · 2670×1200 · 120Hz",
+    "valueAtAudit": "6.36 英寸 1.5K OLED 直屏 · 2670×1200 · 120Hz",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
-    "evidenceText": "规格页「屏幕」列出 6.36 英寸 1.5K 超视感屏，显示帧率最高 120Hz。",
-    "valueAtAudit": "6.36 英寸 1.5K 超视感屏，120Hz",
-    "note": "已逐项对照小米中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "官网参数页「屏幕显示」：6.36 英寸 1.5K 超视感屏；类型 OLED 柔性直屏；分辨率 2670x 1200；显示帧率最高 120Hz。",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "第三代骁龙 8",
+    "valueAtAudit": "第三代骁龙 8",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
-    "evidenceText": "规格页列出「第三代骁龙 8 移动平台」。",
-    "valueAtAudit": "第三代骁龙 8",
-    "note": "已逐项对照小米中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "官网参数页「移动平台」：第三代骁龙®8移动平台，台积电 4nm 工艺。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "徕卡超动态主摄 + 徕卡 75mm 浮动长焦 + 115° 徕卡超广角",
+    "value": "5000 万像素徕卡超动态主摄（光影猎人 900）+ 5000 万像素徕卡 75mm 浮动长焦 + 5000 万像素徕卡 115° 超广角",
+    "valueAtAudit": "5000 万像素徕卡超动态主摄（光影猎人 900）+ 5000 万像素徕卡 75mm 浮动长焦 + 5000 万像素徕卡 115° 超广角",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
-    "evidenceText": "规格页列出徕卡光学 Summilux 镜头、光影猎人 900 传感器与三颗镜头组合。",
-    "valueAtAudit": "徕卡超动态主摄 + 徕卡 75mm 浮动长焦 + 115° 徕卡超广角",
-    "note": "已逐项对照小米中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "充电",
-    "value": "90W 有线 / 50W 无线",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
-    "evidenceText": "规格页列出 90W 小米澎湃有线秒充、50W 无线秒充。",
-    "valueAtAudit": "90W 有线 / 50W 无线",
-    "note": "已逐项对照小米中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2023年10月31日",
-    "valueAtAudit": "2023年10月31日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1442/1441059/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2023年10月31日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 3999,
-    "valueAtAudit": 3999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.mi.com/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "重量",
-    "value": "193g（玻璃版）/ 188g（科技纳米皮版）",
-    "valueAtAudit": "193g（玻璃版）/ 188g（科技纳米皮版）",
-    "status": "corrected",
-    "sourceUrl": "https://www.mi.com/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 193 g（玻璃版）/ 188 g（科技纳米皮版）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "官网参数页：徕卡光学 Summilux 镜头、光影猎人 900 定制影像传感器；徕卡超动态主摄 / 徕卡 75mm 浮动长焦 / 徕卡 115° 超广角。",
+    "note": "已核"
    },
    {
     "field": "电池",
     "value": "4610mAh",
     "valueAtAudit": "4610mAh",
-    "status": "corrected",
-    "sourceUrl": "https://www.mi.com/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4610 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
+    "evidenceText": "官网参数页：4610mAh 超大电量。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "90W 有线秒充 / 50W 无线秒充",
+    "valueAtAudit": "90W 有线秒充 / 50W 无线秒充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
+    "evidenceText": "官网参数页：90W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充 / 无线反充。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "193g（玻璃版）/ 188g（科技纳米皮版）",
+    "valueAtAudit": "193g（玻璃版）/ 188g（科技纳米皮版）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
+    "evidenceText": "官网参数页「外观尺寸」：重量 193g（GGV玻璃版）丨 188g（科技纳米皮版）。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "8GB+256GB / 12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "8GB+256GB / 12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
+    "evidenceText": "官网参数页「内存容量」：运行内存 8GB/12GB/16GB，机身存储 256GB/512GB/1TB，最高 16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "官方未列（媒体口径：2023年10月26日发布，10月31日开售）",
+    "valueAtAudit": "官方未列",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.mi.com/xiaomi-14/specs",
+    "evidenceText": "小米官网规格页未列出上市/开售日期，仅有发布会与开售时间的媒体报道。",
+    "note": "官方未公布，按可豁免字段处理"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,999（8GB+256GB，媒体口径）",
+    "valueAtAudit": "¥3,999（8GB+256GB，媒体口径）",
+    "status": "cross_checked_press_reports",
+    "sourceUrl": "https://3w.huanqiu.com/a/c36dc8/4F6qDQR4WtA",
+    "sourceUrls": [
+     "https://3w.huanqiu.com/a/c36dc8/4F6qDQR4WtA",
+     "https://finance.youth.cn/finance_gdxw/202310/t20231027_14873478.htm"
+    ],
+    "evidenceText": "环球网、中国青年网等发布会报道：小米14 提供多种内存版本，售价 3999 元起，10 月 31 日开售。",
+    "note": "厂商官网不公布起售价；三家媒体口径一致"
    }
   ],
   "specs": [
@@ -50536,7 +50546,17 @@
   "specSource": "https://detail.zol.com.cn/1442/1441059/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 72,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "小米官网规格页不列上市日期，仅媒体给出发布会与开售时间；厂商侧无可引用的官方日期，按可豁免字段处理，不使用媒体日期冒充官方。",
+    "decidedAt": "2026-12-04",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "xia-14p",

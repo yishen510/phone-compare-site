@@ -50,7 +50,8 @@ def main():
         # 准入机型必须在首屏内联里带完整 fieldAudit：
         # 排名判定 modelPassed 要逐字段查证据，缺了就只能在打开过详情后才有资格，
         # 表现为"首屏推荐里没有它、点过详情后又出现"这种不确定行为。
-        if src.get("auditStatus") == "verified" and src.get("fieldAudit"):
+        # 媒体价档也要带上逐字段明细：前端 modelPassed 依赖它判断哪几项已核
+        if src.get("auditStatus") in ("verified", "verified_press_price") and src.get("fieldAudit"):
             if rec.get("fieldAudit") != src["fieldAudit"]:
                 rec["fieldAudit"] = src["fieldAudit"]
                 changed.append((rec["id"], "fieldAudit(准入必需)"))

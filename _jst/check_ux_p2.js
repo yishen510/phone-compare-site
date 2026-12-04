@@ -272,8 +272,15 @@ function makeDom(opts = {}) {
     const cands = window.PhoneEligibility.recommendationCandidates(window.PHONE_DATA || []);
     const gotIds = cands.map(p => p.id);
     ok(ids.every(id => gotIds.includes(id)), '四款样本通过九字段准入', `候选 ${cands.length} 台`);
-    ok(cands.every(p => p.auditStatus === 'verified' && p.eligibleForRanking && p.eligibleForRecommendation),
-      '准入记录的状态与双资格一致');
+    /* 准入分两档：官方价（verified）与媒体价（verified_press_price）。
+       媒体价机型必须真的只有价格一项走了媒体口径，不能顺手放宽硬件字段。 */
+    ok(cands.every(p => ['verified','verified_press_price'].includes(p.auditStatus) && p.eligibleForRanking && p.eligibleForRecommendation),
+      '准入记录的资格标志一致');
+    ok(cands.filter(p => p.auditStatus === 'verified_press_price').every(p => {
+      const fa = p.fieldAudit || [];
+      const press = fa.filter(a => a.status === 'cross_checked_press_reports');
+      return press.length === 1 && press[0].field === '官方首发起售价' && (press[0].sourceUrls || []).length >= 2;
+    }), '媒体价机型只有价格一项走媒体口径且来源 ≥2 家');
 
     const cardPill = async id => {
       const i = doc.getElementById('searchInput');
@@ -382,7 +389,9 @@ function makeDom(opts = {}) {
     notesBtn.click();
     await sleep(400);
     const nt = doc.getElementById('notesModal').textContent.replace(/\s+/g, '');
-    ok(new RegExp(`${cands.length}台通过九字段官方核验`).test(nt), '数据说明给出通过台数');
+    const officialN = cands.filter(p => p.auditStatus !== 'verified_press_price').length;
+    ok(new RegExp(`${officialN}台通过九字段官方核验`).test(nt), '数据说明给出官方价台数', String(officialN));
+    if (officialN !== cands.length) ok(/媒体价/.test(nt), '数据说明标注了媒体价台数');
     ok(ids.every(id => {
       const p = (window.PHONE_DATA || []).find(x => x.id === id);
       /* nt 已去掉所有空白，机型名也要同样处理再比，否则「荣耀 Magic9」永远匹配不上 */

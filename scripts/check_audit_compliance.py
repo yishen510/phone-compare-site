@@ -132,7 +132,9 @@ for r in targets:
         else:
             ok_ex.append(fld)
 
-    is_verified = r.get("auditStatus") == "verified"
+    status = r.get("auditStatus")
+    is_verified = status == "verified"
+    is_press = status == "verified_press_price"
     dual = (r.get("eligibleForRanking") is True) and (r.get("eligibleForRecommendation") is True)
     exempt_n = len(ok_ex)
     if is_verified:
@@ -143,8 +145,27 @@ for r in targets:
             errors.append(prefix + f"已核字段仅 {verified_n} 项，低于 7 项下限")
         if not (dual and verified_n + exempt_n == 9 and r.get("verified") is True):
             errors.append(prefix + "auditStatus=verified 但资格/标志不齐全")
-    if not is_verified and dual:
-        errors.append(prefix + f"auditStatus={r.get('auditStatus')} 却开了排名/推荐资格")
+    elif is_press:
+        # 媒体价档：硬件仍须官方核验，只有价格一项可以来自 ≥2 家媒体的一致报道
+        press = [f for f in fields if f.get("status") == "cross_checked_press_reports"]
+        if len(press) != 1 or press[0].get("field") != "官方首发起售价":
+            errors.append(prefix + "媒体价档只允许「官方首发起售价」一项使用媒体口径")
+        else:
+            urls = {u for u in (press[0].get("sourceUrls") or []) if str(u).startswith("https://")}
+            if len(urls) < 2:
+                errors.append(prefix + "媒体价来源少于 2 条独立 https 链接")
+            if len(str(press[0].get("evidenceText") or "").strip()) < 12:
+                errors.append(prefix + "媒体价的证据文字过短")
+        if exempt_n > 2:
+            errors.append(prefix + f"豁免字段过多（{exempt_n} 项），最多 2 项")
+        if verified_n < 7:
+            errors.append(prefix + f"已核字段仅 {verified_n} 项，低于 7 项下限")
+        if not (dual and verified_n + exempt_n + 1 == 9 and r.get("verified") is True):
+            errors.append(prefix + "媒体价档的字段数/资格不齐（应为 9 项：已核+豁免+媒体价）")
+        if r.get("priceType") != "press_reported_launch":
+            errors.append(prefix + f"媒体价档的 priceType 应为 press_reported_launch，实为 {r.get('priceType')}")
+    if not (is_verified or is_press) and dual:
+        errors.append(prefix + f"auditStatus={status} 却开了排名/推荐资格")
 
     detail_file = DETAIL / f"{rid}.json"
     if not detail_file.exists():
