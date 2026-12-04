@@ -2185,26 +2185,26 @@
   "year": 2025,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.3 英寸 Super Retina XDR OLED · ProMotion",
+  "display": "6.3 英寸 OLED · 2622×1206 · ProMotion 最高 120Hz",
   "chip": "A19",
-  "camera": "4800 万融合式主摄 + 4800 万超广角",
-  "battery": "官方不公布 mAh；续航以官网为准",
-  "charging": "USB-C 快充 / MagSafe",
-  "weight": "177g",
+  "camera": "4800 万像素融合式主摄 + 4800 万像素融合式超广角；前置 1800 万像素 Center Stage",
+  "battery": "官方未公布 mAh；视频播放最长 30 小时",
+  "charging": "MagSafe 无线最高 15W；约 20 分钟充至 50%（需 40W 以上）",
+  "weight": "177 克",
   "storage": "256GB / 512GB",
   "os": "iOS 26",
   "priceCN": 5999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方首发起售价（256GB），非当前售价",
   "selling": "标准旗舰、120Hz 屏幕与双摄",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.apple.com.cn/newsroom/2025/09/apple-debuts-iphone-17/",
-  "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://support.apple.com/zh-cn/125089",
+  "sourceName": "Apple 官方技术规格页",
+  "verified": true,
   "launchMonth": "2025-09",
-  "launchDateDisplay": "2025年09月",
+  "launchDateDisplay": "2025年9月10日发布，9月12日预购，9月19日发售",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -2217,21 +2217,18 @@
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://www.apple.com.cn/newsroom/2025/09/apple-debuts-iphone-17/",
   "priceSource": "https://www.apple.com.cn/newsroom/2025/09/apple-debuts-iphone-17/",
-  "priceSourceName": "官方发布稿/官方产品资料；价格仍需二次核对",
+  "priceSourceName": "Apple 中国新闻稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "partial_verified",
+  "auditStatus": "verified",
   "auditNotes": [
-   "已核实该机型在目标年份发布/上市及来源页",
-   "价格/参数仅按 source 与 priceSource 字段所列来源录入",
-   "标记“待复核”的字段尚未完成逐项交叉核验",
-   "2026-10-21 自动补录完整参数：10 组 / 78 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 78 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 九字段逐项对照厂商官方页面复核，来源与原文证据写入 fieldAudit",
+   "2026-12-04 价格口径：官方首发起售价 5999 元，非当前售价"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specs": [
    {
     "group": "基本参数",
@@ -2602,33 +2599,90 @@
   "specCollectedAt": "2026-10-20",
   "fieldAudit": [
    {
+    "field": "屏幕",
+    "value": "6.3 英寸 OLED · 2622×1206 · ProMotion 最高 120Hz",
+    "valueAtAudit": "6.3 英寸 OLED · 2622×1206 · ProMotion 最高 120Hz",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125089",
+    "evidenceText": "技术规格页「显示屏」：6.3 英寸 OLED 全面屏；2622 x 1206 像素；ProMotion 最高 120Hz。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "A19",
+    "valueAtAudit": "A19",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125089",
+    "evidenceText": "技术规格页「芯片」：A19 芯片。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "4800 万像素融合式主摄 + 4800 万像素融合式超广角；前置 1800 万像素 Center Stage",
+    "valueAtAudit": "4800 万像素融合式主摄 + 4800 万像素融合式超广角；前置 1800 万像素 Center Stage",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125089",
+    "evidenceText": "技术规格页「摄像头」：4800 万像素融合式主摄、4800 万像素融合式超广角；前置 1800 万像素 Center Stage 摄像头。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "官方未公布 mAh；视频播放最长 30 小时",
+    "valueAtAudit": "官方未公布 mAh；视频播放最长 30 小时",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125089",
+    "evidenceText": "技术规格页「电源和电池」：视频播放最长可达 30 小时，流媒体视频播放最长可达 27 小时。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "MagSafe 无线最高 15W；约 20 分钟充至 50%（需 40W 以上）",
+    "valueAtAudit": "MagSafe 无线最高 15W；约 20 分钟充至 50%（需 40W 以上）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125089",
+    "evidenceText": "技术规格页：MagSafe 无线充电功率最高 15 瓦；可快速充电 20 分钟最多充至 50% 电量。",
+    "note": "已核"
+   },
+   {
     "field": "重量",
-    "value": "177g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2140/2139583/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 177g",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "177g"
+    "value": "177 克",
+    "valueAtAudit": "177 克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125089",
+    "evidenceText": "技术规格页「尺寸和重量」：重量 177 克。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "256GB / 512GB",
+    "valueAtAudit": "256GB / 512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125089",
+    "evidenceText": "技术规格页「容量」：256GB、512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年09月19日",
-    "valueAtAudit": "2025年09月19日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2140/2139583/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年09月19日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "2025年9月10日发布，9月12日预购，9月19日发售",
+    "valueAtAudit": "2025年9月10日发布，9月12日预购，9月19日发售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2025/09/apple-debuts-iphone-17/",
+    "evidenceText": "新闻稿：新机型自 9 月 12 日（星期五）起接受预购，9 月 19 日（星期五）起正式发售；新闻稿日期 2025 年 9 月 10 日。",
+    "note": "已核"
    },
    {
     "field": "官方首发起售价",
-    "value": 5999,
-    "valueAtAudit": 5999,
-    "status": "cross_checked_secondary_source",
+    "value": "¥5,999（256GB）",
+    "valueAtAudit": "¥5,999（256GB）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.apple.com.cn/newsroom/2025/09/apple-debuts-iphone-17/",
-    "evidenceText": "首发价来源：官方发布稿/官方产品资料；价格仍需二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "新闻稿：iPhone 17 起售价为 RMB 5999，提供 256GB 和 512GB 两种存储容量。",
+    "note": "已核"
    }
-  ]
+  ],
+  "fieldExemptions": [],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "apple-air",
@@ -9381,26 +9435,26 @@
   "year": 2026,
   "type": "折叠屏旗舰",
   "market": "中国大陆正式销售",
-  "display": "7.95 英寸 · 主：全面屏 · 120Hz",
-  "chip": "骁龙 8 Elite Gen5",
-  "camera": "5000 万像素广角 + 5000 万像素超广角 + 6400 万像素潜望式长焦；前置 2000 万像素",
-  "battery": "7000mAh 以上（官方发布稿）",
-  "charging": "120W 有线",
-  "weight": "224g",
-  "storage": "12GB+256GB",
+  "display": "内屏 7.95 英寸 2352×2172 / 外屏 6.52 英寸 2420×1080 · OLED",
+  "chip": "第五代骁龙 8 至尊版移动平台",
+  "camera": "5000 万像素广角（f/1.6）+ 5000 万像素超广角（f/2.2）+ 6400 万像素潜望式长焦（f/2.5）",
+  "battery": "6850mAh（典型，16GB+1TB 为 7150mAh）",
+  "charging": "80W 有线超级快充 / 66W 无线超级快充",
+  "weight": "约 219g（雪域白）/ 约 224g（其他颜色）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "MagicOS",
   "priceCN": 8999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "大折叠旗舰、超大电池",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.honor.com/cn/news/honor-magic-v6-launch/",
-  "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+  "sourceName": "荣耀中国大陆官方规格页",
+  "verified": true,
   "launchMonth": "2026-03",
-  "launchDateDisplay": "2026年03月",
+  "launchDateDisplay": "2026年3月10日发布，3月13日开售",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -9410,21 +9464,18 @@
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://www.honor.com/cn/news/honor-magic-v6-launch/",
   "priceSource": "https://www.honor.com/cn/news/honor-magic-v6-launch/",
-  "priceSourceName": "官方发布稿/官方产品资料；价格仍需二次核对",
+  "priceSourceName": "荣耀官网 Magic V6 发布稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": null,
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "partial_verified",
+  "auditStatus": "verified",
   "auditNotes": [
-   "已核实该机型在目标年份发布/上市及来源页",
-   "价格/参数仅按 source 与 priceSource 字段所列来源录入",
-   "标记“待复核”的字段尚未完成逐项交叉核验",
-   "2026-10-21 自动补录完整参数：9 组 / 69 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 69 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 九字段逐项对照厂商官方页面复核，来源与原文证据写入 fieldAudit",
+   "2026-12-04 价格口径：官方首发起售价 8999 元，非当前售价"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specs": [
    {
     "group": "基本参数",
@@ -9755,77 +9806,89 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "7.95 英寸 · 主：全面屏 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2158917/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 7.95 英寸 · 主：全面屏 · 120Hz",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "7.95 英寸 · 主：全面屏 · 120Hz"
+    "value": "内屏 7.95 英寸 2352×2172 / 外屏 6.52 英寸 2420×1080 · OLED",
+    "valueAtAudit": "内屏 7.95 英寸 2352×2172 / 外屏 6.52 英寸 2420×1080 · OLED",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+    "evidenceText": "规格页「屏幕尺寸」：内屏 7.95英寸 2352x2172像素；外屏 6.52英寸 2420×1080像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙 8 Elite Gen5",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2158917/param.shtml",
-    "evidenceText": "中关村在线参数页：处理器 骁龙 8 Elite Gen5",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "骁龙 8 Elite Gen5"
-   },
-   {
-    "field": "充电",
-    "value": "120W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2158917/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 120W 有线",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "120W 有线"
-   },
-   {
-    "field": "重量",
-    "value": "224g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2158917/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 224g",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "224g"
-   },
-   {
-    "field": "容量组合",
-    "value": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2158917/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 12GB+256GB",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "12GB+256GB"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2026年03月10日",
-    "valueAtAudit": "2026年03月10日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2158917/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2026年03月10日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "第五代骁龙 8 至尊版移动平台",
+    "valueAtAudit": "第五代骁龙 8 至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第五代骁龙8至尊版移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素广角 + 5000 万像素超广角 + 6400 万像素潜望式长焦；前置 2000 万像素",
-    "valueAtAudit": "5000 万像素广角 + 5000 万像素超广角 + 6400 万像素潜望式长焦；前置 2000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2158917/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素广角 + 5000万像素超广角 + 6400万像素潜望式长焦；前置 2000万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+    "value": "5000 万像素广角（f/1.6）+ 5000 万像素超广角（f/2.2）+ 6400 万像素潜望式长焦（f/2.5）",
+    "valueAtAudit": "5000 万像素广角（f/1.6）+ 5000 万像素超广角（f/2.2）+ 6400 万像素潜望式长焦（f/2.5）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万广角 f/1.6、5000万超广角 f/2.2、6400万潜望式长焦 f/2.5。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "6850mAh（典型，16GB+1TB 为 7150mAh）",
+    "valueAtAudit": "6850mAh（典型，16GB+1TB 为 7150mAh）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+    "evidenceText": "规格页「电池容量」：16GB+1TB 版本 7150mAh，其他版本 6850mAh（均为典型值）。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "80W 有线超级快充 / 66W 无线超级快充",
+    "valueAtAudit": "80W 有线超级快充 / 66W 无线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+    "evidenceText": "规格页「有线快充」80W荣耀超级快充；「无线充电」66W荣耀无线超级快充。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约 219g（雪域白）/ 约 224g（其他颜色）",
+    "valueAtAudit": "约 219g（雪域白）/ 约 224g（其他颜色）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+    "evidenceText": "规格页「尺寸与重量」：雪域白版本约219克，其他颜色版本约224克（均含电池）。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v6/spec/",
+    "evidenceText": "规格页「存储」：12GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2026年3月10日发布，3月13日开售",
+    "valueAtAudit": "2026年3月10日发布，3月13日开售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v6-launch/",
+    "evidenceText": "发布稿：2026年3月10日举办新品发布会；将于3月13日上午10:08正式开售。",
+    "note": "已核"
    },
    {
     "field": "官方首发起售价",
-    "value": 8999,
-    "valueAtAudit": 8999,
-    "status": "cross_checked_secondary_source",
+    "value": "¥8,999（12GB+256GB）",
+    "valueAtAudit": "¥8,999（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v6-launch/",
-    "evidenceText": "首发价来源：官方发布稿/官方产品资料；价格仍需二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "发布稿：荣耀Magic V6 售价8999元起。",
+    "note": "已核"
    }
-  ]
+  ],
+  "fieldExemptions": [],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "honor-magic9",
@@ -61338,25 +61401,25 @@
   "year": 2024,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.67 英寸",
+  "display": "6.67 英寸 AMOLED · 2800×1260 · 120Hz",
   "chip": "天玑 9400",
-  "camera": "5000 万主摄 + 5000 万潜望长焦 + 5000 万超广角",
-  "battery": "5800mAh（典型值）/ 5695mAh（额定值）",
-  "charging": "90W 闪充",
+  "camera": "5000 万像素超感光 VCS 仿生主摄 + 5000 万像素蔡司超级长焦 + 5000 万像素超视野超广角；前置 3200 万像素",
+  "battery": "5800mAh（典型，单电芯）",
+  "charging": "90W 闪充（官方页未列无线充电）",
   "weight": "202g（宝石蓝、钛色、白月光）/ 197g（辰夜黑）",
-  "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "OriginOS 5",
   "priceCN": 4299,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
+  "priceText": "官方建议零售价（12GB+256GB），非当前售价",
   "selling": "蔡司影像标准旗舰，蓝海电池",
   "bestFor": [
    "拍照视频",
    "日常全能",
    "续航"
   ],
-  "source": "https://www.vivo.com.cn/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.vivo.com.cn/vivo/param/x200",
+  "sourceName": "vivo 官方 X200 规格参数页",
+  "verified": true,
   "launchMonth": "2024-10",
   "launchDateDisplay": "2024年10月",
   "priceType": "official_launch_msrp",
@@ -61371,87 +61434,100 @@
   "chinaOfficial": true,
   "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.vivo.com.cn/",
-  "priceSource": "https://www.vivo.com.cn/",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/x200",
+  "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正电池写法：5800 mAh（典型值）/ 5695 mAh（额定值） → 5800mAh（典型值）/ 5695mAh（额定值）（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：202 g（宝石蓝、钛色、白月光）/ 197 g（辰夜黑） → 202g（宝石蓝、钛色、白月光）/ 197g（辰夜黑）（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
-   "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-   "2026-10-21 自动补录完整参数：8 组 / 56 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：8 组 / 56 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 九字段逐项对照厂商官方页面复核，来源与原文证据写入 fieldAudit",
+   "2026-12-04 价格口径：官方首发起售价 4299 元，非当前售价"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.67 英寸",
+    "value": "6.67 英寸 AMOLED · 2800×1260 · 120Hz",
+    "valueAtAudit": "6.67 英寸 AMOLED · 2800×1260 · 120Hz",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
-    "evidenceText": "官方规格页明确列出：6.67 英寸。",
-    "valueAtAudit": "6.67 英寸",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.67英寸；分辨率 2800 × 1260；屏幕材质 AMOLED；刷新率 120Hz。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "天玑 9400",
+    "valueAtAudit": "天玑 9400",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
+    "evidenceText": "参数页「处理器」：CPU型号 天玑 9400。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000 万像素超感光 VCS 仿生主摄 + 5000 万像素蔡司超级长焦 + 5000 万像素超视野超广角；前置 3200 万像素",
+    "valueAtAudit": "5000 万像素超感光 VCS 仿生主摄 + 5000 万像素蔡司超级长焦 + 5000 万像素超视野超广角；前置 3200 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
+    "evidenceText": "参数页「拍摄功能」：后置三摄为 5000 万像素超感光 VCS 仿生主摄、5000 万像素蔡司超级长焦、5000 万像素超视野超广角；前置 3200 万像素。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "5800mAh（典型，单电芯）",
+    "valueAtAudit": "5800mAh（典型，单电芯）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
+    "evidenceText": "参数页「电池信息」：典型容量 5800mAh（3.84V）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "90W 闪充",
+    "value": "90W 闪充（官方页未列无线充电）",
+    "valueAtAudit": "90W 闪充（官方页未列无线充电）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
-    "evidenceText": "官方规格页明确列出：90W 闪充。",
-    "valueAtAudit": "90W 闪充",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "容量组合",
-    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
-    "evidenceText": "官方规格页明确列出：12GB+256GB / 12GB+512GB / 16GB+512GB。",
-    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2024年10月19日",
-    "valueAtAudit": "2024年10月19日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2110/2109733/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年10月19日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 4299,
-    "valueAtAudit": 4299,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.vivo.com.cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "参数页「充电规格」：90W 闪充；同页未列出无线充电规格。",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "202g（宝石蓝、钛色、白月光）/ 197g（辰夜黑）",
     "valueAtAudit": "202g（宝石蓝、钛色、白月光）/ 197g（辰夜黑）",
-    "status": "corrected",
-    "sourceUrl": "https://www.vivo.com.cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 202 g（宝石蓝、钛色、白月光）/ 197 g（辰夜黑）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
+    "evidenceText": "参数页「物理规格」：宝石蓝、钛色、白月光 202g；辰夜黑 197g。",
+    "note": "已核"
    },
    {
-    "field": "电池",
-    "value": "5800mAh（典型值）/ 5695mAh（额定值）",
-    "valueAtAudit": "5800mAh（典型值）/ 5695mAh（额定值）",
-    "status": "corrected",
-    "sourceUrl": "https://www.vivo.com.cn/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 5800 mAh（典型值）/ 5695 mAh（额定值）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
+    "evidenceText": "参数页「建议零售价」按容量列出四种组合。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2024年10月",
+    "valueAtAudit": "2024年10月",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
+    "evidenceText": "参数页「上市时间」：2024年10月。",
+    "note": "已核"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥4,299（12GB+256GB）",
+    "valueAtAudit": "¥4,299（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
+    "evidenceText": "参数页「建议零售价」：vivo X200（12GB+256GB）4299.00元。",
+    "note": "已核"
    }
   ],
   "specs": [
@@ -61723,7 +61799,10 @@
   "specSource": "https://detail.zol.com.cn/2110/2109733/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 56,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "fieldExemptions": [],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "vivo-x200p",
@@ -68333,27 +68412,27 @@
   "year": 2022,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 · 120Hz",
+  "display": "6.78 英寸 AMOLED · 2800×1260 · 最高 120Hz",
   "chip": "天玑 9200",
-  "camera": "5000 万像素主摄 + 1200 万像素 50mm定焦人像 + 1200 万像素超低畸变超广角；前置 3200 万像素",
-  "battery": "等效 4810mAh（典型值，双电芯）/ 等效 4690mAh（额定）",
-  "charging": "120W 闪充",
-  "weight": "约 200g（至黑、冰蓝）/ 196g（华夏红）/ 202g（告白）",
+  "camera": "5000 万像素 VCS 仿生光谱大底主摄 + 1200 万像素 50mm 定焦人像 + 1200 万像素超低畸变超广角；前置 3200 万像素",
+  "battery": "4810mAh（典型，双电芯等效）",
+  "charging": "120W 有线（官方页未列无线充电）",
+  "weight": "约 200g（至黑、冰蓝）/ 约 196g（华夏红）/ 约 202g（告白）",
   "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "OriginOS 3",
   "priceCN": 3699,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceText": "官方建议零售价（8GB+128GB），非当前售价",
   "selling": "天玑 9200 与蔡司影像的标准旗舰",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
   "source": "https://www.vivo.com.cn/vivo/param/x90",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "sourceName": "vivo 官方 X90 规格参数页",
+  "verified": true,
   "launchMonth": "2022-11",
   "launchDateDisplay": "2022年11月",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -68366,96 +68445,100 @@
   "chinaOfficial": true,
   "dataNote": "主要参数已按厂商中国大陆官方规格页核对；未列出的字段仍待核验，整机准入保持关闭。",
   "announcementSource": "https://www.vivo.com.cn/vivo/param/x90",
-  "priceSource": "",
-  "priceSourceName": "用户按中关村在线参考价填写（2026-10-20 填写表；未附参数页链接）",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/x90",
+  "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正电池写法：等效 4810 mAh（典型值，双电芯）/ 等效 4690 mAh（额定） → 等效 4810mAh（典型值，双电芯）/ 等效 4690mAh（额定）（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：约 200 g（至黑、冰蓝）/ 196 g（华夏红）/ 202 g（告白） → 约 200g（至黑、冰蓝）/ 196g（华夏红）/ 202g（告白）（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "主要参数已按厂商官方规格页核对（2026-10-20）",
-   "影像细节与首发价未核验，整机准入保持关闭",
-   "2026-10-20 按用户填写表补入参考价：3699元 / 128GB（第三方参考价，缺链接）",
-   "2026-10-21 自动补录完整参数：9 组 / 70 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 70 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 九字段逐项对照厂商官方页面复核，来源与原文证据写入 fieldAudit",
+   "2026-12-04 价格口径：官方首发起售价 3699 元，非当前售价"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸",
+    "value": "6.78 英寸 AMOLED · 2800×1260 · 最高 120Hz",
+    "valueAtAudit": "6.78 英寸 AMOLED · 2800×1260 · 最高 120Hz",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
-    "evidenceText": "官方规格页列出 6.78 英寸屏幕。",
-    "valueAtAudit": "6.78 英寸",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.78英寸；分辨率 2800 × 1260；屏幕材质 AMOLED；刷新率 最高支持120Hz。",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "天玑 9200",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
-    "evidenceText": "官方规格页列出天玑 9200 旗舰 5G 移动平台。",
     "valueAtAudit": "天玑 9200",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "充电",
-    "value": "120W 闪充",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
-    "evidenceText": "官方规格页列出 120W 闪充。",
-    "valueAtAudit": "120W 闪充",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": "3699元（128GB，第三方参考价）",
-    "status": "unverified_missing_or_insufficient_official_evidence",
-    "sourceUrl": "",
-    "evidenceText": "用户在《待补价格机型填写表》中填入参考价 3699 元、容量 128GB，来源为中关村在线页面；未提供参数页链接，故按第三方参考价记录，不作为官方首发价。",
-    "note": "第三方参考价，未经厂商官方页核对；缺参数页链接，待补。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2022年11月30日",
-    "valueAtAudit": "2022年11月30日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1435/1434230/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2022年11月30日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "evidenceText": "参数页「处理器」：CPU型号 天玑 9200 旗舰 5G 移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄 + 1200 万像素 50mm定焦人像 + 1200 万像素超低畸变超广角；前置 3200 万像素",
-    "valueAtAudit": "5000 万像素主摄 + 1200 万像素 50mm定焦人像 + 1200 万像素超低畸变超广角；前置 3200 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1435/1434230/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素主摄 + 1200万像素50mm定焦人像 + 1200万像素超低畸变超广角；前置 3200万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-   },
-   {
-    "field": "重量",
-    "value": "约 200g（至黑、冰蓝）/ 196g（华夏红）/ 202g（告白）",
-    "valueAtAudit": "约 200g（至黑、冰蓝）/ 196g（华夏红）/ 202g（告白）",
-    "status": "corrected",
+    "value": "5000 万像素 VCS 仿生光谱大底主摄 + 1200 万像素 50mm 定焦人像 + 1200 万像素超低畸变超广角；前置 3200 万像素",
+    "valueAtAudit": "5000 万像素 VCS 仿生光谱大底主摄 + 1200 万像素 50mm 定焦人像 + 1200 万像素超低畸变超广角；前置 3200 万像素",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 200 g（至黑、冰蓝）/ 196 g（华夏红）/ 202 g（告白）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「拍摄功能」：后置三摄为 5000 万像素 VCS 仿生光谱大底主摄、1200 万像素 50mm 定焦人像、1200 万像素超低畸变超广角；前置 3200 万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "等效 4810mAh（典型值，双电芯）/ 等效 4690mAh（额定）",
-    "valueAtAudit": "等效 4810mAh（典型值，双电芯）/ 等效 4690mAh（额定）",
-    "status": "corrected",
+    "value": "4810mAh（典型，双电芯等效）",
+    "valueAtAudit": "4810mAh（典型，双电芯等效）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 等效 4810 mAh（典型值，双电芯）/ 等效 4690 mAh（额定）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「电池信息」：典型容量 2405mAh(7.78V)，等效于 4810mAh(3.89V)。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "120W 有线（官方页未列无线充电）",
+    "valueAtAudit": "120W 有线（官方页未列无线充电）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
+    "evidenceText": "参数页「充电规格」：120W；同页未列出无线充电规格。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约 200g（至黑、冰蓝）/ 约 196g（华夏红）/ 约 202g（告白）",
+    "valueAtAudit": "约 200g（至黑、冰蓝）/ 约 196g（华夏红）/ 约 202g（告白）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
+    "evidenceText": "参数页「物理规格」：至黑、冰蓝约 200g；华夏红约 196g；告白约 202g。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
+    "evidenceText": "参数页「建议零售价」按容量列出四种组合。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2022年11月",
+    "valueAtAudit": "2022年11月",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
+    "evidenceText": "参数页「上市时间」：2022年11月。",
+    "note": "已核"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,699（8GB+128GB）",
+    "valueAtAudit": "¥3,699（8GB+128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x90",
+    "evidenceText": "参数页「建议零售价」：vivo X90（8GB+128GB）3699元。",
+    "note": "已核"
    }
   ],
   "specs": [
@@ -68788,7 +68871,10 @@
   "specSource": "https://detail.zol.com.cn/1435/1434230/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 70,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "fieldExemptions": [],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true
  },
  {
   "id": "vivo-xfold2",
