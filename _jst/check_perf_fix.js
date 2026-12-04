@@ -25,9 +25,16 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
  const chk=(n,c,extra='')=>{c?ok++:bad++;console.log(`${c?'PASS':'FAIL'}  ${n}${extra?'  → '+extra:''}`);};
  async function waitPaint(){for(let i=0;i<400;i++){const g=document.getElementById('phoneGrid');if(g&&g.dataset.painting==='0')break;await sleep(20);}}
  const byName=new Map(data.map(p=>[p.name,p]));
- /* 与页面排序口径保持一致：只有官方价（priceType 以 official_ 开头）参与排序，
-   第三方参考价不算价格，否则"列表显示的价"和"按价排序"会对不上。 */
-const priceNum=p=>{const v=p&&p.priceCN;if(v===null||v===undefined||v==='')return null;const n=Number(v);if(!Number.isFinite(n))return null;return /^official_/.test(String(p.priceType||''))?n:null;};
+ /* 与页面排序口径保持一致：官方价，或已过媒体价准入的机型（二者页面都会把数字显示出来，
+   所以也都要参与价格排序）；第三方参考价仍不算价格，否则"列表显示的价"和"按价排序"对不上。 */
+const priceNum=p=>{
+ const v=p&&p.priceCN;if(v===null||v===undefined||v==='')return null;
+ const n=Number(v);if(!Number.isFinite(n))return null;
+ if(/^official_/.test(String(p.priceType||'')))return n;
+ const fa=Array.isArray(p.fieldAudit)?p.fieldAudit:[];
+ const press=p.auditStatus==='verified_press_price'&&fa.some(a=>a&&a.field==='官方首发起售价'&&a.status==='cross_checked_press_reports');
+ return press?n:null;
+};
  const cardNames=()=>[...document.querySelectorAll('#phoneGrid .phone-card h3')].map(h=>h.textContent);
  /* 列表已改为可逐页展示（默认只画一页）。本文件验证的是「性能改动前后行为不变」，
     所有断言都必须在全量数据上跑，所以先点「全部展开」。 */
