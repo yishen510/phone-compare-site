@@ -634,26 +634,26 @@
   "year": 2025,
   "type": "折叠屏旗舰",
   "market": "中国大陆正式销售",
-  "display": "主屏 8 英寸 + 副屏 6.5 英寸 · Super AMOLED · 120Hz",
-  "chip": "骁龙 8 Elite for Galaxy",
-  "camera": "2 亿像素主摄 + 1200 万像素超广角 + 1000 万像素长焦；前置 1000 万像素",
-  "battery": "4400mAh",
-  "charging": "25W 有线",
+  "display": "内屏 8.0 英寸 2184×1968 QXGA+ / 外屏 6.5 英寸 2520×1080 · 第二代动态 AMOLED · 120Hz",
+  "chip": "高通骁龙 8 至尊版移动平台（for Galaxy）",
+  "camera": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦（3x 光学）；前置 1000 万像素",
+  "battery": "4400mAh（典型值）",
+  "charging": "官方未公布充电功率",
   "weight": "215g",
-  "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+  "storage": "12GB+256GB（官方规格页）；512GB / 1TB 版本见新闻稿升杯说明，内存容量未逐一列明",
   "os": "Android / One UI",
   "priceCN": 13999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方建议零售价（12GB+256GB），非当前售价",
   "selling": "大屏折叠旗舰、轻薄设计",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.samsung.com.cn/news/product/z-fold7/",
-  "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.samsung.com.cn/smartphones/galaxy-z-fold7/specs/",
+  "sourceName": "三星中国官网 Z Fold7 规格页",
+  "verified": true,
   "launchMonth": "2025-07",
-  "launchDateDisplay": "2025年07月",
+  "launchDateDisplay": "2025年7月9日发布，7月25日开售",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -667,22 +667,19 @@
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://www.samsung.com.cn/news/product/z-fold7/",
   "priceSource": "https://www.samsung.com.cn/news/product/z-fold7/",
-  "priceSourceName": "官方发布稿/官方产品资料；价格仍需二次核对",
+  "priceSourceName": "三星中国新闻稿（发售信息）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "partial_verified",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-30 补参数（屏幕）：主屏 8 英寸 + 副屏 6.5 英寸 · Super AMOLED · 120Hz；来源 https://detail.zol.com.cn/2133/2132972/param.shtml",
-   "已核实该机型在目标年份发布/上市及来源页",
-   "价格/参数仅按 source 与 priceSource 字段所列来源录入",
-   "标记“待复核”的字段尚未完成逐项交叉核验",
-   "2026-10-21 自动补录完整参数：10 组 / 55 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 55 项（中关村在线参数页（第三方核验））"
+   "2026-12-04 硬件对照三星官网规格页，芯片/价格/日期取自同站新闻稿，均为官方来源",
+   "2026-12-04 充电功率官方不公布，按可豁免字段处理",
+   "2026-12-04 容量只列官方明确的基础组合，512GB/1TB 仅注明新闻稿提及，未推断内存"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specs": [
    {
     "group": "基本参数",
@@ -961,58 +958,95 @@
   "specCollectedAt": "2026-10-20",
   "fieldAudit": [
    {
+    "field": "屏幕",
+    "value": "内屏 8.0 英寸 2184×1968 QXGA+ / 外屏 6.5 英寸 2520×1080 · 第二代动态 AMOLED · 120Hz",
+    "valueAtAudit": "内屏 8.0 英寸 2184×1968 QXGA+ / 外屏 6.5 英寸 2520×1080 · 第二代动态 AMOLED · 120Hz",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold7/specs/",
+    "evidenceText": "尺寸 8.0英寸(直角)/8.0英寸(圆角) 分辨率 2184 x 1968 (QXGA+) 类型 第二代动态AMOLED 色彩 1600万色 最高刷新率 120 Hz 尺寸 (外屏) 6.5英寸(直角)/6.5英寸(圆角) 分辨率 (外屏",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "高通骁龙 8 至尊版移动平台（for Galaxy）",
+    "valueAtAudit": "高通骁龙 8 至尊版移动平台（for Galaxy）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/news/product/z-fold7/",
+    "evidenceText": "高通骁龙8至尊版移动平台（for Galaxy）¹² 较前代产品NPU性能提升41%，CPU提升38%，GPU提升26%",
+    "note": "已核（新闻稿）"
+   },
+   {
+    "field": "影像",
+    "value": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦（3x 光学）；前置 1000 万像素",
+    "valueAtAudit": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦（3x 光学）；前置 1000 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold7/specs/",
+    "evidenceText": "摄像头 后置摄像头 - 分辨率 (多重) 2亿像素+1200万像素+1000万像素 后置摄像头 - 光圈 (多重) F1.7 , F2.2 , F2.4 后置摄像头 - 自动对焦 支持 后置摄像头 - OIS 支持 后置摄像头 - 变焦 光",
+    "note": "已核"
+   },
+   {
     "field": "电池",
-    "value": "4400mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132972/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 4400mAh",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "4400mAh"
+    "value": "4400mAh（典型值）",
+    "valueAtAudit": "4400mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold7/specs/",
+    "evidenceText": "电池容量 (mAh, 典型值) 4400 音频和视频 立体声 支持 视频播放格式 MP4, M4V, 3GP, 3G2,",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "25W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132972/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 25W 有线",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "25W 有线"
+    "value": "官方未公布充电功率",
+    "valueAtAudit": "官方未公布充电功率",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold7/specs/",
+    "evidenceText": "三星中国官网规格页未列出充电功率条目。",
+    "note": "官方未公布，按可豁免字段处理"
    },
    {
     "field": "重量",
     "value": "215g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132972/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 215g",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "215g"
+    "valueAtAudit": "215g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold7/specs/",
+    "evidenceText": "重量 (g) 215 电池 电池容量 (mAh, 典型值) 4400 音频和视频",
+    "note": "已核"
    },
    {
-    "field": "影像",
-    "value": "2 亿像素主摄 + 1200 万像素超广角 + 1000 万像素长焦；前置 1000 万像素",
-    "valueAtAudit": "2 亿像素主摄 + 1200 万像素超广角 + 1000 万像素长焦；前置 1000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132972/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 2亿像素主摄 + 1200万像素超广角 + 1000万像素长焦；前置 1000万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+    "field": "容量组合",
+    "value": "12GB+256GB（官方规格页）；512GB / 1TB 版本见新闻稿升杯说明，内存容量未逐一列明",
+    "valueAtAudit": "12GB+256GB（官方规格页）；512GB / 1TB 版本见新闻稿升杯说明，内存容量未逐一列明",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold7/specs/",
+    "evidenceText": "内存(GB) 12 存储 (GB) 256 用户可用存储(GB) 218.7 网络 SIM卡 双卡 SIM size Nano-SIM卡 SIM卡类型 SIM",
+    "note": "已核（基础组合）"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2025年7月9日发布，7月25日开售",
+    "valueAtAudit": "2025年7月9日发布，7月25日开售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.samsung.com.cn/news/product/z-fold7/",
+    "evidenceText": "2025年7月9日，三星电子正式发布新一代折叠屏旗舰Galaxy Z Fold7。这款集三星精密工艺与设计、专业级影像系统与创新Galaxy AI¹技术的里程碑",
+    "note": "已核（新闻稿）"
    },
    {
     "field": "官方首发起售价",
-    "value": 13999,
-    "valueAtAudit": 13999,
-    "status": "cross_checked_secondary_source",
+    "value": "¥13,999（12GB+256GB）",
+    "valueAtAudit": "¥13,999（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.samsung.com.cn/news/product/z-fold7/",
-    "evidenceText": "首发价来源：官方发布稿/官方产品资料；价格仍需二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
+    "evidenceText": "厂商建议零售价13999元起。成功预约三星Galaxy Z Fold7的消费者，",
+    "note": "已核（新闻稿）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
    {
-    "field": "屏幕",
-    "value": "主屏 8 英寸 + 副屏 6.5 英寸 · Super AMOLED · 120Hz",
-    "valueAtAudit": "主屏 8 英寸 + 副屏 6.5 英寸 · Super AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132972/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕尺寸 主：8英寸 副：6.5英寸；屏幕材质 Super AMOLED；屏幕刷新率 120Hz",
-    "note": "2026-10-30 补录缺失参数；来源：detail.zol.com.cn。"
+    "field": "充电",
+    "reason": "三星中国官网 Z Fold7 规格页未列出充电功率（无「充电/快充」条目），新闻稿亦未给出瓦数；厂商侧无法确认。",
+    "decidedAt": "2026-12-04",
+    "decidedBy": "审计"
    }
   ]
  },
