@@ -12,7 +12,7 @@
  *
  * 版本号变了才会重建 shell 缓存；改代码时请一起改 VERSION。
  */
-const VERSION = 'v14';
+const VERSION = 'v15';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = `runtime-${VERSION}`;
 
