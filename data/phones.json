@@ -60295,119 +60295,140 @@
   "year": 2024,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸",
-  "chip": "天玑 9300",
-  "camera": "5000 万主摄 + 6400 万潜望长焦 + 5000 万超广角",
-  "battery": "等效 5000mAh（典型值，双电芯）/ 等效 4860mAh（额定值）",
-  "charging": "100W 超级闪充",
+  "display": "6.78 英寸 OLED 曲面屏 · 2780×1264 · 1–120Hz 自适应",
+  "chip": "天玑9300 移动平台",
+  "camera": "5000 万像素广角（f/1.6，23mm，OIS）+ 5000 万像素超广角（f/2.0，119°，3.5cm 微距）+ 6400 万像素潜望长焦（f/2.6，70mm，OIS）",
+  "battery": "5000mAh（典型值，双电芯等效）",
+  "charging": "100W 有线超级闪充",
   "weight": "206g（星空黑、烟云紫、白日梦想家）/ 202g（海阔天空、大漠银月）",
-  "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
-  "os": "ColorOS 14",
+  "storage": "12GB+256GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+  "os": "ColorOS（基于 Android，出厂版本以官方为准）",
   "priceCN": 3999,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
-  "selling": "标准版影像旗舰，潜望长焦下放",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价；OPPO 官网只列规格不含售价",
+  "selling": "全大核天玑9300 + 超光影三主摄 + 哈苏人像",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
-  "source": "https://www.oppo.com/cn/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+  "sourceName": "OPPO 中国官网 Find X7 参数页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2024-01",
-  "launchDateDisplay": "2024年01月",
-  "priceType": "official_launch_msrp",
+  "launchDateDisplay": "2024年1月8日发布，1月12日10:00开售（媒体口径，官网未列日期）",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
+   "16GB+256GB",
    "16GB+512GB",
    "16GB+1TB"
   ],
   "chinaOfficial": true,
   "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.oppo.com/cn/",
-  "priceSource": "https://www.oppo.com/cn/",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "priceSource": "https://m.gxfin.com/article/tech/sj/default/2024-01-09/401288.html",
+  "priceSourceName": "中国网财经 / 深圳新闻网 / 腾讯新闻（IT时报）发布会报道（口径一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正电池写法：等效 5000 mAh（典型值，双电芯）/ 等效 4860 mAh（额定值） → 等效 5000mAh（典型值，双电芯）/ 等效 4860mAh（额定值）（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：206 克（星空黑、烟云紫、白日梦想家）/ 202 克（海阔天空、大漠银月） → 206g（星空黑、烟云紫、白日梦想家）/ 202g（海阔天空、大漠银月）（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
-   "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-   "2026-10-21 自动补录完整参数：10 组 / 73 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 73 项（中关村在线参数页（第三方核验））"
+   "2026-12-05 七项硬件 + 容量组合逐项对照 OPPO 官网参数页复核（纯前端渲染，渲染后核对）",
+   "2026-12-05 OPPO 官网不公布起售价，价格取中国网财经/深圳新闻网/腾讯新闻一致的 3999 元（12GB+256GB），界面标注「媒体价」",
+   "2026-12-05 上市日期官网不列，登记豁免，媒体日期只写在展示字段、不冒充官方",
+   "2026-12-05 该机 2024-01 发布，早于国补政策，媒体给出的是首发价本身，非补贴后到手价"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "press_reported",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸",
+    "value": "6.78 英寸 OLED 曲面屏 · 2780×1264 · 1–120Hz 自适应",
+    "valueAtAudit": "6.78 英寸 OLED 曲面屏 · 2780×1264 · 1–120Hz 自适应",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7/specs/",
-    "evidenceText": "官方规格页明确列出：6.78 英寸。",
-    "valueAtAudit": "6.78 英寸",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+    "evidenceText": "规格页「显示」：尺寸 6.78 英寸（对角线）；分辨率 2780×1264 像素、450 PPI；类型 OLED 曲面屏，1～120Hz 自适应刷新率。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "天玑9300 移动平台",
+    "valueAtAudit": "天玑9300 移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+    "evidenceText": "规格页「芯片」：移动平台 天玑9300 移动平台，8 核心，最高主频 3.25GHz。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000 万像素广角（f/1.6，23mm，OIS）+ 5000 万像素超广角（f/2.0，119°，3.5cm 微距）+ 6400 万像素潜望长焦（f/2.6，70mm，OIS）",
+    "valueAtAudit": "5000 万像素广角（f/1.6，23mm，OIS）+ 5000 万像素超广角（f/2.0，119°，3.5cm 微距）+ 6400 万像素潜望长焦（f/2.6，70mm，OIS）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+    "evidenceText": "规格页「后置」：5000 万像素大底广角 ƒ/1.6、23 毫米、OIS；5000 万像素超广角 ƒ/2.0、119°、支持 3.5 厘米微距；6400 万像素超光感潜望长焦 ƒ/2.6、70 毫米、OIS。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "5000mAh（典型值，双电芯等效）",
+    "valueAtAudit": "5000mAh（典型值，双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+    "evidenceText": "规格页「电池容量」：典型容量 2500 mAh（双电芯串联设计，等效于 5000 mAh）；额定 2430 mAh（等效 4860 mAh）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 超级闪充",
+    "value": "100W 有线超级闪充",
+    "valueAtAudit": "100W 有线超级闪充",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7/specs/",
-    "evidenceText": "官方规格页明确列出：100W 超级闪充。",
-    "valueAtAudit": "100W 超级闪充",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "容量组合",
-    "value": "12GB+256GB / 16GB+256GB / 16GB+512GB",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7/specs/",
-    "evidenceText": "官方规格页明确列出：12GB+256GB / 16GB+256GB / 16GB+512GB。",
-    "valueAtAudit": "12GB+256GB / 16GB+256GB / 16GB+512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2024年01月12日",
-    "valueAtAudit": "2024年01月12日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1956/1955910/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年01月12日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 3999,
-    "valueAtAudit": 3999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+    "evidenceText": "规格页「快速充电」：100 W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "206g（星空黑、烟云紫、白日梦想家）/ 202g（海阔天空、大漠银月）",
     "valueAtAudit": "206g（星空黑、烟云紫、白日梦想家）/ 202g（海阔天空、大漠银月）",
-    "status": "corrected",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 206 克（星空黑、烟云紫、白日梦想家）/ 202 克（海阔天空、大漠银月）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+    "evidenceText": "规格页「尺寸与重量」：重量 206 克（星空黑，烟云紫，白日梦想家）、202 克（海阔天空，大漠银月）。",
+    "note": "已核"
    },
    {
-    "field": "电池",
-    "value": "等效 5000mAh（典型值，双电芯）/ 等效 4860mAh（额定值）",
-    "valueAtAudit": "等效 5000mAh（典型值，双电芯）/ 等效 4860mAh（额定值）",
-    "status": "corrected",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 等效 5000 mAh（典型值，双电芯）/ 等效 4860 mAh（额定值）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "field": "容量组合",
+    "value": "12GB+256GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+    "evidenceText": "规格页「存储」：运行内存容量 + 机身存储容量 12GB+256GB、16GB+256GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "官方未列（媒体口径：2024年1月8日发布，1月12日10:00开售）",
+    "valueAtAudit": "官方未列",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find/find-x7/specs/",
+    "evidenceText": "OPPO 官网 Find X7 参数页不含上市/开售日期字段。",
+    "note": "官方未公布，按可豁免字段处理"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,999（12GB+256GB，媒体口径）",
+    "valueAtAudit": "¥3,999（12GB+256GB，媒体口径）",
+    "status": "cross_checked_press_reports",
+    "sourceUrl": "https://m.gxfin.com/article/tech/sj/default/2024-01-09/401288.html",
+    "sourceUrls": [
+     "https://m.gxfin.com/article/tech/sj/default/2024-01-09/401288.html",
+     "https://www.sznews.com/news/content/mb/2024-01/08/content_30689396.htm",
+     "https://news.qq.com/rain/a/20240110A06SR200"
+    ],
+    "evidenceText": "中国网财经：Find X7 12GB+256GB 版本售价 3999 元（16+256 4299、16+512 4599、16+1TB 4999）；深圳新闻网：12＋256GB 售 3999 元；腾讯新闻（IT时报）：Find X7 标准版 3999 元起售，1月12日 10:00 全面开售。该机发布于国补政策之前，报道即首发价。",
+    "note": "OPPO 官网不公布起售价；三家媒体口径一致，界面标注「媒体价」"
    }
   ],
   "specs": [
@@ -60757,7 +60778,17 @@
   "specSource": "https://detail.zol.com.cn/1956/1955910/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 73,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页只列参数、不列上市与开售日期，可引用的日期只存在于媒体报道；厂商侧无官方日期，按可豁免字段处理。",
+    "decidedAt": "2026-12-05",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "oppo-n3",
