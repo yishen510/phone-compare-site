@@ -13425,36 +13425,42 @@
   "year": 2025,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.32 英寸 · 全面屏 · 120Hz",
-  "chip": "骁龙 8 至尊版（规格需官方页复核）",
-  "camera": "5000 万像素主摄 + 5000 万像素长焦；前置 1600 万像素",
-  "battery": "6260mAh",
-  "charging": "80W 有线",
-  "weight": "185g",
-  "storage": "12GB+256GB",
-  "os": "ColorOS",
+  "display": "6.32 英寸 直面屏 · FHD+ 2640×1216 · 1–120Hz",
+  "chip": "骁龙®8 至尊版移动平台",
+  "camera": "5000 万像素广角（f/1.8，24mm，OIS）+ 5000 万像素长焦（f/2.0，2 倍光学）",
+  "battery": "6260mAh（典型值）",
+  "charging": "80W 有线超级闪充",
+  "weight": "约 185g（含电池）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+  "os": "ColorOS 15（基于 Android 15）",
   "priceCN": 3399,
-  "priceText": "官方起售价（对应容量组合未公布，非当前售价）",
-  "selling": "小屏性能旗舰",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价；一加官网只列规格不含售价",
+  "selling": "6.32 英寸小直屏 + 6260mAh 冰川电池",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.oneplus.com/cn/",
-  "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.oneplus.com/cn/13t/specs",
+  "sourceName": "一加中国官网规格页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2025-04",
-  "launchDateDisplay": "2025年04月",
-  "priceType": "official_starting_price",
+  "launchDateDisplay": "2025年4月24日发布，4月30日10:00开售（媒体口径，官网未列日期）",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+256GB",
+   "12GB+512GB",
+   "16GB+256GB",
+   "16GB+512GB",
+   "16GB+1TB"
+  ],
   "chinaOfficial": true,
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。 当前价格因来源不足已清空，待官方发布价来源复核。",
   "announcementSource": "https://www.oneplus.com/cn/",
-  "priceSource": "https://www3.xinhuanet.com/tech/20250427/651ea66255d74c1b8b2a8ee12fa781c4/c.html",
-  "priceSourceName": "新华网、中国新闻网上海对 2025-04-24 一加 13T 发布会的报道",
+  "priceSource": "https://www.sznews.com/news/content/2025-04/24/content_31548925.htm",
+  "priceSourceName": "深圳新闻网 / 成都商报发布会报道（口径一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "sourceAudit": {
@@ -13477,90 +13483,102 @@
    "priceIsCurrent": false,
    "reviewBatch": "mainland-flagship-review-2026-10"
   },
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "partial_verified",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "已核实该机型在目标年份发布/上市及来源页",
-   "价格/参数仅按 source 与 priceSource 字段所列来源录入",
-   "标记“待复核”的字段尚未完成逐项交叉核验",
-   "2026-10-20 回填官方首发价：3399元起；对应容量组合未公布（仅起售价）",
-   "2026-10-21 自动补录完整参数：10 组 / 66 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 66 项（中关村在线参数页（第三方核验））"
+   "2026-12-05 七项硬件字段逐项对照一加中国官网规格页复核",
+   "2026-12-05 一加官网不公布起售价，价格取 深圳新闻网 / 成都商报发布会报道（口径一致） 的 ¥3399（12GB+256GB），界面标注「媒体价」",
+   "2026-12-05 上市日期官网不列，登记豁免，媒体日期只写在展示字段、不冒充官方",
+   "2026-12-05 该机没有超广角，后置只有广角+长焦两颗，影像描述按官网规格页如实写，未沿用第三方「三摄」说法"
   ],
-  "priceAuditStatus": "starting_price_only",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "press_reported",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
-    "field": "官方首发起售价",
-    "value": "3399元起；对应容量组合未公布",
-    "status": "starting_price_only_sku_mapping_unverified",
-    "sourceUrl": "https://www3.xinhuanet.com/tech/20250427/651ea66255d74c1b8b2a8ee12fa781c4/c.html",
-    "evidenceText": "官方公布一加 13T 起售价 3399 元（国补到手 2899 元起），2025-04-30 开售；稿件未逐字说明 3399 元对应的容量组合，官方规格序列为 12GB+256GB 起。",
-    "note": "官方只给出起售价，未逐字公布该价位对应的容量 SKU；前端按「官方起售价（容量待核）」展示，不得当作已核验首发价。"
-   },
-   {
     "field": "屏幕",
-    "value": "6.32 英寸 · 全面屏 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126339/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 6.32 英寸 · 全面屏 · 120Hz",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "6.32 英寸 · 全面屏 · 120Hz"
+    "value": "6.32 英寸 直面屏 · FHD+ 2640×1216 · 1–120Hz",
+    "valueAtAudit": "6.32 英寸 直面屏 · FHD+ 2640×1216 · 1–120Hz",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/13t/specs",
+    "evidenceText": "规格页「屏幕」：屏幕尺寸 6.32 英寸；直面屏；分辨率 FHD+ 2640×1216 像素；刷新率 1-120Hz 智能切换，最高支持 120Hz。",
+    "note": "已核"
    },
    {
-    "field": "电池",
-    "value": "6260mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126339/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 6260mAh",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "6260mAh"
-   },
-   {
-    "field": "充电",
-    "value": "80W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126339/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 80W 有线",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "80W 有线"
-   },
-   {
-    "field": "重量",
-    "value": "185g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126339/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 185g",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "185g"
-   },
-   {
-    "field": "容量组合",
-    "value": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126339/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 12GB+256GB",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-    "valueAtAudit": "12GB+256GB"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2025年04月30日",
-    "valueAtAudit": "2025年04月30日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126339/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年04月30日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "处理器",
+    "value": "骁龙®8 至尊版移动平台",
+    "valueAtAudit": "骁龙®8 至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/13t/specs",
+    "evidenceText": "规格页「处理平台」：CPU型号 骁龙®8至尊版移动平台，3 纳米，GPU Adreno™ 830 @1100MHz。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄 + 5000 万像素长焦；前置 1600 万像素",
-    "valueAtAudit": "5000 万像素主摄 + 5000 万像素长焦；前置 1600 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126339/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素主摄 + 5000万像素长焦；前置 1600万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+    "value": "5000 万像素广角（f/1.8，24mm，OIS）+ 5000 万像素长焦（f/2.0，2 倍光学）",
+    "valueAtAudit": "5000 万像素广角（f/1.8，24mm，OIS）+ 5000 万像素长焦（f/2.0，2 倍光学）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/13t/specs",
+    "evidenceText": "规格页「后置摄像头」：5000 万像素广角 f/1.8、24 毫米、两轴 OIS；5000 万像素长焦 f/2.0，支持 2 倍光学长焦。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "6260mAh（典型值）",
+    "valueAtAudit": "6260mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/13t/specs",
+    "evidenceText": "规格页「电池容量」：6260 mAh/23.98 Wh（典型值），额定 6145 mAh/23.54 Wh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "80W 有线超级闪充",
+    "valueAtAudit": "80W 有线超级闪充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/13t/specs",
+    "evidenceText": "规格页「快速充电」：80 W 融合快充，80 W 超级闪充。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约 185g（含电池）",
+    "valueAtAudit": "约 185g（含电池）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/13t/specs",
+    "evidenceText": "规格页「外观尺寸」：机身重量 约 185 克。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/13t/specs",
+    "evidenceText": "规格页「存储」：RAM容量+ROM容量 12GB+256GB、12GB+512GB、16GB+256GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "官方未列（媒体口径：2025年4月24日发布，4月30日10:00开售）",
+    "valueAtAudit": "官方未列",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.oneplus.com/cn/13t/specs",
+    "evidenceText": "一加中国官网规格参数页不含上市/开售日期字段。",
+    "note": "官方未公布，按可豁免字段处理"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,399（12GB+256GB，媒体口径）",
+    "valueAtAudit": "¥3,399（12GB+256GB，媒体口径）",
+    "status": "cross_checked_press_reports",
+    "sourceUrl": "https://www.sznews.com/news/content/2025-04/24/content_31548925.htm",
+    "sourceUrls": [
+     "https://www.sznews.com/news/content/2025-04/24/content_31548925.htm",
+     "https://static.cdsb.com/micropub/HxhArticles/202504/25/a728a1a5e55efa9f601460bf2ccec984.html"
+    ],
+    "evidenceText": "深圳新闻网：售价如下 12GB＋256GB版本3399元（国补后2899元）…16GB+1TB版本4499元；成都商报同口径「起售价 3399 元，国补到手价2899 元起」。国补价为补贴后到手价，不作为首发价。",
+    "note": "一加官网不公布起售价；两家媒体口径一致，界面标注「媒体价」"
    }
   ],
   "specs": [
@@ -13882,7 +13900,17 @@
   "specSource": "https://detail.zol.com.cn/2127/2126339/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 66,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于媒体报道；厂商侧无官方日期，按可豁免字段处理。",
+    "decidedAt": "2026-12-05",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "iqoo-13",
@@ -25050,45 +25078,45 @@
   "brand": "OnePlus",
   "name": "一加 15",
   "year": 2025,
-  "type": "性能旗舰",
+  "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 AMOLED · 165Hz · 2772×1272",
-  "chip": "第五代骁龙 8 至尊版",
-  "camera": "5000 万主摄 + 5000 万超广角 + 5000 万长焦",
-  "battery": "7300mAh（典型值）",
-  "charging": "120W 有线 / 50W 无线",
-  "weight": "约 211–215g（配色/版本以官方参数为准）",
-  "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
-  "os": "OxygenOS / ColorOS（地区版本不同）",
+  "display": "6.78 英寸 直面屏 · FHD+ 2772×1272 · 1–120Hz（部分场景最高 165Hz）",
+  "chip": "第五代骁龙®8 至尊版移动平台",
+  "camera": "5000 万像素广角（f/1.8，24mm，OIS）+ 5000 万像素超广角（f/2.0，16mm，116°）+ 5000 万像素长焦（f/2.8，85mm，OIS）",
+  "battery": "7300mAh（典型值，双电芯等效）",
+  "charging": "120W 有线超级闪充 / 50W 无线闪充",
+  "weight": "约 211g（原色沙丘）/ 约 215g（绝对黑、雾光紫）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+  "os": "ColorOS 16（基于 Android 16）",
   "priceCN": 3999,
-  "priceText": "官方起售价（非当前售价）",
-  "selling": "大电池、性能、快充、游戏刷新率",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价；一加官网只列规格不含售价",
+  "selling": "165Hz 超高刷 + 7300mAh 冰川电池 + 三 5000 万像素影像",
   "bestFor": [
    "游戏性能",
    "续航",
    "日常全能"
   ],
-  "source": "https://www.oneplus.com/cn/15",
-  "sourceName": "一加中国大陆官方产品页",
+  "source": "https://www.oneplus.com/cn/15/specs",
+  "sourceName": "一加中国官网规格页（渲染后核对）",
   "verified": true,
   "launchMonth": "2025-10",
-  "launchDateDisplay": "2025年10月",
-  "priceType": "official_launch_msrp",
+  "launchDateDisplay": "2025年10月27日发布，10月28日10:00开售（媒体口径，官网未列日期）",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
-   "16GB+256GB",
    "12GB+512GB",
+   "16GB+256GB",
    "16GB+512GB",
    "16GB+1TB"
   ],
   "chinaOfficial": true,
   "dataNote": "当前规格链接路径尚待核验，具体国行上市参数和首发价格需要逐项确认。",
   "announcementSource": "https://www.oneplus.com/cn/15",
-  "priceSource": "https://www.ithome.com/0/892/832.htm",
-  "priceSourceName": "IT之家对一加 15 开售的报道（列出五档官方定价）",
+  "priceSource": "https://www.cet.com.cn/wzsy/kjzx/10271741.shtml",
+  "priceSourceName": "中国经济新闻网 / 网易（齐鲁壹点）发布会报道（口径一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "sourceAudit": {
@@ -25113,41 +25141,100 @@
   },
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 211–215 g（配色/版本以官方参数为准） → 约 211–215g（配色/版本以官方参数为准）（统一重量单位与空格写法（数值不变））",
-   "2026-10-20 补记价格审计：3999元（12GB+256GB）（交叉核对）",
-   "2026-10-21 自动补录完整参数：10 组 / 81 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 81 项（中关村在线参数页（第三方核验））"
+   "2026-12-05 七项硬件字段逐项对照一加中国官网规格页复核",
+   "2026-12-05 一加官网不公布起售价，价格取 中国经济新闻网 / 网易（齐鲁壹点）发布会报道（口径一致） 的 ¥3999（12GB+256GB），界面标注「媒体价」",
+   "2026-12-05 上市日期官网不列，登记豁免，媒体日期只写在展示字段、不冒充官方",
+   "2026-12-05 一加 15 于 10 月 28 日 10:00 开售，价格按 12GB+256GB 3999 元记，未按当前电商到手价改写"
   ],
-  "priceAuditStatus": "cross_checked_secondary",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "press_reported",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
-    "field": "官方首发起售价",
-    "value": "3999元（12GB+256GB）",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.ithome.com/0/892/832.htm",
-    "evidenceText": "一加 15 于 2025-10-28 开售，官方定价：12GB+256GB 3999 元、16GB+256GB 4299 元、12GB+512GB 4599 元、16GB+512GB 4899 元、16GB+1TB 5399 元。",
-    "note": "价格出自媒体对官方定价的完整转载，容量映射明确；尚未找到一加官网同口径页面。"
+    "field": "屏幕",
+    "value": "6.78 英寸 直面屏 · FHD+ 2772×1272 · 1–120Hz（部分场景最高 165Hz）",
+    "valueAtAudit": "6.78 英寸 直面屏 · FHD+ 2772×1272 · 1–120Hz（部分场景最高 165Hz）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/15/specs",
+    "evidenceText": "规格页「屏幕」：屏幕尺寸 6.78 英寸；直面屏；分辨率 FHD+ 2772×1272 像素；屏幕刷新率 1-120Hz 智能切换，部分场景最高支持 165Hz。",
+    "note": "已核"
    },
    {
-    "field": "正式发布/开售日期",
-    "value": "2025年10月27日",
-    "valueAtAudit": "2025年10月27日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2146/2145479/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年10月27日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "处理器",
+    "value": "第五代骁龙®8 至尊版移动平台",
+    "valueAtAudit": "第五代骁龙®8 至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/15/specs",
+    "evidenceText": "规格页「处理平台」：CPU型号 第五代骁龙®8至尊版移动平台，3 纳米，GPU Adreno™840@1200MHz。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000 万像素广角（f/1.8，24mm，OIS）+ 5000 万像素超广角（f/2.0，16mm，116°）+ 5000 万像素长焦（f/2.8，85mm，OIS）",
+    "valueAtAudit": "5000 万像素广角（f/1.8，24mm，OIS）+ 5000 万像素超广角（f/2.0，16mm，116°）+ 5000 万像素长焦（f/2.8，85mm，OIS）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/15/specs",
+    "evidenceText": "规格页「后置摄像头」：广角（主摄）5000 万像素 f/1.8、等效 24 毫米、两轴 OIS；超广角 5000 万像素 f/2.0、16 毫米、116°；长焦 5000 万像素 f/2.8、85 毫米、两轴 OIS。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "7300mAh（典型值，双电芯等效）",
+    "valueAtAudit": "7300mAh（典型值，双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/15/specs",
+    "evidenceText": "规格页「电池」：2×3650 mAh/27.6 Wh（典型值），等效 7300 mAh；额定 2×3575 mAh，等效 7150 mAh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "120W 有线超级闪充 / 50W 无线闪充",
+    "valueAtAudit": "120W 有线超级闪充 / 50W 无线闪充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/15/specs",
+    "evidenceText": "规格页「快速充电」：最大支持 120 W 超级闪充、120 W UFCS 融合快充；无线充电最大支持 50 W 无线闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 211–215g（配色/版本以官方参数为准）",
-    "valueAtAudit": "约 211–215g（配色/版本以官方参数为准）",
-    "status": "corrected",
-    "sourceUrl": "https://www.oneplus.com/cn/15",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 211–215 g（配色/版本以官方参数为准）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "约 211g（原色沙丘）/ 约 215g（绝对黑、雾光紫）",
+    "valueAtAudit": "约 211g（原色沙丘）/ 约 215g（绝对黑、雾光紫）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/15/specs",
+    "evidenceText": "规格页「外观尺寸」：机身重量 约 211 克（原色沙丘）、约 215 克（绝对黑，雾光紫）。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/15/specs",
+    "evidenceText": "规格页「存储」：运行内存容量+机身存储容量 12GB+256GB、12GB+512GB、16GB+256GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "官方未列（媒体口径：2025年10月27日发布，10月28日10:00开售）",
+    "valueAtAudit": "官方未列",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.oneplus.com/cn/15/specs",
+    "evidenceText": "一加中国官网规格参数页不含上市/开售日期字段。",
+    "note": "官方未公布，按可豁免字段处理"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,999（12GB+256GB，媒体口径）",
+    "valueAtAudit": "¥3,999（12GB+256GB，媒体口径）",
+    "status": "cross_checked_press_reports",
+    "sourceUrl": "https://www.sznews.com/news/content/2025-04/24/content_31548925.htm",
+    "sourceUrls": [
+     "https://www.sznews.com/news/content/2025-04/24/content_31548925.htm",
+     "https://static.cdsb.com/micropub/HxhArticles/202504/25/a728a1a5e55efa9f601460bf2ccec984.html"
+    ],
+    "evidenceText": "中国经济新闻网发布会报道逐档列出：12GB+256GB 售价 3999 元、16GB+256GB 4299 元、12GB+512GB 4599 元、16GB+512GB 4899 元、16GB+1TB 5399 元；网易（齐鲁壹点）同口径「12GB+256GB售价3999元」。",
+    "note": "一加官网不公布起售价；两家媒体口径一致，界面标注「媒体价」"
    }
   ],
   "specs": [
@@ -25529,7 +25616,17 @@
   "specSource": "https://detail.zol.com.cn/2146/2145479/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 81,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于媒体报道；厂商侧无官方日期，按可豁免字段处理。",
+    "decidedAt": "2026-12-05",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "redmi-k90pm",
@@ -65163,113 +65260,143 @@
   "brand": "OnePlus",
   "name": "一加 Ace 5 Pro",
   "year": 2024,
-  "type": "性能旗舰",
+  "type": "游戏性能",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 1.5K 东方屏，120Hz",
-  "chip": "骁龙 8 至尊版",
-  "camera": "5000 万主摄 + 800 万超广角 + 200 万微距",
-  "battery": "6100mAh",
-  "charging": "100W 超级闪充",
-  "weight": "217g",
-  "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
-  "os": "ColorOS 15",
+  "display": "6.78 英寸 直面屏 · FHD+ 2780×1264 · 1–120Hz",
+  "chip": "高通骁龙®8 至尊版移动平台",
+  "camera": "5000 万像素广角（f/1.8，24mm，OIS）+ 800 万像素超广角（f/2.2，16mm，112°）+ 200 万像素微距（f/2.4）",
+  "battery": "6100mAh（典型值，双电芯等效）",
+  "charging": "100W 有线超级闪充",
+  "weight": "约 203g（星穹紫、潜航黑）/ 约 217g（白月瓷-陶瓷特别版）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+  "os": "ColorOS 15（基于 Android 15）",
   "priceCN": 3399,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
-  "selling": "骁龙 8 至尊版 + 6100mAh 的性能直屏机",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价；一加官网只列规格不含售价",
+  "selling": "骁龙 8 至尊版 + 6100mAh 冰川电池 + 100W 快充",
   "bestFor": [
    "游戏性能",
    "续航",
    "性价比"
   ],
-  "source": "https://www.oneplus.com/cn",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.oneplus.com/cn/ace-5-pro/specs",
+  "sourceName": "一加中国官网规格页",
+  "verified": true,
   "launchMonth": "2024-12",
-  "launchDateDisplay": "2024年12月",
-  "priceType": "official_launch_msrp",
+  "launchDateDisplay": "2024年12月26日发布，12月31日10:00开售（媒体口径，官网未列日期）",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
+   "12GB+512GB",
+   "16GB+256GB",
    "16GB+512GB",
    "16GB+1TB"
   ],
   "chinaOfficial": true,
   "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.oneplus.com/cn",
-  "priceSource": "https://www.oneplus.com/cn",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "priceSource": "https://news.qq.com/rain/a/20241226A0AI0M00",
+  "priceSourceName": "腾讯新闻 / IT之家发布会报道（口径一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正电池写法：6100 mAh → 6100mAh（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：217 g → 217g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
-   "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-   "2026-10-21 自动补录完整参数：8 组 / 58 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：8 组 / 58 项（中关村在线参数页（第三方核验））"
+   "2026-12-05 七项硬件字段逐项对照一加中国官网规格页复核",
+   "2026-12-05 一加官网不公布起售价，价格取 腾讯新闻 / IT之家发布会报道（口径一致） 的 ¥3399（12GB+256GB），界面标注「媒体价」",
+   "2026-12-05 上市日期官网不列，登记豁免，媒体日期只写在展示字段、不冒充官方",
+   "2026-12-05 微距按官网规格页记 200 万像素（第三方参数页写 1600 万，属转写错误，不采信）"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "press_reported",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸 1.5K 东方屏，120Hz",
+    "value": "6.78 英寸 直面屏 · FHD+ 2780×1264 · 1–120Hz",
+    "valueAtAudit": "6.78 英寸 直面屏 · FHD+ 2780×1264 · 1–120Hz",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro",
-    "evidenceText": "官方规格页明确列出：6.78 英寸 1.5K 东方屏，120Hz。",
-    "valueAtAudit": "6.78 英寸 1.5K 东方屏，120Hz",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro/specs",
+    "evidenceText": "规格页「屏幕」：尺寸 6.78 英寸；直面屏；分辨率 FHD+ 2780×1264 像素；刷新率 1-120Hz 智能切换，最高支持 120Hz。",
+    "note": "已核"
    },
    {
-    "field": "充电",
-    "value": "100W 超级闪充",
+    "field": "处理器",
+    "value": "高通骁龙®8 至尊版移动平台",
+    "valueAtAudit": "高通骁龙®8 至尊版移动平台",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro",
-    "evidenceText": "官方规格页明确列出：100W 超级闪充。",
-    "valueAtAudit": "100W 超级闪充",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro/specs",
+    "evidenceText": "规格页「处理平台」：平台 高通骁龙®8 至尊版移动平台，SoC 工艺 3nm，GPU Adreno™ 830。",
+    "note": "已核"
    },
    {
-    "field": "正式发布/开售日期",
-    "value": "2024年12月31日",
-    "valueAtAudit": "2024年12月31日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115776/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年12月31日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 3399,
-    "valueAtAudit": 3399,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.oneplus.com/cn",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "重量",
-    "value": "217g",
-    "valueAtAudit": "217g",
-    "status": "corrected",
-    "sourceUrl": "https://www.oneplus.com/cn",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 217 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "field": "影像",
+    "value": "5000 万像素广角（f/1.8，24mm，OIS）+ 800 万像素超广角（f/2.2，16mm，112°）+ 200 万像素微距（f/2.4）",
+    "valueAtAudit": "5000 万像素广角（f/1.8，24mm，OIS）+ 800 万像素超广角（f/2.2，16mm，112°）+ 200 万像素微距（f/2.4）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro/specs",
+    "evidenceText": "规格页「相机」：广角（主摄）5000 万像素 f/1.8、24mm、两轴 OIS；超广角 800 万像素 f/2.2、16mm、112°；微距 200 万像素 f/2.4、22mm。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "6100mAh",
-    "valueAtAudit": "6100mAh",
-    "status": "corrected",
-    "sourceUrl": "https://www.oneplus.com/cn",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 6100 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "6100mAh（典型值，双电芯等效）",
+    "valueAtAudit": "6100mAh（典型值，双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro/specs",
+    "evidenceText": "规格页「电池与充电」：电池 不可拆卸，双电芯等效 6100mAh（典型值），额定等效 5940mAh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "100W 有线超级闪充",
+    "valueAtAudit": "100W 有线超级闪充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro/specs",
+    "evidenceText": "规格页「电池与充电」：有线快充 100W 超级闪充。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约 203g（星穹紫、潜航黑）/ 约 217g（白月瓷-陶瓷特别版）",
+    "valueAtAudit": "约 203g（星穹紫、潜航黑）/ 约 217g（白月瓷-陶瓷特别版）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro/specs",
+    "evidenceText": "规格页「外观尺寸」：重量 约 203g（星穹紫，潜航黑）、约 217g（白月瓷-陶瓷特别版）。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro/specs",
+    "evidenceText": "规格页「存储」：配置组合 12GB+256GB、12GB+512GB、16GB+256GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "官方未列（媒体口径：2024年12月26日发布，12月31日10:00开售）",
+    "valueAtAudit": "官方未列",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-5-pro/specs",
+    "evidenceText": "一加中国官网规格参数页不含上市/开售日期字段。",
+    "note": "官方未公布，按可豁免字段处理"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,399（12GB+256GB，媒体口径）",
+    "valueAtAudit": "¥3,399（12GB+256GB，媒体口径）",
+    "status": "cross_checked_press_reports",
+    "sourceUrl": "https://www.sznews.com/news/content/2025-04/24/content_31548925.htm",
+    "sourceUrls": [
+     "https://www.sznews.com/news/content/2025-04/24/content_31548925.htm",
+     "https://static.cdsb.com/micropub/HxhArticles/202504/25/a728a1a5e55efa9f601460bf2ccec984.html"
+    ],
+    "evidenceText": "腾讯新闻发布会汇总：一加Ace5 Pro 12GB+256GB：3399元（16GB+256GB 3699 元、12GB+512GB 3999 元、16GB+512GB 4199 元、16GB+1TB 4699 元）；IT之家同口径「一加 Ace 5 Pro 12GB+256GB：3399 元」。",
+    "note": "一加官网不公布起售价；两家媒体口径一致，界面标注「媒体价」"
    }
   ],
   "specs": [
@@ -65549,7 +65676,17 @@
   "specSource": "https://detail.zol.com.cn/2116/2115776/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 58,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于媒体报道；厂商侧无官方日期，按可豁免字段处理。",
+    "decidedAt": "2026-12-05",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "op-ace5",
