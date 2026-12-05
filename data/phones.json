@@ -111530,7 +111530,8 @@
   "auditNotes": [
    "2026-10-29 新增机型：71 项参数（中关村在线，标题比对通过）",
    "2025 年 5 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 3299~3299 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+   "2026-12-05 记录国补后到手价 ¥2804.15（12GB+256GB，官方发布稿），仅作展示，不参与准入/排序/分档"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -111947,7 +111948,11 @@
     "evidenceText": "发布会/官网信息：2025年05月29日",
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    }
-  ]
+  ],
+  "subsidyPrice": 2804.15,
+  "subsidyPriceSource": "https://www.honor.com/cn/news/honor-600-launch/",
+  "subsidyPriceKind": "official",
+  "subsidyPriceNote": "荣耀官网发布稿口径：荣耀600超级版 12GB+256GB / 12GB+512GB，国补后售价 2804.15 元起"
  },
  {
   "id": "honor-play11-plus",
@@ -114698,7 +114703,8 @@
   "auditNotes": [
    "2026-10-29 新增机型：71 项参数（中关村在线，标题比对通过）",
    "2026 年 4 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 3499~3499 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+   "2026-12-05 记录国补后到手价 ¥2999（12GB+256GB，媒体口径），仅作展示，不参与准入/排序/分档"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -115115,7 +115121,11 @@
     "evidenceText": "发布会/官网信息：2026年04月03日",
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    }
-  ]
+  ],
+  "subsidyPrice": 2999,
+  "subsidyPriceSource": "https://news.qq.com/rain/a/20260401A056UY00",
+  "subsidyPriceKind": "media",
+  "subsidyPriceNote": "凤凰网科技发布会报道口径：OPPO K15 Pro+ 12GB+256GB 标准版国补价 2999 元（新浪财经同口径；该机仅公布国补价，未公布建议零售价）"
  },
  {
   "id": "oppo-reno15c",
@@ -147219,7 +147229,8 @@
   "auditNotes": [
    "2026-10-29 新增机型：68 项参数（中关村在线，标题比对通过）",
    "该机上市于 2026 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：厂商与参数站均未公布参考价，价格待核（该机上市不足一年，可能尚未开售）"
+   "价格口径说明：厂商与参数站均未公布参考价，价格待核（该机上市不足一年，可能尚未开售）",
+   "2026-12-05 记录国补后到手价 ¥2294.15（8GB+256GB，官方发布稿），仅作展示，不参与准入/排序/分档"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -147624,7 +147635,11 @@
     "evidenceText": "发布会/官网信息：2026年05月29日",
     "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
    }
-  ]
+  ],
+  "subsidyPrice": 2294.15,
+  "subsidyPriceSource": "https://www.honor.com/cn/news/honor-600-launch/",
+  "subsidyPriceKind": "official",
+  "subsidyPriceNote": "荣耀官网发布稿口径：荣耀600元气版 8GB+256GB / 12GB+256GB / 12GB+512GB，国补后售价 2294.15 元起"
  },
  {
   "id": "xiaomi-r70m-5g",

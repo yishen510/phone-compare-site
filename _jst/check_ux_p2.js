@@ -475,6 +475,53 @@ function makeDom(opts = {}) {
     dom.window.close();
   }
 
+  /* ================= ⑪ 国补后价只做展示 ================= */
+  /* 厂商只公布「国补后价」时，这个数不能当首发价（15%、500 封顶、6000 以上不参与），
+     但它是真实信息，所以单独用 subsidyPrice 展示。这里守三条：
+     ① 有值就显示「国补后 ¥X」；② 价格位仍是「未公布」，不冒充首发价；
+     ③ 不参与排序，也不改变准入（该待审的继续待审）。 */
+  console.log('\n⑪ 国补后价（subsidyPrice）');
+  {
+    const dom = makeDom();
+    await sleep(2400);
+    const { window } = dom, doc = window.document;
+    const P = window.PHONE_DATA || [];
+    const withSub = P.filter(p => p.subsidyPrice != null);
+    ok(withSub.length >= 3, '存在带国补后价的记录',
+      withSub.map(p => `${p.name} ¥${p.subsidyPrice}`).join(' | '));
+
+    const hp = P.find(x => x.id === 'honor-600-super');
+    ok(!window.PhoneEligibility.modelPassed(hp), '国补后价不影响准入（仍为待审）');
+
+    const input = doc.getElementById('searchInput');
+    input.value = 'K15 Pro+';
+    input.dispatchEvent(new window.Event('input', { bubbles: true }));
+    await sleep(320);
+    const card = doc.querySelector('#phoneGrid .phone-card');
+    const subLine = card && card.querySelector('.subsidy-line');
+    ok(subLine && /国补后\s*¥2,?999/.test(subLine.textContent.replace(/\s+/g, '')), '有国补价就显示「国补后 ¥X」', subLine ? subLine.textContent.trim() : '无');
+    const priceStrong = card && card.querySelector('.card-price strong');
+    ok(priceStrong && priceStrong.textContent.trim() === '未公布', '价格位仍写「未公布」，不拿国补价冒充首发价', priceStrong ? priceStrong.textContent.trim() : '无');
+
+    /* 排序：把全部展开后按价格升序，带国补价的机器必须落在「未公布」那一段里 */
+    input.value = '';
+    input.dispatchEvent(new window.Event('input', { bubbles: true }));
+    const expand = doc.querySelector('[data-pager="all"]');
+    if (expand && !expand.hidden) { expand.click(); await sleep(300); }
+    const sel = doc.getElementById('sortSelect');
+    sel.value = 'priceAsc';
+    sel.dispatchEvent(new window.Event('input', { bubbles: true }));
+    await sleep(500);
+    const cards = [...doc.querySelectorAll('#phoneGrid .phone-card')];
+    const names = cards.map(c => c.querySelector('h3').textContent.trim());
+    const texts = cards.map(c => c.querySelector('.card-price strong').textContent.trim());
+    const firstUnknown = texts.indexOf('未公布');
+    const subIdx = names.indexOf('荣耀 600 超级版');
+    ok(subIdx > -1 && firstUnknown > -1 && subIdx >= firstUnknown,
+      '国补后价不参与价格排序（落在未公布段）', `国补机位次 ${subIdx} / 首个未公布 ${firstUnknown}`);
+    dom.window.close();
+  }
+
   console.log(`\n${pass} 通过 / ${fail} 失败`);
   process.exit(fail ? 1 : 0);
 })();
