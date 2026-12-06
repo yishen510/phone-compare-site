@@ -191635,28 +191635,28 @@
   "year": 2026,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.9 英寸 · OLED · 120Hz",
-  "chip": "麒麟 9030S",
-  "camera": "四摄：5000 万像素超高动态 + 4000 万像素超广角 + 超大底2亿长焦；前置 1300 万像素",
-  "battery": "6000mAh",
-  "charging": "100W 有线 / 80W 无线",
-  "weight": "230.5g",
+  "display": "6.9 英寸 OLED · FHD+ 2880×1308 · 1–120Hz LTPO",
+  "chip": "麒麟9030S",
+  "camera": "5000 万像素超高动态主摄（F1.4–F4.0，OIS）+ 4000 万像素超广角（F2.2）+ 2 亿像素超大底长焦（F2.6，OIS，长焦微距）+ 第二代红枫原色；前置 1300 万像素超广角",
+  "battery": "6000mAh（典型值）",
+  "charging": "100W 有线超级快充 / 80W 无线超级快充",
+  "weight": "约 230.5g（含电池）",
   "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "HarmonyOS 6.1",
-  "priceCN": 5999,
-  "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
-  "selling": "6.9 英寸 2 亿像素长焦，100W 有线 / 80W 无线，6000mAh",
+  "priceCN": 6499,
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价；华为官网规格页不列价格",
+  "selling": "6.9 英寸大屏 + 2 亿超大底长焦 + 80W 无线快充",
   "bestFor": [
    "拍照视频",
    "长焦摄影",
    "大屏办公"
   ],
-  "source": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+  "sourceName": "华为中国官网 Pura 规格参数页",
+  "verified": true,
   "launchMonth": "2026-04",
-  "launchDateDisplay": "2026年04月20日",
-  "priceType": "third_party_reference",
+  "launchDateDisplay": "2026年4月20日发布，4月29日10:08开售（媒体口径，官网未列日期）",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -191669,18 +191669,21 @@
   "chinaOfficial": true,
   "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
   "announcementSource": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2162/2162803/",
-  "priceSourceName": "中关村在线商品页（站内参考报价）",
+  "priceSource": "https://www.ithome.com/0/941/320.htm",
+  "priceSourceName": "IT之家 / 腾讯新闻发布会汇总（口径一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 新增机型：61 项参数（中关村在线，标题比对通过）"
+   "2026-12-06 七项硬件 + 容量取值逐项对照华为官网规格页复核",
+   "2026-12-06 华为官网不公布售价，价格取 IT之家 / 腾讯新闻发布会汇总（口径一致） 的 ¥6499（12GB+256GB），界面标注「媒体价」",
+   "2026-12-06 上市日期官网不列，登记豁免；媒体日期只写在展示字段",
+   "2026-12-06 Pura 90 Pro Max 于 4 月 29 日 10:08 开售（媒体口径），官网未列日期"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "press_reported",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2162/2162803/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 61,
@@ -191984,75 +191987,98 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.9 英寸 · OLED · 120Hz",
-    "valueAtAudit": "6.9 英寸 · OLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 6.9 英寸 · OLED · 120Hz",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "6.9 英寸 OLED · FHD+ 2880×1308 · 1–120Hz LTPO",
+    "valueAtAudit": "6.9 英寸 OLED · FHD+ 2880×1308 · 1–120Hz LTPO",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "evidenceText": "规格页「屏幕」：尺寸 6.9 英寸；类型 OLED，支持 1-120 Hz LTPO 自适应刷新率、300 Hz 触控采样率；分辨率 FHD+，2880 × 1308 像素；抗反光耐刮昆仑玻璃。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "麒麟 9030S",
-    "valueAtAudit": "麒麟 9030S",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-    "evidenceText": "中关村在线参数页：处理器 麒麟 9030S",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "麒麟9030S",
+    "valueAtAudit": "麒麟9030S",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "evidenceText": "规格页「处理器」：CPU 型号 麒麟9030S。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "四摄：5000 万像素超高动态 + 4000 万像素超广角 + 超大底2亿长焦；前置 1300 万像素",
-    "valueAtAudit": "四摄：5000 万像素超高动态 + 4000 万像素超广角 + 超大底2亿长焦；前置 1300 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-    "evidenceText": "中关村在线参数页：影像 四摄：5000 万像素超高动态 + 4000 万像素超广角 + 超大底2亿长焦；前置 1300 万像素",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "5000 万像素超高动态主摄（F1.4–F4.0，OIS）+ 4000 万像素超广角（F2.2）+ 2 亿像素超大底长焦（F2.6，OIS，长焦微距）+ 第二代红枫原色；前置 1300 万像素超广角",
+    "valueAtAudit": "5000 万像素超高动态主摄（F1.4–F4.0，OIS）+ 4000 万像素超广角（F2.2）+ 2 亿像素超大底长焦（F2.6，OIS，长焦微距）+ 第二代红枫原色；前置 1300 万像素超广角",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "evidenceText": "规格页「后置摄像头」：5000 万像素超高动态摄像头（F1.4-F4.0 光圈，OIS 光学防抖）、4000 万像素超广角摄像头（F2.2 光圈）、超大底 2 亿长焦摄像头（F2.6 光圈，OIS 光学防抖，长焦微距）、第二代红枫原色摄像头；前置 1300 万像素超广角摄像头（F2.0 光圈，自动对焦）。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "6000mAh",
-    "valueAtAudit": "6000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 6000mAh",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "6000mAh（典型值）",
+    "valueAtAudit": "6000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "evidenceText": "规格页「电池」：6000 mAh（典型值），额定容量 5850 mAh，内置不可拆卸。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 有线 / 80W 无线",
-    "valueAtAudit": "100W 有线 / 80W 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 100W 有线 / 80W 无线",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "100W 有线超级快充 / 80W 无线超级快充",
+    "valueAtAudit": "100W 有线超级快充 / 80W 无线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "evidenceText": "规格页「充电」：有线充电手机支持最大超级快充 100 W（20V/5A），支持 18 W 有线反向充电；无线充电支持 80 W 华为无线超级快充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "230.5g",
-    "valueAtAudit": "230.5g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 230.5g",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "约 230.5g（含电池）",
+    "valueAtAudit": "约 230.5g（含电池）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "evidenceText": "规格页「尺寸与重量」：重量 约 230.5 g（含电池）。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB",
-    "valueAtAudit": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 12GB+256GB",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "evidenceText": "规格页「存储」：运行内存 12 GB / 16 GB RAM，机身内存 256 GB / 512 GB / 1 TB ROM；媒体逐档列出实际在售组合为 12GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB（官网不枚举组合，故组合以媒体清单为准，硬件取值来自规格页）。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年04月20日",
-    "valueAtAudit": "2026年04月20日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2162/2162803/param.shtml",
-    "evidenceText": "中关村在线参数页上市日期：2026年04月20日",
-    "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+    "value": "官方未列（媒体口径：2026年4月20日发布，4月29日10:08开售）",
+    "valueAtAudit": "官方未列",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-pro-max/specs/",
+    "evidenceText": "华为官网规格页不含上市/开售日期字段。",
+    "note": "官方未公布，按可豁免字段处理"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥6,499（12GB+256GB，媒体口径）",
+    "valueAtAudit": "¥6,499（12GB+256GB，媒体口径）",
+    "status": "cross_checked_press_reports",
+    "sourceUrl": "https://www.ithome.com/0/941/320.htm",
+    "sourceUrls": [
+     "https://www.ithome.com/0/941/320.htm",
+     "https://news.qq.com/rain/a/20260420A06P2A00"
+    ],
+    "evidenceText": "IT之家：Pura 90 Pro Max 亦是四个版本，售价分别为 6499 元、6999 元、7499 元、8499 元；腾讯新闻同口径列出 Pura 90 Pro Max 12GB+256GB——6499元。",
+    "note": "华为官网不公布售价；两家媒体口径一致，界面标注「媒体价」"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "华为官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于媒体报道；厂商侧无官方日期，按可豁免字段处理。",
+    "decidedAt": "2026-12-06",
+    "decidedBy": "审计"
    }
   ]
  },
