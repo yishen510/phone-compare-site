@@ -6430,7 +6430,7 @@
   "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
   "os": "HarmonyOS 6",
   "priceCN": 5499,
-  "priceText": "官方发布会起售价，非当前售价",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "Mate 系列标准旗舰",
   "bestFor": [
    "游戏性能",
@@ -6445,7 +6445,12 @@
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+256GB",
+   "12GB+512GB",
+   "16GB+256GB",
+   "16GB+512GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
@@ -6453,12 +6458,13 @@
   "priceSourceName": "华为官网发布会页面（产品卡「￥起」）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 硬件八项对照华为官网规格页，价格取同站发布会页产品卡「￥起」",
-   "2026-12-04 两个来源同属厂商官网，未使用媒体价档"
+   "2026-12-04 两个来源同属厂商官网，未使用媒体价档",
+   "2026-12-07 体检收口：报价档按「最小容量组合」确认为 12GB+256GB（原为空缺/『None』）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -6857,12 +6863,12 @@
    },
    {
     "field": "官方首发起售价",
-    "value": "¥5,499",
-    "valueAtAudit": "¥5,499",
+    "value": "¥5,499（12GB+256GB）",
+    "valueAtAudit": "¥5,499（12GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/press/events/2025/huawei-mate-80-series-mate-x7-and-all-scenario-new-product-launch-event/",
-    "evidenceText": "HUAWEI Mate 80 … ￥5499 起",
-    "note": "发布会产品卡价格"
+    "evidenceText": "HUAWEI Mate 80 … ￥5499 起｜报价档口径：页面只写「5499 起」未点明档位，按 2026-12-07 用户确认的「起售价对应最小容量组合」取 12GB+256GB（此档位对应关系为人工确认，非页面原文）",
+    "note": "已核（价格来自官方页；档位对应关系按最小组合口径人工确认）"
    }
   ],
   "eligibleForRanking": true,
@@ -9184,7 +9190,11 @@
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+256GB",
+   "16GB+512GB",
+   "16GB+1TB"
+  ],
   "chinaOfficial": true,
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
@@ -9192,13 +9202,14 @@
   "priceSourceName": "荣耀官网 Magic V5 发布稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段逐项对照荣耀官方规格页复核（数值前端注入，渲染后核对）",
    "2026-12-04 电池容量按存储版本区分：16GB+1TB 为 6100mAh，其余 5820mAh",
-   "2026-12-04 价格与日期取自官方发布稿：8999 元起，2025-07-02 发布 / 07-04 开售"
+   "2026-12-04 价格与日期取自官方发布稿：8999 元起，2025-07-02 发布 / 07-04 开售",
+   "2026-12-07 体检收口：报价档按「最小容量组合」确认为 12GB+256GB（原为空缺/『None』）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -9608,8 +9619,8 @@
     "valueAtAudit": "¥8,999（12GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v5-launch/",
-    "evidenceText": "发布稿：荣耀Magic V5 售价8999元起。",
-    "note": "已核"
+    "evidenceText": "发布稿：荣耀Magic V5 售价8999元起。｜报价档口径：页面只写「8999 起」未点明档位，按 2026-12-07 用户确认的「起售价对应最小容量组合」取 12GB+256GB（此档位对应关系为人工确认，非页面原文）",
+    "note": "已核（价格来自官方页；档位对应关系按最小组合口径人工确认）"
    }
   ],
   "fieldExemptions": [],
@@ -9647,7 +9658,12 @@
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+256GB",
+   "12GB+512GB",
+   "16GB+512GB",
+   "16GB+1TB"
+  ],
   "chinaOfficial": true,
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
   "announcementSource": "https://www.honor.com/cn/news/honor-magic-v6-launch/",
@@ -9655,12 +9671,13 @@
   "priceSourceName": "荣耀官网 Magic V6 发布稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段逐项对照厂商官方页面复核，来源与原文证据写入 fieldAudit",
-   "2026-12-04 价格口径：官方首发起售价 8999 元，非当前售价"
+   "2026-12-04 价格口径：官方首发起售价 8999 元，非当前售价",
+   "2026-12-07 体检收口：报价档按「最小容量组合」确认为 12GB+256GB（原为空缺/『None』）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -10070,8 +10087,8 @@
     "valueAtAudit": "¥8,999（12GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v6-launch/",
-    "evidenceText": "发布稿：荣耀Magic V6 售价8999元起。",
-    "note": "已核"
+    "evidenceText": "发布稿：荣耀Magic V6 售价8999元起。｜报价档口径：页面只写「8999 起」未点明档位，按 2026-12-07 用户确认的「起售价对应最小容量组合」取 12GB+256GB（此档位对应关系为人工确认，非页面原文）",
+    "note": "已核（价格来自官方页；档位对应关系按最小组合口径人工确认）"
    }
   ],
   "fieldExemptions": [],
@@ -28512,7 +28529,7 @@
   "year": 2025,
   "type": "顶级全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.9 英寸 · 双层 OLED · 1-120Hz",
+  "display": "6.9 英寸 · 双层 OLED · 1-120Hz · 2848×1320",
   "chip": "麒麟9030 Pro",
   "camera": "5000 万主摄 + 4000 万超广角 + 5000 万微距长焦 + 5000 万超长焦 + 红枫原色",
   "battery": "6000mAh",
@@ -28554,19 +28571,20 @@
   "auditNotes": [
    "2026-10-21 按华为官网规格页补录：7 组 / 26 项（厂商官方；ZOL 仅有「风驰版」，未采用）",
    "2026-10-21 回扫剔除误匹配参数（来源页非手机或型号不符）：HUAWEI Mate 80 Pro Max 鍙傛暟瑙勬牸 - 鍗庝负瀹樼綉",
-   "2026-10-23 重新录入华为官网规格（审计脚本按 GBK 解码官网 UTF-8 页面导致误删，已修正规则）"
+   "2026-10-23 重新录入华为官网规格（审计脚本按 GBK 解码官网 UTF-8 页面导致误删，已修正规则）",
+   "2026-12-07 体检补分辨率：6.9 英寸 · 双层 OLED · 1-120Hz → 6.9 英寸 · 双层 OLED · 1-120Hz · 2848×1320（取自官方规格页原文）"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.9 英寸 · 双层 OLED · 1-120Hz",
-    "valueAtAudit": "6.9 英寸 · 双层 OLED · 1-120Hz",
+    "value": "6.9 英寸 · 双层 OLED · 1-120Hz · 2848×1320",
+    "valueAtAudit": "6.9 英寸 · 双层 OLED · 1-120Hz · 2848×1320",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max/specs/",
-    "evidenceText": "华为官网规格页：6.9 英寸 · 双层 OLED · 1-120Hz",
-    "note": "2026-10-21 厂商官方规格页录入"
+    "evidenceText": "华为官网规格页：6.9 英寸 · 双层 OLED · 1-120Hz（2026-12-07 体检补：官网规格页给出分辨率 2848×1320）",
+    "note": "已核（分辨率补自官网规格页）"
    },
    {
     "field": "处理器",
@@ -101154,7 +101172,7 @@
   "year": 2026,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.39 英寸 OLED · 120Hz（16:10 阔直板）",
+  "display": "6.39 英寸 OLED · 120Hz（16:10 阔直板） · 2232×1320",
   "chip": "麒麟 9030S",
   "camera": "2 亿像素超聚光主摄（F1.8，OIS）+ 3.7 倍光学潜望长焦，前置 5000 万",
   "battery": "7000mAh（典型值；额定 6815mAh）",
@@ -101198,7 +101216,8 @@
    "2026-10-29 新增机型：45 项参数（中关村在线，标题比对通过）",
    "9 月 7 日发布、9 月 9 日 10:08 开售；5999 / 6999 / 8499 对应 256GB / 512GB / 1TB，取自华为官网产品页与发布会报道。",
    "ZOL 参数页把该机误标为折叠屏（列出「折叠尺寸」与 3.5 英寸副屏，疑似沿用上代 Pura X 模板），且系统写成 HarmonyOS 5.0.1、上市日期写成 8 月 28 日；本站按华为官网规格页取单屏 6.39 英寸、HarmonyOS 7.0、9 月 9 日开售。",
-   "参数表整组来自华为官网规格页（非 ZOL），因此参数条目数以官网列项为准。"
+   "参数表整组来自华为官网规格页（非 ZOL），因此参数条目数以官网列项为准。",
+   "2026-12-07 体检补分辨率：6.39 英寸 OLED · 120Hz（16:10 阔直板） → 6.39 英寸 OLED · 120Hz（16:10 阔直板） · 2232×1320（取自官方规格页原文）"
   ],
   "priceAuditStatus": "official_source_present",
   "parameterAuditStatus": "partial",
@@ -101486,12 +101505,12 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.39 英寸 OLED · 120Hz（16:10 阔直板）",
-    "valueAtAudit": "6.39 英寸 OLED · 120Hz（16:10 阔直板）",
+    "value": "6.39 英寸 OLED · 120Hz（16:10 阔直板） · 2232×1320",
+    "valueAtAudit": "6.39 英寸 OLED · 120Hz（16:10 阔直板） · 2232×1320",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/pura-x-view/specs/",
-    "evidenceText": "参数表/官方页：屏幕 6.39 英寸 OLED · 120Hz（16:10 阔直板）",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "evidenceText": "参数表/官方页：屏幕 6.39 英寸 OLED · 120Hz（16:10 阔直板）（2026-12-07 体检补：官网规格页给出分辨率 2232×1320）",
+    "note": "已核（分辨率补自官网规格页）"
    },
    {
     "field": "处理器",
@@ -118889,7 +118908,7 @@
   "year": 2026,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 · OLED · 120Hz",
+  "display": "6.7 英寸 · OLED · 120Hz · 2412×1080",
   "chip": "麒麟8020A",
   "camera": "5000 万像素 RYYB超感知；前置 3200 万像素",
   "battery": "6100mAh",
@@ -118930,7 +118949,8 @@
    "2026-10-30 补参数（存储组合）：6GB+128GB / 6GB+256GB / 6GB+512GB；来源 https://product.pconline.com.cn/mobile/huawei/3013322_detail.html",
    "2026-10-29 新增机型：59 项参数（中关村在线，标题比对通过）",
    "2026 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 2199~2699 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+   "2026-12-07 体检补分辨率：6.7 英寸 · OLED · 120Hz → 6.7 英寸 · OLED · 120Hz · 2412×1080（取自官方规格页原文）"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -119229,12 +119249,12 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 OLED",
-    "valueAtAudit": "6.7 英寸 OLED",
+    "value": "6.7 英寸 · OLED · 120Hz · 2412×1080",
+    "valueAtAudit": "6.7 英寸 · OLED · 120Hz · 2412×1080",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
-    "evidenceText": "华为官网规格页对应分组原文：6.7 英寸 OLED",
-    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
+    "evidenceText": "华为官网规格页对应分组原文：6.7 英寸 OLED（2026-12-07 体检补：官网规格页给出分辨率 2412×1080）",
+    "note": "已核（分辨率补自官网规格页）"
    },
    {
     "field": "处理器",
@@ -119757,7 +119777,7 @@
   "year": 2026,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.84 英寸 · OLED · 120Hz",
+  "display": "6.84 英寸 · OLED · 120Hz · 2756×1272",
   "chip": "麒麟8020A",
   "camera": "5000 万像素 RYYB 超感知；前置 800 万像素",
   "battery": "8800mAh",
@@ -119800,7 +119820,8 @@
    "2026-10-30 补参数（存储组合）：128GB / 256GB / 512GB（运存未收录）；来源 https://product.pconline.com.cn/mobile/huawei/3013342_detail.html",
    "2026-10-29 新增机型：60 项参数（中关村在线，标题比对通过）",
    "2026 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1999~2899 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+   "2026-12-07 体检补分辨率：6.84 英寸 · OLED · 120Hz → 6.84 英寸 · OLED · 120Hz · 2756×1272（取自官方规格页原文）"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -120103,12 +120124,12 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.84 英寸 OLED",
-    "valueAtAudit": "6.84 英寸 OLED",
+    "value": "6.84 英寸 · OLED · 120Hz · 2756×1272",
+    "valueAtAudit": "6.84 英寸 · OLED · 120Hz · 2756×1272",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
-    "evidenceText": "华为官网规格页对应分组原文：6.84 英寸 OLED",
-    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
+    "evidenceText": "华为官网规格页对应分组原文：6.84 英寸 OLED（2026-12-07 体检补：官网规格页给出分辨率 2756×1272）",
+    "note": "已核（分辨率补自官网规格页）"
    },
    {
     "field": "处理器",
@@ -122555,7 +122576,7 @@
   "year": 2026,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.67 英寸 · LCD",
+  "display": "6.67 英寸 · LCD · 1604×720",
   "chip": "麒麟 8000A",
   "camera": "5000 万像素主摄；前置 800 万像素",
   "battery": "6620mAh",
@@ -122598,7 +122619,8 @@
    "2026-10-30 补参数（存储组合）：128GB / 256GB（运存未收录）；来源 https://product.pconline.com.cn/mobile/huawei/2850631_detail.html",
    "2026-10-29 新增机型：52 项参数（中关村在线，标题比对通过）",
    "2026 年 3 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1599~1599 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+   "2026-12-07 体检补分辨率：6.67 英寸 · LCD → 6.67 英寸 · LCD · 1604×720（取自官方规格页原文）"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -122869,12 +122891,12 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.67 英寸",
-    "valueAtAudit": "6.67 英寸",
+    "value": "6.67 英寸 · LCD · 1604×720",
+    "valueAtAudit": "6.67 英寸 · LCD · 1604×720",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
-    "evidenceText": "华为官网规格页对应分组原文：6.67 英寸",
-    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
+    "evidenceText": "华为官网规格页对应分组原文：6.67 英寸（2026-12-07 体检补：官网规格页给出分辨率 1604×720）",
+    "note": "已核（分辨率补自官网规格页）"
    },
    {
     "field": "处理器",
@@ -123821,7 +123843,7 @@
   "year": 2026,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.67 英寸 · LCD",
+  "display": "6.67 英寸 · LCD · 1604×720",
   "chip": "麒麟8000",
   "camera": "5000 万像素主摄；前置 800 万像素",
   "battery": "6620mAh",
@@ -123864,7 +123886,8 @@
    "2026-10-30 补参数（存储组合）：128GB / 256GB（运存未收录）；来源 https://product.pconline.com.cn/mobile/huawei/2844451_detail.html",
    "2026-10-29 新增机型：52 项参数（中关村在线，标题比对通过）",
    "2026 年 3 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1719~1719 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+   "2026-12-07 体检补分辨率：6.67 英寸 · LCD → 6.67 英寸 · LCD · 1604×720（取自官方规格页原文）"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -124135,12 +124158,12 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.67 英寸",
-    "valueAtAudit": "6.67 英寸",
+    "value": "6.67 英寸 · LCD · 1604×720",
+    "valueAtAudit": "6.67 英寸 · LCD · 1604×720",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
-    "evidenceText": "华为官网规格页对应分组原文：6.67 英寸",
-    "note": "2026-12-02 补核：由厂商规格页逐项确认。"
+    "evidenceText": "华为官网规格页对应分组原文：6.67 英寸（2026-12-07 体检补：官网规格页给出分辨率 1604×720）",
+    "note": "已核（分辨率补自官网规格页）"
    },
    {
     "field": "处理器",
@@ -210516,7 +210539,7 @@
   "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB / 12GB+1TB",
   "os": "ColorOS 17.0",
   "priceCN": 3599,
-  "priceText": "官方起售价（对应容量组合未公布，非当前售价）",
+  "priceText": "官方首发起售价（8GB+256GB），非当前售价",
   "selling": "8000mAh 大电池 + 5000万全焦段四摄 + 6秒长实况",
   "bestFor": "[\"长续航\", \"人像拍照\", \"日常全能\"]",
   "source": "https://www.oppo.com/cn/smartphones/series-reno/reno17/specs/",
@@ -210541,13 +210564,14 @@
   "priceSourceName": "北京商报（11月16日发布会报道，含四档价格）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "首发价 SKU 映射完成前不触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-11-21 新增待审核记录；硬件九项按 OPPO 官方规格页录入",
    "上市官方价3599起来自 OPPO 官网机型对比页，但未给容量SKU映射",
-   "发布/开售日期仅有权威媒体来源，未找到厂商发布稿"
+   "发布/开售日期仅有权威媒体来源，未找到厂商发布稿",
+   "2026-12-07 体检收口：报价档按「最小容量组合」确认为 8GB+256GB（原为空缺/『None』）"
   ],
   "priceAuditStatus": "starting_price_only",
   "parameterAuditStatus": "partial",
@@ -210610,8 +210634,8 @@
    },
    {
     "field": "容量组合",
-    "value": "8+256/12+256/12+512/12+1TB",
-    "valueAtAudit": "8+256/12+256/12+512/12+1TB",
+    "value": "8GB+256GB / 12GB+256GB / 12GB+512GB / 12GB+1TB",
+    "valueAtAudit": "8GB+256GB / 12GB+256GB / 12GB+512GB / 12GB+1TB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno17/specs/",
     "evidenceText": "官方规格页存储栏",
@@ -210628,12 +210652,12 @@
    },
    {
     "field": "官方首发起售价",
-    "value": 3599,
-    "valueAtAudit": 3599,
+    "value": "¥3,599（8GB+256GB）",
+    "valueAtAudit": "¥3,599（8GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/product-compare",
-    "evidenceText": "OPPO 官网机型对比页原文「Reno17 … 上市官方价：¥3599起」（该页由前端渲染，静态 HTML 内无此文本，需浏览器渲染后读取）",
-    "note": "2026-12-01 补核：厂商官网直接标价，替换媒体转述。"
+    "evidenceText": "OPPO 官网机型对比页原文「Reno17 … 上市官方价：¥3599起」（该页由前端渲染，静态 HTML 内无此文本，需浏览器渲染后读取）｜报价档口径：页面只写「3599 起」未点明档位，按 2026-12-07 用户确认的「起售价对应最小容量组合」取 8GB+256GB（此档位对应关系为人工确认，非页面原文）",
+    "note": "已核（价格来自官方页；档位对应关系按最小组合口径人工确认）"
    }
   ],
   "specs": [
@@ -210709,7 +210733,7 @@
   "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "ColorOS 17.0",
   "priceCN": 4199,
-  "priceText": "官方起售价（对应容量组合未公布，非当前售价）",
+  "priceText": "官方首发起售价（8GB+256GB），非当前售价",
   "selling": "2亿像素主摄 + 6.32英寸小直屏 + 6秒长实况",
   "bestFor": "[\"人像拍照\", \"小屏手感\", \"日常全能\"]",
   "source": "https://www.oppo.com/cn/smartphones/series-reno/reno17-pro/specs/",
@@ -210733,13 +210757,14 @@
   "priceSourceName": "北京商报（11月16日发布会报道，含三档价格）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "首发价 SKU 映射完成前不触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-11-21 新增待审核记录；硬件按 OPPO 官方规格页录入",
    "营销页只写跑分，规格页确认处理器为天玑8550 SUPER",
-   "媒体写7200mAh为误，官方7250/7020"
+   "媒体写7200mAh为误，官方7250/7020",
+   "2026-12-07 体检收口：报价档按「最小容量组合」确认为 8GB+256GB（原为空缺/『None』）"
   ],
   "priceAuditStatus": "starting_price_only",
   "parameterAuditStatus": "partial",
@@ -210802,8 +210827,8 @@
    },
    {
     "field": "容量组合",
-    "value": "8+256/12+256/12+512",
-    "valueAtAudit": "8+256/12+256/12+512",
+    "value": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+256GB / 12GB+256GB / 12GB+512GB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno17-pro/specs/",
     "evidenceText": "官方规格页存储栏",
@@ -210820,12 +210845,12 @@
    },
    {
     "field": "官方首发起售价",
-    "value": 4199,
-    "valueAtAudit": 4199,
+    "value": "¥4,199（8GB+256GB）",
+    "valueAtAudit": "¥4,199（8GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/product-compare",
-    "evidenceText": "OPPO 官网机型对比页原文「Reno17 Pro … 上市官方价：¥4199起」（该页由前端渲染，需浏览器读取）",
-    "note": "2026-12-02 补核：厂商官网直接标价。"
+    "evidenceText": "OPPO 官网机型对比页原文「Reno17 Pro … 上市官方价：¥4199起」（该页由前端渲染，需浏览器读取）｜报价档口径：页面只写「4199 起」未点明档位，按 2026-12-07 用户确认的「起售价对应最小容量组合」取 8GB+256GB（此档位对应关系为人工确认，非页面原文）",
+    "note": "已核（价格来自官方页；档位对应关系按最小组合口径人工确认）"
    }
   ],
   "specs": [
@@ -210901,7 +210926,7 @@
   "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "HarmonyOS 7.0",
   "priceCN": 5699,
-  "priceText": "官方标价（限时优惠5499起，不作首发价）",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "鸿蒙AI手机，阔直板形态，系统级AI屏",
   "bestFor": "[\"AI体验\", \"长续航\", \"大屏影音\"]",
   "source": "https://consumer.huawei.com/cn/osta/phones/o1-pro/specs/",
@@ -210926,13 +210951,14 @@
   "priceSourceName": "证券时报网（发布会报道）+ 华为商城标价",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "首发价 SKU 映射完成前不触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-11-21 新增待审核记录；硬件按华为官方规格页录入",
    "商城标价5699/6699/7499/8999；限时优惠200元不记作首发价",
-   "华为商城只写上市到月，未找到精确到日的官方公告"
+   "华为商城只写上市到月，未找到精确到日的官方公告",
+   "2026-12-07 体检收口：报价档按「最小容量组合」确认为 12GB+256GB（原为空缺/『None』）"
   ],
   "priceAuditStatus": "starting_price_only",
   "parameterAuditStatus": "partial",
@@ -210995,8 +211021,8 @@
    },
    {
     "field": "容量组合",
-    "value": "12+256/12+512/16+512/16+1TB",
-    "valueAtAudit": "12+256/12+512/16+512/16+1TB",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vmall.com/product/comdetail/index.html?prdId=10086155242482",
     "evidenceText": "华为商城购买页可选版本",
@@ -211013,12 +211039,12 @@
    },
    {
     "field": "官方首发起售价",
-    "value": 5699,
-    "valueAtAudit": 5699,
+    "value": "¥5,699（12GB+256GB）",
+    "valueAtAudit": "¥5,699（12GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/osta/phones/o1-pro/",
-    "evidenceText": "华为官网产品页原文「¥ 5699 * 起」",
-    "note": "2026-12-01 补核：官网产品页直接标价，替换媒体交叉核对。"
+    "evidenceText": "华为官网产品页原文「¥ 5699 * 起」｜报价档口径：页面只写「5699 起」未点明档位，按 2026-12-07 用户确认的「起售价对应最小容量组合」取 12GB+256GB（此档位对应关系为人工确认，非页面原文）",
+    "note": "已核（价格来自官方页；档位对应关系按最小组合口径人工确认）"
    }
   ],
   "specs": [
@@ -211720,10 +211746,10 @@
   "battery": "6200mAh（典型）/ 6025mAh（额定）",
   "charging": "66W 有线超级快充 / 50W 无线超级快充 / 支持无线反向充电",
   "weight": "约 237g（标准版）/ 约 239g（典藏版）",
-  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 16GB+2TB（后三档为典藏版）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 16GB+2TB",
   "os": "HarmonyOS 7.0",
   "priceCN": 12999,
-  "priceText": "官方起售价（12GB+256GB，非当前售价）",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "8.2 英寸内屏 + 4.2mm 展开厚度 + 麒麟 9050 Pro + 双 5000 万潜望影像",
   "bestFor": [
    "大屏办公",
@@ -211744,7 +211770,7 @@
    "12GB+512GB",
    "16GB+512GB",
    "16GB+1TB",
-   "16GB+2TB（后三档为典藏版）"
+   "16GB+2TB"
   ],
   "chinaOfficial": true,
   "dataNote": "2026-11-25 新增待审核目录记录。硬件按华为官方规格页录入；日期与逐档价格厂商官网未完整公开，按权威媒体口径记账并标注。整机待审核，不进入正式排名或推荐。",
@@ -211753,7 +211779,7 @@
   "priceSourceName": "华为官方产品页（起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "需官方公布容量档位与价格对应关系后再触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
@@ -211761,7 +211787,9 @@
    "发布日期与开售时间厂商官网未标注，按新华网/深圳新闻网记为 cross_checked_secondary_source",
    "X8 官方原文防尘抗水为 IP58、IP59（不是媒体常写的 IP68），按原文录入",
    "90 Air 官方规格页全文无刷新率字样，不填；媒体口径未采信",
-   "两款官网商城为预售页，逐档价格需以发布稿/权威媒体口径为准"
+   "两款官网商城为预售页，逐档价格需以发布稿/权威媒体口径为准",
+   "2026-12-07 体检收口：报价档按「最小容量组合」确认为 12GB+256GB（原为空缺/『None』）",
+   "2026-12-07 容量组合中附注「后三档为典藏版」，已从档位里拆出，数字档位保留 5 个"
   ],
   "priceAuditStatus": "cross_checked_sku_mapping",
   "parameterAuditStatus": "partial",
@@ -211824,8 +211852,8 @@
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 16GB+2TB（后三档为典藏版）",
-    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 16GB+2TB（后三档为典藏版）",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 16GB+2TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 16GB+2TB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
     "evidenceText": "官方规格页「存储」分组原文",
@@ -211842,12 +211870,12 @@
    },
    {
     "field": "官方首发起售价",
-    "value": 12999,
-    "valueAtAudit": 12999,
+    "value": "¥12,999（12GB+256GB）",
+    "valueAtAudit": "¥12,999（12GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/",
-    "evidenceText": "华为官网产品页原文「¥ 12999 * 起」",
-    "note": "2026-12-02 补核：厂商官网直接标价。"
+    "evidenceText": "华为官网产品页原文「¥ 12999 * 起」｜报价档口径：页面只写「12999 起」未点明档位，按 2026-12-07 用户确认的「起售价对应最小容量组合」取 12GB+256GB（此档位对应关系为人工确认，非页面原文）",
+    "note": "已核（价格来自官方页；档位对应关系按最小组合口径人工确认）"
    }
   ],
   "specs": [
@@ -211942,7 +211970,7 @@
   "storage": "12GB+256GB / 12GB+512GB",
   "os": "HarmonyOS 7.0",
   "priceCN": 4999,
-  "priceText": "官方起售价（对应容量组合未公布，非当前售价）",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "6.58mm 机身 + 7 英寸大屏 + 6500mAh 电池，华为最薄 Mate 直板机",
   "bestFor": [
    "大屏办公",
@@ -211969,7 +211997,7 @@
   "priceSourceName": "华为官方产品页（起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "需官方公布容量档位与价格对应关系后再触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
@@ -211977,7 +212005,8 @@
    "发布日期与开售时间厂商官网未标注，按新华网/深圳新闻网记为 cross_checked_secondary_source",
    "X8 官方原文防尘抗水为 IP58、IP59（不是媒体常写的 IP68），按原文录入",
    "90 Air 官方规格页全文无刷新率字样，不填；媒体口径未采信",
-   "两款官网商城为预售页，逐档价格需以发布稿/权威媒体口径为准"
+   "两款官网商城为预售页，逐档价格需以发布稿/权威媒体口径为准",
+   "2026-12-07 体检收口：报价档按「最小容量组合」确认为 12GB+256GB（原为空缺/『None』）"
   ],
   "priceAuditStatus": "starting_price_only",
   "parameterAuditStatus": "partial",
@@ -212058,12 +212087,12 @@
    },
    {
     "field": "官方首发起售价",
-    "value": 4999,
-    "valueAtAudit": 4999,
+    "value": "¥4,999（12GB+256GB）",
+    "valueAtAudit": "¥4,999（12GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-air/",
-    "evidenceText": "华为官网产品页原文「¥ 4999 * 起」",
-    "note": "2026-12-02 补核：厂商官网直接标价。"
+    "evidenceText": "华为官网产品页原文「¥ 4999 * 起」｜报价档口径：页面只写「4999 起」未点明档位，按 2026-12-07 用户确认的「起售价对应最小容量组合」取 12GB+256GB（此档位对应关系为人工确认，非页面原文）",
+    "note": "已核（价格来自官方页；档位对应关系按最小组合口径人工确认）"
    }
   ],
   "specs": [
