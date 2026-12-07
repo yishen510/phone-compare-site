@@ -195,8 +195,9 @@ const ok = (c, n, d) => { if (c) { pass++; console.log('  PASS ' + n + (d ? '  �
     await sleep(500);
 
     const q = d.getElementById('searchInput');
-    /* 用「Magic」而不是「Magic9」：3 台结果时三甲与列表完全重复，按设计不显示 */
-    q.value = 'Magic';
+    /* 用「Magic V」而不是「Magic」：后者现在有 30+ 台结果，三甲按设计不显示；
+       「Magic V」约 5–8 台，既能触发区块又不会与列表完全重复（3 台以内也不显示） */
+    q.value = 'Magic V';
     q.dispatchEvent(new w.Event('input', { bubbles: true }));
     await sleep(900);
     ok(!box.hidden, '缩小到少量结果后出现', d.getElementById('resultCount').textContent + ' 台');

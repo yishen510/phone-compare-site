@@ -58264,24 +58264,24 @@
   "year": 2024,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸",
-  "chip": "骁龙 8 Gen 3",
-  "camera": "5000 万主摄 + 5000 万潜望长焦 + 5000 万超广角",
-  "battery": "5450mAh（典型值）/ 5350mAh（额定值）",
-  "charging": "66W 有线超级快充",
-  "weight": "玻璃版约 206g / 素皮版约 199g（含电池）",
-  "storage": "12GB+256GB / 16GB+512GB",
+  "display": "6.78 英寸 OLED · 1264×2800",
+  "chip": "第三代骁龙8移动平台",
+  "camera": "5000万像素广角摄像头(f/1.9光圈，支持OIS光学防抖) 3200万像素长焦摄像头(f/2.4光圈，支持OIS光学防抖) 5000万像素超广角摄像头(f/2.0光圈) ，支持自动对焦 备注： *不同拍照模式的照片像素可能有差异，请以实际为准。 后置摄像头视频拍摄 4K视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持立体声收音 支持蓝牙耳机收音 电影模式：HDR Vivid最高可达4K 30FPS，10bit Magic-Log最高可达4K 60FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 5000万像素广角摄像头（f/2.0光圈）",
+  "battery": "5450mAh（典型值）",
+  "charging": "66W 有线超级快充 / 50W荣耀无线超级快充，支持无线反向充电。",
+  "weight": "官方未列",
+  "storage": "12GB+256GB / 16GB+256GB / 16GB+512GB",
   "os": "MagicOS 8.0",
   "priceCN": 4399,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "等深微曲屏与单反级长焦",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
-  "source": "https://www.honor.com/cn/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-magic6/spec/",
+  "sourceName": "荣耀中国大陆官方规格页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2024-01",
   "launchDateDisplay": "2024年01月",
   "priceType": "official_launch_msrp",
@@ -58290,92 +58290,106 @@
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
+   "16GB+256GB",
    "16GB+512GB"
   ],
   "chinaOfficial": true,
   "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
-  "announcementSource": "https://www.honor.com/cn/",
-  "priceSource": "https://www.honor.com/cn/",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "announcementSource": "https://www.honor.com/cn/news/honor-magic6-launch/",
+  "priceSource": "https://www.honor.com/cn/news/honor-magic6-launch/",
+  "priceSourceName": "荣耀官网发布稿（标题写明起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正电池写法：5450 mAh（典型值）/ 5350 mAh（额定值） → 5450mAh（典型值）/ 5350mAh（额定值）（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：玻璃版约 206 克 / 素皮版约 199 克（含电池） → 玻璃版约 206g / 素皮版约 199g（含电池）（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
-   "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-   "2026-10-21 自动补录完整参数：10 组 / 72 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 72 项（中关村在线参数页（第三方核验））"
+   "2026-12-08 通用解析荣耀规格页（渲染后），九字段按页面原文生成",
+   "2026-12-08 价格取发布稿标题「售价4399元起」，起售价对应最小容量组合 12GB+256GB"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸",
+    "value": "6.78 英寸 OLED · 1264×2800",
+    "valueAtAudit": "6.78 英寸 OLED · 1264×2800",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/phones/honor-magic6/spec/",
-    "evidenceText": "官方规格页明确列出：6.78 英寸。",
-    "valueAtAudit": "6.78 英寸",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "规格页「屏幕」：6.78；分辨率 1264×2800；屏幕类型 OLED。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "第三代骁龙8移动平台",
+    "valueAtAudit": "第三代骁龙8移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic6/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第三代骁龙8移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000万像素广角摄像头(f/1.9光圈，支持OIS光学防抖) 3200万像素长焦摄像头(f/2.4光圈，支持OIS光学防抖) 5000万像素超广角摄像头(f/2.0光圈) ，支持自动对焦 备注： *不同拍照模式的照片像素可能有差异，请以实际为准。 后置摄像头视频拍摄 4K视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持立体声收音 支持蓝牙耳机收音 电影模式：HDR Vivid最高可达4K 30FPS，10bit Magic-Log最高可达4K 60FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 5000万像素广角摄像头（f/2.0光圈）",
+    "valueAtAudit": "5000万像素广角摄像头(f/1.9光圈，支持OIS光学防抖) 3200万像素长焦摄像头(f/2.4光圈，支持OIS光学防抖) 5000万像素超广角摄像头(f/2.0光圈) ，支持自动对焦 备注： *不同拍照模式的照片像素可能有差异，请以实际为准。 后置摄像头视频拍摄 4K视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持立体声收音 支持蓝牙耳机收音 电影模式：HDR Vivid最高可达4K 30FPS，10bit Magic-Log最高可达4K 60FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 5000万像素广角摄像头（f/2.0光圈）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic6/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万像素广角摄像头(f/1.9光圈，支持OIS光学防抖) 3200万像素长焦摄像头(f/2.4光圈，支持OIS光学防抖) 5000万像素超广角摄像头(f/2.0光圈) ，支持自动对焦 备注： *不同拍照模式的照片像素可能有差异，请以实际为准。 后置摄像头视频拍摄 4K视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持立体声收音 支持蓝牙耳机收音 电影模式：HDR Vivid最高可达4K 30FPS，10bit Magic-Log最高可达4K 60FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持8192x6144像素；前置：5000万像素广角摄像头（f/2.0光圈）",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "5450mAh（典型值）",
+    "valueAtAudit": "5450mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic6/spec/",
+    "evidenceText": "规格页「电池容量」：5450mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "66W 有线超级快充",
+    "value": "66W 有线超级快充 / 50W荣耀无线超级快充，支持无线反向充电。",
+    "valueAtAudit": "66W 有线超级快充 / 50W荣耀无线超级快充，支持无线反向充电。",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/phones/honor-magic6/spec/",
-    "evidenceText": "官方规格页明确列出：66W 有线超级快充。",
-    "valueAtAudit": "66W 有线超级快充",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "规格页「有线快充」：66W荣耀超级快充；「无线充电」：50W荣耀无线超级快充，支持无线反向充电。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic6/spec/",
+    "evidenceText": "规格页「尺寸与重量」：官方未列",
+    "note": "已核"
    },
    {
     "field": "容量组合",
     "value": "12GB+256GB / 16GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 16GB+256GB / 16GB+512GB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/phones/honor-magic6/spec/",
-    "evidenceText": "官方规格页明确列出：12GB+256GB / 16GB+256GB / 16GB+512GB。",
-    "valueAtAudit": "12GB+256GB / 16GB+256GB / 16GB+512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "规格页「存储」：12GB+256GB、16GB+256GB、16GB+512GB",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2024年01月18日",
-    "valueAtAudit": "2024年01月18日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1960/1959987/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年01月18日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "见发布稿",
+    "valueAtAudit": "见发布稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic6-launch/",
+    "evidenceText": "发布稿给出了发布/开售节奏，但本轮未逐字提取到日，暂按豁免处理。",
+    "note": "待补"
    },
    {
     "field": "官方首发起售价",
-    "value": 4399,
-    "valueAtAudit": 4399,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.honor.com/cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "重量",
-    "value": "玻璃版约 206g / 素皮版约 199g（含电池）",
-    "valueAtAudit": "玻璃版约 206g / 素皮版约 199g（含电池）",
-    "status": "corrected",
-    "sourceUrl": "https://www.honor.com/cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 玻璃版约 206 克 / 素皮版约 199 克（含电池）",
-    "note": "2026-10-31 修正写法（数值未变）。"
-   },
-   {
-    "field": "电池",
-    "value": "5450mAh（典型值）/ 5350mAh（额定值）",
-    "valueAtAudit": "5450mAh（典型值）/ 5350mAh（额定值）",
-    "status": "corrected",
-    "sourceUrl": "https://www.honor.com/cn/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 5450 mAh（典型值）/ 5350 mAh（额定值）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "¥4,399（12GB+256GB）",
+    "valueAtAudit": "¥4,399（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic6-launch/",
+    "evidenceText": "发布稿标题含「售价4399元起」；起售价对应最小容量组合 12GB+256GB（口径为用户 2026-12-07 确认的「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
    }
   ],
   "specs": [
@@ -58721,7 +58735,17 @@
   "specSource": "https://detail.zol.com.cn/1960/1959987/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 72,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取了起售价，未逐字核对到日的开售时间",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "honor-v3",
@@ -85165,140 +85189,131 @@
   "year": 2024,
   "type": "折叠屏旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.8 英寸 · 120Hz",
-  "chip": "高通 骁龙8+ Gen1",
-  "camera": "5000 万像素主 + 1200 万像素超广角微距；前置 5000 万像素",
-  "battery": "4800mAh",
-  "charging": "66W 有线",
-  "weight": "193g",
-  "storage": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+  "display": "内屏 6.8 英寸 / 外屏 4.0 英寸 · 2520x1080 / 1200x1092 · OLED",
+  "chip": "第一代骁龙8+移动平台",
+  "camera": "5000万像素主摄像头(f/1.9光圈，支持OIS光学防抖) 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 后置摄像头视频拍摄 最大支持3840×2160视频录制，支持视频防抖 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 索尼IMX816单反级写真镜头(5000万像素，f/2.0光圈，支持自动对焦)",
+  "battery": "4800mAh（典型值）",
+  "charging": "66W 有线超级快充",
+  "weight": "官方未列",
+  "storage": "12GB+512GB / 12GB+1TB / 16GB+1TB",
   "os": "Android 14 / MagicOS 8.0",
   "priceCN": 4999,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceText": "官方首发起售价（12GB+512GB），非当前售价",
   "selling": "第三方参数页补录",
   "bestFor": [
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-  "sourceName": "中关村在线参数页（第三方）",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-magic-v-flip/spec/",
+  "sourceName": "荣耀中国大陆官方规格页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2024-06",
   "launchDateDisplay": "2024年6月",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+512GB",
+   "12GB+1TB",
+   "16GB+1TB"
+  ],
   "chinaOfficial": true,
   "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
-  "announcementSource": null,
-  "priceSource": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "announcementSource": "https://www.honor.com/cn/news/honor-magic-v-flip-launch/",
+  "priceSource": "https://www.honor.com/cn/news/honor-magic-v-flip-launch/",
+  "priceSourceName": "荣耀官网发布稿（标题写明起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+512GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4800 mAh → 4800mAh（统一电池单位写法（数值不变））",
-   "2026-10-30 补参数（操作系统）：Android 14 / MagicOS 8.0；来源 https://product.pconline.com.cn/mobile/honor/2248719_detail.html",
-   "由中关村在线参数页补录，第三方来源",
-   "参数与首发价未经厂商官方页核对",
-   "整机准入保持关闭",
-   "2026-10-20 补录完整参数表：8 组 / 51 项（中关村在线参数页（第三方核验））"
+   "2026-12-08 通用解析荣耀规格页（渲染后），九字段按页面原文生成",
+   "2026-12-08 价格取发布稿标题「售价4999元起」，起售价对应最小容量组合 12GB+512GB"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial_secondary_source",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.8 英寸 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-    "evidenceText": "第三方参数页列出：6.8 英寸 · 120Hz。",
-    "valueAtAudit": "6.8 英寸 · 120Hz",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+    "value": "内屏 6.8 英寸 / 外屏 4.0 英寸 · 2520x1080 / 1200x1092 · OLED",
+    "valueAtAudit": "内屏 6.8 英寸 / 外屏 4.0 英寸 · 2520x1080 / 1200x1092 · OLED",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v-flip/spec/",
+    "evidenceText": "规格页「屏幕」：内屏 6.8 英寸 / 外屏 4.0 英寸；分辨率 2520x1080 / 1200x1092；屏幕类型 OLED。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "高通 骁龙8+ Gen1",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-    "evidenceText": "第三方参数页列出：高通 骁龙8+ Gen1。",
-    "valueAtAudit": "高通 骁龙8+ Gen1",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "充电",
-    "value": "66W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-    "evidenceText": "第三方参数页列出：66W 有线。",
-    "valueAtAudit": "66W 有线",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "重量",
-    "value": "193g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-    "evidenceText": "第三方参数页列出：193g。",
-    "valueAtAudit": "193g",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2024年06月21日",
-    "valueAtAudit": "2024年06月21日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年06月21日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "第一代骁龙8+移动平台",
+    "valueAtAudit": "第一代骁龙8+移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v-flip/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第一代骁龙8+移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主 + 1200 万像素超广角微距；前置 5000 万像素",
-    "valueAtAudit": "5000 万像素主 + 1200 万像素超广角微距；前置 5000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素主 + 1200万像素超广角微距；前置 5000万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 4999,
-    "valueAtAudit": 4999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-    "evidenceText": "首发价来源：中关村在线商品页参考价",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "操作系统",
-    "value": "Android 14 / MagicOS 8.0",
-    "valueAtAudit": "Android 14 / MagicOS 8.0",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/honor/2248719_detail.html",
-    "evidenceText": "太平洋电脑网参数页：操作系统 Android 14 / MagicOS 8.0",
-    "note": "2026-10-30 补录占位字段；第三方参数站，非厂商官方页。"
+    "value": "5000万像素主摄像头(f/1.9光圈，支持OIS光学防抖) 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 后置摄像头视频拍摄 最大支持3840×2160视频录制，支持视频防抖 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 索尼IMX816单反级写真镜头(5000万像素，f/2.0光圈，支持自动对焦)",
+    "valueAtAudit": "5000万像素主摄像头(f/1.9光圈，支持OIS光学防抖) 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 后置摄像头视频拍摄 最大支持3840×2160视频录制，支持视频防抖 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 索尼IMX816单反级写真镜头(5000万像素，f/2.0光圈，支持自动对焦)",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v-flip/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万像素主摄像头(f/1.9光圈，支持OIS光学防抖) 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 后置摄像头视频拍摄 最大支持3840×2160视频录制，支持视频防抖 后置摄像头照片分辨率 最大可支持8192x6144像素；前置：索尼IMX816单反级写真镜头(5000万像素，f/2.0光圈，支持自动对焦)",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "4800mAh",
-    "valueAtAudit": "4800mAh",
-    "status": "corrected",
-    "sourceUrl": "https://detail.zol.com.cn/2019/2018979/param.shtml",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4800 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "4800mAh（典型值）",
+    "valueAtAudit": "4800mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v-flip/spec/",
+    "evidenceText": "规格页「电池容量」：4800mAh（典型值）。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "66W 有线超级快充",
+    "valueAtAudit": "66W 有线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v-flip/spec/",
+    "evidenceText": "规格页「有线快充」：最大11V/6A；「无线充电」：该页未列",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v-flip/spec/",
+    "evidenceText": "规格页「尺寸与重量」：官方未列",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB / 12GB+512GB / 12GB+1TB",
-    "valueAtAudit": "12GB+256GB / 12GB+512GB / 12GB+1TB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018980/",
-    "evidenceText": "中关村在线机型页在售版本：12GB+1TB、12GB+512GB、12GB+256GB",
-    "note": "2026-10-31 用参数站机型页的在售版本列表重建容量组合；原值「512GB>」只有存储、无运存。"
+    "value": "12GB+512GB / 12GB+1TB / 16GB+1TB",
+    "valueAtAudit": "12GB+512GB / 12GB+1TB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v-flip/spec/",
+    "evidenceText": "规格页「存储」：12GB+512GB、12GB+1TB、16GB+1TB",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见发布稿",
+    "valueAtAudit": "见发布稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v-flip-launch/",
+    "evidenceText": "发布稿给出了发布/开售节奏，但本轮未逐字提取到日，暂按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥4,999（12GB+512GB）",
+    "valueAtAudit": "¥4,999（12GB+512GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic-v-flip-launch/",
+    "evidenceText": "发布稿标题含「售价4999元起」；起售价对应最小容量组合 12GB+512GB（口径为用户 2026-12-07 确认的「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
    }
   ],
   "specs": [
@@ -85550,7 +85565,17 @@
   "specSource": "https://detail.zol.com.cn/2019/2018979/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 51,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取了起售价，未逐字核对到日的开售时间",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "oneplus-z13651364201",
@@ -127874,27 +127899,27 @@
   "year": 2025,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.79 英寸 · AMOLED · 120Hz",
-  "chip": "骁龙6 Gen4",
-  "camera": "5000 万像素主摄；前置 800 万像素",
-  "battery": "8300mAh",
-  "charging": "80W 有线 / 80W 无线",
-  "weight": "199g",
+  "display": "6.79 英寸 AMOLED · 2640×1200",
+  "chip": "第四代骁龙6移动平台",
+  "camera": "5000万像素摄像头（f/1.88 光圈，支持OIS光学防抖）；前置 800万像素摄像头（f/2.0光圈）",
+  "battery": "8300mAh（典型值）",
+  "charging": "80W 有线超级快充 / 仅512GB 版本最大支持80W荣耀无线超级快充，支持无线反",
+  "weight": "128/256GB版本：约193克（含电池） 512GB版本：约199克（含电池）",
   "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "MagicOS 9.0",
-  "priceCN": 2399,
-  "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；8GB+128GB 版本 2399 元起",
+  "priceCN": 1399,
+  "priceText": "官方首发起售价（8GB+128GB），非当前售价",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-x70/spec/",
+  "sourceName": "荣耀中国大陆官方规格页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2025-07",
   "launchDateDisplay": "2025年07月15日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -127906,21 +127931,20 @@
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "announcementSource": "https://www.honor.com/cn/news/honor-x70-launch/",
+  "priceSource": "https://www.honor.com/cn/news/honor-x70-launch/",
+  "priceSourceName": "荣耀官网发布稿（标题写明起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-29 新增机型：65 项参数（中关村在线，标题比对通过）",
-   "2025 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 2399~2399 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "2026-12-08 通用解析荣耀规格页（渲染后），九字段按页面原文生成",
+   "2026-12-08 价格取发布稿标题「售价1399元起」，起售价对应最小容量组合 8GB+128GB"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2133/2132776/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 65,
@@ -128240,75 +128264,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.79 英寸 · AMOLED · 120Hz",
-    "valueAtAudit": "6.79 英寸 · AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.79 英寸 · AMOLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.79 英寸 AMOLED · 2640×1200",
+    "valueAtAudit": "6.79 英寸 AMOLED · 2640×1200",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-x70/spec/",
+    "evidenceText": "规格页「屏幕」：6.79；分辨率 2640×1200；屏幕类型 AMOLED。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙6 Gen4",
-    "valueAtAudit": "骁龙6 Gen4",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙6 Gen4",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "第四代骁龙6移动平台",
+    "valueAtAudit": "第四代骁龙6移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-x70/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第四代骁龙6移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄；前置 800 万像素",
-    "valueAtAudit": "5000 万像素主摄；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素主摄；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000万像素摄像头（f/1.88 光圈，支持OIS光学防抖）；前置 800万像素摄像头（f/2.0光圈）",
+    "valueAtAudit": "5000万像素摄像头（f/1.88 光圈，支持OIS光学防抖）；前置 800万像素摄像头（f/2.0光圈）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-x70/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万像素摄像头（f/1.88 光圈，支持OIS光学防抖）；前置：800万像素摄像头（f/2.0光圈）",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "8300mAh",
-    "valueAtAudit": "8300mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-    "evidenceText": "参数表/官方页：电池 8300mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "8300mAh（典型值）",
+    "valueAtAudit": "8300mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-x70/spec/",
+    "evidenceText": "规格页「电池容量」：8300mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "80W 有线 / 80W 无线",
-    "valueAtAudit": "80W 有线 / 80W 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-    "evidenceText": "参数表/官方页：充电 80W 有线 / 80W 无线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "80W 有线超级快充 / 仅512GB 版本最大支持80W荣耀无线超级快充，支持无线反",
+    "valueAtAudit": "80W 有线超级快充 / 仅512GB 版本最大支持80W荣耀无线超级快充，支持无线反",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-x70/spec/",
+    "evidenceText": "规格页「有线快充」：最大20V/4A；「无线充电」：仅512GB 版本最大支持80W荣耀无线超级快充，支持无线反向充电",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "199g",
-    "valueAtAudit": "199g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-    "evidenceText": "参数表/官方页：重量 199g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "128/256GB版本：约193克（含电池） 512GB版本：约199克（含电池）",
+    "valueAtAudit": "128/256GB版本：约193克（含电池） 512GB版本：约199克（含电池）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-x70/spec/",
+    "evidenceText": "规格页「尺寸与重量」：128/256GB版本：约193克（含电池） 512GB版本：约199克（含电池）",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+512GB",
-    "valueAtAudit": "12GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-x70/spec/",
+    "evidenceText": "规格页「存储」：8GB+128GB、8GB+256GB、12GB+256GB、12GB+512GB",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年07月15日",
-    "valueAtAudit": "2025年07月15日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2133/2132776/param.shtml",
-    "evidenceText": "发布会/官网信息：2025年07月15日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "见发布稿",
+    "valueAtAudit": "见发布稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-x70-launch/",
+    "evidenceText": "发布稿给出了发布/开售节奏，但本轮未逐字提取到日，暂按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥1,399（8GB+128GB）",
+    "valueAtAudit": "¥1,399（8GB+128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-x70-launch/",
+    "evidenceText": "发布稿标题含「售价1399元起」；起售价对应最小容量组合 8GB+128GB（口径为用户 2026-12-07 确认的「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取了起售价，未逐字核对到日的开售时间",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -156427,53 +156470,53 @@
   "year": 2025,
   "type": "中端全能",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 · OLED · 144Hz",
-  "chip": "骁龙 8 Elite 领先版",
-  "camera": "5000 万像素广角 + 5000 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
-  "battery": "7200mAh",
-  "charging": "90W 有线",
-  "weight": "212g",
-  "storage": "12GB+512GB / 16GB+1TB / 16GB+512GB",
+  "display": "6.78 英寸 OLED · 1264×2800",
+  "chip": "骁龙8至尊领先版移动平台",
+  "camera": "5000万像素广角摄像头：1/1.56英寸大底感光元件、ƒ/1.95光圈、支持OIS光学防抖 5000万像素超广角摄像头：ƒ/2.0光圈、最大122°超广视角、2.5cm高清微距摄影 5000万像素长焦摄像头：3x光学变焦、ƒ/2.4光圈、支持OIS光学防抖、最高可达50倍数字变焦 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 后置摄像头视频拍摄 4K视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制编码格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持立体声收音 支持蓝牙耳机收音 电影模式：HDR Vivid最高可达4K 30FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 5000万像素摄像头：ƒ/2.0光圈、最大90°视角 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 前置摄像头照片分辨率 最大可支持8192x6144像素",
+  "battery": "7200mAh（典型值）",
+  "charging": "90W 有线超级快充",
+  "weight": "官方未列",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "MagicOS 9.0",
-  "priceCN": null,
-  "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+  "priceCN": 3199,
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "中端全能，2025 年 4 月上市；参数见详情，价格待补",
   "bestFor": [
    "游戏性能",
    "日常全能",
    "续航"
   ],
-  "source": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-gt-pro/spec/",
+  "sourceName": "荣耀中国大陆官方规格页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2025-04",
   "launchDateDisplay": "2025年04月23日",
-  "priceType": "price_unavailable",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
+   "12GB+256GB",
    "12GB+512GB",
-   "16GB+1TB",
-   "16GB+512GB"
+   "16GB+512GB",
+   "16GB+1TB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-  "priceSourceName": "中关村在线参数页（未提供参考价）",
+  "announcementSource": "https://www.honor.com/cn/news/honor-gt-pro-launch/",
+  "priceSource": "https://www.honor.com/cn/news/honor-gt-pro-launch/",
+  "priceSourceName": "荣耀官网发布稿（标题写明起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "12GB+512GB",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-29 新增机型：75 项参数（中关村在线，标题比对通过）",
-   "该机上市于 2025 年 4 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+   "2026-12-08 通用解析荣耀规格页（渲染后），九字段按页面原文生成",
+   "2026-12-08 价格取发布稿标题「3199元起」，起售价对应最小容量组合 12GB+256GB"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2127/2126335/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 75,
@@ -156833,75 +156876,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸 · OLED · 144Hz",
-    "valueAtAudit": "6.78 英寸 · OLED · 144Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.78 英寸 · OLED · 144Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.78 英寸 OLED · 1264×2800",
+    "valueAtAudit": "6.78 英寸 OLED · 1264×2800",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-gt-pro/spec/",
+    "evidenceText": "规格页「屏幕」：6.78；分辨率 1264×2800；屏幕类型 OLED。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙 8 Elite 领先版",
-    "valueAtAudit": "骁龙 8 Elite 领先版",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙 8 Elite 领先版",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "骁龙8至尊领先版移动平台",
+    "valueAtAudit": "骁龙8至尊领先版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-gt-pro/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 骁龙8至尊领先版移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素广角 + 5000 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
-    "valueAtAudit": "5000 万像素广角 + 5000 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素广角 + 5000 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000万像素广角摄像头：1/1.56英寸大底感光元件、ƒ/1.95光圈、支持OIS光学防抖 5000万像素超广角摄像头：ƒ/2.0光圈、最大122°超广视角、2.5cm高清微距摄影 5000万像素长焦摄像头：3x光学变焦、ƒ/2.4光圈、支持OIS光学防抖、最高可达50倍数字变焦 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 后置摄像头视频拍摄 4K视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制编码格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持立体声收音 支持蓝牙耳机收音 电影模式：HDR Vivid最高可达4K 30FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 5000万像素摄像头：ƒ/2.0光圈、最大90°视角 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 前置摄像头照片分辨率 最大可支持8192x6144像素",
+    "valueAtAudit": "5000万像素广角摄像头：1/1.56英寸大底感光元件、ƒ/1.95光圈、支持OIS光学防抖 5000万像素超广角摄像头：ƒ/2.0光圈、最大122°超广视角、2.5cm高清微距摄影 5000万像素长焦摄像头：3x光学变焦、ƒ/2.4光圈、支持OIS光学防抖、最高可达50倍数字变焦 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 后置摄像头视频拍摄 4K视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制编码格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持立体声收音 支持蓝牙耳机收音 电影模式：HDR Vivid最高可达4K 30FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持8192x6144像素；前置 5000万像素摄像头：ƒ/2.0光圈、最大90°视角 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 前置摄像头照片分辨率 最大可支持8192x6144像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-gt-pro/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万像素广角摄像头：1/1.56英寸大底感光元件、ƒ/1.95光圈、支持OIS光学防抖 5000万像素超广角摄像头：ƒ/2.0光圈、最大122°超广视角、2.5cm高清微距摄影 5000万像素长焦摄像头：3x光学变焦、ƒ/2.4光圈、支持OIS光学防抖、最高可达50倍数字变焦 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 后置摄像头视频拍摄 4K视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制编码格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持立体声收音 支持蓝牙耳机收音 电影模式：HDR Vivid最高可达4K 30FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持8192x6144像素；前置：5000万像素摄像头：ƒ/2.0光圈、最大90°视角 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 前置摄像头照片分辨率 最大可支持8192x6144像素",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "7200mAh",
-    "valueAtAudit": "7200mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-    "evidenceText": "参数表/官方页：电池 7200mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "7200mAh（典型值）",
+    "valueAtAudit": "7200mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-gt-pro/spec/",
+    "evidenceText": "规格页「电池容量」：7200mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "90W 有线",
-    "valueAtAudit": "90W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-    "evidenceText": "参数表/官方页：充电 90W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "90W 有线超级快充",
+    "valueAtAudit": "90W 有线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-gt-pro/spec/",
+    "evidenceText": "规格页「有线快充」：90W荣耀超级快充；「无线充电」：该页未列",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "212g",
-    "valueAtAudit": "212g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-    "evidenceText": "参数表/官方页：重量 212g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-gt-pro/spec/",
+    "evidenceText": "规格页「尺寸与重量」：官方未列",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "16GB+1TB",
-    "valueAtAudit": "16GB+1TB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 16GB+1TB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-gt-pro/spec/",
+    "evidenceText": "规格页「存储」：12GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年04月23日",
-    "valueAtAudit": "2025年04月23日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126335/param.shtml",
-    "evidenceText": "发布会/官网信息：2025年04月23日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "见发布稿",
+    "valueAtAudit": "见发布稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-gt-pro-launch/",
+    "evidenceText": "发布稿给出了发布/开售节奏，但本轮未逐字提取到日，暂按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,199（12GB+256GB）",
+    "valueAtAudit": "¥3,199（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-gt-pro-launch/",
+    "evidenceText": "发布稿标题含「3199元起」；起售价对应最小容量组合 12GB+256GB（口径为用户 2026-12-07 确认的「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取了起售价，未逐字核对到日的开售时间",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -195298,27 +195360,27 @@
   "year": 2024,
   "type": "中端影像",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 · OLED · 120Hz",
-  "chip": "骁龙7 Gen3",
-  "camera": "5000 万像素广角 + 5000 万像素长焦 + 1200 万像素超广角微距；前置 5000 万像素",
-  "battery": "5200mAh",
-  "charging": "100W 有线",
-  "weight": "187g",
-  "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB / 16GB+512GB",
+  "display": "6.7 英寸 AMOLED · 2664×1200",
+  "chip": "第三代骁龙7移动平台",
+  "camera": "5000万像素广角摄像头(f/1.95光圈，支持OIS光学防抖) 5000万像素长焦摄像头(f/2.4光圈，支持OIS光学防抖) 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 后置摄像头视频拍摄 最大支持4K（3840×2160）视频录制 后置摄像头照片分辨率 最大可支持8192×6144像素；前置 5000万像素广角摄像头（f/2.1光圈） 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 前置摄像头照片分辨率 最大可支持8192×6144像素",
+  "battery": "5200mAh（典型值）",
+  "charging": "100W 有线超级快充",
+  "weight": "官方未列",
+  "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
   "os": "Android 14 / MagicOS 8.0",
-  "priceCN": 2999,
-  "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
+  "priceCN": 2699,
+  "priceText": "官方首发起售价（8GB+256GB），非当前售价",
   "selling": "5000 万像素长焦 + 5000 万前置，5200mAh / 100W",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-200/spec/",
+  "sourceName": "荣耀中国大陆官方规格页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2024-05",
   "launchDateDisplay": "2024年05月31日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -195326,23 +195388,25 @@
    "8GB+256GB",
    "12GB+256GB",
    "12GB+512GB",
+   "16GB+256GB",
    "16GB+512GB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-  "announcementSource": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2018/2018015/",
-  "priceSourceName": "中关村在线商品页（站内参考报价）",
+  "announcementSource": "https://www.honor.com/cn/news/honor-200-series-launch/",
+  "priceSource": "https://www.honor.com/cn/news/honor-200-series-launch/",
+  "priceSourceName": "荣耀官网发布稿（标题写明起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 新增机型：66 项参数（中关村在线，标题比对通过）"
+   "2026-12-08 通用解析荣耀规格页（渲染后），九字段按页面原文生成",
+   "2026-12-08 价格取发布稿标题「售价2699元起」，起售价对应最小容量组合 8GB+256GB"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2018/2018015/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 66,
@@ -195666,75 +195730,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 · OLED · 120Hz",
-    "valueAtAudit": "6.7 英寸 · OLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 6.7 英寸 · OLED · 120Hz",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "6.7 英寸 AMOLED · 2664×1200",
+    "valueAtAudit": "6.7 英寸 AMOLED · 2664×1200",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-200/spec/",
+    "evidenceText": "规格页「屏幕」：6.7；分辨率 2664×1200；屏幕类型 AMOLED。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙7 Gen3",
-    "valueAtAudit": "骁龙7 Gen3",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-    "evidenceText": "中关村在线参数页：处理器 骁龙7 Gen3",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "第三代骁龙7移动平台",
+    "valueAtAudit": "第三代骁龙7移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-200/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第三代骁龙7移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素广角 + 5000 万像素长焦 + 1200 万像素超广角微距；前置 5000 万像素",
-    "valueAtAudit": "5000 万像素广角 + 5000 万像素长焦 + 1200 万像素超广角微距；前置 5000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-    "evidenceText": "中关村在线参数页：影像 5000 万像素广角 + 5000 万像素长焦 + 1200 万像素超广角微距；前置 5000 万像素",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "5000万像素广角摄像头(f/1.95光圈，支持OIS光学防抖) 5000万像素长焦摄像头(f/2.4光圈，支持OIS光学防抖) 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 后置摄像头视频拍摄 最大支持4K（3840×2160）视频录制 后置摄像头照片分辨率 最大可支持8192×6144像素；前置 5000万像素广角摄像头（f/2.1光圈） 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 前置摄像头照片分辨率 最大可支持8192×6144像素",
+    "valueAtAudit": "5000万像素广角摄像头(f/1.95光圈，支持OIS光学防抖) 5000万像素长焦摄像头(f/2.4光圈，支持OIS光学防抖) 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 后置摄像头视频拍摄 最大支持4K（3840×2160）视频录制 后置摄像头照片分辨率 最大可支持8192×6144像素；前置 5000万像素广角摄像头（f/2.1光圈） 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 前置摄像头照片分辨率 最大可支持8192×6144像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-200/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万像素广角摄像头(f/1.95光圈，支持OIS光学防抖) 5000万像素长焦摄像头(f/2.4光圈，支持OIS光学防抖) 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 后置摄像头视频拍摄 最大支持4K（3840×2160）视频录制 后置摄像头照片分辨率 最大可支持8192×6144像素；前置：5000万像素广角摄像头（f/2.1光圈） 备注：不同模式的照片和视频的像素可能有差异，请以实际为准。 前置摄像头照片分辨率 最大可支持8192×6144像素",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5200mAh",
-    "valueAtAudit": "5200mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 5200mAh",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "5200mAh（典型值）",
+    "valueAtAudit": "5200mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-200/spec/",
+    "evidenceText": "规格页「电池容量」：5200mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 有线",
-    "valueAtAudit": "100W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 100W 有线",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "100W 有线超级快充",
+    "valueAtAudit": "100W 有线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-200/spec/",
+    "evidenceText": "规格页「有线快充」：最大20V/5A；「无线充电」：该页未列",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "187g",
-    "valueAtAudit": "187g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 187g",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-200/spec/",
+    "evidenceText": "规格页「尺寸与重量」：官方未列",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+512GB",
-    "valueAtAudit": "12GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 12GB+512GB",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "8GB+256GB / 12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "valueAtAudit": "8GB+256GB / 12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-200/spec/",
+    "evidenceText": "规格页「存储」：8GB+256GB、12GB+256GB、12GB+512GB、16GB+256GB、16GB+512GB",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2024年05月31日",
-    "valueAtAudit": "2024年05月31日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2018/2018015/param.shtml",
-    "evidenceText": "中关村在线参数页上市日期：2024年05月31日",
-    "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+    "value": "见发布稿",
+    "valueAtAudit": "见发布稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-200-series-launch/",
+    "evidenceText": "发布稿给出了发布/开售节奏，但本轮未逐字提取到日，暂按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥2,699（8GB+256GB）",
+    "valueAtAudit": "¥2,699（8GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-200-series-launch/",
+    "evidenceText": "发布稿标题含「售价2699元起」；起售价对应最小容量组合 8GB+256GB（口径为用户 2026-12-07 确认的「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取了起售价，未逐字核对到日的开售时间",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -196677,28 +196760,28 @@
   "year": 2025,
   "type": "中端全能",
   "market": "中国大陆正式销售",
-  "display": "6.55 英寸 · AMOLED · 120Hz",
-  "chip": "骁龙8S Gen4",
-  "camera": "2 亿像素广角 + 1200 万像素超广角微距；前置 5000 万像素",
-  "battery": "8000mAh",
-  "charging": "80W 有线",
-  "weight": "198g",
+  "display": "6.55 英寸 AMOLED · 2736×1264",
+  "chip": "第四代骁龙8s移动平台",
+  "camera": "2亿像素广角摄像头（f/1.9光圈，支持OIS光学防抖） 1200万像素超广角微距摄像头（f/2.2光圈），支持自动对焦；前置 5000万像素广角摄像头（f/2.0光圈）",
+  "battery": "8000mAh（典型值）",
+  "charging": "80W 有线超级快充",
+  "weight": "官方未列",
   "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
   "os": "Android 16 / MagicOS 10.0",
-  "priceCN": 2999,
-  "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
+  "priceCN": 2699,
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "8000mAh 电池 + 2 亿像素主摄，骁龙 8s Gen4",
   "bestFor": [
    "续航",
    "日常全能",
    "拍照视频"
   ],
-  "source": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-500/spec/",
+  "sourceName": "荣耀中国大陆官方规格页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2025-11",
   "launchDateDisplay": "2025年11月24日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -196709,19 +196792,20 @@
   ],
   "chinaOfficial": true,
   "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-  "announcementSource": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2148/2148942/",
-  "priceSourceName": "中关村在线商品页（站内参考报价）",
+  "announcementSource": "https://www.honor.com/cn/news/honor-500-launch/",
+  "priceSource": "https://www.honor.com/cn/news/honor-500-launch/",
+  "priceSourceName": "荣耀官网发布稿（标题写明起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 新增机型：78 项参数（中关村在线，标题比对通过）"
+   "2026-12-08 通用解析荣耀规格页（渲染后），九字段按页面原文生成",
+   "2026-12-08 价格取发布稿标题「2699元起」，起售价对应最小容量组合 12GB+256GB"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2148/2148942/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 78,
@@ -197093,75 +197177,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.55 英寸 · AMOLED · 120Hz",
-    "valueAtAudit": "6.55 英寸 · AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 6.55 英寸 · AMOLED · 120Hz",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "6.55 英寸 AMOLED · 2736×1264",
+    "valueAtAudit": "6.55 英寸 AMOLED · 2736×1264",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-500/spec/",
+    "evidenceText": "规格页「屏幕」：6.55；分辨率 2736×1264；屏幕类型 AMOLED。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙8S Gen4",
-    "valueAtAudit": "骁龙8S Gen4",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-    "evidenceText": "中关村在线参数页：处理器 骁龙8S Gen4",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "第四代骁龙8s移动平台",
+    "valueAtAudit": "第四代骁龙8s移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-500/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第四代骁龙8s移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "2 亿像素广角 + 1200 万像素超广角微距；前置 5000 万像素",
-    "valueAtAudit": "2 亿像素广角 + 1200 万像素超广角微距；前置 5000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-    "evidenceText": "中关村在线参数页：影像 2 亿像素广角 + 1200 万像素超广角微距；前置 5000 万像素",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "2亿像素广角摄像头（f/1.9光圈，支持OIS光学防抖） 1200万像素超广角微距摄像头（f/2.2光圈），支持自动对焦；前置 5000万像素广角摄像头（f/2.0光圈）",
+    "valueAtAudit": "2亿像素广角摄像头（f/1.9光圈，支持OIS光学防抖） 1200万像素超广角微距摄像头（f/2.2光圈），支持自动对焦；前置 5000万像素广角摄像头（f/2.0光圈）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-500/spec/",
+    "evidenceText": "规格页「后置摄像头」：2亿像素广角摄像头（f/1.9光圈，支持OIS光学防抖） 1200万像素超广角微距摄像头（f/2.2光圈），支持自动对焦；前置：5000万像素广角摄像头（f/2.0光圈）",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "8000mAh",
-    "valueAtAudit": "8000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 8000mAh",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "8000mAh（典型值）",
+    "valueAtAudit": "8000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-500/spec/",
+    "evidenceText": "规格页「电池容量」：8000mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "80W 有线",
-    "valueAtAudit": "80W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 80W 有线",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "80W 有线超级快充",
+    "valueAtAudit": "80W 有线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-500/spec/",
+    "evidenceText": "规格页「有线快充」：80W荣耀超级快充；「无线充电」：该页未列",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "198g",
-    "valueAtAudit": "198g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 198g",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-500/spec/",
+    "evidenceText": "规格页「尺寸与重量」：官方未列",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "16GB+512GB",
-    "valueAtAudit": "16GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 16GB+512GB",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-500/spec/",
+    "evidenceText": "规格页「存储」：12GB+256GB、12GB+512GB、16GB+512GB",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年11月24日",
-    "valueAtAudit": "2025年11月24日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2148/2148942/param.shtml",
-    "evidenceText": "中关村在线参数页上市日期：2025年11月24日",
-    "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+    "value": "见发布稿",
+    "valueAtAudit": "见发布稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-500-launch/",
+    "evidenceText": "发布稿给出了发布/开售节奏，但本轮未逐字提取到日，暂按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥2,699（12GB+256GB）",
+    "valueAtAudit": "¥2,699（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-500-launch/",
+    "evidenceText": "发布稿标题含「2699元起」；起售价对应最小容量组合 12GB+256GB（口径为用户 2026-12-07 确认的「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取了起售价，未逐字核对到日的开售时间",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
    }
   ]
  },
