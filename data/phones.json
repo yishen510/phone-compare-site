@@ -8244,11 +8244,11 @@
   "market": "中国大陆正式销售",
   "display": "6.75 英寸 双层 OLED · FHD+ 2832×1280 · 1–120Hz LTPO",
   "chip": "麒麟 9035",
-  "camera": "5000 万像素超光变主摄（F1.4–F4.0，OIS，RYYB）+ 4000 万像素超广角 + 5000 万像素超聚光长焦（OIS）+ 第三代红枫原色摄像头",
+  "camera": "5000 万像素超聚光主摄（F1.4–F4.0，OIS，RYYB）+ 4000 万像素超广角 + 5000 万像素超聚光微距长焦（F2.1，OIS）+ 第三代红枫原色摄像头",
   "battery": "6600mAh（典型值）",
-  "charging": "66W 有线超级快充 / 50W 无线超级快充",
-  "weight": "约 217g（含电池）",
-  "storage": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+  "charging": "100W 有线超级快充 / 50W 无线超级快充",
+  "weight": "约 222g（含电池）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "HarmonyOS 7.0",
   "priceCN": 6999,
   "priceText": "媒体口径首发价（12GB+256GB），非当前售价；厂商官网未公布起售价",
@@ -8285,7 +8285,8 @@
   "auditNotes": [
    "2026-12-04 硬件字段逐项对照华为官网规格页复核",
    "2026-12-04 厂商官网不公布起售价，价格取凤凰网科技/新浪一致的发布会报价 6999 元起，界面标注「媒体价」",
-   "2026-12-04 上市日期官网不列，登记豁免，未用媒体日期冒充官方"
+   "2026-12-04 上市日期官网不列，登记豁免，未用媒体日期冒充官方",
+   "2026-12-07 交叉核对立项：展示字段（影像/充电/重量/容量组合）与审计值不一致，回官网规格页逐项核对后确认**审计值正确**（重量约222g、有线100W、超聚光摄像头、运存含16GB档），展示字段已按审计值同步；原值：影像「超光变/超聚光长焦」、充电66W、重量217g、容量缺16GB档"
   ],
   "priceAuditStatus": "press_reported",
   "parameterAuditStatus": "verified",
@@ -118916,7 +118917,7 @@
   "battery": "6100mAh",
   "charging": "40W 有线",
   "weight": "192g",
-  "storage": "6GB+128GB / 6GB+256GB / 6GB+512GB",
+  "storage": "128GB / 256GB / 512GB（厂商未公布运存）",
   "os": "HarmonyOS 7.0",
   "priceCN": 1799,
   "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 2199 元起",
@@ -118925,8 +118926,8 @@
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2182/2181813/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
+  "source": "https://consumer.huawei.com/cn/phones/changxiang-100-pro/specs/",
+  "sourceName": "华为中国官网规格页（处理器/机身内存/尺寸重量均取自该页）",
   "verified": true,
   "launchMonth": "2026-10",
   "launchDateDisplay": "2026年10月28日",
@@ -118935,7 +118936,9 @@
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
-   "以在售版本为准"
+   "128GB",
+   "256GB",
+   "512GB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
@@ -118944,7 +118947,7 @@
   "priceSourceName": "中关村在线商品页参考价",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以在售版本为准",
+  "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
@@ -118952,7 +118955,9 @@
    "2026-10-29 新增机型：59 项参数（中关村在线，标题比对通过）",
    "2026 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 2199~2699 元。",
    "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-   "2026-12-07 体检补分辨率：6.7 英寸 · OLED · 120Hz → 6.7 英寸 · OLED · 120Hz · 2412×1080（取自官方规格页原文）"
+   "2026-12-07 体检补分辨率：6.7 英寸 · OLED · 120Hz → 6.7 英寸 · OLED · 120Hz · 2412×1080（取自官方规格页原文）",
+   "2026-12-07 交叉核对：source 字段原指向中关村在线参数页（第三方），但 2026-10-30 已逐项改由华为官网规格页复核，处理器/容量证据的 sourceUrl 一直是官网页；此处把 source 字段纠正为官网页，避免被误读为第三方来源。原值：https://detail.zol.com.cn/2182/2181813/param.shtml",
+   "2026-12-07 交叉核对：展示容量原写「6GB+128GB / 6GB+256GB / 6GB+512GB」，但华为官网规格页只有「机身内存 128/256/512 GB ROM」、未列运存，6GB 无官方出处；已对齐为厂商口径（仅列机身内存），与同系列 Pro Max 记录写法一致"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -119794,8 +119799,8 @@
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2182/2181807/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
+  "source": "https://consumer.huawei.com/cn/phones/changxiang-100-pro-max/specs/",
+  "sourceName": "华为中国官网规格页（处理器/机身内存/尺寸重量均取自该页）",
   "verified": true,
   "launchMonth": "2026-10",
   "launchDateDisplay": "2026年10月28日",
@@ -119823,7 +119828,8 @@
    "2026-10-29 新增机型：60 项参数（中关村在线，标题比对通过）",
    "2026 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1999~2899 元。",
    "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-   "2026-12-07 体检补分辨率：6.84 英寸 · OLED · 120Hz → 6.84 英寸 · OLED · 120Hz · 2756×1272（取自官方规格页原文）"
+   "2026-12-07 体检补分辨率：6.84 英寸 · OLED · 120Hz → 6.84 英寸 · OLED · 120Hz · 2756×1272（取自官方规格页原文）",
+   "2026-12-07 交叉核对：source 字段原指向中关村在线参数页（第三方），但 2026-10-30 已逐项改由华为官网规格页复核，处理器/容量证据的 sourceUrl 一直是官网页；此处把 source 字段纠正为官网页，避免被误读为第三方来源。原值：https://detail.zol.com.cn/2182/2181807/param.shtml"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -122593,8 +122599,8 @@
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2162/2161471/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
+  "source": "https://consumer.huawei.com/cn/phones/changxiang-90/specs/",
+  "sourceName": "华为中国官网规格页（处理器/机身内存/尺寸重量均取自该页）",
   "verified": true,
   "launchMonth": "2026-03",
   "launchDateDisplay": "2026年03月23日",
@@ -122622,7 +122628,8 @@
    "2026-10-29 新增机型：52 项参数（中关村在线，标题比对通过）",
    "2026 年 3 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1599~1599 元。",
    "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-   "2026-12-07 体检补分辨率：6.67 英寸 · LCD → 6.67 英寸 · LCD · 1604×720（取自官方规格页原文）"
+   "2026-12-07 体检补分辨率：6.67 英寸 · LCD → 6.67 英寸 · LCD · 1604×720（取自官方规格页原文）",
+   "2026-12-07 交叉核对：source 字段原指向中关村在线参数页（第三方），但 2026-10-30 已逐项改由华为官网规格页复核，处理器/容量证据的 sourceUrl 一直是官网页；此处把 source 字段纠正为官网页，避免被误读为第三方来源。原值：https://detail.zol.com.cn/2162/2161471/param.shtml"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
@@ -123860,8 +123867,8 @@
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2162/2161469/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
+  "source": "https://consumer.huawei.com/cn/phones/changxiang-90-plus/specs/",
+  "sourceName": "华为中国官网规格页（处理器/机身内存/尺寸重量均取自该页）",
   "verified": true,
   "launchMonth": "2026-03",
   "launchDateDisplay": "2026年03月23日",
@@ -123889,7 +123896,8 @@
    "2026-10-29 新增机型：52 项参数（中关村在线，标题比对通过）",
    "2026 年 3 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1719~1719 元。",
    "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-   "2026-12-07 体检补分辨率：6.67 英寸 · LCD → 6.67 英寸 · LCD · 1604×720（取自官方规格页原文）"
+   "2026-12-07 体检补分辨率：6.67 英寸 · LCD → 6.67 英寸 · LCD · 1604×720（取自官方规格页原文）",
+   "2026-12-07 交叉核对：source 字段原指向中关村在线参数页（第三方），但 2026-10-30 已逐项改由华为官网规格页复核，处理器/容量证据的 sourceUrl 一直是官网页；此处把 source 字段纠正为官网页，避免被误读为第三方来源。原值：https://detail.zol.com.cn/2162/2161469/param.shtml"
   ],
   "priceAuditStatus": "source_present_needs_crosscheck",
   "parameterAuditStatus": "partial",
