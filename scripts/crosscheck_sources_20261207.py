@@ -138,7 +138,10 @@ def main() -> int:
                 ev_map[key].append((p["id"], p["name"]))
     for key, owners in ev_map.items():
         if len({o[0] for o in owners}) > 1:
-            c4.append((owners[0][0], "/".join(o[1] for o in owners), "屏幕证据完全相同", key[:60]))
+            # 每组只出一条：机型列列出全部成员并标注「N 台记录」，避免读成一条记录含多款机型
+            c4.append((owners[0][0],
+                       "、".join(o[1].replace("HUAWEI ", "") for o in owners) + f"（{len(owners)} 台记录）",
+                       "共用同一屏幕参数文本", key[:80]))
 
     # ── C5 回官方页核对关键数字
     def num(s_val):
@@ -254,20 +257,20 @@ def main() -> int:
             lines.append(f"| `{pid}` | {name} | {st} |")
         lines.append("")
     lines += ["## C4 判定（人工复核结论）", "",
+              "说明：下表每行是**一条独立记录**；同一组内的多台是**不同记录**（不是一条记录里塞了两款机型）。", "",
               "10 条全部为「同代同屏」导致的相同参数文本，**非复制粘贴串号**：", "",
               "- iPhone 14 Pro / 15 Pro：同为 6.1″ 2556×1179 ProMotion，苹果两代共用该屏；",
               "- vivo X90 / X100、iQOO 12 / Neo9 Pro / Neo9S Pro：同为 6.78″ 2800×1260 144Hz（三星/京东方同规屏）；",
               "- iQOO 13 / Neo11 / 15T：同为 6.82″ 3168×1440 144Hz；",
               "- vivo X Fold / X Fold2：内外屏同为 8.03″ + 6.53″（分辨率一致）；",
               "- vivo Y600 Pro / Turbo、畅享 90 / 90 Plus：同系列同屏。", "",
-              "**需要你决定的两台（不是屏幕问题，是记录建模问题）**：", "",
-              "| id | 现名 | 问题 |",
-              "|---|---|---|",
-              "| `hua-pura80pp` | HUAWEI Pura 80 Pro+/HUAWEI Pura 80 Ultra | 一条记录同时代表两款机型 |",
-              "| `hua-mate80` | HUAWEI Mate 80/HUAWEI Mate 80 Pro | 一条记录同时代表两款机型 |",
+              "**更正**：上一版报告把同组两台写成「A/B」，读起来像是一条记录代表两款机型，实为两条独立记录。", "",
+              "| 组 | 记录（各自独立） | 价格 | 容量 |",
+              "|---|---|---|---|",
+              "| Pura 80 顶配组 | `hua-pura80pp` / `hua-pura80u` | ¥7,999 / ¥9,999 | 16GB+512GB、16GB+1TB（各自独立） |",
+              "| Mate 80 组 | `hua-mate80` / `hua-mate80p` | ¥5,499 / ¥6,999 | 12+256 起共 4 档（各自独立） |",
               "",
-              "这两条把两个型号塞进一个 id，屏幕上无法区分，比较页里也会当成一台。"
-              "要拆成两条（各自的容量/价格/尺寸可能不同），还是保留合并、只在名称上标注？需要你定。", ""]
+              "四条记录本就分别持有自己的价格与容量，**无需拆分**。", ""]
     OUT.write_text("\n".join(lines), encoding="utf-8")
 
     print(f"过审 {len(rows)} 台 | 问题 {total} 条 | 回源成功 {checked} 台，需渲染 {len(need_render)}，失败 {len(fetch_fail)}")
