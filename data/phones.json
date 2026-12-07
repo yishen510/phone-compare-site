@@ -10122,14 +10122,15 @@
   "priceSourceName": "荣耀商城商品页（SKU 价目表）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-11-27 九字段全部 verified_official_page_reviewed，auditStatus=verified，双资格开启",
    "首发价取荣耀商城 12GB+256GB SKU 官方标价，与发布稿「XX 元起」一致；商城 handPrice 是国补到手价，未采用",
    "刷新率不在规格页，来自官网概述页（120Hz / 1–120Hz 自适应），已在屏幕字段注明",
-   "honor-magic9 原记录 priceCN=4499 有误（与超能版串档），本次修正为 4999"
+   "honor-magic9 原记录 priceCN=4499 有误（与超能版串档），本次修正为 4999",
+   "2026-12-07 体检修正：报价档由「None」订正为「12GB+256GB」（依据该记录「官方首发起售价」证据中 12GB+256GB=4999 元）"
   ],
   "priceAuditStatus": "official_sku_mapping_verified",
   "parameterAuditStatus": "complete",
@@ -10681,14 +10682,15 @@
   "priceSourceName": "荣耀商城商品页（SKU 价目表）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-11-27 九字段全部 verified_official_page_reviewed，auditStatus=verified，双资格开启",
    "首发价取荣耀商城 12GB+256GB SKU 官方标价，与发布稿「XX 元起」一致；商城 handPrice 是国补到手价，未采用",
    "刷新率不在规格页，来自官网概述页（120Hz / 1–120Hz 自适应），已在屏幕字段注明",
-   "honor-magic9 原记录 priceCN=4499 有误（与超能版串档），本次修正为 4999"
+   "honor-magic9 原记录 priceCN=4499 有误（与超能版串档），本次修正为 4999",
+   "2026-12-07 体检修正：报价档由「None」订正为「12GB+256GB」（依据该记录「官方首发起售价」证据中 12GB+256GB=6499 元）"
   ],
   "priceAuditStatus": "official_sku_mapping_verified",
   "parameterAuditStatus": "complete",
@@ -13943,7 +13945,12 @@
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+256GB",
+   "16GB+256GB",
+   "12GB+512GB",
+   "16GB+512GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "该机于 2024 年发布、2025 年仍有销售；作为邻近年度参考保留，不计入 2025 新发布机型。",
   "announcementSource": "https://www.vivo.com.cn/",
@@ -13951,13 +13958,14 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-02 九字段逐项对照 vivo 官方参数页复核，来源与原文证据写入 fieldAudit",
    "2026-12-02 首发价与容量组合取自官方页「建议零售价」栏；X300 采用官方新闻稿口径的 4399 元起",
-   "2026-12-02 官方页未列无线充电的机型，充电字段按「有线功率 + 官方页未列无线」如实记录"
+   "2026-12-02 官方页未列无线充电的机型，充电字段按「有线功率 + 官方页未列无线」如实记录",
+   "2026-12-07 体检补齐容量口径：storageOptions 按官方 param 页建议零售价补为 12GB+256GB/16GB+256GB/12GB+512GB/16GB+512GB；报价档确认为 12GB+256GB"
   ],
   "priceAuditStatus": "verified",
   "fieldAudit": [
@@ -14346,8 +14354,8 @@
   "weight": "227g",
   "storage": "16GB+512GB",
   "os": "OriginOS",
-  "priceCN": 6999,
-  "priceText": "官方建议零售价（16GB+512GB），非当前售价",
+  "priceCN": 6499,
+  "priceText": "官方建议零售价（16GB+256GB），非当前售价",
   "selling": "顶级游戏性能旗舰",
   "bestFor": [
    "游戏性能",
@@ -14364,9 +14372,7 @@
   "livePriceCheckedAt": null,
   "storageOptions": [
    "16GB+256GB",
-   "16GB+512GB",
-   "16GB+1TB",
-   "24GB+1TB"
+   "16GB+512GB"
   ],
   "chinaOfficial": true,
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
@@ -14380,7 +14386,10 @@
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：16GB+512GB 6999 元；原库 6999 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：16GB+512GB 6999 元；原库 6999 元（一致）",
+   "2026-12-07 体检修正：报价档由「16GB+256GB」订正为「16GB+512GB」（依据该记录「官方首发起售价」证据中 16GB+512GB=6999 元）",
+   "2026-12-07 体检复核：报价档 16GB+512GB → 16GB+512GB（官方页该档 ¥6999）；页面最低价档为 16GB+256GB=¥6499",
+   "2026-12-07 体检价格订正：¥6999（16GB+512GB）→ ¥6499（16GB+256GB）。原价等于官方页次低档，页面另有更便宜的 16GB+256GB；根因是当年解析漏掉「6499. 00元」这种小数点后带空格的写法"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -14858,8 +14867,8 @@
     "valueAtAudit": "¥6,999（16GB+512GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqoo15ultra",
-    "evidenceText": "建议零售价 全网通（V2546A）： 16GB+256GB：6499. 00元 16GB+512GB：6999.00元 16GB+1TB：7999.00元 24GB+1TB：8199.00元 上市时间 2026年2月 处",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2546A）： 16GB+256GB：6499.00元 16GB+512GB：6999.00元 16GB+1TB：7999.00元 24GB+1TB：8199.00元（报价档 16GB+256GB，价格 ¥6499，已在原文中核对）",
+    "note": "已核（体检时按官方页完整档位重写证据）"
    }
   ],
   "eligibleForRanking": true,
@@ -44315,14 +44324,15 @@
   "priceSourceName": "荣耀商城商品页（SKU 价目表）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "首发价 SKU 映射完成前不触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-11-27 九字段全部 verified_official_page_reviewed，auditStatus=verified，双资格开启",
    "首发价取荣耀商城 12GB+256GB SKU 官方标价，与发布稿「XX 元起」一致；商城 handPrice 是国补到手价，未采用",
    "刷新率不在规格页，来自官网概述页（120Hz / 1–120Hz 自适应），已在屏幕字段注明",
-   "honor-magic9 原记录 priceCN=4499 有误（与超能版串档），本次修正为 4999"
+   "honor-magic9 原记录 priceCN=4499 有误（与超能版串档），本次修正为 4999",
+   "2026-12-07 体检修正：报价档由「None」订正为「12GB+256GB」（依据该记录「官方首发起售价」证据中 12GB+256GB=4499 元）"
   ],
   "priceAuditStatus": "official_sku_mapping_verified",
   "parameterAuditStatus": "complete",
@@ -46090,7 +46100,7 @@
   "year": 2024,
   "type": "标准旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.1 英寸 OLED · 60Hz",
+  "display": "6.1 英寸 OLED · 2556×1179 · 60Hz",
   "chip": "A18",
   "camera": "4800 万融合式主摄 + 1200 万超广角（支持 2× 光学品质变焦）",
   "battery": "官方未按 mAh 公布；视频播放最长 22 小时",
@@ -46143,11 +46153,11 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.1 英寸 OLED，2556×1179，60Hz",
+    "value": "6.1 英寸 OLED · 2556×1179 · 60Hz",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.apple.com.cn/iphone-16/specs",
     "evidenceText": "规格页「显示屏」列出 6.1 英寸 OLED、2556×1179 分辨率，未标注高刷新率。",
-    "valueAtAudit": "6.1 英寸 OLED，2556×1179，60Hz",
+    "valueAtAudit": "6.1 英寸 OLED · 2556×1179 · 60Hz",
     "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
    },
    {
@@ -46581,7 +46591,7 @@
   "year": 2023,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.1 英寸 OLED · ProMotion 1–120Hz",
+  "display": "6.1 英寸 OLED · 2556×1179 · ProMotion 1–120Hz",
   "chip": "A17 Pro",
   "camera": "4800 万主摄 + 1200 万超广角 + 1200 万 3× 长焦",
   "battery": "官方未按 mAh 公布；视频播放最长 23 小时",
@@ -46635,11 +46645,11 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.1 英寸 OLED，2556×1179，ProMotion 最高 120Hz",
+    "value": "6.1 英寸 OLED · 2556×1179 · ProMotion 1–120Hz",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111829",
     "evidenceText": "规格页「显示屏」列出 6.1 英寸 OLED、2556×1179 与 ProMotion 最高 120Hz。",
-    "valueAtAudit": "6.1 英寸 OLED，2556×1179，ProMotion 最高 120Hz",
+    "valueAtAudit": "6.1 英寸 OLED · 2556×1179 · ProMotion 1–120Hz",
     "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
    },
    {
@@ -47616,7 +47626,7 @@
   "year": 2022,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.1 英寸 OLED · ProMotion 1–120Hz",
+  "display": "6.1 英寸 OLED · 2556×1179 · ProMotion 1–120Hz",
   "chip": "A16",
   "camera": "4800 万主摄 + 1200 万超广角 + 1200 万 3× 长焦",
   "battery": "官方未按 mAh 公布；视频播放最长 23 小时",
@@ -47670,11 +47680,11 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.1 英寸 OLED，2556×1179，ProMotion 最高 120Hz",
+    "value": "6.1 英寸 OLED · 2556×1179 · ProMotion 1–120Hz",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111849",
     "evidenceText": "规格页「显示屏」列出 6.1 英寸 OLED、2556×1179 与 ProMotion 最高 120Hz。",
-    "valueAtAudit": "6.1 英寸 OLED，2556×1179，ProMotion 最高 120Hz",
+    "valueAtAudit": "6.1 英寸 OLED · 2556×1179 · ProMotion 1–120Hz",
     "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
    },
    {
@@ -69395,12 +69405,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "12GB+256GB",
+  "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段逐项对照厂商官方页面复核，来源与原文证据写入 fieldAudit",
-   "2026-12-04 价格口径：官方首发起售价 3699 元，非当前售价"
+   "2026-12-04 价格口径：官方首发起售价 3699 元，非当前售价",
+   "2026-12-07 体检复核：报价档 12GB+256GB → 8GB+128GB（官方页该档 ¥3699）；页面最低价档为 8GB+128GB=¥3699"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -81754,7 +81765,12 @@
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "8GB+128GB",
+   "8GB+256GB",
+   "12GB+256GB",
+   "12GB+512GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
   "announcementSource": null,
@@ -81762,12 +81778,14 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 3699 元；原库 3699 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 3699 元；原库 3699 元（一致）",
+   "2026-12-07 体检修正：报价档由「None」订正为「8GB+128GB」（依据该记录「官方首发起售价」证据中 8GB+128GB=3699 元）",
+   "2026-12-07 体检补齐容量口径：storageOptions 按官方 param 页建议零售价补为 8GB+128GB/8GB+256GB/12GB+256GB/12GB+512GB；报价档确认为 8GB+128GB"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -82236,7 +82254,13 @@
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "8GB+256GB",
+   "12GB+256GB",
+   "12GB+256GB",
+   "12GB+512GB",
+   "12GB+512GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
   "announcementSource": null,
@@ -82244,12 +82268,14 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 5499 元；原库 5499 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 5499 元；原库 5499 元（一致）",
+   "2026-12-07 体检修正：报价档由「None」订正为「8GB+256GB」（依据该记录「官方首发起售价」证据中 8GB+256GB=5499 元）",
+   "2026-12-07 体检补齐容量口径：storageOptions 按官方 param 页建议零售价补为 8GB+256GB/12GB+256GB/12GB+256GB/12GB+512GB/12GB+512GB；报价档确认为 8GB+256GB"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -88663,7 +88689,11 @@
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "8GB+256GB",
+   "12GB+256GB",
+   "12GB+512GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
   "announcementSource": null,
@@ -88671,12 +88701,14 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 4999 元；原库 4999 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 4999 元；原库 4999 元（一致）",
+   "2026-12-07 体检修正：报价档由「None」订正为「8GB+256GB」（依据该记录「官方首发起售价」证据中 8GB+256GB=4999 元）",
+   "2026-12-07 体检补齐容量口径：storageOptions 按官方 param 页建议零售价补为 8GB+256GB/12GB+256GB/12GB+512GB；报价档确认为 8GB+256GB"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -90578,7 +90610,11 @@
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+256GB",
+   "12GB+512GB",
+   "16GB+512GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
   "announcementSource": null,
@@ -90586,13 +90622,14 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-03 九字段逐项对照 vivo 官方参数页复核，来源与原文证据写入 fieldAudit",
    "2026-12-03 价格由第三方参考价改为官方建议零售价：2999 → 2999",
-   "2026-12-03 官方页未列无线充电的机型，充电字段按「有线功率 + 官方页未列无线」如实记录"
+   "2026-12-03 官方页未列无线充电的机型，充电字段按「有线功率 + 官方页未列无线」如实记录",
+   "2026-12-07 体检补齐容量口径：storageOptions 按官方 param 页建议零售价补为 12GB+256GB/12GB+512GB/16GB+512GB；报价档确认为 12GB+256GB"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -117072,12 +117109,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "12GB+256GB",
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 2299 元；原库 2299 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 2299 元；原库 2299 元（一致）",
+   "2026-12-07 体检修正：报价档由「12GB+256GB」订正为「8GB+256GB」（依据该记录「官方首发起售价」证据中 8GB+256GB=2299 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -117519,12 +117557,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "8GB+256GB",
+  "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 2099 元；原库 2099 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 2099 元；原库 2099 元（一致）",
+   "2026-12-07 体检修正：报价档由「8GB+256GB」订正为「8GB+128GB」（依据该记录「官方首发起售价」证据中 8GB+128GB=2099 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -123396,7 +123435,8 @@
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1199 元；原库 1199 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1199 元；原库 1199 元（一致）",
+   "2026-12-07 体检补全：原证据只截到 8GB+256GB，缺 8GB+128GB 那一行；已按官方 param 页写回完整建议零售价清单"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -123766,8 +123806,8 @@
     "valueAtAudit": "¥1,199（8GB+128GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/y300t",
-    "evidenceText": "建议零售价 全网通（V2445EA）上市价格： Y300t（12GB+512GB）：1699.00元 Y300t（12GB+256GB）：1499.00元 Y300t（8GB+256GB）：1299.00元 Y300t（",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2445EA）上市价格： Y300t（12GB+512GB）：1699.00元 Y300t（12GB+256GB）：1499.00元 Y300t（8GB+256GB）：1299.00元 Y300t（8GB+128GB）：1199.00元（报价档 8GB+128GB，价格 ¥1199，已在原文中核对）",
+    "note": "已核（体检时补全完整档位清单）"
    }
   ],
   "eligibleForRanking": true,
@@ -126870,7 +126910,8 @@
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1399 元；原库 1399 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1399 元；原库 1399 元（一致）",
+   "2026-12-07 体检补全：原证据只截到 8GB+256GB，缺 8GB+128GB 那一行；已按官方 param 页写回完整建议零售价清单"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -127248,8 +127289,8 @@
     "valueAtAudit": "¥1,399（8GB+128GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/y500",
-    "evidenceText": "建议零售价 全网通（V2506A ）上市价格： Y500（12GB+512GB）：1999.00元 Y500（12GB+256GB）：1799.00元 Y500（8GB+256GB）：1599.00元 Y500（8GB+",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2506A ）上市价格： Y500（12GB+512GB）：1999.00元 Y500（12GB+256GB）：1799.00元 Y500（8GB+256GB）：1599.00元 Y500（8GB+128GB）：1399.00元（报价档 8GB+128GB，价格 ¥1399，已在原文中核对）",
+    "note": "已核（体检时补全完整档位清单）"
    }
   ],
   "eligibleForRanking": true,
@@ -130066,7 +130107,8 @@
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1799 元；原库 1799 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1799 元；原库 1799 元（一致）",
+   "2026-12-07 体检补全：原证据只截到 8GB+256GB，缺 8GB+128GB 那一行；已按官方 param 页写回完整建议零售价清单"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -130464,8 +130506,8 @@
     "valueAtAudit": "¥1,799（8GB+128GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/y500pro",
-    "evidenceText": "建议零售价 全网通（V2516A ）上市价格： Y500 Pro（12GB+512GB）：2599.00元 Y500 Pro（12GB+256GB）：2299.00元 Y500 Pro（8GB+256GB）：1999.0",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2516A ）上市价格： Y500 Pro（12GB+512GB）：2599.00元 Y500 Pro（12GB+256GB）：2299.00元 Y500 Pro（8GB+256GB）：1999.00元 Y500 Pro（8GB+128GB）：1799.00元（报价档 8GB+128GB，价格 ¥1799，已在原文中核对）",
+    "note": "已核（体检时补全完整档位清单）"
    }
   ],
   "eligibleForRanking": true,
@@ -135189,7 +135231,10 @@
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
-   "以在售版本为准"
+   "12GB+256GB",
+   "12GB+512GB",
+   "16GB+256GB",
+   "16GB+512GB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
@@ -135198,12 +135243,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段逐项对照厂商官方页面复核，来源与原文证据写入 fieldAudit",
-   "2026-12-04 价格按官方口径纠正：3199 → 2999（原为第三方报价）"
+   "2026-12-04 价格按官方口径纠正：3199 → 2999（原为第三方报价）",
+   "2026-12-07 体检复核：报价档 以在售版本为准 → 12GB+256GB（官方页该档 ¥2999）；页面最低价档为 12GB+256GB=¥2999"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -155950,7 +155996,8 @@
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1099 元；原库 1099 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1099 元；原库 1099 元（一致）",
+   "2026-12-07 体检补全：原证据只截到 8GB+256GB，缺 8GB+128GB 那一行；已按官方 param 页写回完整建议零售价清单"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -156332,8 +156379,8 @@
     "valueAtAudit": "¥1,099（8GB+128GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/y300i",
-    "evidenceText": "建议零售价 全网通（V2444A）上市价格： Y300i（12GB+512GB）：1799.00元 Y300i（12GB+256GB）：1599.00元 Y300i（8GB+256GB）：1499.00元 Y300i（8",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2444A）上市价格： Y300i（12GB+512GB）：1799.00元 Y300i（12GB+256GB）：1599.00元 Y300i（8GB+256GB）：1499.00元 Y300i（8GB+128GB）：1099.00元（报价档 8GB+128GB，价格 ¥1099，已在原文中核对）",
+    "note": "已核（体检时补全完整档位清单）"
    }
   ],
   "eligibleForRanking": true,
@@ -160743,7 +160790,8 @@
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1399 元；原库 1399 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1399 元；原库 1399 元（一致）",
+   "2026-12-07 体检补全：原证据只截到 8GB+256GB，缺 8GB+128GB 那一行；已按官方 param 页写回完整建议零售价清单"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -161133,8 +161181,8 @@
     "valueAtAudit": "¥1,399（8GB+128GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/y300",
-    "evidenceText": "建议零售价 全网通（V2435A）上市价格： Y300（12GB+512GB）：1999.00元 Y300（12GB+256GB）：1799.00元 Y300（8GB+256GB）：1599.00元 Y300（8GB+1",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2435A）上市价格： Y300（12GB+512GB）：1999.00元 Y300（12GB+256GB）：1799.00元 Y300（8GB+256GB）：1599.00元 Y300（8GB+128GB）：1399.00元（报价档 8GB+128GB，价格 ¥1399，已在原文中核对）",
+    "note": "已核（体检时补全完整档位清单）"
    }
   ],
   "eligibleForRanking": true,
@@ -181410,7 +181458,8 @@
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1199 元；原库 1199 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1199 元；原库 1199 元（一致）",
+   "2026-12-07 体检补全：原证据只截到 8GB+256GB，缺 8GB+128GB 那一行；已按官方 param 页写回完整建议零售价清单"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -181724,8 +181773,8 @@
     "valueAtAudit": "¥1,199（8GB+128GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/y200t",
-    "evidenceText": "建议零售价 全网通（V2353DA）上市价格： Y200t（12GB+512GB）：1699.00元 Y200t（12GB+256GB）：1499.00元 Y200t（8GB+256GB）：1299.00元 Y200t（",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2353DA）上市价格： Y200t（12GB+512GB）：1699.00元 Y200t（12GB+256GB）：1499.00元 Y200t（8GB+256GB）：1299.00元 Y200t（8GB+128GB）：1199.00元（报价档 8GB+128GB，价格 ¥1199，已在原文中核对）",
+    "note": "已核（体检时补全完整档位清单）"
    }
   ],
   "eligibleForRanking": true,
@@ -181780,7 +181829,8 @@
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1599 元；原库 1599 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+128GB 1599 元；原库 1599 元（一致）",
+   "2026-12-07 体检补全：原证据只截到 8GB+256GB，缺 8GB+128GB 那一行；已按官方 param 页写回完整建议零售价清单"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -182134,8 +182184,8 @@
     "valueAtAudit": "¥1,599（8GB+128GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/y200",
-    "evidenceText": "建议零售价 全网通（V2343A）上市价格： Y200（12GB+512GB）：2299.00元 Y200（12GB+256GB）：1999.00元 Y200（8GB+256GB）：1799.00元 Y200（8GB+1",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2343A）上市价格： Y200（12GB+512GB）：2299.00元 Y200（12GB+256GB）：1999.00元 Y200（8GB+256GB）：1799.00元 Y200（8GB+128GB）：1599.00元（报价档 8GB+128GB，价格 ¥1599，已在原文中核对）",
+    "note": "已核（体检时补全完整档位清单）"
    }
   ],
   "eligibleForRanking": true,
@@ -204026,12 +204076,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 2499 元；原库 2499 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 2499 元；原库 2499 元（一致）",
+   "2026-12-07 体检修正：报价档由「以 ZOL 商品页在售版本为准」订正为「8GB+256GB」（依据该记录「官方首发起售价」证据中 8GB+256GB=2499 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -204428,12 +204479,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 3299 元；原库 3299 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：8GB+256GB 3299 元；原库 3299 元（一致）",
+   "2026-12-07 体检修正：报价档由「以 ZOL 商品页在售版本为准」订正为「8GB+256GB」（依据该记录「官方首发起售价」证据中 8GB+256GB=3299 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -204847,12 +204899,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 3499 元；原库 3499 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 3499 元；原库 3499 元（一致）",
+   "2026-12-07 体检修正：报价档由「以 ZOL 商品页在售版本为准」订正为「12GB+256GB」（依据该记录「官方首发起售价」证据中 12GB+256GB=3499 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -205378,12 +205431,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 3599 元；原库 3599 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 3599 元；原库 3599 元（一致）",
+   "2026-12-07 体检修正：报价档由「以 ZOL 商品页在售版本为准」订正为「12GB+256GB」（依据该记录「官方首发起售价」证据中 12GB+256GB=3599 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -205905,12 +205959,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 5299 元；原库 5299 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 5299 元；原库 5299 元（一致）",
+   "2026-12-07 体检修正：报价档由「以 ZOL 商品页在售版本为准」订正为「12GB+256GB」（依据该记录「官方首发起售价」证据中 12GB+256GB=5299 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -206404,12 +206459,13 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
-   "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 4199 元；原库 4199 元（一致）"
+   "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 4199 元；原库 4199 元（一致）",
+   "2026-12-07 体检修正：报价档由「以 ZOL 商品页在售版本为准」订正为「12GB+256GB」（依据该记录「官方首发起售价」证据中 12GB+256GB=4199 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -206838,8 +206894,8 @@
   "weight": "约216.5g",
   "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
   "os": "Android 16 / OriginOS 6",
-  "priceCN": 2899,
-  "priceText": "官方建议零售价（12GB+256GB），非当前售价",
+  "priceCN": 2699,
+  "priceText": "官方建议零售价（8GB+256GB），非当前售价",
   "selling": "9020mAh 大电池 + 165Hz 屏，天玑 8500 Elite",
   "bestFor": [
    "续航",
@@ -206855,6 +206911,7 @@
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
+   "8GB+256GB",
    "12GB+256GB",
    "16GB+256GB",
    "12GB+512GB",
@@ -206867,13 +206924,15 @@
   "priceSourceName": "vivo/iQOO 中国官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "12GB+256GB",
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-05 九字段逐项对照 vivo/iQOO 官网参数页复核（该页自带「建议零售价」与「上市时间」）",
    "2026-12-05 价格取参数页「建议零售价」的最低容量档 12GB+256GB，非当前售价",
-   "2026-12-05 纠正：第三方聚合页此前给的是 ¥2699，对不上官方任一容量档，已按官方页改为 ¥2899"
+   "2026-12-05 纠正：第三方聚合页此前给的是 ¥2699，对不上官方任一容量档，已按官方页改为 ¥2899",
+   "2026-12-07 体检复核：报价档 12GB+256GB → 12GB+256GB（官方页该档 ¥2899）；页面最低价档为 8GB+256GB=¥2699",
+   "2026-12-07 体检价格订正：¥2899（12GB+256GB）→ ¥2699（8GB+256GB）。原价等于官方页次低档，页面另有更便宜的 8GB+256GB；根因是当年解析漏掉「2699. 00元」这种小数点后带空格的写法"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -207312,8 +207371,8 @@
     "valueAtAudit": "¥2,899（12GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz11",
-    "evidenceText": "参数页「建议零售价」：iQOO Z11（12GB+256GB）：2899元。",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2551A）： 8GB+256GB：2699.00元 12GB+256GB：2899.00元 16GB+256GB：3199.00元 12GB+512GB：3499.00元 16GB+512GB：3899.00元 16GB+512GB 活力版：3499.00元（报价档 8GB+256GB，价格 ¥2699，已在原文中核对）",
+    "note": "已核（体检时按官方页完整档位重写证据）"
    }
   ],
   "eligibleForRanking": true,
@@ -207365,13 +207424,14 @@
   "priceSourceName": "vivo 官网规格参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-04 九字段逐项对照 vivo 官方参数页复核，来源与原文证据写入 fieldAudit",
    "2026-12-04 价格由第三方参考价改为官方建议零售价：3099 → 3599",
-   "2026-12-04 官方页未列无线充电，充电字段按「有线功率 + 官方页未列无线」如实记录"
+   "2026-12-04 官方页未列无线充电，充电字段按「有线功率 + 官方页未列无线」如实记录",
+   "2026-12-07 体检修正：报价档由「以 ZOL 商品页在售版本为准」订正为「12GB+256GB」（依据该记录「官方首发起售价」证据中 12GB+256GB=3599 元）"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -207812,8 +207872,8 @@
   "weight": "霜刃蓝：226g 疾影黑：225g 争锋：229g",
   "storage": "16GB+256GB / 12GB+512GB / 16GB+512GB",
   "os": "Android 17 / OriginOS 7",
-  "priceCN": 4799,
-  "priceText": "官方建议零售价（16GB+256GB），非当前售价",
+  "priceCN": 4399,
+  "priceText": "官方建议零售价（12GB+256GB），非当前售价",
   "selling": "骁龙 8 Gen5 + 9000mAh，6.83 英寸 185Hz",
   "bestFor": [
    "游戏性能",
@@ -207830,6 +207890,7 @@
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
+   "12GB+256GB",
    "16GB+256GB",
    "12GB+512GB",
    "16GB+512GB"
@@ -207841,13 +207902,15 @@
   "priceSourceName": "vivo/iQOO 中国官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "16GB+256GB",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-05 九字段逐项对照 vivo/iQOO 官网参数页复核（该页自带「建议零售价」与「上市时间」）",
    "2026-12-05 价格取参数页「建议零售价」的最低容量档 16GB+256GB，非当前售价",
-   "2026-12-05 纠正：第三方聚合页此前给的是 ¥4199，对不上官方任一容量档，已按官方页改为 ¥4799"
+   "2026-12-05 纠正：第三方聚合页此前给的是 ¥4199，对不上官方任一容量档，已按官方页改为 ¥4799",
+   "2026-12-07 体检复核：报价档 16GB+256GB → 16GB+256GB（官方页该档 ¥4799）；页面最低价档为 12GB+256GB=¥4399",
+   "2026-12-07 体检价格订正：¥4799（16GB+256GB）→ ¥4399（12GB+256GB）。原价等于官方页次低档，页面另有更便宜的 12GB+256GB；根因是当年解析漏掉「4399. 00元」这种小数点后带空格的写法"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -208269,8 +208332,8 @@
     "valueAtAudit": "¥4,799（16GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo12",
-    "evidenceText": "参数页「建议零售价」：iQOO Neo12（16GB+256GB）：4799元。",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2618A）： 12GB+256GB：4399.00元 16GB+256GB：4799.00元 12GB+512GB：5099.00元 16GB+512GB：5499.00元 16GB+1TB：6499.00元（报价档 12GB+256GB，价格 ¥4399，已在原文中核对）",
+    "note": "已核（体检时按官方页完整档位重写证据）"
    }
   ],
   "eligibleForRanking": true,
@@ -208292,8 +208355,8 @@
   "weight": "赛道版：216g 传奇版、青云：223g",
   "storage": "16GB+256GB / 12GB+512GB / 16GB+512GB",
   "os": "Android 16 / OriginOS 6",
-  "priceCN": 4499,
-  "priceText": "官方建议零售价（16GB+256GB），非当前售价",
+  "priceCN": 4099,
+  "priceText": "官方建议零售价（12GB+256GB），非当前售价",
   "selling": "天玑 9500 Monster 版 + 2 亿主摄，8000mAh / 100W",
   "bestFor": [
    "游戏性能",
@@ -208310,6 +208373,7 @@
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
+   "12GB+256GB",
    "16GB+256GB",
    "12GB+512GB",
    "16GB+512GB"
@@ -208321,13 +208385,15 @@
   "priceSourceName": "vivo/iQOO 中国官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "16GB+256GB",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
   "auditStatus": "verified",
   "auditNotes": [
    "2026-12-05 九字段逐项对照 vivo/iQOO 官网参数页复核（该页自带「建议零售价」与「上市时间」）",
    "2026-12-05 价格取参数页「建议零售价」的最低容量档 16GB+256GB，非当前售价",
-   "2026-12-05 纠正：第三方聚合页此前给的是 ¥4099，对不上官方任一容量档，已按官方页改为 ¥4499"
+   "2026-12-05 纠正：第三方聚合页此前给的是 ¥4099，对不上官方任一容量档，已按官方页改为 ¥4499",
+   "2026-12-07 体检复核：报价档 16GB+256GB → 16GB+256GB（官方页该档 ¥4499）；页面最低价档为 12GB+256GB=¥4099",
+   "2026-12-07 体检价格订正：¥4499（16GB+256GB）→ ¥4099（12GB+256GB）。原价等于官方页次低档，页面另有更便宜的 12GB+256GB；根因是当年解析漏掉「4099. 00元」这种小数点后带空格的写法"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -208737,8 +208803,8 @@
     "valueAtAudit": "¥4,499（16GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqoo15t",
-    "evidenceText": "参数页「建议零售价」：iQOO 15T（16GB+256GB）：4499元。",
-    "note": "已核"
+    "evidenceText": "参数页「建议零售价」原文：全网通（V2564A）： 12GB+256GB：4099.00元 16GB+256GB：4499.00元 12GB+512GB：4799.00元 16GB+512GB：5199.00元 16GB+1TB：5999.00元（报价档 12GB+256GB，价格 ¥4099，已在原文中核对）",
+    "note": "已核（体检时按官方页完整档位重写证据）"
    }
   ],
   "eligibleForRanking": true,
