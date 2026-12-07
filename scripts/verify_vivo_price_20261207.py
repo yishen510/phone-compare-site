@@ -48,7 +48,14 @@ def main() -> int:
     print(f"回页面复核 {len(rows)} 台 vivo/iQOO")
 
     ok, fixed, manual, err = 0, [], [], []
+    press_lane = []
     for p in rows:
+        # 发布稿口径的机型（priceSource 是 /brand/news/ 或 /press/）：参数页是"当前建议零售价"，
+        # 首发价与现价可能相差数百元，拿它比对只会制造误报 → 单独列出，不判定。
+        src = (p.get("priceSource") or "")
+        if "/brand/news/" in src or "/press/" in src:
+            press_lane.append(p["id"])
+            continue
         try:
             pairs = page_pairs(p["source"])
         except Exception as exc:  # noqa: BLE001
@@ -81,7 +88,10 @@ def main() -> int:
             ok += 1
 
     DB.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"一致 {ok} 台 | 档位订正 {len(fixed)} 台 | 需人工复核 {len(manual)} 台 | 抓取异常 {len(err)} 台")
+    print(f"一致 {ok} 台 | 档位订正 {len(fixed)} 台 | 需人工复核 {len(manual)} 台 | 抓取异常 {len(err)} 台"
+          f" | 发布稿口径跳过 {len(press_lane)} 台")
+    if press_lane:
+        print("  发布稿口径（首发价≠参数页现价，不做比对）：", "、".join(press_lane))
     for pid, name, oq, nq, price, cheapest in fixed:
         print(f"  [订正] {pid:22} {name:16} {oq} → {nq}（¥{price:g}）｜页面最低档 {cheapest[0]}=¥{cheapest[1]:g}")
     for pid, name, price, why in manual:

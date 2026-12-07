@@ -27082,7 +27082,7 @@
   "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "Android 16 / OriginOS 6",
   "priceCN": 4399,
-  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
+  "priceText": "官方发布价（12GB+256GB），非当前售价；参数页现价已上调（同档现为 4599）",
   "selling": "蔡司影像、轻巧旗舰与新一代旗舰平台",
   "bestFor": [
    "拍照视频",
@@ -27100,6 +27100,7 @@
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
+   "16GB+256GB",
    "12GB+512GB",
    "16GB+512GB",
    "16GB+1TB"
@@ -27117,7 +27118,8 @@
   "auditNotes": [
    "2026-12-02 九字段逐项对照 vivo 官方参数页复核，来源与原文证据写入 fieldAudit",
    "2026-12-02 首发价与容量组合取自官方页「建议零售价」栏；X300 采用官方新闻稿口径的 4399 元起",
-   "2026-12-02 官方页未列无线充电的机型，充电字段按「有线功率 + 官方页未列无线」如实记录"
+   "2026-12-02 官方页未列无线充电的机型，充电字段按「有线功率 + 官方页未列无线」如实记录",
+   "2026-12-07 复核：库内 4399 元与官方新闻稿逐档口径一致，是**正确首发价**；此前体检报「对不上」是拿首发价去比参数页现价（4599 起）导致的误报。4999 元对应的是 12GB+512GB，不是起售价"
   ],
   "priceAuditStatus": "verified",
   "parameterAuditStatus": "verified",
@@ -27542,7 +27544,7 @@
     "valueAtAudit": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x300",
-    "evidenceText": "参数页「建议零售价」按容量列出 12GB+256GB、16GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB 五种组合。",
+    "evidenceText": "官方新闻稿：vivo X300 提供 12GB+256GB、16GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB 共 5 个版本；参数页「建议零售价」亦按此 5 档列出（价格已下调/上调，档位不变）。",
     "note": "已核"
    },
    {
@@ -27560,8 +27562,8 @@
     "valueAtAudit": "¥4,399（12GB+256GB）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/brand/news/detail?id=1336",
-    "evidenceText": "官方新闻稿《巨出片 出巨片，vivo X300 系列发布，售价 4399 元起》：vivo X300 起售价 4399 元。",
-    "note": "已核"
+    "evidenceText": "官方新闻稿《巨出片 出巨片，vivo X300 系列发布，售价 4399 元起》（2025-10-13）原文：vivo X300 提供 12GB+256GB、16GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB 共 5 个版本，售价分别为 4399 元、4699 元、4999 元、5299 元、5799 元。｜参数页「建议零售价」现为 4599/4999/5299/5699/6299，属后续调价，不作为首发价",
+    "note": "已核（首发价取官方新闻稿逐档原文）"
    }
   ],
   "fieldExemptions": [],
