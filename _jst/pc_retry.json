@@ -1,0 +1,48 @@
+{
+ "酷派 COOL 60": {
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android酷派(Coolpad)",
+  "battery": "4500mAh(typ)",
+  "charging": "充电功率：10W"
+ },
+ "魅族21 Note": {
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android魅族",
+  "chip": "高通骁龙8 Gen 2",
+  "battery": "5500mAh",
+  "charging": "66W有线快充",
+  "weight": "205g"
+ },
+ "Moto razr 60 Ultra": {
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android摩托罗拉(Motorola)",
+  "chip": "高通骁龙8至尊版",
+  "battery": "4700mAh",
+  "charging": "68W有线快充，30W无线充电",
+  "weight": "199g"
+ },
+ "三星W25": {
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android三星(SAMSUNG)",
+  "chip": "高通骁龙8 Gen 3领先版",
+  "battery": "4400mAh",
+  "charging": "25W有线快充,15W无线充电,4.5W无线反向充电",
+  "weight": "255g"
+ },
+ "努比亚小牛": {
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android努比亚(nubia)",
+  "chip": "紫光展锐T760",
+  "battery": "5000mAh",
+  "charging": "10W有线充电",
+  "weight": "207.5g"
+ },
+ "Moto razr 60 Pro": {
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android摩托罗拉(Motorola)",
+  "chip": "高通骁龙8s Gen 3",
+  "charging": "45W有线快充，15W无线充电",
+  "weight": "189g"
+ },
+ "Moto razr 50": {
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android摩托罗拉(Motorola),moto myui 7.0",
+  "chip": "天机7300X",
+  "battery": "4200mAh",
+  "charging": "30W有线充电，15W无线充电",
+  "weight": "188.4g"
+ }
+}

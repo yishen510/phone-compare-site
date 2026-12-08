@@ -1,0 +1,53 @@
+[
+ {
+  "url": "https://www.sina.cn/gc/article/niuwqpv5509071.html",
+  "code": 0,
+  "err": "URLError",
+  "models": [
+   "OPPO Find X9 Ultra"
+  ]
+ },
+ {
+  "url": "https://www.apple.com.cn/newsroom/2025/09/apple-debuts-iphone-17-pro-and-iphone-17-pro-max/",
+  "code": 404,
+  "err": "Not Found",
+  "models": [
+   "iPhone 17 Pro Max",
+   "iPhone 17 Pro Max"
+  ]
+ },
+ {
+  "url": "https://www.apple.com.cn/newsroom/2024/09/apple-introduces-iphone-16-pro-and-iphone-16-pro-max/",
+  "code": 404,
+  "err": "Not Found",
+  "models": [
+   "iPhone 16 Pro Max",
+   "iPhone 16 Pro Max"
+  ]
+ },
+ {
+  "url": "https://consumer.huawei.com/cn/phones/mate70-pro/spec/",
+  "code": 404,
+  "err": "Not Found",
+  "models": [
+   "HUAWEI Mate 70 Pro",
+   "HUAWEI Mate 70 Pro"
+  ]
+ },
+ {
+  "url": "https://www.samsung.com.cn/smartphones/galaxy-s21-ultra-5g/specs/",
+  "code": 404,
+  "err": "Not Found",
+  "models": [
+   "Galaxy S21 Ultra"
+  ]
+ },
+ {
+  "url": "https://www.honor.com/cn/phones/honor-magic3-pro/spec/",
+  "code": 404,
+  "err": "Not Found",
+  "models": [
+   "荣耀 Magic3 Pro"
+  ]
+ }
+]

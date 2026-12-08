@@ -1,0 +1,191 @@
+[
+ {
+  "name": "Galaxy Z Flip7",
+  "need": [
+   "display"
+  ],
+  "q": [
+   "三星Galaxy Z Flip7",
+   "三星Z Flip7",
+   "Galaxy Z Flip7 参数"
+  ]
+ },
+ {
+  "name": "Xiaomi 18 Pro",
+  "need": [
+   "display"
+  ],
+  "q": [
+   "小米18 Pro",
+   "小米18Pro"
+  ]
+ },
+ {
+  "name": "REDMI K90 Pro Max",
+  "need": [
+   "chip",
+   "display"
+  ],
+  "q": [
+   "Redmi K90 Pro Max",
+   "REDMI K90 Pro Max"
+  ]
+ },
+ {
+  "name": "三星Galaxy Z Flip7 FE",
+  "need": [
+   "charging"
+  ],
+  "q": [
+   "三星Galaxy Z Flip7 FE",
+   "Galaxy Z Flip7 FE"
+  ]
+ },
+ {
+  "name": "三星Galaxy C55",
+  "need": [
+   "charging"
+  ],
+  "q": [
+   "三星Galaxy C55",
+   "Galaxy C55"
+  ]
+ },
+ {
+  "name": "Galaxy A55",
+  "need": [
+   "charging",
+   "os"
+  ],
+  "q": [
+   "三星Galaxy A55",
+   "Galaxy A55"
+  ]
+ },
+ {
+  "name": "WIKO Hi畅享 70m",
+  "need": [
+   "os"
+  ],
+  "q": [
+   "WIKO Hi畅享70m",
+   "WIKO Hi畅享 70m",
+   "华为Hi畅享70m"
+  ]
+ },
+ {
+  "name": "麦芒 30",
+  "need": [
+   "os"
+  ],
+  "q": [
+   "华为麦芒30",
+   "麦芒30"
+  ]
+ },
+ {
+  "name": "Polestar Phone",
+  "need": [
+   "os"
+  ],
+  "q": [
+   "Polestar Phone",
+   "极星手机 Polestar Phone"
+  ]
+ },
+ {
+  "name": "荣耀 畅玩 60A",
+  "need": [
+   "charging"
+  ],
+  "q": [
+   "荣耀畅玩60A",
+   "荣耀畅玩 60A"
+  ]
+ },
+ {
+  "name": "中兴 远航 41S",
+  "need": [
+   "charging",
+   "weight"
+  ],
+  "q": [
+   "中兴远航41S",
+   "中兴远航 41S"
+  ]
+ },
+ {
+  "name": "酷派 COOL 60",
+  "need": [
+   "weight"
+  ],
+  "q": [
+   "酷派COOL 60",
+   "酷派Cool 60",
+   "酷派COOL60"
+  ]
+ },
+ {
+  "name": "HUAWEI nova 14 活力版",
+  "need": [
+   "chip",
+   "storage"
+  ],
+  "q": [
+   "华为nova 14活力版",
+   "HUAWEI nova 14 活力版"
+  ]
+ },
+ {
+  "name": "HUAWEI nova Flip S",
+  "need": [
+   "chip",
+   "charging",
+   "battery"
+  ],
+  "q": [
+   "华为nova Flip S",
+   "HUAWEI nova Flip S"
+  ]
+ },
+ {
+  "name": "HUAWEI Pocket 2",
+  "need": [
+   "chip"
+  ],
+  "q": [
+   "华为Pocket 2",
+   "HUAWEI Pocket 2"
+  ]
+ },
+ {
+  "name": "真我 V60s",
+  "need": [
+   "charging"
+  ],
+  "q": [
+   "真我V60s",
+   "真我 V60s"
+  ]
+ },
+ {
+  "name": "荣耀 500 Pro MOLLY 20 周年限定版",
+  "need": [
+   "weight"
+  ],
+  "q": [
+   "荣耀500 Pro",
+   "荣耀500"
+  ]
+ },
+ {
+  "name": "OPPO A3",
+  "need": [
+   "os"
+  ],
+  "q": [
+   "OPPO A3 5G",
+   "OPPO A3 2024"
+  ]
+ }
+]

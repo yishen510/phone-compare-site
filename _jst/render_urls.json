@@ -1,0 +1,10 @@
+[
+ {
+  "name": "ZOL 列表页",
+  "url": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_1.html",
+  "wait": 6000,
+  "scroll": 4,
+  "links": true,
+  "linkFilter": "subcate57_list_s"
+ }
+]

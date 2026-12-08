@@ -1,0 +1,141 @@
+[
+ {
+  "name": "Galaxy Z Fold7",
+  "need": [
+   "display"
+  ]
+ },
+ {
+  "name": "Galaxy Z Flip7",
+  "need": [
+   "display"
+  ]
+ },
+ {
+  "name": "Xiaomi 18 Pro",
+  "need": [
+   "display"
+  ]
+ },
+ {
+  "name": "REDMI K90 Pro Max",
+  "need": [
+   "chip",
+   "display"
+  ]
+ },
+ {
+  "name": "三星Galaxy Z Flip7 FE",
+  "need": [
+   "charging"
+  ]
+ },
+ {
+  "name": "三星Galaxy C55",
+  "need": [
+   "charging"
+  ]
+ },
+ {
+  "name": "Galaxy A55",
+  "need": [
+   "charging",
+   "os"
+  ]
+ },
+ {
+  "name": "OPPO A3",
+  "need": [
+   "os"
+  ]
+ },
+ {
+  "name": "WIKO Hi畅享 70m",
+  "need": [
+   "os"
+  ]
+ },
+ {
+  "name": "麦芒 30",
+  "need": [
+   "os"
+  ]
+ },
+ {
+  "name": "Polestar Phone",
+  "need": [
+   "os"
+  ]
+ },
+ {
+  "name": "荣耀 畅玩 60A",
+  "need": [
+   "charging"
+  ]
+ },
+ {
+  "name": "中兴 远航 41S",
+  "need": [
+   "charging",
+   "weight"
+  ]
+ },
+ {
+  "name": "中兴 Axon 60 Ultra",
+  "need": [
+   "weight"
+  ]
+ },
+ {
+  "name": "中兴 Axon 60 Ultra 天通版",
+  "need": [
+   "weight"
+  ]
+ },
+ {
+  "name": "酷派 COOL 60",
+  "need": [
+   "weight"
+  ]
+ },
+ {
+  "name": "HUAWEI nova 14 活力版",
+  "need": [
+   "chip",
+   "storage"
+  ]
+ },
+ {
+  "name": "HUAWEI nova Flip S",
+  "need": [
+   "chip",
+   "charging",
+   "battery"
+  ]
+ },
+ {
+  "name": "HUAWEI Pocket 2",
+  "need": [
+   "chip"
+  ]
+ },
+ {
+  "name": "HUAWEI 畅享 70X活力版",
+  "need": [
+   "chip",
+   "storage"
+  ]
+ },
+ {
+  "name": "荣耀 500 Pro MOLLY 20 周年限定版",
+  "need": [
+   "weight"
+  ]
+ },
+ {
+  "name": "真我 V60s",
+  "need": [
+   "charging"
+  ]
+ }
+]

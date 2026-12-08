@@ -1,0 +1,2203 @@
+[
+ {
+  "brand": "红米",
+  "model": "M100",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "8GB+128GB",
+   "6GB+256GB"
+  ],
+  "pids": [
+   "2175585",
+   "2175584",
+   "2175583"
+  ],
+  "series": "2176",
+  "date": "2026年08月18日",
+  "year": 2026,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "nova 16 SE",
+  "has_price": false,
+  "skus": [
+   "512GB",
+   "256GB",
+   "128GB"
+  ],
+  "pids": [
+   "2173976",
+   "2173975",
+   "2173761"
+  ],
+  "series": "2174",
+  "date": "2026年08月05日",
+  "year": 2026,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "600 元气版",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2167303",
+   "2167302",
+   "2167301"
+  ],
+  "series": "2168",
+  "date": "2026年5月29日",
+  "year": 2026,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "红米",
+  "model": "R70m 5G",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "6GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2163142",
+   "2163140",
+   "2163139"
+  ],
+  "series": "2164",
+  "date": "2026年4月14日",
+  "year": 2026,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "A6 Max",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2159501"
+  ],
+  "series": "2160",
+  "date": "2025年09月10日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "Neo8",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB",
+   "16GB+256GB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2155218",
+   "2155217",
+   "2155216",
+   "2155215",
+   "2154046"
+  ],
+  "series": "2156",
+  "date": "2026年1月22日",
+  "year": 2026,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "500 Pro MOLLY 20周年限定版",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB"
+  ],
+  "pids": [
+   "2154915"
+  ],
+  "series": "2155",
+  "date": "2026年1月19日",
+  "year": 2026,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "畅玩60A",
+  "has_price": false,
+  "skus": [
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2151559"
+  ],
+  "series": "2152",
+  "date": "2025年12月17日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "X70 Air",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2145871",
+   "2145870"
+  ],
+  "series": "2146",
+  "date": "2025年10月31日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "nova Flip S",
+  "has_price": false,
+  "skus": [
+   "512GB",
+   "256GB"
+  ],
+  "pids": [
+   "2144837",
+   "2144836"
+  ],
+  "series": "2145",
+  "date": "2025年10月17日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "A6 Pro",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2141316",
+   "2141314",
+   "2141223"
+  ],
+  "series": "2142",
+  "date": "2025年9月9日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "三星",
+  "model": "Galaxy S25 FE",
+  "has_price": false,
+  "skus": [],
+  "pids": [
+   "2140536"
+  ],
+  "series": "2141",
+  "date": "2025年>",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "Y50 5G",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+256GB",
+   "6GB+128GB",
+   "4GB+128GB"
+  ],
+  "pids": [
+   "2139441",
+   "2139440",
+   "2139439",
+   "2139438"
+  ],
+  "series": "2140",
+  "date": "2025年7月",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "WIKO",
+  "model": "Hi畅享 80 Pro",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2133443",
+   "2133442",
+   "2133325"
+  ],
+  "series": "2134",
+  "date": "2025年7月18日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "一加",
+  "model": "Ace 5 竞速版",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+512GB",
+   "16GB+256GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2128993",
+   "2128992",
+   "2128991",
+   "2128990"
+  ],
+  "series": "2129",
+  "date": "2025年05月27日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "努比亚",
+  "model": "红魔10S Pro",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2128823",
+   "2128822"
+  ],
+  "series": "2129",
+  "date": "2025年05月26日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "400 Pro",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2128513",
+   "2128511",
+   "2128510"
+  ],
+  "series": "2129",
+  "date": "2025年05月28日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "400",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2128508",
+   "2128506"
+  ],
+  "series": "2129",
+  "date": "2025年05月28日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "WIKO",
+  "model": "Hi畅享 80S",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2127547",
+   "2127546"
+  ],
+  "series": "2128",
+  "date": "2025年5月9日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "razr 60 pro",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2127508"
+  ],
+  "series": "2128",
+  "date": "2025年05月29日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "razr 60 Ultra",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB"
+  ],
+  "pids": [
+   "2127504",
+   "2127503"
+  ],
+  "series": "2128",
+  "date": "2025年05月29日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "edge 60s",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2127500"
+  ],
+  "series": "2128",
+  "date": "2025年05月08日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "edge 60 Pro",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2127497"
+  ],
+  "series": "2128",
+  "date": "2025年05月08日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "Y300i",
+  "has_price": false,
+  "skus": [
+   "8GB+128GB",
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2126962",
+   "2126961",
+   "2126960",
+   "2126959"
+  ],
+  "series": "2127",
+  "date": "2025年03月10日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "GT Pro",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB",
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2126335",
+   "2126334",
+   "2126333"
+  ],
+  "series": "2127",
+  "date": "2025年4月23日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "A5 活力版",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2123717",
+   "2123716"
+  ],
+  "series": "2124",
+  "date": "2025年03月18日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "A5 5G",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2123712",
+   "2123711",
+   "2123710",
+   "2123709"
+  ],
+  "series": "2124",
+  "date": "2025年3月18日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "Neo7x",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2121655",
+   "2121654"
+  ],
+  "series": "2122",
+  "date": "2025年02月25日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "Neo7 SE",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2121652",
+   "2121651",
+   "2121650",
+   "2121547"
+  ],
+  "series": "2122",
+  "date": "2025年02月25日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "GT7 Pro竞速版",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+512GB",
+   "16GB+256GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2120470",
+   "2120469",
+   "2120468",
+   "2120467"
+  ],
+  "series": "2121",
+  "date": "2025年02月13日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "14 Pro+",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2119104",
+   "2116920"
+  ],
+  "series": "2120",
+  "date": "2025年1月9日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "畅享 70X",
+  "has_price": false,
+  "skus": [
+   "512GB",
+   "256GB"
+  ],
+  "pids": [
+   "2117830",
+   "2117829"
+  ],
+  "series": "2118",
+  "date": "2025年01月03日",
+  "year": 2025,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "Play9T Pro",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2117400",
+   "2117399"
+  ],
+  "series": "2118",
+  "date": "2024年12月26日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "Magic7 RSR",
+  "has_price": false,
+  "skus": [
+   "24GB+1TB",
+   "16GB+512GB"
+  ],
+  "pids": [
+   "2116749",
+   "2116748"
+  ],
+  "series": "2117",
+  "date": "2024年12月24日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "Y300",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2116582",
+   "2116581",
+   "2116480"
+  ],
+  "series": "2117",
+  "date": "2024年12月16日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "Neo7",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB",
+   "16GB+256GB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2116422",
+   "2116421",
+   "2116420",
+   "2116419",
+   "2116147"
+  ],
+  "series": "2117",
+  "date": "2024年12月16日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "300 Ultra",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2115682",
+   "2115681"
+  ],
+  "series": "2116",
+  "date": "2024年12月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "iQOO",
+  "model": "Neo10",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+256GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2115503",
+   "2115501",
+   "2113676"
+  ],
+  "series": "2116",
+  "date": "2024年11月29日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "V60 Pro",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2115464",
+   "2115463"
+  ],
+  "series": "2116",
+  "date": "2024年11月29日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "V60",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2115462",
+   "2115461"
+  ],
+  "series": "2116",
+  "date": "2024年>",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "S20 Pro",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2115453",
+   "2115452",
+   "2113671"
+  ],
+  "series": "2116",
+  "date": "2024年12月6日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "S20",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2115393",
+   "2115392",
+   "2115391",
+   "2113672"
+  ],
+  "series": "2116",
+  "date": "2024年12月6日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "Mate X6 典藏版",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB"
+  ],
+  "pids": [
+   "2115270",
+   "2115269"
+  ],
+  "series": "2116",
+  "date": "2024年11月26日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "Reno13 Pro",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2115080",
+   "2115079",
+   "2115078",
+   "2114604"
+  ],
+  "series": "2116",
+  "date": "2024年11月29日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华硕",
+  "model": "ROG 游戏手机9 Pro",
+  "has_price": false,
+  "skus": [
+   "24GB+1TB",
+   "16GB+512GB"
+  ],
+  "pids": [
+   "2114499",
+   "2114498"
+  ],
+  "series": "2115",
+  "date": "2024年11月19日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华硕",
+  "model": "ROG 游戏手机9",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2114497",
+   "2114491"
+  ],
+  "series": "2115",
+  "date": "2024年11月19日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "小米",
+  "model": "15定制版",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB"
+  ],
+  "pids": [
+   "2112059"
+  ],
+  "series": "2113",
+  "date": "2024年10月31日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "X60 Pro",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2110586",
+   "2110585",
+   "2110122"
+  ],
+  "series": "2111",
+  "date": "2024年10月16日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "X60",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2110578",
+   "2110577",
+   "2110576",
+   "2110121"
+  ],
+  "series": "2111",
+  "date": "2024年10月25日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "A3i",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2110161",
+   "2110136"
+  ],
+  "series": "2111",
+  "date": "2024年10月15日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "g55",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2110093",
+   "2110092"
+  ],
+  "series": "2111",
+  "date": "2024年10月14日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "K12 Plus",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2109744",
+   "2109743",
+   "2109643"
+  ],
+  "series": "2110",
+  "date": "2024年10月15日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "红米",
+  "model": "Note 14",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2108980",
+   "2108979",
+   "2101023"
+  ],
+  "series": "2109",
+  "date": "2024年9月26日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "Play9C",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2108889",
+   "2108888"
+  ],
+  "series": "2109",
+  "date": "2024年9月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "A3",
+  "has_price": false,
+  "skus": [
+   "8GB+128GB",
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2106501",
+   "2066080",
+   "2066079",
+   "2061031"
+  ],
+  "series": "2107",
+  "date": "2024年7月5日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "13 Pro 至尊版",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2105897",
+   "2105896"
+  ],
+  "series": "2106",
+  "date": "2024年9月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "WIKO",
+  "model": "Hi畅享 70m",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2105894",
+   "2105892"
+  ],
+  "series": "2106",
+  "date": "2024年9月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "razr 50 Ultra",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2105806",
+   "2034249",
+   "2030729"
+  ],
+  "series": "2106",
+  "date": "2024年6月25日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "Play9T",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2105805",
+   "2105804",
+   "2105803"
+  ],
+  "series": "2106",
+  "date": "2024年9月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "红米",
+  "model": "14R",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "8GB+128GB",
+   "6GB+128GB",
+   "4GB+128GB"
+  ],
+  "pids": [
+   "2105801",
+   "2105800",
+   "2105799",
+   "2105798"
+  ],
+  "series": "2106",
+  "date": "2024年9月12日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "Y37m",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2104460",
+   "2104459"
+  ],
+  "series": "2105",
+  "date": "2024年7月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "Y36c",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+256GB",
+   "8GB+128GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2104457",
+   "2104456",
+   "2104455",
+   "2104454"
+  ],
+  "series": "2105",
+  "date": "2024年8月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "13 Pro+",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2103307",
+   "2103283"
+  ],
+  "series": "2104",
+  "date": "2024年8月22日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "nova Flip",
+  "has_price": false,
+  "skus": [],
+  "pids": [
+   "2100886"
+  ],
+  "series": "2101",
+  "date": "2024年8月9日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "蔚来",
+  "model": "Phone 2",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2100875",
+   "2100874",
+   "2100873"
+  ],
+  "series": "2101",
+  "date": "2024年7月27日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "X60i",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2099811",
+   "2099810",
+   "2099482"
+  ],
+  "series": "2100",
+  "date": "2024年07月26日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "麦芒",
+  "model": "30",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2093827",
+   "2093438"
+  ],
+  "series": "2094",
+  "date": "2024年07月25日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华硕",
+  "model": "ROG 8",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "16GB+256GB"
+  ],
+  "pids": [
+   "2085289",
+   "1975368",
+   "1975367"
+  ],
+  "series": "2086",
+  "date": "2024年01月18日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "Magic Vs3",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2082438",
+   "2082437",
+   "2079237"
+  ],
+  "series": "2083",
+  "date": "2024年07月19日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "努比亚",
+  "model": "红魔9S Pro",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2071203",
+   "2034384"
+  ],
+  "series": "2072",
+  "date": "2024年7月9日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "中兴",
+  "model": "远航41S",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "6GB+128GB",
+   "4GB+128GB"
+  ],
+  "pids": [
+   "2038679",
+   "2038678",
+   "2038677"
+  ],
+  "series": "2039",
+  "date": "2024年3月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "中兴",
+  "model": "Axon 60 Ultra 天通版",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB"
+  ],
+  "pids": [
+   "2034285"
+  ],
+  "series": "2035",
+  "date": "2024年6月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "中兴",
+  "model": "Axon 60 Ultra",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2034284",
+   "1994836"
+  ],
+  "series": "2035",
+  "date": "2024年6月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "Razr 50",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2034239"
+  ],
+  "series": "2035",
+  "date": "2024年06月25日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "畅玩60 Plus",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2030732"
+  ],
+  "series": "2031",
+  "date": "2024年06月24",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "红米",
+  "model": "Note 13R",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB",
+   "8GB+128GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2018470",
+   "2018469",
+   "2018468",
+   "2018467",
+   "2018466"
+  ],
+  "series": "2019",
+  "date": "2024年5月30日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "畅玩50m",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2018429",
+   "2018428"
+  ],
+  "series": "2019",
+  "date": "2024年3月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "畅玩50",
+  "has_price": false,
+  "skus": [
+   "8GB+256GB",
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2018108",
+   "2018107"
+  ],
+  "series": "2019",
+  "date": "2024年3月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "12 Pro至尊版",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2018106"
+  ],
+  "series": "2019",
+  "date": "2024年3月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "12x",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2018105"
+  ],
+  "series": "2019",
+  "date": "2024年3月",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "酷派",
+  "model": "COOL 60",
+  "has_price": false,
+  "skus": [
+   "4GB+128GB"
+  ],
+  "pids": [
+   "2018102"
+  ],
+  "series": "2019",
+  "date": "2024年5月16日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "Y36t",
+  "has_price": false,
+  "skus": [
+   "6GB+128GB"
+  ],
+  "pids": [
+   "2018101"
+  ],
+  "series": "2019",
+  "date": "2024年5月23日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "GT Neo6",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "16GB+1TB",
+   "16GB+256GB"
+  ],
+  "pids": [
+   "2017952",
+   "2005219",
+   "2005218",
+   "2005217"
+  ],
+  "series": "2018",
+  "date": "2024年05月09日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "三星",
+  "model": "Galaxy A55",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2017662"
+  ],
+  "series": "2018",
+  "date": "2024年03月27日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "Reno 12 Pro",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "16GB+256GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2017640",
+   "2017639",
+   "2009826"
+  ],
+  "series": "2018",
+  "date": "2024年5月31日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "Reno 12",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "16GB+256GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2017638",
+   "2017637",
+   "2009825"
+  ],
+  "series": "2018",
+  "date": "2024年5月23日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "Reno 12(",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB"
+  ],
+  "pids": [
+   "2017636"
+  ],
+  "series": "2018",
+  "date": "2024年5月23日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "iQOO",
+  "model": "Neo9S Pro",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2017409",
+   "2017408",
+   "2017407",
+   "2004722"
+  ],
+  "series": "2018",
+  "date": "2024年5月20日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "Y200t",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2017390",
+   "2017389",
+   "2017388",
+   "2009561"
+  ],
+  "series": "2018",
+  "date": "2024年5月20日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "Y200",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "8GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2017384",
+   "2017382",
+   "2013465"
+  ],
+  "series": "2018",
+  "date": "2024年5月20日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Moto",
+  "model": "X50 Ultra AI",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2009867",
+   "2009866",
+   "2009865",
+   "1990847"
+  ],
+  "series": "2010",
+  "date": "2024年5月20日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "K12x",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2009560",
+   "2009559",
+   "2009558"
+  ],
+  "series": "2010",
+  "date": "2024年05月20日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "Polestar",
+  "model": "Phone",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB"
+  ],
+  "pids": [
+   "2004182"
+  ],
+  "series": "2005",
+  "date": "2024年04月26日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "iQOO",
+  "model": "Z9x",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+128GB"
+  ],
+  "pids": [
+   "2002749",
+   "2002747"
+  ],
+  "series": "2003",
+  "date": "2024年4月24日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "iQOO",
+  "model": "Z9 Turbo",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "2002742",
+   "2002740",
+   "1984416"
+  ],
+  "series": "2003",
+  "date": "2024年4月29日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "K12",
+  "has_price": false,
+  "skus": [
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "2002550",
+   "1985917"
+  ],
+  "series": "2003",
+  "date": "2024年04月24日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "红米",
+  "model": "Turbo 3 哈利·波特版",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB"
+  ],
+  "pids": [
+   "1994899"
+  ],
+  "series": "1995",
+  "date": "2024年4月15日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "红米",
+  "model": "Turbo 3",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "1994893",
+   "1994891",
+   "1993515"
+  ],
+  "series": "1995",
+  "date": "2024年4月15日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "OPPO",
+  "model": "A3 Pro",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "1994645",
+   "1994644",
+   "1994643"
+  ],
+  "series": "1995",
+  "date": "2024年4月19日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "Magic6至臻版",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB"
+  ],
+  "pids": [
+   "1990877",
+   "1986534"
+  ],
+  "series": "1991",
+  "date": "2024年03月22日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "一加",
+  "model": "Ace 3",
+  "has_price": false,
+  "skus": [
+   "16GB+512GB",
+   "16GB+1TB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "1984451",
+   "1971541",
+   "1971540",
+   "1968825"
+  ],
+  "series": "1985",
+  "date": "2024年01月08日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "真我",
+  "model": "12 Pro+",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB",
+   "8GB+256GB"
+  ],
+  "pids": [
+   "1983821",
+   "1983820",
+   "1972473"
+  ],
+  "series": "1984",
+  "date": "2024年03月01日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "Pocket 2",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "12GB+1TB",
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "1982893",
+   "1982887",
+   "1982886",
+   "1981924"
+  ],
+  "series": "1983",
+  "date": "2024年03月1日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华硕",
+  "model": "Zenfone 11 Ultra",
+  "has_price": false,
+  "skus": [],
+  "pids": [
+   "1982655"
+  ],
+  "series": "1983",
+  "date": "2024年>",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华硕",
+  "model": "ROG 8 Pro",
+  "has_price": false,
+  "skus": [
+   "24GB+1TB",
+   "16GB+512GB"
+  ],
+  "pids": [
+   "1975370",
+   "1975369"
+  ],
+  "series": "1976",
+  "date": "2024年01月18日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "Magic V2 RSR 保时捷设计",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB"
+  ],
+  "pids": [
+   "1974141"
+  ],
+  "series": "1975",
+  "date": "2024年01月12日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "荣耀",
+  "model": "X50 GT",
+  "has_price": false,
+  "skus": [
+   "16GB+1TB",
+   "16GB+512GB",
+   "16GB+256GB"
+  ],
+  "pids": [
+   "1971551",
+   "1971550",
+   "1971549"
+  ],
+  "series": "1972",
+  "date": "2024年01月09日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "nova 12",
+  "has_price": false,
+  "skus": [
+   "512GB",
+   "256GB"
+  ],
+  "pids": [
+   "1969406",
+   "1955909"
+  ],
+  "series": "1970",
+  "date": "2024年01月05日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "nova 12 Pro",
+  "has_price": false,
+  "skus": [
+   "512GB",
+   "256GB"
+  ],
+  "pids": [
+   "1969405",
+   "1969404"
+  ],
+  "series": "1970",
+  "date": "2024年01月05日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "华为",
+  "model": "nova 12 Ultra",
+  "has_price": false,
+  "skus": [
+   "1TB"
+  ],
+  "pids": [
+   "1969403"
+  ],
+  "series": "1970",
+  "date": "2024年01月12日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ },
+ {
+  "brand": "vivo",
+  "model": "S18e",
+  "has_price": false,
+  "skus": [
+   "12GB+512GB",
+   "12GB+256GB"
+  ],
+  "pids": [
+   "1966948",
+   "1961962"
+  ],
+  "series": "1967",
+  "date": "2024年1月13日",
+  "year": 2024,
+  "quotes": [],
+  "empty_quote": true,
+  "missing_quote": false
+ }
+]

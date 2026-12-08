@@ -1,0 +1,321 @@
+{
+ "results": [
+  {
+   "id": "honor-changwan70c",
+   "name": "荣耀畅玩70C",
+   "pc_id": "2889171",
+   "pc_name": "荣耀畅玩70C",
+   "need": [
+    "charging"
+   ],
+   "got": {
+    "charging": "15W有线快充"
+   },
+   "all": {
+    "os": "Android 15,MagicOS 9.0",
+    "chip": "联发科Helio G81 Ultra",
+    "battery": "5300mAh",
+    "charging": "15W有线快充",
+    "weight": "约186g"
+   }
+  },
+  {
+   "id": "huawei-nova-16-se",
+   "name": "HUAWEI nova 16 SE",
+   "pc_id": "2954370",
+   "pc_name": "HUAWEI nova16 SE",
+   "need": [
+    "charging",
+    "battery"
+   ],
+   "got": {
+    "battery": "8500mAh",
+    "charging": "66W有线快充"
+   },
+   "all": {
+    "os": "HarmonyOS,HarmonyOS 6.1",
+    "chip": "麒麟8020",
+    "battery": "8500mAh",
+    "charging": "66W有线快充"
+   }
+  },
+  {
+   "id": "huawei-changxiang-70x",
+   "name": "HUAWEI 畅享 70X",
+   "pc_id": "2499299",
+   "pc_name": "华为畅享70X",
+   "need": [
+    "chip"
+   ],
+   "got": {
+    "chip": "麒麟8000A"
+   },
+   "all": {
+    "os": "HarmonyOS,HarmonyOS 4.2",
+    "chip": "麒麟8000A",
+    "battery": "6100mAh",
+    "charging": "40W有线快充",
+    "weight": "189g"
+   }
+  },
+  {
+   "id": "huawei-nova-12",
+   "name": "HUAWEI nova 12",
+   "pc_id": "1996507",
+   "pc_name": "HUAWEI nova 12",
+   "need": [
+    "chip"
+   ],
+   "got": {
+    "chip": "麒麟8000"
+   },
+   "all": {
+    "os": "HarmonyOS,4.0",
+    "chip": "麒麟8000",
+    "battery": "4600mAh",
+    "charging": "100W有线快充",
+    "weight": "约191g"
+   }
+  },
+  {
+   "id": "huawei-nova-12-pro",
+   "name": "HUAWEI nova 12 Pro",
+   "pc_id": "2029628",
+   "pc_name": "HUAWEI nova 12 Pro",
+   "need": [
+    "chip"
+   ],
+   "got": {
+    "chip": "麒麟8000"
+   },
+   "all": {
+    "os": "HarmonyOS,4.0",
+    "chip": "麒麟8000",
+    "battery": "4600mAh",
+    "charging": "100W有线快充",
+    "weight": "约201g"
+   }
+  },
+  {
+   "id": "huawei-nova-12-ultra",
+   "name": "HUAWEI nova 12 Ultra",
+   "pc_id": "2049247",
+   "pc_name": "HUAWEI nova 12 Ultra",
+   "need": [
+    "chip"
+   ],
+   "got": {
+    "chip": "麒麟9000SL"
+   },
+   "all": {
+    "os": "HarmonyOS,HarmonyOS 4.0",
+    "chip": "麒麟9000SL",
+    "battery": "4600mAh",
+    "charging": "100W有线快充",
+    "weight": "198g"
+   }
+  },
+  {
+   "id": "meizu-21-pro",
+   "name": "魅族21 Pro",
+   "pc_id": "2128027",
+   "pc_name": "魅族21 PRO",
+   "need": [
+    "os"
+   ],
+   "got": {
+    "os": "Android 14,Flyme10.5"
+   },
+   "all": {
+    "os": "Android 14,Flyme10.5",
+    "chip": "高通骁龙8 Gen 3",
+    "battery": "5050mAh",
+    "charging": "80W有线快充，50W无线快充",
+    "weight": "玻璃：214g，有机硅：208g"
+   }
+  },
+  {
+   "id": "moto-razr-60-pro",
+   "name": "Moto razr 60 Pro",
+   "pc_id": "2636459",
+   "pc_name": "moto razr 60 Pro",
+   "need": [
+    "os"
+   ],
+   "got": {
+    "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android摩托罗拉(Motorola)"
+   },
+   "all": {
+    "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android摩托罗拉(Motorola)",
+    "chip": "高通骁龙8s Gen 3",
+    "charging": "45W有线快充，15W无线充电",
+    "weight": "189g"
+   }
+  },
+  {
+   "id": "moto-razr-50",
+   "name": "Moto razr 50",
+   "pc_id": "2271619",
+   "pc_name": "moto razr 50",
+   "need": [
+    "os"
+   ],
+   "got": {
+    "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android摩托罗拉(Motorola),moto myui 7.0"
+   },
+   "all": {
+    "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android摩托罗拉(Motorola),moto myui 7.0",
+    "chip": "天机7300X",
+    "battery": "4200mAh",
+    "charging": "30W有线充电，15W无线充电",
+    "weight": "188.4g"
+   }
+  },
+  {
+   "id": "samsung-w25-flip",
+   "name": "三星W25 Flip",
+   "pc_id": "2431019",
+   "pc_name": "三星W25 Flip",
+   "need": [
+    "os"
+   ],
+   "got": {
+    "os": "Android 13"
+   },
+   "all": {
+    "os": "Android 13",
+    "chip": "高通骁龙8 Gen 3",
+    "battery": "4000mAh",
+    "charging": "25W有线快充,15W无线快充,4.5W无线反充",
+    "weight": "198g"
+   }
+  }
+ ],
+ "unmatched": [
+  {
+   "id": "coolpad-cool-60",
+   "name": "酷派 COOL 60",
+   "reason": "抓取失败 HTTPError"
+  },
+  {
+   "id": "honor-500-pro-molly-20-limited",
+   "name": "荣耀 500 Pro MOLLY 20 周年限定版",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "honor-changwan-60a",
+   "name": "荣耀 畅玩 60A",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "huawei-changxiang-70xhuoli",
+   "name": "HUAWEI 畅享 70X活力版",
+   "reason": "页面无对应字段"
+  },
+  {
+   "id": "huawei-nova-14-huoli",
+   "name": "HUAWEI nova 14 活力版",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "huawei-nova-flip-s",
+   "name": "HUAWEI nova Flip S",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "huawei-mate-x6-collector",
+   "name": "HUAWEI Mate X6 典藏版",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "huawei-nova-flip",
+   "name": "HUAWEI nova Flip",
+   "reason": "页面无对应字段"
+  },
+  {
+   "id": "huawei-pocket-2",
+   "name": "HUAWEI Pocket 2",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "meizu-21-note",
+   "name": "魅族21 Note",
+   "reason": "抓取失败 HTTPError"
+  },
+  {
+   "id": "maimang-30",
+   "name": "麦芒 30",
+   "reason": "无 Maimang 品牌页"
+  },
+  {
+   "id": "moto-razr-60-ultra",
+   "name": "Moto razr 60 Ultra",
+   "reason": "抓取失败 HTTPError"
+  },
+  {
+   "id": "oppo-a3",
+   "name": "OPPO A3",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "polestar-phone",
+   "name": "Polestar Phone",
+   "reason": "无 Polestar 品牌页"
+  },
+  {
+   "id": "samsung-galaxy-z-flip7-fe",
+   "name": "三星Galaxy Z Flip7 FE",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "samsung-galaxy-a56",
+   "name": "三星Galaxy A56",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "samsung-w25",
+   "name": "三星W25",
+   "reason": "抓取失败 HTTPError"
+  },
+  {
+   "id": "samsung-galaxy-c55",
+   "name": "三星Galaxy C55",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "samsung-galaxy-a55",
+   "name": "Galaxy A55",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "wiko-hichangxiang-70m",
+   "name": "WIKO Hi畅享 70m",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "zte-yuanhang-41s",
+   "name": "中兴 远航 41S",
+   "reason": "页面无对应字段"
+  },
+  {
+   "id": "zte-axon-60-ultra-tiantong",
+   "name": "中兴 Axon 60 Ultra 天通版",
+   "reason": "匹配到 0 个: []"
+  },
+  {
+   "id": "zte-axon-60-ultra",
+   "name": "中兴 Axon 60 Ultra",
+   "reason": "页面无对应字段"
+  },
+  {
+   "id": "nubia-1994765",
+   "name": "努比亚小牛",
+   "reason": "抓取失败 HTTPError"
+  },
+  {
+   "id": "realme-v60s",
+   "name": "真我 V60s",
+   "reason": "匹配到 0 个: []"
+  }
+ ]
+}

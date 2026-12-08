@@ -1,0 +1,1052 @@
+[
+ {
+  "brand": "三星",
+  "name": "三星W27",
+  "pid": "2181895",
+  "raw": "三星W27（16GB/1TB）第五代骁龙8至尊版，2亿像素广角摄像头，4.1mm超轻薄"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S26 FE",
+  "pid": "2176189",
+  "raw": "三星Galaxy S26 FE（8GB/256GB）Exynos 2500处理器，Dynamic AMOLED 2X屏幕，Galaxy AI"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Fold8 Ultra",
+  "pid": "2173065",
+  "raw": "三星Galaxy Z Fold8 Ultra(16GB/1TB)215g 4.1mm超轻薄，旗舰性能两亿影像，高亮超清大屏"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip8",
+  "pid": "2173062",
+  "raw": "三星Galaxy Z Flip8(12GB/512GB)智能外屏，超轻薄掌心折叠，5000万像素"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Fold8",
+  "pid": "2173060",
+  "raw": "三星Galaxy Z Fold8（16GB/1TB）第五代骁龙8至尊版，4:3宽幅内屏，4.5mm口袋便携"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S26+",
+  "pid": "2158635",
+  "raw": "三星Galaxy S26+（12GB+256GB）第五代骁龙8至尊版，高性能影像系统，智慧Galaxy AI"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S26 Ultra",
+  "pid": "2158634",
+  "raw": "三星Galaxy S26 Ultra(12GB/256GB)防窥屏，亿像素主摄，\n第五代骁龙8至尊版"
+ },
+ {
+  "brand": "三星",
+  "name": "Samsung",
+  "pid": "2158632",
+  "raw": "Samsung（三星）Galaxy S26 Edge"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z TriFold",
+  "pid": "2150421",
+  "raw": "三星Galaxy Z TriFold（16GB/1TB）多功能大屏幕，Galaxy Al，2亿像素广角摄像头"
+ },
+ {
+  "brand": "三星",
+  "name": "三星W26",
+  "pid": "2144223",
+  "raw": "三星W26（16GB/1TB）超高端尊奢质感机身设计，2亿像素主摄，骁龙8至尊版"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip7 FE",
+  "pid": "2133000",
+  "raw": "三星Galaxy Z Flip7 FE（8GB/256GB）Al大视野智能外屏，5000万像素超清相机，多模态Galaxy AI"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip7",
+  "pid": "2132979",
+  "raw": "三星Galaxy Z Flip7（12GB/512GB）多模态Galaxy Al，超大视野智能外屏，5000万超清主摄"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Fold7",
+  "pid": "2132974",
+  "raw": "三星Galaxy Z Fold7(16GB/1TB)"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S25 Edge",
+  "pid": "2127902",
+  "raw": "三星Galaxy S25 Edge（12GB/512GB）2亿像素，超纤薄机身，Galaxy AI"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A56",
+  "pid": "2124914",
+  "raw": "三星Galaxy A56(12GB/256GB)5000万像素，5000mAh大电池，7.4mm机身"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S25 Ultra",
+  "pid": "2119195",
+  "raw": "三星Galaxy S25 Ultra(16GB/1TB)超拟人AI助理，骁龙8至尊版，AI拍照"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S25+",
+  "pid": "2119193",
+  "raw": "三星Galaxy S25+(12GB/512GB)超拟人AI助理，骁龙8至尊版，AI拍照 "
+ },
+ {
+  "brand": "三星",
+  "name": "三星W25",
+  "pid": "2112778",
+  "raw": "三星W25(16GB/1TB)2亿像素，新一代Bixby，第三代骁龙8"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip6",
+  "pid": "2080341",
+  "raw": "三星Galaxy Z Flip6 12GB+512GB"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Fold6",
+  "pid": "2080327",
+  "raw": "三星Galaxy Z Fold6(12GB/1TB)大屏Galaxy AI，\n超时尚，骁龙8 Gen3"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy C55",
+  "pid": "2009820",
+  "raw": "三星Galaxy C55(12GB/256GB)后置5000万三摄，前置5000万自拍，120Hz柔性大屏"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S24+",
+  "pid": "1975492",
+  "raw": "三星Galaxy S24+(12GB/512GB)装甲铝边框，超视觉引擎，Galaxy AI"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S24 Ultra",
+  "pid": "1975484",
+  "raw": "三星Galaxy S24 Ultra(12GB/1TB)Al智享生活办公，四长焦系统，SPen"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip5",
+  "pid": "1960078",
+  "raw": "三星Galaxy Z Flip5（8GB/512GB/Maison Margiela限量版）Maison Margiela风格的外观设计，第二代骁龙8，折叠屏"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Fold5",
+  "pid": "1906597",
+  "raw": "三星Galaxy Z Fold5（12GB/1TB/Thom Browne限量版）闭合折叠，轻薄手感，PC般强大生产力"
+ },
+ {
+  "brand": "三星",
+  "name": "三星W24",
+  "pid": "1897373",
+  "raw": "三星W24（16GB/1TB）超闭合折叠，尊奢铰链，轻型化陶瓷"
+ },
+ {
+  "brand": "三星",
+  "name": "三星W24 Flip",
+  "pid": "1897371",
+  "raw": "三星W24 Flip（12GB/512GB）大视野智能外屏，掌心折叠，立式自由拍摄"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy M34",
+  "pid": "1794383",
+  "raw": "三星Galaxy M34"
+ },
+ {
+  "brand": "三星",
+  "name": "三星W25 Flip",
+  "pid": "1772412",
+  "raw": "三星W25 Flip(12GB/512GB)5000万像素，IP48防水，陶瓷后壳"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy F54",
+  "pid": "1511464",
+  "raw": "三星Galaxy F54"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A54",
+  "pid": "1494622",
+  "raw": "三星Galaxy A54（8GB/256GB）光学防抖，IP67等级，5000毫安大电池"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S23 FE",
+  "pid": "1463249",
+  "raw": "三星Galaxy S23 FE"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S23+",
+  "pid": "1448977",
+  "raw": "三星Galaxy S23+（8GB/512GB）超视觉夜拍，超亮全视护眼屏，第二代骁龙8"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S23 Ultra",
+  "pid": "1448953",
+  "raw": "三星Galaxy S23 Ultra（12GB/1TB）超视觉夜拍，第二代骁龙8，S Pen书写"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip4 Maison Margiela 定制版",
+  "pid": "1434159",
+  "raw": "三星Galaxy Z Flip4 Maison Margiela 定制版（8GB/512GB）小屏大用，免手持，掌心折叠"
+ },
+ {
+  "brand": "三星",
+  "name": "三星W23 Flip",
+  "pid": "1430379",
+  "raw": "三星W23 Flip（12GB/512GB）骁龙8+ Gen 1，1200万像素，OLED折叠屏"
+ },
+ {
+  "brand": "三星",
+  "name": "三星W23",
+  "pid": "1430375",
+  "raw": "三星W23（16GB/512GB）骁龙8+ Gen 1，旗舰影像，沉浸大屏，超强生产力"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Fold4",
+  "pid": "1425372",
+  "raw": "三星Galaxy Z Fold4（12GB/1TB）旗舰影像，沉浸大屏，超强生产力"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip4",
+  "pid": "1424046",
+  "raw": "三星Galaxy Z Flip4（8GB/512GB）小屏大用，免手持，掌心折叠"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A53",
+  "pid": "1401746",
+  "raw": "三星Galaxy A53（8GB/256GB）三星猎户座1280处理器，120Hz超流畅滚屏，后置四摄，IP67级防尘防水"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S22 Ultra",
+  "pid": "1398126",
+  "raw": "三星Galaxy S22 Ultra（12GB/1TB/5G版）超凡卓越影像系统，大屏S Pen书写，全新一代骁龙8移动平台"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S22+",
+  "pid": "1398124",
+  "raw": "三星Galaxy S22+（8GB/128GB/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S21 FE",
+  "pid": "1396606",
+  "raw": "三星Galaxy S21 FE（8GB/256GB/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip3 奥运会纪念版",
+  "pid": "1396477",
+  "raw": "三星Galaxy Z Flip3 奥运会纪念版（8GB/256GB/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星W22",
+  "pid": "1390597",
+  "raw": "三星W22（16GB/512GB/全网通/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip3",
+  "pid": "1385908",
+  "raw": "三星Galaxy Z Flip3（8GB/256GB/全网通/5G版/Thom Browne限量版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Fold3",
+  "pid": "1382506",
+  "raw": "三星Galaxy Z Fold3（12GB/512GB/全网通/5G版/Thom Browne限量版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy M52",
+  "pid": "1377815",
+  "raw": "三星Galaxy M52（全网通/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Note 22",
+  "pid": "1374623",
+  "raw": "三星Galaxy Note 22"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy F52",
+  "pid": "1370969",
+  "raw": "三星Galaxy F52（8GB/128GB/全网通/5G版）高通骁龙750G移动平台，120Hz高刷新率全面屏，6400万像素四摄，玻璃机身"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy F02s",
+  "pid": "1365857",
+  "raw": "三星Galaxy F02s（全网通）骁龙450，5000mAh电池，后置三摄"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy M42",
+  "pid": "1364652",
+  "raw": "三星Galaxy M42（全网通/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A52",
+  "pid": "1363363",
+  "raw": "三星Galaxy A52（8GB/256GB/全网通/5G版）120Hz全视屏，IP67级防尘防水，多功能NFC"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy XCover 5坚固三防手机，蓝牙5.0，安卓11操作系统",
+  "pid": "1361190",
+  "raw": "三星Galaxy XCover 5坚固三防手机，蓝牙5.0，安卓11操作系统"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A32",
+  "pid": "1361035",
+  "raw": "三星Galaxy A32（全网通）联发科G80，后置四摄，5000mAh大电池"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Note 21 FE",
+  "pid": "1359717",
+  "raw": "三星Galaxy Note 21 FE（全网通/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy M12",
+  "pid": "1359443",
+  "raw": "三星Galaxy M12（全网通）6000mAh电池，后置4800万主摄，1TB扩展"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy F62",
+  "pid": "1359061",
+  "raw": "三星Galaxy F62（全网通）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A02",
+  "pid": "1357971",
+  "raw": "三星Galaxy A02（3GB/32GB/全网通）5000mAh电池，联发科MT6739W，1T扩展存储"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S21 Ultra",
+  "pid": "1356166",
+  "raw": "三星Galaxy S21 Ultra（16GB/512GB/全网通/5G版）骁龙888，1.08亿像素，120Hz护目屏，支持Spen"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S21+",
+  "pid": "1356165",
+  "raw": "三星Galaxy S21+（8GB/128GB/全网通/5G版）骁龙888，超高清专业摄像，120Hz护目屏"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Note 22 Ultra",
+  "pid": "1354693",
+  "raw": "三星Galaxy Note 22 Ultra"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A02S",
+  "pid": "1349753",
+  "raw": "三星Galaxy A02S（全网通）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A12",
+  "pid": "1349751",
+  "raw": "三星Galaxy A12（全网通）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Flip Lite",
+  "pid": "1348741",
+  "raw": "三星Galaxy Z Flip Lite（全网通/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星MIX Alpha",
+  "pid": "1347850",
+  "raw": "三星MIX Alpha（全网通/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy F12",
+  "pid": "1346311",
+  "raw": "三星Galaxy F12（全网通）4800万后置四摄，6000mAh电池，三星 Exynos850"
+ },
+ {
+  "brand": "三星",
+  "name": "三星W21",
+  "pid": "1342805",
+  "raw": "三星W21（12GB/512GB/全网通/5G版）折叠屏，双卡双待，骁龙865+"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy S20 FE",
+  "pid": "1341140",
+  "raw": "三星Galaxy S20 FE（12GB/128GB/全网通/5G版）3倍光学变焦，AI一键多拍，高通骁龙 865"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy F41",
+  "pid": "1340797",
+  "raw": "三星Galaxy F41（6GB/128GB/全网通）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy M51",
+  "pid": "1338645",
+  "raw": "三星Galaxy M51（6GB/128GB/全网通）7000mAh大电池，25W快速充电"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy M31s",
+  "pid": "1338632",
+  "raw": "三星Galaxy M31s（全网通）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy A42",
+  "pid": "1338423",
+  "raw": "三星Galaxy A42（全网通/5G版）"
+ },
+ {
+  "brand": "三星",
+  "name": "三星Galaxy Z Fold2",
+  "pid": "1338122",
+  "raw": "三星Galaxy Z Fold2（12GB/512GB/全网通/5G版/Thom Browne限量版）自适应分屏模式，双芯智能电池，双重预览，限量版"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔12 Pro+",
+  "pid": "2180635",
+  "raw": "努比亚红魔12 Pro+（16GB/1TB）第六代骁龙8超级至尊版，液冷风冷散热，185Hz全面屏"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚NaviX Ultra",
+  "pid": "2178136",
+  "raw": "努比亚NaviX Ultra（16GB+1TB）第五代骁龙8至尊版，2亿超清影像，144Hz超高清护眼天空屏"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔11S Pro+",
+  "pid": "2166576",
+  "raw": "努比亚红魔11S Pro+（16GB/1TB）第五代骁龙8至尊领先版，风水双冷散热，悟空全面屏"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔11 Air",
+  "pid": "2154944",
+  "raw": "努比亚红魔11 Air（16GB/512GB）骁龙8至尊版，全系透明设计，主动散热风扇"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z80 Ultra",
+  "pid": "2145347",
+  "raw": "努比亚Z80 Ultra(16GB/1TB/星空典藏版)第五代骁龙8至尊版，7200mAh电池，AI影像大模型"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔11Pro+",
+  "pid": "2144842",
+  "raw": "努比亚红魔11Pro+（24GB+1TB）第五代骁龙8至尊版，7500mAh，脉动水冷引擎"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔10S Pro+",
+  "pid": "2128827",
+  "raw": "努比亚红魔10S Pro+ 24GB+1TB骁龙8至尊领先版，1.5K 144Hz悟空屏，PC模拟器"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z70S Ultra 摄影师版",
+  "pid": "2126942",
+  "raw": "努比亚Z70S Ultra 摄影师版（24GB/1TB）骁龙8至尊版，真全面屏，35mm可变光圈"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔10 Air",
+  "pid": "2126051",
+  "raw": "努比亚红魔10 Air (16GB/512GB)第三代骁龙8，7.85mm轻薄设计，6000mAh长续航"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Flip 2",
+  "pid": "2122404",
+  "raw": "努比亚Flip 2(12GB/512GB)5000万后置双摄，全视角悬停摄影，轻薄抗摔"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z70 Ultra",
+  "pid": "2114627",
+  "raw": "努比亚Z70 Ultra(24GB/1TB)骁龙8至尊版，35mm主摄，6150mAh南海电池"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔10 Pro+",
+  "pid": "2113579",
+  "raw": "努比亚红魔10 Pro+(16GB+512GB/氘锋透明银翼)骁龙8至尊版，144Hz屏下前摄，7050mAh电池"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z60S Pro",
+  "pid": "2099521",
+  "raw": "努比亚Z60S Pro(16GB+1TB)星云AI，35mm定制光学，双向卫星通话"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z60 Ultra 领先版",
+  "pid": "2099517",
+  "raw": "努比亚Z60 Ultra 领先版 24GB+1TB屏下摄像，第三代骁龙8，三主摄"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔9S Pro+",
+  "pid": "2071220",
+  "raw": "努比亚红魔9S Pro+(24GB/1TB)魔方AI大模型，自研游戏芯片，魔冷散热"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚小牛",
+  "pid": "1994765",
+  "raw": "努比亚小牛(12GB/256GB)Neovision泰山AI影像，双玻璃机身，5000mAh大电池"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Flip",
+  "pid": "1994762",
+  "raw": "努比亚Flip(12GB/512GB)Neovision泰山AI影像，AI智慧语音，5000万像素悬停摄影"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z60 Ultra",
+  "pid": "1993841",
+  "raw": "努比亚Z60 Ultra(16GB/512GB/摄影师版)屏下摄像，6000mAh长续航，第三代骁龙8"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔9 Pro+ 大黄蜂 限量典藏版",
+  "pid": "1993173",
+  "raw": "努比亚红魔9 Pro+ 大黄蜂 限量典藏版(16GB/512GB)骁龙8Gen3，165W快充，5500mAh"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔9 Pro+",
+  "pid": "1957898",
+  "raw": "努比亚红魔9 Pro+(24GB/1TB)骁龙8Gen3，165W快充，5500mAh"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50S Pro",
+  "pid": "1922435",
+  "raw": "努比亚Z50S Pro （24GB/1TB）第二代骁龙8领先版，35mm高定大底主摄，5100mAh"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔9",
+  "pid": "1922433",
+  "raw": "努比亚红魔9"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50S Pro 拾光之镜版",
+  "pid": "1830803",
+  "raw": "努比亚Z50S Pro 拾光之镜版（16GB/1TB）第二代骁龙8领先版，35mm高定大底主摄，5100mAh"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔8S PRO+ 大黄蜂超能勇士典藏版",
+  "pid": "1796351",
+  "raw": "努比亚红魔8S PRO+ 大黄蜂超能勇士典藏版（16GB/512GB）"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔8S PRO 氘锋透明版",
+  "pid": "1796348",
+  "raw": "努比亚红魔8S PRO 氘锋透明版（12GB/512GB）"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔8S PRO",
+  "pid": "1796346",
+  "raw": "努比亚红魔8S PRO（12GB/512GB）"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔8 PRO 明日之后联名款",
+  "pid": "1631387",
+  "raw": "努比亚红魔8 PRO 明日之后联名款（12GB/256GB）UDC全面屏4.0，ICE11.0魔冷散热系统，80w快充"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50 Ultra  摄影师版",
+  "pid": "1629057",
+  "raw": "努比亚Z50 Ultra  摄影师版（16GB/512GB）真全面屏，第四代屏下摄像，黄金双焦段定制光学"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚N5",
+  "pid": "1616183",
+  "raw": "努比亚N5（6GB/125GB）双模5G，5000mAh电池，90Hz刷新"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z60 Fold",
+  "pid": "1610682",
+  "raw": "努比亚Z60 Fold"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z60",
+  "pid": "1610681",
+  "raw": "努比亚Z60"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔8 PRO+ 变形金刚领袖版",
+  "pid": "1558131",
+  "raw": "努比亚红魔8 PRO+ 变形金刚领袖版（16GB/512GB）"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50 山系生活版",
+  "pid": "1544439",
+  "raw": "努比亚Z50 山系生活版（12GB/256GB ）144Hz刷新，35mm定制光学系统，5000mAh电池"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50 Ultra 星空典藏版",
+  "pid": "1466798",
+  "raw": "努比亚Z50 Ultra 星空典藏版（12GB/512GB）真全面屏，第四代屏下摄像，黄金双焦段定制光学"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50 Ultra",
+  "pid": "1466797",
+  "raw": "努比亚Z50 Ultra（16GB/1TB）真全面屏，第四代屏下摄像，黄金双焦段定制光学"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50",
+  "pid": "1465423",
+  "raw": "努比亚Z50（16GB/256GB）144Hz刷新，35mm定制光学系统，5000mAh电池"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50 中国红兔年限定版",
+  "pid": "1439954",
+  "raw": "努比亚Z50 中国红兔年限定版（12GB/512GB）144Hz刷新，35mm定制光学系统，5000mAh电池"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔8 PRO+",
+  "pid": "1438709",
+  "raw": "努比亚红魔8 PRO+（16GB/1TB）UDC全面屏4.0，ICE11.0魔冷散热系统，165w快充"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z50  COSTA礼盒版",
+  "pid": "1438214",
+  "raw": "努比亚Z50  COSTA礼盒版（12GB/512GB）144Hz刷新，35mm定制光学系统，5000mAh电池"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔8 S",
+  "pid": "1433616",
+  "raw": "努比亚红魔8 S"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔7 PRO  变形金刚战力版",
+  "pid": "1432465",
+  "raw": "努比亚红魔7 PRO  变形金刚战力版（12GB/256GB）120Hz屏幕刷新率，无挖孔真全面电竞屏，135W快充"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z40S Pro  星空典藏版",
+  "pid": "1432417",
+  "raw": "努比亚Z40S Pro  星空典藏版（12GB/512GB）6400万像素，电竞级直屏，骁龙8+"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔7S PRO 透明闪速版",
+  "pid": "1432270",
+  "raw": "努比亚红魔7S PRO 透明闪速版（18GB/512GB）屏下摄像头，骁龙8+，135W闪充"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔7S PRO 变形金刚版",
+  "pid": "1423484",
+  "raw": "努比亚红魔7S PRO 变形金刚版（16GB/512GB）屏下摄像头，骁龙8+，135W闪充"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z40S Pro 灵笼限定版",
+  "pid": "1421064",
+  "raw": "努比亚Z40S Pro 灵笼限定版（12GB/256GB）6400万像素，电竞级直屏，骁龙8+"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z40S Pro 120W",
+  "pid": "1421032",
+  "raw": "努比亚Z40S Pro 120W （18GB/1TB）6400万像素，电竞级直屏，骁龙8+"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z40S Pro",
+  "pid": "1420990",
+  "raw": "努比亚Z40S Pro （12GB/512GB）6400万像素，电竞级直屏，骁龙8+"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔7S PRO",
+  "pid": "1419423",
+  "raw": "努比亚红魔7S PRO（18GB/1TB）屏下摄像头，骁龙8+，135W闪充"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚红魔7S",
+  "pid": "1419416",
+  "raw": "努比亚红魔7S（16GB/512GB）ICE魔冷散热 9.0，立体声双扬声器，SGS护眼认证"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z40 Pro 引力版",
+  "pid": "1399240",
+  "raw": "努比亚Z40 Pro 引力版（16GB/1TB/5G版）全新骁龙8移动平台，定制光学，35mm大师镜头，闪电抓拍"
+ },
+ {
+  "brand": "努比亚",
+  "name": "努比亚Z40 Pro",
+  "pid": "1399234",
+  "raw": "努比亚Z40 Pro（12GB/512GB/5G版）全新骁龙8移动平台，定制光学，35mm大师镜头，闪电抓拍"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族22",
+  "pid": "2141991",
+  "raw": "魅族22（16GB+1TB）5000万旗舰四主摄，3X超清潜望长焦，第四代骁龙8s移动平台"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族Note 16 Pro",
+  "pid": "2127928",
+  "raw": "魅族Note 16 Pro(16GB/512GB)超级信号战神，五年持久流畅认证，三防品质认证"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族Note 16",
+  "pid": "2127925",
+  "raw": "魅族Note 16(12GB/256GB)6600mAh超耐久电池，泰坦护盾合金架构，IP65 防水泼溅"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族Lucky 08",
+  "pid": "2108883",
+  "raw": "魅族Lucky 08(12GB/512GB)无界天线系统，星轨科技美学，AI按键"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族21 Note",
+  "pid": "2009847",
+  "raw": "魅族21 Note(16GB/512GB)Flyme AIOS，骁龙8Gen2，144Hz护眼屏"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族21 Pro",
+  "pid": "1984865",
+  "raw": "魅族21 Pro(16GB+1TB)Flyme AI，2k+ 单手臻彩屏，mTouch Max 广域超声波指纹识别"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族21",
+  "pid": "1960141",
+  "raw": "魅族21(12GB/512GB)1.74mm极窄四等边直屏，骁龙8Gen3，2亿像素"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族20 Pro 20周年限定版",
+  "pid": "1629056",
+  "raw": "魅族20 Pro 20周年限定版（12GB/512GB ）无界设计，轻薄旗舰，第二代骁龙8旗舰"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族20",
+  "pid": "1613703",
+  "raw": "魅族20（8GB/256GB）第二代骁龙8旗舰算力，上探行业品质标杆，FIyme10无界生态"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族20 INFINITY 无界版",
+  "pid": "1494541",
+  "raw": "魅族20 INFINITY 无界版（16GB/1TB）2.48mm 四等极边，91% 极致屏占,惊艳视觉感官，挑战行业极限"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族20 Pro",
+  "pid": "1494538",
+  "raw": "魅族20 Pro （12GB/512GB）无界设计，轻薄旗舰，第二代骁龙8旗舰"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族18s Pro",
+  "pid": "1388844",
+  "raw": "魅族18s Pro（12GB/256GB/全网通/5G版）高通骁龙888Plus，40W无线超充，2K曲面屏，双超线性扬声器"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族18s",
+  "pid": "1388841",
+  "raw": "魅族18s（12GB/256GB/全网通/5G版）高通骁龙888Plus处理器，2K曲面屏，高通二代超声波屏下指纹"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族18X",
+  "pid": "1388839",
+  "raw": "魅族18X（12GB/256GB/全网通/5G版）高通骁龙870处理器，120Hz柔性屏，6400万AI超清三摄 ，4300mAh大电池"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族18",
+  "pid": "1373854",
+  "raw": "魅族18（12GB/256GB/全网通/5G版/中华白海豚珍稀版）新一代超声波指纹解锁，高通骁龙888，6400W超级防抖全场景影像系统，Flyme 9安全纯净系统"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族18 Pro",
+  "pid": "1361586",
+  "raw": "魅族18 Pro（12GB/256GB/全网通/5G版）极边四曲微弧屏，AR全场景大师影像系统，高通骁龙888"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族17 Pro",
+  "pid": "1322288",
+  "raw": "魅族17 Pro（12GB/256GB/全网通/5G版）6400W专业影像系统，27W无线超充，mSmart 5G，mEngine 3.0"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族17",
+  "pid": "1322281",
+  "raw": "魅族17（8GB/256GB/全网通/5G版/航母限定版）超线性扬声器，mSmart 5G，mEngine 3.0，航母定制主题"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16T",
+  "pid": "1297710",
+  "raw": "魅族16T（8GB/256GB/全网通）骁龙855处理器，4500mAh续航怪兽，双 立体声扬声器，全球频段"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16s Pro Plus",
+  "pid": "1295486",
+  "raw": "魅族16s Pro Plus（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16s Pro",
+  "pid": "1290453",
+  "raw": "魅族16s Pro（8GB/256GB/全网通）Flyme 8 尝鲜体验，3600mAh大电池，高通骁龙 855 Plus"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16Xs",
+  "pid": "1277577",
+  "raw": "魅族16Xs（6GB/128GB/全网通）全面屏AI三摄，4000mAh大电池，Super mTouch屏下指纹"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16s",
+  "pid": "1269632",
+  "raw": "魅族16s（8GB/256GB/全网通）骁龙855，4800W光学防抖，全面屏"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族Note9",
+  "pid": "1260253",
+  "raw": "魅族Note9（6GB RAM/全网通）独家定制水滴屏，Flyme 游戏模式 3.0，Arcsoft美颜算法"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝Note 9",
+  "pid": "1258784",
+  "raw": "魅族魅蓝Note 9（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族Zero",
+  "pid": "1253163",
+  "raw": "魅族Zero（全网通）mSound 2.0屏幕发声，虚拟侧压按键，Unibody陶瓷机身，面部识别"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16s Plus",
+  "pid": "1247477",
+  "raw": "魅族16s Plus（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族Note8 Plus",
+  "pid": "1240386",
+  "raw": "魅族Note8 Plus（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族Note8",
+  "pid": "1234558",
+  "raw": "魅族Note8（全网通）智能抬腕唤醒，Dual PD全像素双核对焦，AI智能提速，全面屏手势交互"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族V8",
+  "pid": "1231938",
+  "raw": "魅族V8（3GB RAM/全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族X8",
+  "pid": "1231930",
+  "raw": "魅族X8（6GB RAM/全网通）全面屏手势交互，硬件级AI场景识别，人脸解锁 2.0，旗舰级COF工艺"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝Note7",
+  "pid": "1229633",
+  "raw": "魅族魅蓝Note7（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝8 Lite",
+  "pid": "1229476",
+  "raw": "魅族魅蓝8 Lite（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16 X",
+  "pid": "1227742",
+  "raw": "魅族16 X（全网通）屏下指纹识别，全面屏手势交互，人脸解锁 2.0，Flyme 游戏模式 3.0"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16th Plus",
+  "pid": "1227536",
+  "raw": "魅族16th Plus（8GB RAM/全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族16th",
+  "pid": "1227530",
+  "raw": "魅族16th（8GB RAM/全网通）CD级无线音质，四曲面3D玻璃机身，屏幕指纹识别，液冷铜管散热"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族M16",
+  "pid": "1226481",
+  "raw": "魅族M16（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族Pro 8",
+  "pid": "1222803",
+  "raw": "魅族Pro 8（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝6T",
+  "pid": "1216735",
+  "raw": "魅族魅蓝6T（4GB RAM/全网通）指纹支付，人像虚化，虹软美颜，Super mBack手势交互"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族M8c",
+  "pid": "1215879",
+  "raw": "魅族M8c（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝A6",
+  "pid": "1214339",
+  "raw": "魅族魅蓝A6（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族M809L",
+  "pid": "1213786",
+  "raw": "魅族M809L（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝M811Q",
+  "pid": "1212630",
+  "raw": "魅族魅蓝M811Q（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝E3",
+  "pid": "1211049",
+  "raw": "魅族魅蓝E3（歼-20定制版/全网通）2.5倍无损变焦，20W低温快充，侧面指纹识别"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族P15",
+  "pid": "1209008",
+  "raw": "魅族P15（全网通）"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族M15",
+  "pid": "1208115",
+  "raw": "魅族M15（全网通）Dual PD全像素双核对焦，面部识别，AI智能美颜，mCharge闪充"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝S6",
+  "pid": "1205816",
+  "raw": "魅族魅蓝S6（3GB RAM/全网通）Super mBack手势交互，指纹识别，全面屏，快速充电"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族15 Plus",
+  "pid": "1204461",
+  "raw": "魅族15 Plus（全网通）AI智能美颜，指纹识别，快速充电，Flyme 7"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族15",
+  "pid": "1204460",
+  "raw": "魅族15（全网通）mBack，mTouch，Flyme 7，全局式触觉反馈系统"
+ },
+ {
+  "brand": "魅族",
+  "name": "魅族魅蓝6",
+  "pid": "1183369",
+  "raw": "魅族魅蓝6（2GB RAM/全网通）虹软美颜算法，3D 镭雕工艺，高密度金属漆，2.5D弧面玻璃"
+ }
+]

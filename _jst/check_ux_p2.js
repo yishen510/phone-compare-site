@@ -369,8 +369,11 @@ function makeDom(opts = {}) {
     const passFn = window.PhoneEligibility && window.PhoneEligibility.modelPassed;
     const gatedYears = new Set((window.PHONE_DATA || [])
       .filter(p => passFn && passFn(p))
-      .map(p => String(p.launchDate || p.releaseDate || '').slice(0, 4)));
-    const emptyYear = ['2021', '2022', '2023', '2024', '2025', '2026'].find(y => !gatedYears.has(y));
+      .map(p => String(p.year || p.launchMonth || p.launchDate || '').slice(0, 4)));
+    /* 站点筛选按 year 字段；空态年份要从年份下拉的真实选项里挑，写死会随新增机型失效 */
+    const yFrom = doc.getElementById('recYearFrom');
+    const yearOptions = yFrom ? [...yFrom.options].map(o => o.value).filter(Boolean) : [];
+    const emptyYear = yearOptions.find(y => !gatedYears.has(y));
     if (emptyYear) {
       const yf = doc.getElementById('recYearFrom'), yt = doc.getElementById('recYearTo');
       yf.value = emptyYear; yt.value = emptyYear;

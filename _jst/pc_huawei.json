@@ -1,0 +1,54 @@
+[
+ {
+  "name": "HUAWEI 畅享 70X活力版",
+  "pid": "2600879",
+  "os": "HarmonyOS,HarmonyOS 4.2",
+  "battery": "6100mAh",
+  "charging": "40W有线充电",
+  "weight": "189g"
+ },
+ {
+  "name": "HUAWEI 畅享 70X",
+  "pid": "2499299",
+  "os": "HarmonyOS,HarmonyOS 4.2",
+  "chip": "麒麟8000A",
+  "battery": "6100mAh",
+  "charging": "40W有线快充",
+  "weight": "189g"
+ },
+ {
+  "name": "HUAWEI nova Flip",
+  "pid": "2312239",
+  "os": "HarmonyOS,HarmonyOS 4.2",
+  "battery": "4400mAh",
+  "charging": "66W有线快充",
+  "weight": "素皮版：约195g， 玻璃版：约199g"
+ },
+ {
+  "name": "HUAWEI nova 12",
+  "pid": "1996507",
+  "os": "HarmonyOS,4.0",
+  "chip": "麒麟8000",
+  "battery": "4600mAh",
+  "charging": "100W有线快充",
+  "weight": "约191g"
+ },
+ {
+  "name": "HUAWEI nova 12 Pro",
+  "pid": "2029628",
+  "os": "HarmonyOS,4.0",
+  "chip": "麒麟8000",
+  "battery": "4600mAh",
+  "charging": "100W有线快充",
+  "weight": "约201g"
+ },
+ {
+  "name": "HUAWEI nova 12 Ultra",
+  "pid": "2049247",
+  "os": "HarmonyOS,HarmonyOS 4.0",
+  "chip": "麒麟9000SL",
+  "battery": "4600mAh",
+  "charging": "100W有线快充",
+  "weight": "198g"
+ }
+]

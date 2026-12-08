@@ -1,0 +1,160 @@
+{
+ "res": [
+  {
+   "name": "Galaxy Z Fold7",
+   "need": [
+    "display"
+   ],
+   "got": {
+    "weight": "215g 纠错",
+    "os_kernel": "Android 15 纠错",
+    "scr_size": "主：8英寸 副：6.5英寸 纠错",
+    "scr_mat": "主：Super AMOLED 副：Super AMOLED 纠错",
+    "scr_hz": "120Hz> 纠错",
+    "battery": "4400mAh 大电池 纠错",
+    "chg_w": "25w 纠错",
+    "chg_wl": "支持 纠错",
+    "_title": "【三星Galaxy Z Fold7 12GB/256GB参数】Samsung Galaxy Z Fold7 12GB/2",
+    "_url": "https://detail.zol.com.cn/2133/2132972/param.shtml"
+   }
+  },
+  {
+   "name": "OPPO A3",
+   "need": [
+    "os"
+   ],
+   "got": {
+    "weight": "159g",
+    "os_kernel": "ColorOS 5.0（基于Android 8.1）",
+    "scr_size": "6.2英寸",
+    "scr_mat": "LTPS",
+    "battery": "3400mAh 大电池 大电池手机>",
+    "_title": "【OPPO A3 全网通 参数】OPPO A3 全网通手机参数_规格_性能_功能-ZOL中关村在线",
+    "_url": "https://detail.zol.com.cn/1212/1211599/param.shtml"
+   }
+  },
+  {
+   "name": "中兴 Axon 60 Ultra",
+   "need": [
+    "weight"
+   ],
+   "got": {
+    "os_kernel": "Android14 纠错",
+    "os": "警兴OS 纠错",
+    "scr_size": "6.78英寸 纠错",
+    "scr_mat": "OLED> 纠错",
+    "scr_hz": "120Hz> 纠错",
+    "battery": "6000mAh 大电池 纠错",
+    "chg_w": "80w 纠错",
+    "_title": "【中兴Axon 60 Ultra 12GB/256GB参数】ZTE Axon 60 Ultra 12GB/256GB手机",
+    "_url": "https://detail.zol.com.cn/1995/1994836/param.shtml"
+   }
+  },
+  {
+   "name": "中兴 Axon 60 Ultra 天通版",
+   "need": [
+    "weight"
+   ],
+   "got": {
+    "os_kernel": "Android14 纠错",
+    "os": "警兴OS 纠错",
+    "scr_size": "6.78英寸 纠错",
+    "scr_mat": "OLED> 纠错",
+    "scr_hz": "120Hz> 纠错",
+    "battery": "6000mAh 大电池 纠错",
+    "chg_w": "80w 纠错",
+    "_title": "【中兴Axon 60 Ultra 12GB/256GB参数】ZTE Axon 60 Ultra 12GB/256GB手机",
+    "_url": "https://detail.zol.com.cn/1995/1994836/param.shtml"
+   }
+  },
+  {
+   "name": "HUAWEI 畅享 70X活力版",
+   "need": [
+    "chip",
+    "storage"
+   ],
+   "got": {
+    "weight": "217g 纠错",
+    "os": "HarmonyOS 6.0 纠错",
+    "scr_size": "6.75英寸 纠错",
+    "scr_mat": "OLED> 纠错",
+    "scr_hz": "120Hz> 纠错",
+    "battery": "5750mAh 大电池 纠错",
+    "chg_w": "支持 66w（11V/6A） 纠错",
+    "chg_wl": "支持，50W 纠错",
+    "_title": "【华为HUAWEI Mate 80 12GB/256GB参数】华为 HUAWEI Mate 80 12GB/256GB手",
+    "_url": "https://detail.zol.com.cn/2146/2145478/param.shtml"
+   }
+  }
+ ],
+ "un": [
+  {
+   "name": "Galaxy Z Flip7",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "Xiaomi 18 Pro",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "REDMI K90 Pro Max",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "三星Galaxy Z Flip7 FE",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "三星Galaxy C55",
+   "reason": "搜索 4 条未取到合格参数页"
+  },
+  {
+   "name": "Galaxy A55",
+   "reason": "搜索 0 条未取到合格参数页"
+  },
+  {
+   "name": "WIKO Hi畅享 70m",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "麦芒 30",
+   "reason": "搜索 0 条未取到合格参数页"
+  },
+  {
+   "name": "Polestar Phone",
+   "reason": "搜索 4 条未取到合格参数页"
+  },
+  {
+   "name": "荣耀 畅玩 60A",
+   "reason": "搜索 0 条未取到合格参数页"
+  },
+  {
+   "name": "中兴 远航 41S",
+   "reason": "搜索 0 条未取到合格参数页"
+  },
+  {
+   "name": "酷派 COOL 60",
+   "reason": "搜索 0 条未取到合格参数页"
+  },
+  {
+   "name": "HUAWEI nova 14 活力版",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "HUAWEI nova Flip S",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "HUAWEI Pocket 2",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "荣耀 500 Pro MOLLY 20 周年限定版",
+   "reason": "搜索 1 条未取到合格参数页"
+  },
+  {
+   "name": "真我 V60s",
+   "reason": "搜索 1 条未取到合格参数页"
+  }
+ ]
+}

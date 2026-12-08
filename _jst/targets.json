@@ -1,0 +1,690 @@
+[
+ {
+  "name": "Xiaomi 18 Pro",
+  "id": "xia-18p",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2026-09"
+ },
+ {
+  "name": "vivo X500",
+  "id": "vivo-x500",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2026-09"
+ },
+ {
+  "name": "vivo X500 Pro",
+  "id": "vivo-x500p",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2026-09"
+ },
+ {
+  "name": "Xiaomi 17 Pro",
+  "id": "xia-17p",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-09"
+ },
+ {
+  "name": "Xiaomi 17 Pro Max",
+  "id": "xia-17pm",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-09"
+ },
+ {
+  "name": "荣耀 Magic8",
+  "id": "honor-magic8",
+  "brand": "Honor",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "OPPO Find X9",
+  "id": "oppo-x9",
+  "brand": "OPPO",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "OPPO Find X9 Pro",
+  "id": "oppo-x9p",
+  "brand": "OPPO",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "REDMI K90 Pro Max",
+  "id": "redmi-k90pm",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "iQOO 15",
+  "id": "iqoo-15",
+  "brand": "iQOO",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "vivo X300",
+  "id": "vivo-x300",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "vivo X300 Pro",
+  "id": "vivo-x300p",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "vivo X500 Pro Max",
+  "id": "vivo-x500pm",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2026-09"
+ },
+ {
+  "name": "三星Galaxy Z Flip4",
+  "id": "samsung-z14251424046",
+  "brand": "Samsung",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-09"
+ },
+ {
+  "name": "三星Galaxy S22",
+  "id": "samsung-z13651364781",
+  "brand": "Samsung",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-03"
+ },
+ {
+  "name": "三星Galaxy S23",
+  "id": "samsung-z14491448934",
+  "brand": "Samsung",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-02"
+ },
+ {
+  "name": "三星Galaxy Z Fold3",
+  "id": "samsung-z13481347064",
+  "brand": "Samsung",
+  "need": [
+   "os"
+  ],
+  "launch": "2021-09"
+ },
+ {
+  "name": "三星Galaxy Z Fold4",
+  "id": "samsung-z14081407687",
+  "brand": "Samsung",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-09"
+ },
+ {
+  "name": "三星Galaxy Z Flip3",
+  "id": "samsung-z13831382507",
+  "brand": "Samsung",
+  "need": [
+   "os"
+  ],
+  "launch": "2021-09"
+ },
+ {
+  "name": "小米12",
+  "id": "xiaomi-z13721371752",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2021-12"
+ },
+ {
+  "name": "小米12 Pro",
+  "id": "xiaomi-z13721371912",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2021-12"
+ },
+ {
+  "name": "小米12S Pro",
+  "id": "xiaomi-z14121411925",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-07"
+ },
+ {
+  "name": "小米MIX FOLD 2",
+  "id": "xiaomi-z14251424177",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-08"
+ },
+ {
+  "name": "红米Redmi K70至尊版",
+  "id": "xiaomi-z20992098425",
+  "brand": "Xiaomi",
+  "need": [
+   "os"
+  ],
+  "launch": "2024-07"
+ },
+ {
+  "name": "华为HUAWEI Mate 60",
+  "id": "huawei-z14281427336",
+  "brand": "Huawei",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-09"
+ },
+ {
+  "name": "华为HUAWEI Mate X3",
+  "id": "huawei-z14791478249",
+  "brand": "Huawei",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-04"
+ },
+ {
+  "name": "华为Mate 70 RS 非凡大师",
+  "id": "huawei-z21162115265",
+  "brand": "Huawei",
+  "need": [
+   "os"
+  ],
+  "launch": "2024-11"
+ },
+ {
+  "name": "华为HUAWEI Pura 70 Pro+",
+  "id": "huawei-z20001999708",
+  "brand": "Huawei",
+  "need": [
+   "os"
+  ],
+  "launch": "2024-04"
+ },
+ {
+  "name": "华为nova 14 Ultra",
+  "id": "huawei-z21292128093",
+  "brand": "Huawei",
+  "need": [
+   "os"
+  ],
+  "launch": "2025-05"
+ },
+ {
+  "name": "vivo X80",
+  "id": "vivo-z13931392791",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-11"
+ },
+ {
+  "name": "vivo X80 Pro",
+  "id": "vivo-z14061405721",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-04"
+ },
+ {
+  "name": "vivo X80 Pro 天玑9000版",
+  "id": "vivo-z13931392798",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-04"
+ },
+ {
+  "name": "vivo X Fold",
+  "id": "vivo-z13781377260",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-04"
+ },
+ {
+  "name": "荣耀Magic3",
+  "id": "honor-z13831382712",
+  "brand": "Honor",
+  "need": [
+   "os"
+  ],
+  "launch": "2021-08"
+ },
+ {
+  "name": "荣耀Magic4",
+  "id": "honor-z13951394399",
+  "brand": "Honor",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-03"
+ },
+ {
+  "name": "荣耀Magic5",
+  "id": "honor-z14271426635",
+  "brand": "Honor",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-03"
+ },
+ {
+  "name": "荣耀Magic V Flip",
+  "id": "honor-z20192018979",
+  "brand": "Honor",
+  "need": [
+   "os"
+  ],
+  "launch": "2024-06"
+ },
+ {
+  "name": "一加9",
+  "id": "oneplus-z13651364201",
+  "brand": "OnePlus",
+  "need": [
+   "os"
+  ],
+  "launch": "2021-03"
+ },
+ {
+  "name": "一加9 Pro",
+  "id": "oneplus-z13271326868",
+  "brand": "OnePlus",
+  "need": [
+   "os"
+  ],
+  "launch": "2021-03"
+ },
+ {
+  "name": "一加10T",
+  "id": "oneplus-z14151414643",
+  "brand": "OnePlus",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-09"
+ },
+ {
+  "name": "一加Ace 2 Pro",
+  "id": "oneplus-z15091508911",
+  "brand": "OnePlus",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-08"
+ },
+ {
+  "name": "一加Ace 3 Pro",
+  "id": "oneplus-z20312030190",
+  "brand": "OnePlus",
+  "need": [
+   "os"
+  ],
+  "launch": "2024-07"
+ },
+ {
+  "name": "三星Galaxy S22+",
+  "id": "samsung-z13991398124",
+  "brand": "Samsung",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-03"
+ },
+ {
+  "name": "三星Galaxy S23+",
+  "id": "samsung-z14041403118",
+  "brand": "Samsung",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-02"
+ },
+ {
+  "name": "vivo X90 Pro",
+  "id": "vivo-z14351434232",
+  "brand": "vivo",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-12"
+ },
+ {
+  "name": "iQOO 10",
+  "id": "iqoo-z14131412273",
+  "brand": "iQOO",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-07"
+ },
+ {
+  "name": "iQOO 10 Pro",
+  "id": "iqoo-z14211420662",
+  "brand": "iQOO",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-07"
+ },
+ {
+  "name": "iQOO 11",
+  "id": "iqoo-z14361435912",
+  "brand": "iQOO",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-12"
+ },
+ {
+  "name": "iQOO Neo9 Pro",
+  "id": "iqoo-z16111610857",
+  "brand": "iQOO",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-12"
+ },
+ {
+  "name": "真我GT2 Pro",
+  "id": "realme-z13971396428",
+  "brand": "realme",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-01"
+ },
+ {
+  "name": "真我GT3",
+  "id": "realme-z14331432133",
+  "brand": "realme",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-02"
+ },
+ {
+  "name": "真我GT5",
+  "id": "realme-z18571856215",
+  "brand": "realme",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-09"
+ },
+ {
+  "name": "真我GT Neo5",
+  "id": "realme-z14581457605",
+  "brand": "realme",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-02"
+ },
+ {
+  "name": "OPPO Find X5",
+  "id": "oppo-z13841383816",
+  "brand": "OPPO",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-02"
+ },
+ {
+  "name": "OPPO Find N2 Flip",
+  "id": "oppo-z14381437089",
+  "brand": "OPPO",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-12"
+ },
+ {
+  "name": "努比亚Z50 Ultra",
+  "id": "nubia-z14651464807",
+  "brand": "nubia",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-03"
+ },
+ {
+  "name": "努比亚Z60 Ultra",
+  "id": "nubia-z19611960082",
+  "brand": "nubia",
+  "need": [
+   "os"
+  ],
+  "launch": "2023-12"
+ },
+ {
+  "name": "努比亚红魔8 PRO",
+  "id": "nubia-z14341433615",
+  "brand": "nubia",
+  "need": [
+   "os"
+  ],
+  "launch": "2022-12"
+ },
+ {
+  "name": "iPhone 16 Plus",
+  "id": "apple-z21052104329",
+  "brand": "Apple",
+  "need": [
+   "os"
+  ],
+  "launch": "2024-09"
+ },
+ {
+  "name": "真我 V60s",
+  "id": "realme-v60s",
+  "brand": "realme",
+  "need": [
+   "charging"
+  ],
+  "launch": "2024-06"
+ },
+ {
+  "name": "HUAWEI 畅享 70X活力版",
+  "id": "huawei-changxiang-70xhuoli",
+  "brand": "Huawei",
+  "need": [
+   "chip"
+  ],
+  "launch": "2025-01"
+ },
+ {
+  "name": "HUAWEI nova 14 活力版",
+  "id": "huawei-nova-14-huoli",
+  "brand": "Huawei",
+  "need": [
+   "chip"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "三星Galaxy Z Flip7 FE",
+  "id": "samsung-galaxy-z-flip7-fe",
+  "brand": "Samsung",
+  "need": [
+   "charging"
+  ],
+  "launch": "2025-07"
+ },
+ {
+  "name": "三星Galaxy C55",
+  "id": "samsung-galaxy-c55",
+  "brand": "Samsung",
+  "need": [
+   "charging"
+  ],
+  "launch": "2024-04"
+ },
+ {
+  "name": "荣耀 500 Pro MOLLY 20 周年限定版",
+  "id": "honor-500-pro-molly-20-limited",
+  "brand": "Honor",
+  "need": [
+   "weight"
+  ],
+  "launch": "2026-01"
+ },
+ {
+  "name": "荣耀 畅玩 60A",
+  "id": "honor-changwan-60a",
+  "brand": "Honor",
+  "need": [
+   "charging"
+  ],
+  "launch": "2025-12"
+ },
+ {
+  "name": "HUAWEI nova Flip S",
+  "id": "huawei-nova-flip-s",
+  "brand": "Huawei",
+  "need": [
+   "chip",
+   "battery",
+   "charging"
+  ],
+  "launch": "2025-10"
+ },
+ {
+  "name": "HUAWEI nova Flip",
+  "id": "huawei-nova-flip",
+  "brand": "Huawei",
+  "need": [
+   "chip"
+  ],
+  "launch": "2024-08"
+ },
+ {
+  "name": "麦芒 30",
+  "id": "maimang-30",
+  "brand": "Maimang",
+  "need": [
+   "os"
+  ],
+  "launch": "2024-07"
+ },
+ {
+  "name": "中兴 远航 41S",
+  "id": "zte-yuanhang-41s",
+  "brand": "ZTE",
+  "need": [
+   "charging",
+   "weight"
+  ],
+  "launch": "2024-03"
+ },
+ {
+  "name": "中兴 Axon 60 Ultra 天通版",
+  "id": "zte-axon-60-ultra-tiantong",
+  "brand": "ZTE",
+  "need": [
+   "weight"
+  ],
+  "launch": "2024-06"
+ },
+ {
+  "name": "中兴 Axon 60 Ultra",
+  "id": "zte-axon-60-ultra",
+  "brand": "ZTE",
+  "need": [
+   "weight"
+  ],
+  "launch": "2024-06"
+ },
+ {
+  "name": "酷派 COOL 60",
+  "id": "coolpad-cool-60",
+  "brand": "Coolpad",
+  "need": [
+   "weight"
+  ],
+  "launch": "2024-05"
+ },
+ {
+  "name": "Galaxy A55",
+  "id": "samsung-galaxy-a55",
+  "brand": "Samsung",
+  "need": [
+   "charging",
+   "os"
+  ],
+  "launch": "2024-03"
+ },
+ {
+  "name": "Polestar Phone",
+  "id": "polestar-phone",
+  "brand": "Polestar",
+  "need": [
+   "os"
+  ],
+  "launch": "2024-04"
+ },
+ {
+  "name": "HUAWEI Pocket 2",
+  "id": "huawei-pocket-2",
+  "brand": "Huawei",
+  "need": [
+   "chip"
+  ],
+  "launch": "2024-03"
+ }
+]

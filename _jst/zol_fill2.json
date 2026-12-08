@@ -1,0 +1,64 @@
+{
+ "res": [
+  {
+   "name": "荣耀 500 Pro MOLLY 20 周年限定版",
+   "need": [
+    "weight"
+   ],
+   "q": "荣耀500",
+   "got": {
+    "weight": "198g 纠错",
+    "os_kernel": "Android 16 纠错",
+    "os": "MagicOS 10.0 纠错",
+    "scr_size": "6.55英寸 纠错",
+    "scr_mat": "AMOLED> 纠错",
+    "scr_hz": "120Hz> 纠错",
+    "battery": "8000mAh 大电池 纠错",
+    "chg_w": "80w 纠错",
+    "_title": "【荣耀500 12GB/256GB参数】荣耀 500 12GB/256GB手机参数_规格_性能_功能-ZOL中关村在线",
+    "_url": "https://detail.zol.com.cn/2149/2148022/param.shtml"
+   },
+   "conflict": []
+  },
+  {
+   "name": "OPPO A3",
+   "need": [
+    "os"
+   ],
+   "q": "OPPO A3 5G",
+   "got": {
+    "weight": "177g 纠错",
+    "os_kernel": "Android 10 纠错",
+    "os": "ColorOS 7.2 纠错",
+    "scr_size": "6.52英寸 纠错",
+    "scr_mat": "LCD> 纠错",
+    "scr_hz": "60Hz> 纠错",
+    "battery": "4230mAh 大电池 纠错",
+    "chg_w": "10w(5V/2A) 纠错",
+    "_title": "【OPPO A35 4GB/128GB/全网通 参数】OPPO A35 4GB/128GB/全网通手机参数_规格_性能_",
+    "_url": "https://detail.zol.com.cn/1367/1366469/param.shtml"
+   },
+   "conflict": [
+    "电池 在库5000.0 vs 抓到4230.0"
+   ]
+  }
+ ],
+ "un": [
+  "Galaxy Z Flip7",
+  "Xiaomi 18 Pro",
+  "REDMI K90 Pro Max",
+  "三星Galaxy Z Flip7 FE",
+  "三星Galaxy C55",
+  "Galaxy A55",
+  "WIKO Hi畅享 70m",
+  "麦芒 30",
+  "Polestar Phone",
+  "荣耀 畅玩 60A",
+  "中兴 远航 41S",
+  "酷派 COOL 60",
+  "HUAWEI nova 14 活力版",
+  "HUAWEI nova Flip S",
+  "HUAWEI Pocket 2",
+  "真我 V60s"
+ ]
+}

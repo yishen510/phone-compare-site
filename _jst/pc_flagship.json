@@ -1,0 +1,30 @@
+{
+ "OPPO Find X9 Ultra": {
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有AndroidOPPO,ColorOS 16.0",
+  "chip": "高通骁龙8至尊版 Gen 5",
+  "battery": "7050mAh",
+  "charging": "100W有线快充，50W无线快充",
+  "weight": "235g(极地冰川，绒砂峡谷)；236g(大地苔原)"
+ },
+ "荣耀 Magic8 Pro": {
+  "os": "Android 16,MagicOS 10.0",
+  "chip": "高通骁龙8至尊版 Gen 5",
+  "battery": "7200mAh",
+  "charging": "120W有线快充，80W无线快充",
+  "weight": "约219g"
+ },
+ "HUAWEI Mate 80 Pro": {
+  "os": "HarmonyOS,HarmonyOS 6.0",
+  "chip": "麒麟9030(12GB RAM版本)；麒麟9030 Pro(16GB RAM版本)",
+  "battery": "5750mAh",
+  "charging": "100W有线快充，支持18W有线反向充电，80W无线快充，支持无线反向充电",
+  "weight": "219g"
+ },
+ "HUAWEI Mate 70 Pro": {
+  "os": "HarmonyOS,HarmonyOS 4.3（购买鸿蒙 NEXT 先锋版，设备出厂搭载的操作系统为 HarmonyOS 5.0）",
+  "chip": "麒麟9020",
+  "battery": "5500mAh",
+  "charging": "100W有线快充，80W无线快充，20W无线反向充电",
+  "weight": "221g"
+ }
+}

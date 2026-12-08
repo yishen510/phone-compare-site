@@ -1,0 +1,44 @@
+{
+ "中兴 远航 41S": {
+  "slug": "zte",
+  "id": "2158959",
+  "pc": "中兴远航41S",
+  "os": "Android 13,MyOS13.0",
+  "battery": "5000mAh"
+ },
+ "中兴 Axon 60 Ultra": {
+  "slug": "zte",
+  "id": "2183159",
+  "pc": "中兴Axon 60 Ultra",
+  "os": "Android 14",
+  "chip": "高通骁龙8 Gen 2",
+  "battery": "6000mAh",
+  "charging": "80W有线快充"
+ },
+ "酷派 COOL 60": {
+  "slug": "coolpad",
+  "id": "2231699",
+  "pc": "酷派Cool 60",
+  "os": "Android&#8226; Android OS是什么 &#8226; 查看所有Android酷派(Coolpad)",
+  "battery": "4500mAh(typ)",
+  "charging": "充电功率：10W"
+ },
+ "HUAWEI 畅享 70X活力版": {
+  "slug": "huawei",
+  "id": "2600879",
+  "pc": "华为畅享70X活力版",
+  "os": "HarmonyOS,HarmonyOS 4.2",
+  "battery": "6100mAh",
+  "charging": "40W有线充电",
+  "weight": "189g"
+ },
+ "HUAWEI nova Flip": {
+  "slug": "huawei",
+  "id": "2312239",
+  "pc": "华为nova Flip",
+  "os": "HarmonyOS,HarmonyOS 4.2",
+  "battery": "4400mAh",
+  "charging": "66W有线快充",
+  "weight": "素皮版：约195g， 玻璃版：约199g"
+ }
+}

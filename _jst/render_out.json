@@ -1,0 +1,254 @@
+[
+ {
+  "name": "ZOL 列表页",
+  "url": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_1.html",
+  "wait": 6000,
+  "scroll": 4,
+  "links": [
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11112_1.html",
+    "t": "2026年"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11066_1.html",
+    "t": "2025年"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11042_1.html",
+    "t": "2024年"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10086_1.html",
+    "t": "2023年"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9277_1.html",
+    "t": "2022年"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s8975_1.html",
+    "t": "2021年"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s8379_1.html",
+    "t": "2020年及以下"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10078_1.html",
+    "t": "拍照"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s7291_1.html",
+    "t": "游戏"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s6523_1.html",
+    "t": "快充"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s2508_1.html",
+    "t": "送长辈"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s6618_1.html",
+    "t": "曲屏"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9628_1.html",
+    "t": "折叠屏"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s8237_1.html",
+    "t": "5G"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s528_1.html",
+    "t": "4G"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s526_1.html",
+    "t": "商务"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s531_1.html",
+    "t": "音乐"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10214_1.html",
+    "t": "三防"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s2615_1.html",
+    "t": "高通CPU"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11154_1.html",
+    "t": "骁龙 8 Elite Gen6"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11153_1.html",
+    "t": "骁龙8 Gen5"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11113_1.html",
+    "t": "高通 骁龙8S Gen4"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11079_1.html",
+    "t": "骁龙 8 Elite Gen5"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11064_1.html",
+    "t": "骁龙 8 Elite"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11041_1.html",
+    "t": "骁龙8S Gen3"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10934_1.html",
+    "t": "骁龙8 Gen3"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10079_1.html",
+    "t": "骁龙8 Gen2"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9687_1.html",
+    "t": "骁龙8+ Gen1"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9219_1.html",
+    "t": "骁龙8 Gen1"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9106_1.html",
+    "t": "骁龙888 Plus"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s8715_1.html",
+    "t": "骁龙888"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s8857_1.html",
+    "t": "骁龙870"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s8452_1.html",
+    "t": "骁龙865 Plus"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11067_1.html",
+    "t": "骁龙7 Gen4"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9635_1.html",
+    "t": "骁龙7 Gen1"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11032_1.html",
+    "t": "骁龙7 Gen3"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11043_1.html",
+    "t": "骁龙7+ Gen3"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s8403_1.html",
+    "t": "骁龙865"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10387_1.html",
+    "t": "骁龙7+ Gen2"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9003_1.html",
+    "t": "骁龙780G"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9599_1.html",
+    "t": "骁龙778G Plus"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9051_1.html",
+    "t": "骁龙778G"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9007_1.html",
+    "t": "骁龙768G"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9221_1.html",
+    "t": "骁龙695"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9011_1.html",
+    "t": "骁龙690"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9540_1.html",
+    "t": "骁龙680"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10938_1.html",
+    "t": "骁龙6 Gen1"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10937_1.html",
+    "t": "骁龙4 Gen2"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s4639_1.html",
+    "t": "联发科CPU"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11155_1.html",
+    "t": "天玑 9600 Pro"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11156_1.html",
+    "t": "天玑 9500S"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11121_1.html",
+    "t": "天玑9500"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11068_1.html",
+    "t": "天玑9400e"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11123_1.html",
+    "t": "天玑9400+"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11062_1.html",
+    "t": "天玑9400"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s11052_1.html",
+    "t": "天玑9300+"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10964_1.html",
+    "t": "天玑9300"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10525_1.html",
+    "t": "天玑9200+"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s10080_1.html",
+    "t": "天玑9200"
+   },
+   {
+    "u": "https://detail.zol.com.cn/cell_phone_index/subcate57_list_s9686_1.html",
+    "t": "天玑9000+"
+   }
+  ],
+  "linkFilter": "subcate57_list_s",
+  "title": "【手机大全】手机报价及图片大全-ZOL中关村在线",
+  "len": 7547,
+  "text": "登录\n中关村在线\n网站导航\n产品排行\n产品入库\n广告联盟\n手机客户端\nZOL产品报价\n新品众测福利\nOPPO\n华为 Mate 90 Pro\n苹果 iPhone 18 Pro Max\n苹果 iPhone Duo\n华为\nRedmi K90\n分类：\n笔记本整机\n手机\n相机\n数码\nDIY硬件\n家电\n办公投影\n游戏机\n软件\n网络\n安防\n汽车用品\n智能生活\n更多>>\nZOL报价首页 > 手机\n手机筛选\n选择城市\n品牌：\n不限\n华为\nvivo\nOPPO\n苹果\n三星\n荣耀\niQOO\n小米\n一加\n魅族\n真我\n努比亚\n红米\nMoto\n中兴\n联想\n诺基亚\nWIKO\n索尼移动\n谷歌\n麦芒\n酷派\n金立\n黑鲨\nVERTU\nHi nova\n飞利浦\nROG\n天语\n多亲\nU-MAGIC\nNZONE\n8848\n鼎桥通信\n海信\n华硕\n克里特\n黑莓\n柔宇\n小辣椒\n征服\n朵唯\nAGM\n纽曼\nHTC\n中国电信\n传音\n水月雨\n索爱\nioutdoor\nUnihertz\n海尔\nNothing\n美图\nLG\n乐视\n微软\n夏普\n易百年\n格力\n360OS奇少年\n雷鸟\n大松\n百合\n詹姆士\n波导\n邦华\n酷比\n创星\n蔚来\n守护宝\n锤子科技\n魅蓝\n康佳\n21克\n索野\n长虹\nTCL\n小度青禾\nPolestar极星\nHMD\n誉品\n欧奇\nLibrem\nIPRO\n亮见\nSUGAR\n尼凯恩\nVIKK\nMANN\nDOOGEE\nSTEPX\n多选\n更多\n价格：\n不限\n1999元以下\n2000-4599元\n4600-7599元\n7600元以上\n-\n确定\n上市日期：\n不限\n2026年\n2025年\n2024年\n2023年\n2022年\n2021年\n2020年及以下\n使用场景：\n不限\n拍照\n游戏\n快充\n送长辈\n曲屏\n折叠屏\n5G\n4G\n商务\n音乐\n三防\nCPU型号：\n不限\n高通CPU\n(\n骁龙 8 Elite Gen6\n骁龙8 Gen5\n高通 骁龙8S Gen4\n骁龙 8 Elite Gen5\n骁龙 8 Elite\n骁龙8S Gen3\n骁龙8 Gen3\n骁龙8 Gen2\n骁龙8+ Gen1\n骁龙8 Gen1\n骁龙888 Plus\n骁龙888\n骁龙870\n骁龙865 Plus\n骁龙7 Gen4\n骁龙7 Gen1\n骁龙7 Gen3\n骁龙7+ Gen3\n骁龙865\n骁龙7+ Gen2\n骁龙780G\n骁龙778G Plus\n骁龙778G\n骁龙768G\n骁龙695\n骁龙690\n骁龙680\n骁龙6 Gen1\n骁龙4 Gen2\n)\n联发科CPU\n(\n天玑 9600 Pro\n天玑 9500S\n天玑9500\n天玑9400e\n天玑9400+\n天玑9400\n天玑9300+\n天玑9300\n天玑9200+\n天玑9200\n天玑9000+\n天玑9000\n天玑8200\n天玑8200-Ultra\n天玑8450\n天玑8350\n天玑8400 Max/Ultra\n天玑8100\n天玑8100-Max\n天玑8000-Max\n天玑7300\n天玑7400?\n天玑 1300\n天玑1100\n天玑1000+\n天玑 1080\n天玑920\n天玑900\n天玑820\n天玑810\n天玑800\n天玑800U\n天玑720\n天玑700\n)\n海思CPU\n(\n麒麟9000E\n麒麟9050 Pro\n麒麟9000\n麒麟990E\n麒麟990 5G\n麒麟990\n麒麟985\n麒麟820\n麒麟810\n麒麟710\n)\n三星CPU\n苹果CPU\n其他CPU\n更多\nROM容量：\n不限\n2TB\n1TB\n512GB\n256GB\n128GB\n64GB及以下\n更多选项（RAM容量，后置摄像头）等\n [高级搜索]\n  1/98  \n共 4703 款\n热门\n时间\n价格\n点评数\n产品评分\nvivo X500 Pro Max(12GB/256GB) 蔡司2亿APO超级长焦，蓝晶×天玑9600 Pro，蔡司超动态主摄\n参考价：\n￥6999\n9.8\n|\n42人点评\n¥6999\n华为Pura X View(12GB/256GB) 沉浸阔直板，超轻薄长续航，HarmonyOS 7\n参考价：\n￥5999\n10.0\n|\n42人点评\n¥5999\n¥6599\n一加16（12GB/256GB） 第六代骁龙 8 超级至尊版，185Hz 东方屏，5G智能\n参考价：\n￥5999\n9.8\n|\n29人点评\n¥5999\n¥6799\n苹果iPhone 18 Pro Max（256GB） 超视网膜XDR显示屏，铝金属一体成型机身，A20 Pro芯片\n参考价：\n￥10999[即将上市]\n9.8\n|\n44人点评\n￥10999（预售）\nOPPO Find X9 Pro(12GB/256GB) 天玑9500，哈苏2亿超清长焦镜头，7500mAh电池\n参考价：\n￥5299\n9.9\n|\n424人点评\n¥4699\n¥5299\nHUAWEI Mate 80(12GB/256GB) 麒麟9020芯片，第二代红枫影像，鸿蒙AI\n参考价：\n￥4699\n9.9\n|\n211人点评\n¥4699\n¥5199\nHUAWEI Mate 80 Pro Max(16GB/512GB) 麒麟9030 Pro芯片，全金属玄武架构，超透亮灵珑\n参考价：\n￥7999\n10.0\n|\n123人点评\n¥7999\n¥8299\n荣耀X80 Pro Max(8GB/128GB) 11000mAh大电池，金标抗摔，深度防水\n参考价：\n￥1999\n9.9\n|\n372人点评\n¥2199\n华为Mate 90 Pro(16GB/1TB) 麒麟9035，睿影红枫人像，第二代灵珑屏\n参考价：\n￥9999\n10.0\n|\n29人点评\n¥9999\n苹果iPhone 18 Pro（256GB） iPhone 实力巅峰，性能与摄像头表现满级，电池续航大进化\n参考价：\n￥9999\n10.0\n|\n50人点评\n¥9999\n¥1.1万\n荣耀Magic9 Pro Max（12GB/256GB） 第六代骁龙8超级至尊版，阿莱双两亿影像系统，至臻黑钻屏\n参考价：\n￥6499\n10.0\n|\n32人点评\n¥6499\n¥6500\n一加Ace 6(12GB/256GB) 骁龙8至尊版，165Hz 超高刷护眼电竞屏，7800mAh冰川电池\n参考价：\n￥2599\n10.0\n|\n310人点评\n¥3099\n¥3499\nRedmi K90(12GB/256GB) 骁龙8至尊版，7100mAh大电池，青山护眼\n参考价：\n￥2599\n9.9\n|\n351人点评\n¥2399\n¥2700\niQOO 16（12GB/256GB） 2K 165Hz 三星珠峰屏，自研电竞芯片 Q4，第六代骁龙 8 超级至尊版\n参考价：\n￥5999\n9.9\n|\n182人点评\n¥5999\n¥6799\nvivo Y600 Pro（8GB/256GB） 天玑7300e，1.5K悦目护眼屏，10200mAh耐超低温蓝海电池\n参考价：\n￥1999\n10.0\n|\n19人点评\n¥1999\n¥2099\n小米17 Pro Max（12GB/512GB） 第五代 骁龙8至尊版移动平台，妙享背屏，徕卡光影大师移动影像系统\n参考价：\n￥5999\n10.0\n|\n733人点评\n¥5999\n苹果iPhone Duo（256GB） 超视网膜XDR可折叠屏，A20 Pro芯片，融合式双摄\n参考价：\n￥15999[即将上市]\n0.0\n|\n47人点评\n￥15999（预售）\n￥16499（预售）\n苹果iPhone 17（256GB） A19芯片，4800万像素融合式双摄系统，6.3英寸\n参考价：\n￥5999\n10.0\n|\n282人点评\n¥5999\n苹果iPhone 17 Pro Max（256GB） 超视网膜XDR显示屏，铝金属一体成型机身，A19 Pro芯片\n参考价：\n￥9999\n10.0\n|\n534人点评\n¥9999\nApple（苹果）iPhone 18\n概念产品\n去点评\n小米18 Fold(12GB/256GB) 玄戒O3 AI 旗舰处理器，徕卡2亿超清三摄，内外全新形态屏幕\n参考价：\n￥10999\n9.8\n|\n33人点评\n¥1.1万\n华为Mate 90 Pro Max 典藏版（16GB+1TB） 麒麟9050 Pro，睿影红枫人像，全彩灵珑屏\n参考价：\n￥12999\n10.0\n|\n15人点评\n¥1.3万\n苹果iPhone 17 Pro（256GB） 视网膜XDR显示屏，铝金属一体成型机身，A19 Pro 芯片\n参考价：\n￥8999\n9.9\n|\n294人点评\n¥8999\n¥9999\n荣耀WIN2（12GB/256GB） 骁龙8EE6旗舰芯，双风扇主动散热，2K 185Hz双芯绿洲屏\n参考价：\n￥5499\n8.0\n|\n1人点评\n¥5499\n¥5507\nRedmi K100 狂暴双芯，10000mAh小米金沙江电池，165Hz高刷电竞屏\n参考价：\n￥3299\n直播回顾\n去点评\n¥9\n荣耀WIN(12GB/256GB) 第五代骁龙8至尊旗舰芯，巨无霸青海湖电池，荣耀东风涡轮散热\n参考价：\n￥3999\n10.0\n|\n334人点评\n¥3999\n¥4388\n小米18 Pro Max(16GB/1TB) 徕卡专业三摄，双2亿双大底，第六代骁龙 8 超级至尊版\n参考价：\n￥10199\n9.8\n|\n34人点评\n¥9999\n荣耀Magic8 Pro(12GB/256GB) 第五代骁龙8至尊版，2亿超夜神长焦，双3D解锁\n参考价：\n￥5699\n10.0\n|\n227人点评\n¥5699\n¥5799\n华为Mate 90 Pro Max 典藏版（16GB+512GB） 麒麟9050 Pro，睿影红枫人像，全彩灵珑屏\n参考价：\n￥10999\n10.0\n|\n15人点评\n¥1.1万\nOPPO Find X10 Pro Max(16GB/1TB) 哈苏超清原相机，三2亿镜头群，天玑9600 Pro\n参考价：\n￥8999\n9.9\n|\n51人点评\n¥8999\n华为畅享90 Pro Max 128GB 8500mAh巨鲸大电池，鸿蒙AI，流畅丝滑\n参考价：\n￥1699\n9.9\n|\n208人点评\n¥1899\n华为Pura X Max(12GB/512GB) 双面阔型屏，AI 灵感妙创，小艺伴随式 AI\n参考价：\n￥11999\n9.9\n|\n41人点评\n¥1.2万\n¥1.3万\nHUAWEI Mate 90（12GB/256GB） 麒麟9030，超可靠玄武架构，睿影红枫人像\n参考价：\n￥5999\n10.0\n|\n30人点评\n¥5999\n¥6999\n华为nova 16（256GB） 后置红枫影像，麒麟9010S 芯片，7000mAh 巨鲸电池\n参考价：\n￥2999\n9.9\n|\n239人点评\n¥2899\n¥2999\n一加16（16GB/1TB） 第六代骁龙 8 超级至尊版，185Hz 东方屏，5G智能\n参考价：\n￥8499\n9.8\n|\n1人点评\n¥8499\n一加Ace 6T(12GB/256GB) 第五代骁龙8芯片，165Hz超高刷电竞屏，8300mAh冰川电池\n参考价：\n￥2599\n10.0\n|\n395人点评\n¥2799\n¥3009\nOPPO Find X10 Pro Max(12GB/512GB) 哈苏超清原相机，三2亿镜头群，天玑9600 Pro\n参考价：\n￥7499\n9.9\n|\n136人点评\n¥7499\n荣耀500 Pro(12GB/256GB) 骁龙8至尊旗舰芯，青海湖电池，AI手机\n参考价：\n￥3599\n10.0\n|\n343人点评\n¥3299\n¥3300\n荣耀WIN RT2（16GB/512GB） 第五代骁龙8至尊版，2K185Hz双芯绿洲屏，2亿像素超清影像\n参考价：\n￥5499\n去点评\n¥5499\nRedmi K100 Pro（12GB/256GB） 旗舰双芯，185Hz高刷屏，2亿旗舰主摄\n参考价：\n￥3699\n去点评\n¥3799\n¥3999\n苹果iPhone Duo（2TB） 超视网膜XDR可折叠屏，A20 Pro芯片，融合式双摄\n参考价：\n￥26499[即将上市]\n0.0\n|\n47人点评\n￥26499（预售）\n华为Pura X View(12GB/512GB) 沉浸阔直板，超轻薄长续航，HarmonyOS 7\n参考价：\n￥6999\n去点评\n¥6999\nvivo X Fold6(12GB/256GB) 原子工作台，蔡司2亿超级主摄，等效7000mAh蓝海电池\n参考价：\n￥7999\n10.0\n|\n359人点评\n¥7999\nvivo X500（12GB/1TB） 蔡司APO超级长焦，蓝晶×天玑9600M，蔡司高动态主摄\n参考价：\n￥6999\n10.0\n|\n39人点评\n¥6999\nRedmi K90至尊版（16GB/256GB） 骁龙8至尊版，165Hz高刷电竞屏，AI 游戏独显\n参考价：\n￥2799\n9.9\n|\n221人点评\n¥3599\n¥3699\nvivo Y600(6GB/128GB) 10000mAh，7年耐久超低温电池，军标耐久抗摔防水\n参考价：\n￥1999\n去点评\n¥1999\n¥2099\nvivo X500 Pro Max(12GB/1TB/卫星通信版) 蔡司2亿APO超级长焦，蓝晶×天玑9600 Pro，蔡司超动态主摄\n参考价：\n￥8999\n9.8\n|\n2人点评\n¥8999\n努比亚红魔12 Pro+（16GB/1TB） 第六代骁龙8超级至尊版，液冷风冷散热，185Hz全面屏\n参考价：\n￥8999\n去点评\n¥8999\n12345...下一页\n大家都在聊的产品\n￥6799\nOPPO Find X10 Pro Max(12GB/256GB)\n\n136人评价\n\n￥4999\nOPPO Find X10 E(12GB/256GB)\n\n100人评价\n\n￥5499\nOPPO Find X10(12GB/256GB)\n\n79人评价\n\n￥5999\n小米18 Pro（12GB/256GB）\n\n35人评价\n\n￥6999\n小米18 Pro Max(12GB/256GB)\n\n34人评价\n\n￥5499\nvivo X500（12GB/256GB）\n\n39人评价\n\n￥6499\nvivo X500 Pro(12GB/256GB)\n\n33人评价\n\n￥9499\n华为Mate 90 Pro Max（12GB/512GB）\n\n29人评价\n\n手机品牌报价大全\n\n查看更多品牌>>\n\n华为手机(415)\nvivo手机(456)\nOPPO手机(397)\n苹果手机(116)\n三星手机(162)\n荣耀手机(407)\niQOO手机(278)\n小米手机(206)\n一加手机(161)\n魅族手机(54)\n真我手机(248)\n努比亚手机(181)\n红米手机(345)\nMoto手机(112)\n中兴手机(102)\n联想手机(24)\n诺基亚手机(55)\nWIKO手机(27)\n更多手机相关内容\n\n查看停产产品>>\n\niPhone 17\nHUAWEI Pura X\n小米MIX FOLD 4\n华为novaFlip\niPhone Air\n红米note14\n手机\n手机\n手机电池\n充电器\n数据线\n手机散热器\n手机底座\n手机贴膜\n手机保护套\n手机车载配件\n手机其它附件\n拍照配件\n手机信号增强器\n手游辅助\n手机相关子类\n手机存储卡\n蓝牙耳机\n手机耳机\n通讯产品\n大家说\n张峰胤\n9.6\n\n优点：vivoY600的高性价比非常容易被感知。它没有把成本花在脱离日常的噱...查看全文>\n\n2026-10-26来自 vivo Y600(6GB/128GB)\n赵思蒙\n9.7\n\n优点：一加16是一款配置较为全面的旗舰机型，从性能、续航到拍照等方面都有不错...查看全文>\n\n2026-10-14来自 一加16（12GB/256GB）\n张峰胤\n9.7\n\n优点：技术越进步，越应该帮助我们把当时看到的世界记录得准确、自然，让普通人的...查看全文>\n\n2026-09-22来自 OPPO Find X10 Pro Ma...\n张峰胤\n9.7\n\n优点：对于喜欢旅行、经常给朋友拍照，也想尝试视频创作的用户来说，vivoX5...查看全文>\n\n2026-09-22来自 vivo X500 Pro Max(12...\n张峰胤\n9.7\n\n优点：2K屏幕把清晰度拉高，天玑9500M和Q2负责把画面动起来，散热、触控...查看全文>\n\n2026-08-19来自 iQOO Neo11 至尊版(16GB/...\n赵思蒙\n9.7\n\n优点：表现均衡，影像有亮点，AI功能提升生产力，值得体验。查看全文>\n\n2026-06-26来自 vivo X Fold6(12GB/25...\n新增点评产品\n1\n\n华为Pura X View(12GB/256GB)\n\n￥5999\n\n2\n\nvivo Y600(6GB/128GB)\n\n3\n\n小米17(12GB/256GB)\n\n4\n\n联想拯救者手机 Y70 新一代(16GB/512GB)\n\n5\n\n荣耀WIN2（12GB/256GB）\n\n6\n\n一加16（12GB/256GB）\n\n7\n\nOPPO Find X10 Pro Max(12GB/256GB)\n\n8\n\nOPPO Find X10 E(12GB/256GB)\n\n9\n\nvivo X100 Ultra(12GB/256GB)\n\n10\n\n小米17T Pro(12GB/256GB)\n\n手机新品\n1\n\n一加Ace 7 Pro（16GB/1TB）\n\n￥7299\n\n2\n\n一加Ace 7 Pro（16GB/512GB）\n\n3\n\n一加Ace 7 Pro（12GB/512GB）\n\n4\n\n一加Ace 7 Pro（16GB/256GB）\n\n5\n\n三星W27（16GB/1TB）\n\n6\n\n一加Ace 7（16GB/512GB）\n\n7\n\n一加Ace 7（12GB/512GB）\n\n8\n\n一加Ace 7（16GB/256GB）\n\n9\n\niQOO Neo12（16GB/1TB）\n\n10\n\niQOO Neo12（16GB/512GB）\n\n更多>>\n相关推荐\n相关类别：\n手机保护套\n手机电池\n充电器\n手机其它附件\n手机贴膜\n热门类别：\n手机\n笔记本\n数码相机\n平板电脑\n我是白小纯我也恨\n广告\n公司简介|公司历程|营销推广|媒体合作|品牌大全|帐号注册|招聘信息|联系方式|隐私声明|站点地图|反馈纠错\n ©2026 中关村在线 版权所有"
+ }
+]
