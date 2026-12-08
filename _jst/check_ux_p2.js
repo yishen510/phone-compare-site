@@ -15,6 +15,11 @@ const HTML = fs.readFileSync(process.argv[2] || 'index.html', 'utf8');
 const DETAIL_DIR = path.join(process.cwd(), 'data', 'detail');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let pass = 0, fail = 0;
+/* 夹具：仍只有第三方参考价的机型。数据一补齐写死机型就失效，所以每次动态取。 */
+function pickThirdPartyFix(win) {
+  return (win.PHONE_DATA || []).find(p => p.priceType === 'third_party_reference'
+    && p.auditStatus !== 'verified' && p.auditStatus !== 'verified_press_price' && p.priceCN);
+}
 const ok = (cond, label, extra = '') => {
   if (cond) { pass++; console.log(`  PASS ${label}${extra ? '  → ' + extra : ''}`); }
   else { fail++; console.log(`  FAIL ${label}${extra ? '  → ' + extra : ''}`); }
@@ -221,7 +226,10 @@ function makeDom(opts = {}) {
       el.click(); await sleep(800);
       return doc.getElementById('detailModal');
     };
-    const m1 = await openDetail('iPhone 13', 'apple-13');
+    /* 夹具要动态取：曾经用 iPhone 13 代表「只有第三方参考价」，2026-12-08 它已补官方价，
+       写死机型会随数据补齐而失效。这里挑一台仍属 third_party_reference 且未过审的。 */
+    const tpFix = pickThirdPartyFix(window);
+    const m1 = await openDetail(tpFix.name, tpFix.id);
     const t1 = m1.textContent.replace(/\s+/g, '');
     ok(!t1.includes('待核验'), '未核验字段不再逐行显示「待核验」');
     ok((m1.querySelector('.price-number') || { textContent: '' }).textContent.trim() === '未公布',
@@ -424,8 +432,9 @@ function makeDom(opts = {}) {
     const csv = blob && blob.text ? await blob.text() : '';
     ok(/官方起售价\(元\)/.test(csv), '导出表头写「官方起售价(元)」');
 
-    /* 列名叫官方起售价，就不能把第三方参考价塞进来：apple-13 是 third_party_reference */
-    const line = csv.split('\r\n').find(l => l.startsWith('iPhone 13,'));
+    /* 列名叫官方起售价，就不能把第三方参考价塞进来；夹具同上，动态取 */
+    const tp2 = pickThirdPartyFix(window);
+    const line = csv.split('\r\n').find(l => l.startsWith(tp2.name + ','));
     const priceCell = line ? line.split(',')[12] : 'no-row';
     ok(priceCell === '', '第三方参考价机型导出价格留空', `"${priceCell}"`);
     dom.window.close();
