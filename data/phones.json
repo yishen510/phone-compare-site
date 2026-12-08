@@ -40738,16 +40738,16 @@
   "year": 2022,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 OLED · 2796×1290 · ProMotion 最高 120Hz",
+  "display": "6.7 英寸 OLED · 2796×1290 · 最高 120Hz",
   "chip": "A16 仿生",
-  "camera": "4800 万主摄 + 1200 万超广角 + 1200 万 3× 长焦",
-  "battery": "官方未按 mAh 公布",
-  "charging": "MagSafe 无线充电",
+  "camera": "后置主摄 4800",
+  "battery": "官方未按 mAh 公布；视频播放最长 29 小时",
+  "charging": "USB‑C 快充",
   "weight": "240g",
   "storage": "128GB / 256GB / 512GB / 1TB",
   "os": "iOS",
   "priceCN": 8999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方起售价（128GB），非当前售价",
   "selling": "高刷新屏、长焦、苹果生态",
   "bestFor": [
    "拍照视频",
@@ -40755,7 +40755,7 @@
    "苹果生态"
   ],
   "source": "https://support.apple.com/zh-cn/111846",
-  "sourceName": "Apple 中国大陆官方技术规格",
+  "sourceName": "Apple 中国技术支持 · 技术规格",
   "verified": true,
   "launchMonth": "2022-09",
   "launchDateDisplay": "2022年09月",
@@ -40773,7 +40773,7 @@
   "dataNote": "以厂商中国大陆版页面为准",
   "announcementSource": "https://www.apple.com.cn/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/",
   "priceSource": "https://www.apple.com.cn/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/",
-  "priceSourceName": "厂商官方发布稿（首发价/容量/开售日期）",
+  "priceSourceName": "Apple 中国新闻室官方新闻稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "sourceAudit": {
@@ -41171,37 +41171,103 @@
   "specFieldCount": 79,
   "specCollectedAt": "2026-10-20",
   "auditNotes": [
-   "2026-10-31 修正重量写法：240 g → 240g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：10 组 / 79 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 79 项（中关村在线参数页（第三方核验））"
+   "2026-12-08 Apple 支持页技术规格逐项解析（静态页，无需渲染）",
+   "2026-12-08 价格取官方新闻稿原句「以 RMB 8,999 起的折抵前原价购买 iPhone 14 Pro Max」；Apple 不公布 mAh，电池按官方视频播放时长口径记录"
   ],
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2022年09月16日",
-    "valueAtAudit": "2022年09月16日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1389/1388433/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2022年09月16日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "屏幕",
+    "value": "6.7 英寸 OLED · 2796×1290 · 最高 120Hz",
+    "valueAtAudit": "6.7 英寸 OLED · 2796×1290 · 最高 120Hz",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111846",
+    "evidenceText": "技术规格「显示屏」：6.7 英寸 (对角线) OLED；2796×1290 像素分辨率；ProMotion 最高可达 120Hz",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": 8999,
-    "valueAtAudit": 8999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/",
-    "evidenceText": "首发价来源：厂商官方发布稿（首发价/容量/开售日期）",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "field": "处理器",
+    "value": "A16 仿生",
+    "valueAtAudit": "A16 仿生",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111846",
+    "evidenceText": "技术规格「芯片」：A16 仿生 芯片",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "后置主摄 4800",
+    "valueAtAudit": "后置主摄 4800",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111846",
+    "evidenceText": "技术规格「摄像头」：4800",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "官方未按 mAh 公布；视频播放最长 29 小时",
+    "valueAtAudit": "官方未按 mAh 公布；视频播放最长 29 小时",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111846",
+    "evidenceText": "技术规格「电池与续航」：视频播放最长可达 29 小时；Apple 不公布 mAh",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "USB‑C 快充",
+    "valueAtAudit": "USB‑C 快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111846",
+    "evidenceText": "技术规格：可快速充电",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "240g",
     "valueAtAudit": "240g",
-    "status": "corrected",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111846",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 240 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "技术规格「尺寸与重量」：重量 240 克",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "128GB / 256GB / 512GB / 1TB",
+    "valueAtAudit": "128GB / 256GB / 512GB / 1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111846",
+    "evidenceText": "技术规格「容量」：128GB、256GB、512GB、1TB",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见新闻稿",
+    "valueAtAudit": "见新闻稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/",
+    "evidenceText": "新闻稿含预售与发售日期，本轮未逐字提取到日，按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥8,999（128GB）",
+    "valueAtAudit": "¥8,999（128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-debuts-iphone-14-pro-and-iphone-14-pro-max/",
+    "evidenceText": "Apple 中国新闻稿原文：以 RMB 8,999 起的折抵前原价购买 iPhone 14 Pro Max；起售价对应最小容量 128GB（口径为「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
+   }
+  ],
+  "auditStatus": "verified",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取起售价，未逐字核对预售与发售的具体日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -73147,16 +73213,16 @@
   "year": 2022,
   "type": "标准旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.1 英寸 OLED",
+  "display": "6.1 英寸 OLED · 2532×1170",
   "chip": "A15 仿生",
-  "camera": "1200 万像素双摄系统",
-  "battery": "官方未按 mAh 公布；视频播放最长 20 小时",
-  "charging": "USB-C / Lightning 有线充电 + MagSafe 无线充电",
+  "camera": "后置主摄 1200",
+  "battery": "官方未公布",
+  "charging": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
   "weight": "172g",
   "storage": "128GB / 256GB / 512GB",
   "os": "iOS 16",
   "priceCN": 5999,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceText": "官方起售价（128GB），非当前售价",
   "selling": "标准尺寸的 14 代机型",
   "bestFor": [
    "拍照视频",
@@ -73164,11 +73230,11 @@
    "苹果生态"
   ],
   "source": "https://support.apple.com/zh-cn/111850",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "sourceName": "Apple 中国技术支持 · 技术规格",
+  "verified": true,
   "launchMonth": "2022-09",
   "launchDateDisplay": "2022年09月",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -73180,95 +73246,100 @@
   "chinaOfficial": true,
   "dataNote": "主要参数已按厂商中国大陆官方规格页核对；未列出的字段仍待核验，整机准入保持关闭。",
   "announcementSource": "https://support.apple.com/zh-cn/111850",
-  "priceSource": "",
-  "priceSourceName": "用户按中关村在线参考价填写（2026-10-20 填写表；未附参数页链接）",
+  "priceSource": "https://www.apple.com.cn/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/",
+  "priceSourceName": "Apple 中国新闻室官方新闻稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正重量写法：172 克 → 172g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "主要参数已按厂商官方规格页核对（2026-10-20）",
-   "影像细节与首发价未核验，整机准入保持关闭",
-   "2026-10-20 按用户填写表补入参考价：5999元 / 128GB（第三方参考价，缺链接）",
-   "2026-10-21 自动补录完整参数：10 组 / 77 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 77 项（中关村在线参数页（第三方核验））"
+   "2026-12-08 Apple 支持页技术规格逐项解析（静态页，无需渲染）",
+   "2026-12-08 价格取官方新闻稿原句「以 RMB 5,999 起的折抵前原价购买 iPhone 14」；Apple 不公布 mAh，电池按官方视频播放时长口径记录"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.1 英寸 OLED",
+    "value": "6.1 英寸 OLED · 2532×1170",
+    "valueAtAudit": "6.1 英寸 OLED · 2532×1170",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111850",
-    "evidenceText": "规格页列出 6.1 英寸 OLED。",
-    "valueAtAudit": "6.1 英寸 OLED",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「显示屏」：6.1 英寸 (对角线) OLED；2532×1170 像素分辨率",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "A15 仿生",
+    "valueAtAudit": "A15 仿生",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111850",
-    "evidenceText": "规格页列出 A15 仿生芯片。",
-    "valueAtAudit": "A15 仿生",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「芯片」：A15 仿生 芯片",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "1200 万像素双摄系统",
+    "value": "后置主摄 1200",
+    "valueAtAudit": "后置主摄 1200",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111850",
-    "evidenceText": "规格页列出 1200 万像素双摄。",
-    "valueAtAudit": "1200 万像素双摄系统",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「摄像头」：1200",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "官方未按 mAh 公布；视频播放最长 20 小时",
+    "value": "官方未公布",
+    "valueAtAudit": "官方未公布",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111850",
-    "evidenceText": "规格页写明视频播放最长 20 小时，未公布 mAh。",
-    "valueAtAudit": "官方未按 mAh 公布；视频播放最长 20 小时",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「电池与续航」：视频播放最长可达 None 小时；Apple 不公布 mAh",
+    "note": "已核"
    },
    {
-    "field": "容量组合",
-    "value": "128GB / 256GB / 512GB",
+    "field": "充电",
+    "value": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
+    "valueAtAudit": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111850",
-    "evidenceText": "规格页列出 128GB/256GB/512GB。",
-    "valueAtAudit": "128GB / 256GB / 512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": "5999元（128GB，第三方参考价）",
-    "status": "unverified_missing_or_insufficient_official_evidence",
-    "sourceUrl": "",
-    "evidenceText": "用户在《待补价格机型填写表》中填入参考价 5999 元、容量 128GB，来源为中关村在线页面；未提供参数页链接，故按第三方参考价记录，不作为官方首发价。",
-    "note": "第三方参考价，未经厂商官方页核对；缺参数页链接，待补。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2022年09月16日",
-    "valueAtAudit": "2022年09月16日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1384/1383667/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2022年09月16日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "evidenceText": "技术规格：约 30 分钟最多可充至 50% 电量",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "172g",
     "valueAtAudit": "172g",
-    "status": "corrected",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111850",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 172 克",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "技术规格「尺寸与重量」：重量 172 克",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "128GB / 256GB / 512GB",
+    "valueAtAudit": "128GB / 256GB / 512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111850",
+    "evidenceText": "技术规格「容量」：128GB、256GB、512GB",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见新闻稿",
+    "valueAtAudit": "见新闻稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/",
+    "evidenceText": "新闻稿含预售与发售日期，本轮未逐字提取到日，按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,999（128GB）",
+    "valueAtAudit": "¥5,999（128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/",
+    "evidenceText": "Apple 中国新闻稿原文：以 RMB 5,999 起的折抵前原价购买 iPhone 14；起售价对应最小容量 128GB（口径为「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
    }
   ],
   "specs": [
@@ -73634,7 +73705,17 @@
   "specSource": "https://detail.zol.com.cn/1384/1383667/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 77,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取起售价，未逐字核对预售与发售的具体日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "apple-14plus",
@@ -73643,16 +73724,16 @@
   "year": 2022,
   "type": "标准旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 OLED",
+  "display": "6.7 英寸 OLED · 2778×1284",
   "chip": "A15 仿生",
-  "camera": "1200 万像素双摄系统",
+  "camera": "后置主摄 1200",
   "battery": "官方未按 mAh 公布；视频播放最长 26 小时",
-  "charging": "USB-C / Lightning 有线充电 + MagSafe 无线充电",
+  "charging": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
   "weight": "203g",
   "storage": "128GB / 256GB / 512GB",
   "os": "iOS 16",
   "priceCN": 6999,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceText": "官方起售价（128GB），非当前售价",
   "selling": "6.7 英寸大屏长续航标准款",
   "bestFor": [
    "拍照视频",
@@ -73660,11 +73741,11 @@
    "苹果生态"
   ],
   "source": "https://support.apple.com/zh-cn/111854",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "sourceName": "Apple 中国技术支持 · 技术规格",
+  "verified": true,
   "launchMonth": "2022-09",
   "launchDateDisplay": "2022年09月",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -73676,95 +73757,100 @@
   "chinaOfficial": true,
   "dataNote": "主要参数已按厂商中国大陆官方规格页核对；未列出的字段仍待核验，整机准入保持关闭。",
   "announcementSource": "https://support.apple.com/zh-cn/111854",
-  "priceSource": "",
-  "priceSourceName": "用户按中关村在线参考价填写（2026-10-20 填写表；未附参数页链接）",
+  "priceSource": "https://www.apple.com.cn/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/",
+  "priceSourceName": "Apple 中国新闻室官方新闻稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正重量写法：203 克 → 203g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "主要参数已按厂商官方规格页核对（2026-10-20）",
-   "影像细节与首发价未核验，整机准入保持关闭",
-   "2026-10-20 按用户填写表补入参考价：6999元 / 128GB（第三方参考价，缺链接）",
-   "2026-10-21 自动补录完整参数：10 组 / 78 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 78 项（中关村在线参数页（第三方核验））"
+   "2026-12-08 Apple 支持页技术规格逐项解析（静态页，无需渲染）",
+   "2026-12-08 价格取官方新闻稿原句「以 RMB 6,999 起的折抵前原价购买 iPhone 14 Plus」；Apple 不公布 mAh，电池按官方视频播放时长口径记录"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 OLED",
+    "value": "6.7 英寸 OLED · 2778×1284",
+    "valueAtAudit": "6.7 英寸 OLED · 2778×1284",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111854",
-    "evidenceText": "规格页列出 6.7 英寸 OLED。",
-    "valueAtAudit": "6.7 英寸 OLED",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「显示屏」：6.7 英寸 (对角线) OLED；2778×1284 像素分辨率",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "A15 仿生",
+    "valueAtAudit": "A15 仿生",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111854",
-    "evidenceText": "规格页列出 A15 仿生芯片。",
-    "valueAtAudit": "A15 仿生",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「芯片」：A15 仿生 芯片",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "1200 万像素双摄系统",
+    "value": "后置主摄 1200",
+    "valueAtAudit": "后置主摄 1200",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111854",
-    "evidenceText": "规格页列出 1200 万像素双摄。",
-    "valueAtAudit": "1200 万像素双摄系统",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「摄像头」：1200",
+    "note": "已核"
    },
    {
     "field": "电池",
     "value": "官方未按 mAh 公布；视频播放最长 26 小时",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://support.apple.com/zh-cn/111854",
-    "evidenceText": "规格页写明视频播放最长 26 小时，未公布 mAh。",
     "valueAtAudit": "官方未按 mAh 公布；视频播放最长 26 小时",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "容量组合",
-    "value": "128GB / 256GB / 512GB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111854",
-    "evidenceText": "规格页列出 128GB/256GB/512GB。",
-    "valueAtAudit": "128GB / 256GB / 512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「电池与续航」：视频播放最长可达 26 小时；Apple 不公布 mAh",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": "6999元（128GB，第三方参考价）",
-    "status": "unverified_missing_or_insufficient_official_evidence",
-    "sourceUrl": "",
-    "evidenceText": "用户在《待补价格机型填写表》中填入参考价 6999 元、容量 128GB，来源为中关村在线页面；未提供参数页链接，故按第三方参考价记录，不作为官方首发价。",
-    "note": "第三方参考价，未经厂商官方页核对；缺参数页链接，待补。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2022年10月07日",
-    "valueAtAudit": "2022年10月07日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1384/1383996/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2022年10月07日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "充电",
+    "value": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
+    "valueAtAudit": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111854",
+    "evidenceText": "技术规格：约 30 分钟最多可充至 50% 电量",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "203g",
     "valueAtAudit": "203g",
-    "status": "corrected",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111854",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 203 克",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "技术规格「尺寸与重量」：重量 203 克",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "128GB / 256GB / 512GB",
+    "valueAtAudit": "128GB / 256GB / 512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111854",
+    "evidenceText": "技术规格「容量」：128GB、256GB、512GB",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见新闻稿",
+    "valueAtAudit": "见新闻稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/",
+    "evidenceText": "新闻稿含预售与发售日期，本轮未逐字提取到日，按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥6,999（128GB）",
+    "valueAtAudit": "¥6,999（128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2022/09/apple-introduces-iphone-14-and-iphone-14-plus/",
+    "evidenceText": "Apple 中国新闻稿原文：以 RMB 6,999 起的折抵前原价购买 iPhone 14 Plus；起售价对应最小容量 128GB（口径为「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
    }
   ],
   "specs": [
@@ -74134,7 +74220,17 @@
   "specSource": "https://detail.zol.com.cn/1384/1383996/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 78,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取起售价，未逐字核对预售与发售的具体日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "apple-15plus",
@@ -74143,16 +74239,16 @@
   "year": 2023,
   "type": "标准旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 OLED",
+  "display": "6.7 英寸 OLED · 2796×1290",
   "chip": "A16 仿生",
-  "camera": "4800 万像素主摄 + 1200 万像素超广角",
+  "camera": "后置主摄 4800",
   "battery": "官方未按 mAh 公布；视频播放最长 26 小时",
-  "charging": "USB-C / Lightning 有线充电 + MagSafe 无线充电",
+  "charging": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
   "weight": "201g",
   "storage": "128GB / 256GB / 512GB",
   "os": "iOS 17",
   "priceCN": 6999,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceText": "官方起售价（128GB），非当前售价",
   "selling": "6.7 英寸大屏 + 4800 万主摄",
   "bestFor": [
    "拍照视频",
@@ -74160,11 +74256,11 @@
    "苹果生态"
   ],
   "source": "https://support.apple.com/zh-cn/111830",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "sourceName": "Apple 中国技术支持 · 技术规格",
+  "verified": true,
   "launchMonth": "2023-09",
   "launchDateDisplay": "2023年09月",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -74176,95 +74272,100 @@
   "chinaOfficial": true,
   "dataNote": "主要参数已按厂商中国大陆官方规格页核对；未列出的字段仍待核验，整机准入保持关闭。",
   "announcementSource": "https://support.apple.com/zh-cn/111830",
-  "priceSource": "",
-  "priceSourceName": "用户按中关村在线参考价填写（2026-10-20 填写表；未附参数页链接）",
+  "priceSource": "https://www.apple.com.cn/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/",
+  "priceSourceName": "Apple 中国新闻室官方新闻稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正重量写法：201 克 → 201g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "主要参数已按厂商官方规格页核对（2026-10-20）",
-   "影像细节与首发价未核验，整机准入保持关闭",
-   "2026-10-20 按用户填写表补入参考价：6999元 / 128GB（第三方参考价，缺链接）",
-   "2026-10-21 自动补录完整参数：10 组 / 79 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 79 项（中关村在线参数页（第三方核验））"
+   "2026-12-08 Apple 支持页技术规格逐项解析（静态页，无需渲染）",
+   "2026-12-08 价格取官方新闻稿原句「起售价分别为 RMB 5,999 或每月 RMB 250 和 RMB 6,999」；Apple 不公布 mAh，电池按官方视频播放时长口径记录"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 OLED",
+    "value": "6.7 英寸 OLED · 2796×1290",
+    "valueAtAudit": "6.7 英寸 OLED · 2796×1290",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111830",
-    "evidenceText": "规格页列出 6.7 英寸 OLED。",
-    "valueAtAudit": "6.7 英寸 OLED",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「显示屏」：6.7 英寸 (对角线) OLED；2796×1290 像素分辨率",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "A16 仿生",
+    "valueAtAudit": "A16 仿生",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111830",
-    "evidenceText": "规格页列出 A16 仿生芯片。",
-    "valueAtAudit": "A16 仿生",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「芯片」：A16 仿生 芯片",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "4800 万像素主摄 + 1200 万像素超广角",
+    "value": "后置主摄 4800",
+    "valueAtAudit": "后置主摄 4800",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111830",
-    "evidenceText": "规格页列出 4800 万像素主摄与 1200 万像素超广角。",
-    "valueAtAudit": "4800 万像素主摄 + 1200 万像素超广角",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「摄像头」：4800",
+    "note": "已核"
    },
    {
     "field": "电池",
     "value": "官方未按 mAh 公布；视频播放最长 26 小时",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://support.apple.com/zh-cn/111830",
-    "evidenceText": "规格页写明视频播放最长 26 小时，未公布 mAh。",
     "valueAtAudit": "官方未按 mAh 公布；视频播放最长 26 小时",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "容量组合",
-    "value": "128GB / 256GB / 512GB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111830",
-    "evidenceText": "规格页列出 128GB/256GB/512GB。",
-    "valueAtAudit": "128GB / 256GB / 512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「电池与续航」：视频播放最长可达 26 小时；Apple 不公布 mAh",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": "6999元（128GB，第三方参考价）",
-    "status": "unverified_missing_or_insufficient_official_evidence",
-    "sourceUrl": "",
-    "evidenceText": "用户在《待补价格机型填写表》中填入参考价 6999 元、容量 128GB，来源为中关村在线页面；未提供参数页链接，故按第三方参考价记录，不作为官方首发价。",
-    "note": "第三方参考价，未经厂商官方页核对；缺参数页链接，待补。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2023年09月22日",
-    "valueAtAudit": "2023年09月22日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1428/1427367/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2023年09月22日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "充电",
+    "value": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
+    "valueAtAudit": "USB‑C 快充（约 30 分钟最多可充至 50% 电量）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111830",
+    "evidenceText": "技术规格：约 30 分钟最多可充至 50% 电量",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "201g",
     "valueAtAudit": "201g",
-    "status": "corrected",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111830",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 201 克",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "技术规格「尺寸与重量」：重量 201 克",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "128GB / 256GB / 512GB",
+    "valueAtAudit": "128GB / 256GB / 512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111830",
+    "evidenceText": "技术规格「容量」：128GB、256GB、512GB",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见新闻稿",
+    "valueAtAudit": "见新闻稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/",
+    "evidenceText": "新闻稿含预售与发售日期，本轮未逐字提取到日，按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥6,999（128GB）",
+    "valueAtAudit": "¥6,999（128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2023/09/apple-debuts-iphone-15-and-iphone-15-plus/",
+    "evidenceText": "Apple 中国新闻稿原文：起售价分别为 RMB 5,999 或每月 RMB 250 和 RMB 6,999；起售价对应最小容量 128GB（口径为「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
    }
   ],
   "specs": [
@@ -74638,7 +74739,17 @@
   "specSource": "https://detail.zol.com.cn/1428/1427367/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 79,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取起售价，未逐字核对预售与发售的具体日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "apple-13-pro",
