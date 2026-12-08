@@ -26,7 +26,9 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
  const p2=data.find(x=>x.id==='red-k100');
  chk('REDMI K100 系统取 HyperOS 4', p2.os==='Xiaomi HyperOS 4', p2.os);
  const p3=data.find(x=>x.id==='honor-100');
- chk('荣耀 100 无价时价格类型为 price_pending', p3.priceType==='price_pending'&&p3.priceCN===null, p3.priceType);
+ /* 2026-12-08：荣耀 100 已用官方发布稿补齐首发价（2499，12+256），断言随之更新——
+    原来那条「无价 → price_pending」记录的是旧状态，不是产品契约。 */
+ chk('荣耀 100 已有官方首发价且类型正确', p3.priceType==='official_launch_msrp'&&p3.priceCN===2499&&!!p3.priceSource, `${p3.priceType}/${p3.priceCN}`);
  const p4=data.find(x=>x.id==='hua-changxiang80');
  chk('畅享 80 处理器写「厂商未公布…」而非编造型号', /未公布/.test(p4.chip), p4.chip);
  // 2) 首页搜索能搜到新机型
