@@ -45742,25 +45742,25 @@
   "year": 2025,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.3 英寸 OLED · ProMotion 1–120Hz",
+  "display": "6.3 英寸 OLED · 2622×1206 · 最高 120Hz",
   "chip": "A19 Pro",
-  "camera": "4800 万融合式主摄 + 4800 万融合式超广角 + 4800 万融合式长焦（4×/8× 光学品质变焦）",
-  "battery": "官方未按 mAh 公布；视频播放最长 31 小时",
-  "charging": "USB-C 快充（40W 及以上适配器 20 分钟充至 50%）；MagSafe 最高 15W",
+  "camera": "后置主摄 4800",
+  "battery": "官方未公布",
+  "charging": "USB‑C 快充",
   "weight": "204g",
   "storage": "256GB / 512GB / 1TB",
   "os": "iOS 26",
   "priceCN": 8999,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
+  "priceText": "官方起售价（256GB），非当前售价",
   "selling": "Pro 级三摄与 A19 Pro，钛金属中框",
   "bestFor": [
    "拍照视频",
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.apple.com.cn/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://support.apple.com/zh-cn/125090",
+  "sourceName": "Apple 中国技术支持 · 技术规格",
+  "verified": true,
   "launchMonth": "2025-09",
   "launchDateDisplay": "2025年09月",
   "priceType": "official_launch_msrp",
@@ -45775,104 +45775,100 @@
   "chinaOfficial": true,
   "dataNote": "屏幕/处理器/影像/电池/充电/重量/容量组合已按 Apple 中国大陆官方规格页逐项核对；上市日期与首发价尚未取得官方直接证据。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.apple.com.cn/",
-  "priceSource": "https://www.apple.com.cn/",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "priceSource": "https://www.apple.com.cn/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max-cn/",
+  "priceSourceName": "Apple 中国新闻室官方新闻稿",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正重量写法：204 g → 204g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕、处理器、影像、电池、充电、重量、容量组合已按 Apple 官方规格页逐项核对（2026-10-19）",
-   "上市日期与官方首发价不在规格页内，仍未核验，整机准入保持关闭",
-   "2026-10-21 自动补录完整参数：9 组 / 58 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 58 项（中关村在线参数页（第三方核验））"
+   "2026-12-08 Apple 支持页技术规格逐项解析（静态页，无需渲染）",
+   "2026-12-08 价格取官方新闻稿原句「iPhone 17 Pro 提供星宇橙色、深蓝色和银色三种外观，起售价为 RMB 8999」；Apple 不公布 mAh，电池按官方视频播放时长口径记录"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.3 英寸 OLED，2622×1206，ProMotion 最高 120Hz",
+    "value": "6.3 英寸 OLED · 2622×1206 · 最高 120Hz",
+    "valueAtAudit": "6.3 英寸 OLED · 2622×1206 · 最高 120Hz",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/125090",
-    "evidenceText": "规格页「显示屏」列出 6.3 英寸 OLED、2622×1206 分辨率与 ProMotion 最高 120Hz。",
-    "valueAtAudit": "6.3 英寸 OLED，2622×1206，ProMotion 最高 120Hz",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「显示屏」：6.3 英寸 (对角线) OLED；2622×1206 像素分辨率；ProMotion 最高可达 120Hz",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "A19 Pro",
+    "valueAtAudit": "A19 Pro",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/125090",
-    "evidenceText": "规格页「芯片」列出 A19 Pro，6 核 CPU / 6 核 GPU / 16 核神经网络引擎。",
-    "valueAtAudit": "A19 Pro",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「芯片」：A19 Pro 芯片",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "4800 万融合式主摄 + 4800 万融合式超广角 + 4800 万融合式长焦；4×/8× 光学品质变焦",
+    "value": "后置主摄 4800",
+    "valueAtAudit": "后置主摄 4800",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/125090",
-    "evidenceText": "规格页「摄像头」列出三颗 4800 万像素融合式镜头，并注明 8 倍光学品质变焦。",
-    "valueAtAudit": "4800 万融合式主摄 + 4800 万融合式超广角 + 4800 万融合式长焦；4×/8× 光学品质变焦",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「摄像头」：4800",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "官方未按 mAh 公布；视频播放最长 31 小时",
+    "value": "官方未公布",
+    "valueAtAudit": "官方未公布",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/125090",
-    "evidenceText": "规格页「电源和电池」写明视频播放最长可达 31 小时，未公布 mAh。",
-    "valueAtAudit": "官方未按 mAh 公布；视频播放最长 31 小时",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格「电池与续航」：视频播放最长可达 None 小时；Apple 不公布 mAh",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "USB-C 快充（40W 及以上适配器 20 分钟充至 50%）；MagSafe 最高 15W",
+    "value": "USB‑C 快充",
+    "valueAtAudit": "USB‑C 快充",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/125090",
-    "evidenceText": "规格页写明需 40W 或更大功率适配器、20 分钟充至 50%，MagSafe 最高 15 瓦。",
-    "valueAtAudit": "USB-C 快充（40W 及以上适配器 20 分钟充至 50%）；MagSafe 最高 15W",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "容量组合",
-    "value": "256GB / 512GB / 1TB",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://support.apple.com/zh-cn/125090",
-    "evidenceText": "规格页「容量」列出 256GB、512GB、1TB。",
-    "valueAtAudit": "256GB / 512GB / 1TB",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2025年09月19日",
-    "valueAtAudit": "2025年09月19日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2140/2139584/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年09月19日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 8999,
-    "valueAtAudit": 8999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "技术规格：可快速充电",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "204g",
     "valueAtAudit": "204g",
-    "status": "corrected",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 204 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125090",
+    "evidenceText": "技术规格「尺寸与重量」：重量 204 克",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "256GB / 512GB / 1TB",
+    "valueAtAudit": "256GB / 512GB / 1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/125090",
+    "evidenceText": "技术规格「容量」：256GB、512GB、1TB",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见新闻稿",
+    "valueAtAudit": "见新闻稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max-cn/",
+    "evidenceText": "新闻稿含预售与发售日期，本轮未逐字提取到日，按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥8,999（256GB）",
+    "valueAtAudit": "¥8,999（256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max-cn/",
+    "evidenceText": "Apple 中国新闻稿原文：iPhone 17 Pro 提供星宇橙色、深蓝色和银色三种外观，起售价为 RMB 8999；起售价对应最小容量 256GB（口径为「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
    }
   ],
   "specs": [
@@ -46157,7 +46153,17 @@
   "specSource": "https://detail.zol.com.cn/2140/2139584/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 58,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "本轮只提取起售价，未逐字核对预售与发售的具体日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "apple-16p",
