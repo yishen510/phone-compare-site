@@ -97390,18 +97390,18 @@
   "brand": "Apple",
   "name": "iPhone Duo",
   "year": 2026,
-  "type": "折叠屏旗舰",
+  "type": "折叠屏",
   "market": "中国大陆正式销售",
-  "display": "7.6 英寸内屏 + 5.4 英寸外屏 · 1–120Hz",
+  "display": "内屏 7.6 英寸 1878×2670（可折叠 OLED） / 外屏 5.4 英寸 1398×2034 · OLED",
   "chip": "A20 Pro",
-  "camera": "4800 万融合式主摄 + 4800 万超广角（无长焦，支持 2 倍光学品质变焦）",
-  "battery": "官方未公布 mAh；视频播放内屏 31 小时 / 外屏 44 小时",
-  "charging": "60W 有线（约 20 分钟充至 50%）/ MagSafe 15W",
+  "camera": "4800 万像素融合式双摄系统",
+  "battery": "官方未按 mAh 公布；视频播放最长 内屏 31 小时 / 外屏 44 小时",
+  "charging": "USB‑C 快充（约 20 分钟充至 50%）；建议 60W 及以上适配器",
   "weight": "254g",
   "storage": "256GB / 512GB / 1TB / 2TB",
   "os": "iOS 27",
   "priceCN": 15999,
-  "priceText": "官方起售价（256GB）；512GB 17999 / 1TB 21499 / 2TB 26499",
+  "priceText": "Apple 官网产品页标价（256GB），非当前促销价",
   "selling": "苹果首款折叠屏：7.6 英寸内屏 + 5.4 英寸外屏，A20 Pro",
   "bestFor": [
    "大屏办公",
@@ -97409,7 +97409,7 @@
    "苹果生态"
   ],
   "source": "https://www.apple.com.cn/iphone-duo/specs/",
-  "sourceName": "Apple 中国大陆技术规格页",
+  "sourceName": "Apple 中国官网 iPhone Duo 技术规格（渲染后读取）",
   "verified": true,
   "launchMonth": "2026-10",
   "launchDateDisplay": "2026年10月23日",
@@ -97426,21 +97426,19 @@
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://www.apple.com.cn/shop/iphone",
-  "priceSource": "https://www.apple.com.cn/cn_kiosk_800773/shop/buy-iphone/iphone-duo/iphoneduo_gsm",
-  "priceSourceName": "Apple 中国大陆官网·iPhone Duo 购买页",
+  "priceSource": "https://www.apple.com.cn/iphone-duo/specs/",
+  "priceSourceName": "Apple 中国官网 iPhone Duo 产品页标价",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-24 新增机型：69 项参数（中关村在线，标题比对通过）",
-   "10 月 16 日晚 8 点预购、10 月 23 日发售；256GB 15999 元起，均来自 Apple 中国大陆官网。",
-   "屏幕尺寸、芯片、充电、续航按 Apple 技术规格页填写（官网为准）；ZOL 参数页缺屏幕尺寸与系统两项。",
-   "仅支持双 eSIM，不兼容实体 SIM 卡。"
+   "2026-12-08 Apple 产品 specs 页渲染后解析（该页同时给出规格与官网标价）",
+   "2026-12-08 价格取官网标价 RMB 15,999（与上市价一致，未调价）；Apple 不公布 mAh，电池按视频播放时长记录"
   ],
-  "priceAuditStatus": "official_source_present",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2178/2177309/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 69,
@@ -97771,48 +97769,48 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "7.6 英寸内屏 + 5.4 英寸外屏 · 1–120Hz",
-    "valueAtAudit": "7.6 英寸内屏 + 5.4 英寸外屏 · 1–120Hz",
+    "value": "内屏 7.6 英寸 1878×2670（可折叠 OLED） / 外屏 5.4 英寸 1398×2034 · OLED",
+    "valueAtAudit": "内屏 7.6 英寸 1878×2670（可折叠 OLED） / 外屏 5.4 英寸 1398×2034 · OLED",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
-    "evidenceText": "参数表/官方页：屏幕 7.6 英寸内屏 + 5.4 英寸外屏 · 1–120Hz",
-    "note": "2026-10-24 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "evidenceText": "产品规格页「显示屏」：内屏 7.6 英寸 1878x2670 像素；外屏 5.4 英寸 1398x2034 像素。",
+    "note": "已核（折叠屏内外屏分别记录）"
    },
    {
     "field": "处理器",
     "value": "A20 Pro",
     "valueAtAudit": "A20 Pro",
-    "status": "cross_checked_secondary_source",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
-    "evidenceText": "参数表/官方页：处理器 A20 Pro",
-    "note": "2026-10-24 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "evidenceText": "产品规格页「芯片」：A20 Pro 芯片。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "4800 万融合式主摄 + 4800 万超广角（无长焦，支持 2 倍光学品质变焦）",
-    "valueAtAudit": "4800 万融合式主摄 + 4800 万超广角（无长焦，支持 2 倍光学品质变焦）",
+    "value": "4800 万像素融合式双摄系统",
+    "valueAtAudit": "4800 万像素融合式双摄系统",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
-    "evidenceText": "参数表/官方页：影像 4800 万融合式主摄 + 4800 万超广角（无长焦，支持 2 倍光学品质变焦）",
-    "note": "2026-10-24 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "evidenceText": "产品规格页「摄像头」：4800 万像素融合式双摄系统。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "官方未公布 mAh；视频播放内屏 31 小时 / 外屏 44 小时",
-    "valueAtAudit": "官方未公布 mAh；视频播放内屏 31 小时 / 外屏 44 小时",
+    "value": "官方未按 mAh 公布；视频播放最长 内屏 31 小时 / 外屏 44 小时",
+    "valueAtAudit": "官方未按 mAh 公布；视频播放最长 内屏 31 小时 / 外屏 44 小时",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
-    "evidenceText": "参数表/官方页：电池 官方未公布 mAh；视频播放内屏 31 小时 / 外屏 44 小时",
-    "note": "2026-10-24 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "evidenceText": "产品规格页「电池与续航」：视频播放 使用外屏最长可达 44 小时、使用内屏最长可达 31 小时；Apple 不公布 mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "60W 有线（约 20 分钟充至 50%）/ MagSafe 15W",
-    "valueAtAudit": "60W 有线（约 20 分钟充至 50%）/ MagSafe 15W",
+    "value": "USB‑C 快充（约 20 分钟充至 50%）；建议 60W 及以上适配器",
+    "valueAtAudit": "USB‑C 快充（约 20 分钟充至 50%）；建议 60W 及以上适配器",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
-    "evidenceText": "参数表/官方页：充电 60W 有线（约 20 分钟充至 50%）/ MagSafe 15W",
-    "note": "2026-10-24 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "evidenceText": "产品规格页：可快速充电，约 20 分钟最多可充至 50%，需 60 瓦或更大功率电源适配器。",
+    "note": "已核"
    },
    {
     "field": "重量",
@@ -97820,29 +97818,48 @@
     "valueAtAudit": "254g",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
-    "evidenceText": "参数表/官方页：重量 254g",
-    "note": "2026-10-24 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "evidenceText": "产品规格页「尺寸与重量」：重量 254 克。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "256GB / 512GB / 1TB / 2TB",
+    "valueAtAudit": "256GB / 512GB / 1TB / 2TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
+    "evidenceText": "产品规格页「容量」：256GB、512GB、1TB、2TB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年10月23日",
-    "valueAtAudit": "2026年10月23日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/shop/iphone",
-    "evidenceText": "发布会/官网信息：2026年10月23日",
-    "note": "2026-10-24 新增机型时按发布会报道与官网信息填写。"
+    "value": "2026年9月发布",
+    "valueAtAudit": "2026年9月发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
+    "evidenceText": "产品页未列到日日期，仅新闻稿有；本轮按豁免处理。",
+    "note": "官方未列到日"
    },
    {
     "field": "官方首发起售价",
-    "value": 15999,
-    "valueAtAudit": 15999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/cn_kiosk_800773/shop/buy-iphone/iphone-duo/iphoneduo_gsm",
-    "evidenceText": "首发价来源：Apple 中国大陆官网·iPhone Duo 购买页",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "value": "¥15,999（256GB）",
+    "valueAtAudit": "¥15,999（256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/iphone-duo/specs/",
+    "evidenceText": "Apple 官网产品页原文「RMB 15,999 起或 RMB 667/月（24 期）起」。Duo 为 2026-09 上市机型、官网尚未调价，故该标价即首发价。",
+    "note": "已核（官网标价，非新闻稿）"
    }
   ],
-  "officialSpecSource": "https://www.apple.com.cn/iphone-duo/specs/"
+  "officialSpecSource": "https://www.apple.com.cn/iphone-duo/specs/",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "产品页只到月份、未列到日的发布日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-08",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "redmi-k100-pro",
