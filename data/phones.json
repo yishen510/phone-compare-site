@@ -187813,53 +187813,52 @@
   "year": 2024,
   "type": "中端全能",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 · AMOLED · 120Hz",
-  "chip": "骁龙8 Gen2",
-  "camera": "5000 万像素主摄 + 800 万像素超广角 + 200 万像素微距；前置 1600 万像素",
-  "battery": "5500mAh",
-  "charging": "100W 有线",
-  "weight": "207g",
-  "storage": "12GB+256GB / 16GB+1TB / 16GB+512GB",
+  "display": "6.78 英寸 2780×1264",
+  "chip": "高通第二代骁龙 8 移动平台",
+  "camera": "官方未列",
+  "battery": "5500mAh（双电芯等效）",
+  "charging": "100W 有线快充",
+  "weight": "约207g",
+  "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
   "os": "ColorOS 14.0",
-  "priceCN": null,
-  "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+  "priceCN": 2599,
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价",
   "selling": "中端全能，2024 年 1 月上市；参数见详情，价格待补",
   "bestFor": [
    "游戏性能",
    "日常全能",
    "续航"
   ],
-  "source": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oneplus.com/cn/ace-3/specs",
+  "sourceName": "一加中国官网 Ace 3 规格页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2024-01",
   "launchDateDisplay": "2024年01月08日",
-  "priceType": "price_unavailable",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
-   "16GB+1TB",
-   "16GB+512GB"
+   "16GB+512GB",
+   "16GB+1TB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-  "priceSourceName": "中关村在线参数页（未提供参考价）",
+  "priceSource": "https://www.chinanews.com.cn/cj/2024/01-05/10140969.shtml",
+  "priceSourceName": "中国新闻网 / 中国商报网 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：67 项参数（中关村在线，标题比对通过）",
-   "该机上市于 2024 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+   "2026-12-09 一加官网规格页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：中国新闻网 + 中国商报网 两家一致，12+256 = 2599"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/1985/1984451/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 67,
@@ -188182,75 +188181,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸 · AMOLED · 120Hz",
-    "valueAtAudit": "6.78 英寸 · AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.78 英寸 · AMOLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.78 英寸 2780×1264",
+    "valueAtAudit": "6.78 英寸 2780×1264",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-3/specs",
+    "evidenceText": "规格页「屏幕」：尺寸 6.78 英寸；分辨率 2780×1264。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙8 Gen2",
-    "valueAtAudit": "骁龙8 Gen2",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙8 Gen2",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "高通第二代骁龙 8 移动平台",
+    "valueAtAudit": "高通第二代骁龙 8 移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-3/specs",
+    "evidenceText": "规格页「处理平台」：高通第二代骁龙 8 移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄 + 800 万像素超广角 + 200 万像素微距；前置 1600 万像素",
-    "valueAtAudit": "5000 万像素主摄 + 800 万像素超广角 + 200 万像素微距；前置 1600 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 800 万像素超广角 + 200 万像素微距；前置 1600 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-3/specs",
+    "evidenceText": "规格页「影像」后置：官方未列。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5500mAh",
-    "valueAtAudit": "5500mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-    "evidenceText": "参数表/官方页：电池 5500mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5500mAh（双电芯等效）",
+    "valueAtAudit": "5500mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-3/specs",
+    "evidenceText": "规格页「电池」：双电芯等效 5500mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 有线",
-    "valueAtAudit": "100W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-    "evidenceText": "参数表/官方页：充电 100W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "100W 有线快充",
+    "valueAtAudit": "100W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-3/specs",
+    "evidenceText": "规格页「充电」：有线快充 100W。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "207g",
-    "valueAtAudit": "207g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-    "evidenceText": "参数表/官方页：重量 207g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "约207g",
+    "valueAtAudit": "约207g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-3/specs",
+    "evidenceText": "规格页「重量」：约207g。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "16GB+512GB",
-    "valueAtAudit": "16GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 16GB+512GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-3/specs",
+    "evidenceText": "规格页「存储-配置组合」：12GB+256GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2024年01月08日",
-    "valueAtAudit": "2024年01月08日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1985/1984451/param.shtml",
-    "evidenceText": "发布会/官网信息：2024年01月08日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2024年1月4日发布",
+    "valueAtAudit": "2024年1月4日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.chinanews.com.cn/cj/2024/01-05/10140969.shtml",
+    "evidenceText": "媒体写明 1 月 4 日发布、1 月 8 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥2,599（12GB+256GB）",
+    "valueAtAudit": "¥2,599（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.chinanews.com.cn/cj/2024/01-05/10140969.shtml",
+     "https://www.zgswcn.com/article/202401/202401041747241118.html"
+    ],
+    "evidenceText": "中国新闻网与中国商报网均逐档列出「12+256 2599 / 16+512 2999 / 16+1TB 3499」，口径一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加官网规格页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
