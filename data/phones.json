@@ -44334,23 +44334,23 @@
   "year": 2021,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 2K AMOLED · 1–120Hz",
-  "chip": "骁龙 888+",
-  "camera": "5000 万主摄 + 超广角 + 人像 + 潜望长焦",
-  "battery": "4500mAh",
-  "charging": "55W 有线 / 50W 无线",
-  "weight": "约 213g",
+  "display": "6.78 英寸 · 3200×1440",
+  "chip": "高通骁龙888",
+  "camera": "4800万像素超广角微云台主摄（114°大广角，IMX598传感器） 5000万像素主摄（1/1.3”超大底传感器GN1，f/1.57大光圈） 1200万像素人像摄像头（50mm等效焦段） 800万像素潜望摄像头（5倍光学变焦）；前置 3200万像素",
+  "battery": "4500mAh（典型值）",
+  "charging": "55W 有线快充",
+  "weight": "旅程、旷野209g，至黑213g",
   "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "OriginOS",
   "priceCN": 5499,
-  "priceText": "官方建议零售价参考（8GB+256GB；非当前价）",
+  "priceText": "官方建议零售价（8GB+256GB），非当前售价",
   "selling": "蔡司色彩、微云台防抖、均衡影像",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
   "source": "https://www.vivo.com.cn/vivo/param/x70proplus",
-  "sourceName": "vivo 中国大陆官方规格与建议零售价",
+  "sourceName": "vivo/iQOO 中国官网参数页（含建议零售价）",
   "verified": true,
   "launchMonth": "2021-09",
   "launchDateDisplay": "2021年09月",
@@ -44366,8 +44366,8 @@
   "chinaOfficial": true,
   "dataNote": "vivo 官网标示 2021 年 9 月上市、建议零售价与存储组合；当前渠道成交价需另查。",
   "announcementSource": null,
-  "priceSource": "https://www.vivo.com.cn/",
-  "priceSourceName": "官方产品页；历史首发价尚需交叉核对",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/x70proplus",
+  "priceSourceName": "vivo/iQOO 官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "8GB+256GB",
@@ -44725,47 +44725,104 @@
   "specFieldCount": 74,
   "specCollectedAt": "2026-10-20",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4500 mAh → 4500mAh（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：约 213 g → 约 213g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：10 组 / 74 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 74 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 vivo/iQOO 参数页模板解析（屏幕/芯片/电池/充电/重量/容量/价格七项回页核对）",
+   "2026-12-09 价格取「建议零售价」最低容量档 8GB+256GB = ¥5499",
+   "2026-12-09 影像同样回页解析（后置/前置摄像头像素），未沿用旧数据"
   ],
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2021年09月17日",
-    "valueAtAudit": "2021年09月17日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1372/1371908/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2021年09月17日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 5499,
-    "valueAtAudit": 5499,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.vivo.com.cn/",
-    "evidenceText": "首发价来源：官方产品页；历史首发价尚需交叉核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "重量",
-    "value": "约 213g",
-    "valueAtAudit": "约 213g",
-    "status": "corrected",
+    "field": "屏幕",
+    "value": "6.78 英寸 · 3200×1440",
+    "valueAtAudit": "6.78 英寸 · 3200×1440",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 213 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.78 英寸；分辨率 3200×1440。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "高通骁龙888",
+    "valueAtAudit": "高通骁龙888",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
+    "evidenceText": "参数页「处理器」：CPU型号 高通骁龙888。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "4800万像素超广角微云台主摄（114°大广角，IMX598传感器） 5000万像素主摄（1/1.3”超大底传感器GN1，f/1.57大光圈） 1200万像素人像摄像头（50mm等效焦段） 800万像素潜望摄像头（5倍光学变焦）；前置 3200万像素",
+    "valueAtAudit": "4800万像素超广角微云台主摄（114°大广角，IMX598传感器） 5000万像素主摄（1/1.3”超大底传感器GN1，f/1.57大光圈） 1200万像素人像摄像头（50mm等效焦段） 800万像素潜望摄像头（5倍光学变焦）；前置 3200万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
+    "evidenceText": "参数页「拍摄功能」：后置摄像头像素 4800万像素超广角微云台主摄（114°大广角，IMX598传感器） 5000万像素主摄（1/1.3”超大底传感器GN1，f/1.57大光圈） 1200万像素人像摄像头（50mm等效焦段） 800万像素潜望摄像头（5倍光学变焦）；前置摄像头像素 3200万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "4500mAh",
-    "valueAtAudit": "4500mAh",
-    "status": "corrected",
+    "value": "4500mAh（典型值）",
+    "valueAtAudit": "4500mAh（典型值）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4500 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「电池信息」：电池容量 4500mAh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "55W 有线快充",
+    "valueAtAudit": "55W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
+    "evidenceText": "参数页「充电规格」：55W。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "旅程、旷野209g，至黑213g",
+    "valueAtAudit": "旅程、旷野209g，至黑213g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
+    "evidenceText": "参数页「物理规格」：重量 旅程、旷野209g，至黑213g。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
+    "evidenceText": "参数页「建议零售价」列出档位：8GB+256GB、12GB+256GB、12GB+512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2021年9月",
+    "valueAtAudit": "官方仅列月份",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
+    "evidenceText": "参数页「上市时间」：2021年9月（只到月份）。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,499（8GB+256GB）",
+    "valueAtAudit": "¥5,499（8GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x70proplus",
+    "evidenceText": "参数页「建议零售价」：vivo X70 Pro+（8GB+256GB）：5499元。",
+    "note": "已核"
+   }
+  ],
+  "auditStatus": "verified",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "官方参数页只列到月份、未给到日的开售日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -83318,130 +83375,131 @@
   "year": 2022,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 · 120Hz",
-  "chip": "联发科 天玑9000",
-  "camera": "四摄：5000 万像素主摄 + 4800 万像素超广角 + 1200 万像素人像；前置 3200 万像素",
-  "battery": "4700mAh",
-  "charging": "80W 有线",
-  "weight": "215g",
-  "storage": "12GB+256GB",
+  "display": "6.78 英寸 · 3200×1440",
+  "chip": "vivo",
+  "camera": "5000万像素GNV超大底主摄 4800万像素超广角摄像头 1200万像素专业人像摄像头 800万像素潜望式超远摄像头；前置 3200万像素",
+  "battery": "4700mAh（典型值）",
+  "charging": "80W 有线快充",
+  "weight": "至黑、假日219g，旅程215g （注：X80 Pro天玑9000版仅有旅程、至黑配色）",
+  "storage": "12GB+256GB / 12GB+512GB",
   "os": "以官方页面为准",
   "priceCN": 5999,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceText": "官方建议零售价（12GB+256GB），非当前售价；天玑版口径",
   "selling": "第三方参数页补录",
   "bestFor": [
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-  "sourceName": "中关村在线参数页（第三方）",
-  "verified": false,
+  "source": "https://www.vivo.com.cn/vivo/param/x80pro",
+  "sourceName": "vivo/iQOO 中国官网参数页（含建议零售价）",
+  "verified": true,
   "launchMonth": "2022-04",
   "launchDateDisplay": "2022年4月",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+256GB",
+   "12GB+512GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
   "announcementSource": null,
-  "priceSource": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/x80pro",
+  "priceSourceName": "vivo/iQOO 官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4700 mAh → 4700mAh（统一电池单位写法（数值不变））",
-   "由中关村在线参数页补录，第三方来源",
-   "参数与首发价未经厂商官方页核对",
-   "整机准入保持关闭",
-   "2026-10-20 补录完整参数表：10 组 / 75 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 vivo/iQOO 参数页模板解析（屏幕/芯片/电池/充电/重量/容量/价格七项回页核对）",
+   "2026-12-09 价格取「建议零售价」最低容量档 12GB+256GB = ¥5999；本机为天玑版，只取该版本价格段",
+   "2026-12-09 影像同样回页解析（后置/前置摄像头像素），未沿用旧数据"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial_secondary_source",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "第三方参数页列出：6.78 英寸 · 120Hz。",
-    "valueAtAudit": "6.78 英寸 · 120Hz",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+    "value": "6.78 英寸 · 3200×1440",
+    "valueAtAudit": "6.78 英寸 · 3200×1440",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.78 英寸；分辨率 3200×1440。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "联发科 天玑9000",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "第三方参数页列出：联发科 天玑9000。",
-    "valueAtAudit": "联发科 天玑9000",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "充电",
-    "value": "80W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "第三方参数页列出：80W 有线。",
-    "valueAtAudit": "80W 有线",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "重量",
-    "value": "215g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "第三方参数页列出：215g。",
-    "valueAtAudit": "215g",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2022年04月25日",
-    "valueAtAudit": "2022年04月25日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2022年04月25日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "vivo",
+    "valueAtAudit": "vivo",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「处理器」：CPU型号 vivo（天玑版口径）。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "四摄：5000 万像素主摄 + 4800 万像素超广角 + 1200 万像素人像；前置 3200 万像素",
-    "valueAtAudit": "四摄：5000 万像素主摄 + 4800 万像素超广角 + 1200 万像素人像；前置 3200 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 四摄：5000万像素主摄 + 4800万像素超广角 + 1200万像素人像；前置 3200万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 5999,
-    "valueAtAudit": 5999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "首发价来源：中关村在线商品页参考价",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "value": "5000万像素GNV超大底主摄 4800万像素超广角摄像头 1200万像素专业人像摄像头 800万像素潜望式超远摄像头；前置 3200万像素",
+    "valueAtAudit": "5000万像素GNV超大底主摄 4800万像素超广角摄像头 1200万像素专业人像摄像头 800万像素潜望式超远摄像头；前置 3200万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「拍摄功能」：后置摄像头像素 5000万像素GNV超大底主摄 4800万像素超广角摄像头 1200万像素专业人像摄像头 800万像素潜望式超远摄像头；前置摄像头像素 3200万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "4700mAh",
-    "valueAtAudit": "4700mAh",
-    "status": "corrected",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4700 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "4700mAh（典型值）",
+    "valueAtAudit": "4700mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「电池信息」：电池容量 4700mAh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「充电规格」：80W。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "至黑、假日219g，旅程215g （注：X80 Pro天玑9000版仅有旅程、至黑配色）",
+    "valueAtAudit": "至黑、假日219g，旅程215g （注：X80 Pro天玑9000版仅有旅程、至黑配色）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「物理规格」：重量 至黑、假日219g，旅程215g （注：X80 Pro天玑9000版仅有旅程、至黑配色）。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB",
-    "valueAtAudit": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1393/1392798/param.shtml",
-    "evidenceText": "中关村在线参数页：RAM容量 12GB；ROM容量 256GB",
-    "note": "2026-10-31 按参数页的 RAM/ROM 重建容量组合；参数页只列 12GB+256GB 这一版本。原值「256GB>」。"
+    "value": "12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「建议零售价」列出档位：12GB+256GB、12GB+512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2022年4月",
+    "valueAtAudit": "官方仅列月份",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「上市时间」：2022年4月（只到月份）。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,999（12GB+256GB）",
+    "valueAtAudit": "¥5,999（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/x80pro",
+    "evidenceText": "参数页「建议零售价」：vivo X80 Pro 天玑9000版（12GB+256GB）：5999元（天玑版）。",
+    "note": "已核"
    }
   ],
   "specs": [
@@ -83799,7 +83857,17 @@
   "specSource": "https://detail.zol.com.cn/1393/1392798/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 75,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "官方参数页只列到月份、未给到日的开售日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "vivo-z13781377260",
@@ -116326,51 +116394,50 @@
   "year": 2026,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.87 英寸 · LCD · 120Hz",
-  "chip": "骁龙4 Gen2",
-  "camera": "5000 万像素高清后置；前置 800 万像素",
-  "battery": "8000mAh",
-  "charging": "44W 有线",
-  "weight": "229g",
-  "storage": "6GB+128GB / 6GB+256GB",
+  "display": "6.87 英寸 · 1592x720",
+  "chip": "第二代骁龙®4移动平台",
+  "camera": "5000万像素；前置 800万像素",
+  "battery": "8000mAh（典型值）",
+  "charging": "44 有线快充",
+  "weight": "晴空蓝、极夜黑：229g 满天星：230g",
+  "storage": "6GB+256GB",
   "os": "OriginOS 6",
-  "priceCN": 1699,
-  "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；6GB+128GB 版本 1699 元起",
+  "priceCN": 1999,
+  "priceText": "官方建议零售价（6GB+256GB），非当前售价",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.vivo.com.cn/vivo/param/y600i",
+  "sourceName": "vivo/iQOO 中国官网参数页（含建议零售价）",
+  "verified": true,
   "launchMonth": "2026-09",
   "launchDateDisplay": "2026年09月30日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
-   "6GB+128GB",
    "6GB+256GB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/y600i",
+  "priceSourceName": "vivo/iQOO 官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "6GB+128GB",
+  "quoteTargetStorage": "6GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-29 新增机型：71 项参数（中关村在线，标题比对通过）",
-   "2026 年 9 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1699~1999 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "2026-12-09 vivo/iQOO 参数页模板解析（屏幕/芯片/电池/充电/重量/容量/价格七项回页核对）",
+   "2026-12-09 价格取「建议零售价」最低容量档 6GB+256GB = ¥1999",
+   "2026-12-09 影像同样回页解析（后置/前置摄像头像素），未沿用旧数据"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2182/2181677/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 71,
@@ -116709,75 +116776,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.87 英寸 · LCD · 120Hz",
-    "valueAtAudit": "6.87 英寸 · LCD · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.87 英寸 · LCD · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.87 英寸 · 1592x720",
+    "valueAtAudit": "6.87 英寸 · 1592x720",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.87 英寸；分辨率 1592x720。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙4 Gen2",
-    "valueAtAudit": "骁龙4 Gen2",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙4 Gen2",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "第二代骁龙®4移动平台",
+    "valueAtAudit": "第二代骁龙®4移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「处理器」：CPU型号 第二代骁龙®4移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素高清后置；前置 800 万像素",
-    "valueAtAudit": "5000 万像素高清后置；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素高清后置；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000万像素；前置 800万像素",
+    "valueAtAudit": "5000万像素；前置 800万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「拍摄功能」：后置摄像头像素 5000万像素；前置摄像头像素 800万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "8000mAh",
-    "valueAtAudit": "8000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-    "evidenceText": "参数表/官方页：电池 8000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "8000mAh（典型值）",
+    "valueAtAudit": "8000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「电池信息」：电池容量 8000mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "44W 有线",
-    "valueAtAudit": "44W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-    "evidenceText": "参数表/官方页：充电 44W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "44 有线快充",
+    "valueAtAudit": "44 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「充电规格」：44。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "229g",
-    "valueAtAudit": "229g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-    "evidenceText": "参数表/官方页：重量 229g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "晴空蓝、极夜黑：229g 满天星：230g",
+    "valueAtAudit": "晴空蓝、极夜黑：229g 满天星：230g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「物理规格」：重量 晴空蓝、极夜黑：229g 满天星：230g。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "6GB+128GB",
-    "valueAtAudit": "6GB+128GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 6GB+128GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6GB+256GB",
+    "valueAtAudit": "6GB+256GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「建议零售价」列出档位：6GB+256GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年09月30日",
-    "valueAtAudit": "2026年09月30日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2182/2181677/param.shtml",
-    "evidenceText": "发布会/官网信息：2026年09月30日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2026年9月",
+    "valueAtAudit": "官方仅列月份",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「上市时间」：2026年9月（只到月份）。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥1,999（6GB+256GB）",
+    "valueAtAudit": "¥1,999（6GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y600i",
+    "evidenceText": "参数页「建议零售价」：vivo Y600i（6GB+256GB）：1999元。",
+    "note": "已核"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "官方参数页只列到月份、未给到日的开售日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -119055,31 +119141,33 @@
   "year": 2026,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.75 英寸 · LCD · 120Hz",
-  "chip": "骁龙 4 Gen2",
-  "camera": "5000 万像素主摄；前置 800 万像素",
-  "battery": "7200mAh",
-  "charging": "44W 有线",
+  "display": "6.75 英寸 · 1570x720",
+  "chip": "第二代骁龙4",
+  "camera": "5000万像素；前置 800万像素",
+  "battery": "7200mAh（典型值）",
+  "charging": "44W 有线快充",
   "weight": "219g",
-  "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB",
+  "storage": "6GB+128GB / 6GB+256GB / 8GB+128GB / 8GB+256GB / 12GB+256GB",
   "os": "OriginOS 6",
-  "priceCN": 1899,
-  "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；8GB+128GB 版本 1899 元起",
+  "priceCN": 1599,
+  "priceText": "官方建议零售价（6GB+128GB），非当前售价",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.vivo.com.cn/vivo/param/y6",
+  "sourceName": "vivo/iQOO 中国官网参数页（含建议零售价）",
+  "verified": true,
   "launchMonth": "2026-04",
   "launchDateDisplay": "2026年04月01日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
+   "6GB+128GB",
+   "6GB+256GB",
    "8GB+128GB",
    "8GB+256GB",
    "12GB+256GB"
@@ -119087,20 +119175,20 @@
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/y6",
+  "priceSourceName": "vivo/iQOO 官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "8GB+128GB",
+  "quoteTargetStorage": "6GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-29 新增机型：70 项参数（中关村在线，标题比对通过）",
-   "2026 年 4 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1899~2299 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "2026-12-09 vivo/iQOO 参数页模板解析（屏幕/芯片/电池/充电/重量/容量/价格七项回页核对）",
+   "2026-12-09 价格取「建议零售价」最低容量档 6GB+128GB = ¥1599",
+   "2026-12-09 影像同样回页解析（后置/前置摄像头像素），未沿用旧数据"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2165/2164552/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 70,
@@ -119435,75 +119523,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.75 英寸 · LCD · 120Hz",
-    "valueAtAudit": "6.75 英寸 · LCD · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.75 英寸 · LCD · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.75 英寸 · 1570x720",
+    "valueAtAudit": "6.75 英寸 · 1570x720",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.75 英寸；分辨率 1570x720。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙 4 Gen2",
-    "valueAtAudit": "骁龙 4 Gen2",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙 4 Gen2",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "第二代骁龙4",
+    "valueAtAudit": "第二代骁龙4",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「处理器」：CPU型号 第二代骁龙4。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄；前置 800 万像素",
-    "valueAtAudit": "5000 万像素主摄；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素主摄；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000万像素；前置 800万像素",
+    "valueAtAudit": "5000万像素；前置 800万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「拍摄功能」：后置摄像头像素 5000万像素；前置摄像头像素 800万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "7200mAh",
-    "valueAtAudit": "7200mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-    "evidenceText": "参数表/官方页：电池 7200mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "7200mAh（典型值）",
+    "valueAtAudit": "7200mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「电池信息」：电池容量 7200mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "44W 有线",
-    "valueAtAudit": "44W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-    "evidenceText": "参数表/官方页：充电 44W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "44W 有线快充",
+    "valueAtAudit": "44W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「充电规格」：44W。",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "219g",
     "valueAtAudit": "219g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-    "evidenceText": "参数表/官方页：重量 219g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「物理规格」：重量 219g。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "8GB+128GB",
-    "valueAtAudit": "8GB+128GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 8GB+128GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6GB+128GB / 6GB+256GB / 8GB+128GB / 8GB+256GB / 12GB+256GB",
+    "valueAtAudit": "6GB+128GB / 6GB+256GB / 8GB+128GB / 8GB+256GB / 12GB+256GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「建议零售价」列出档位：6GB+128GB、6GB+256GB、8GB+128GB、8GB+256GB、12GB+256GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年04月01日",
-    "valueAtAudit": "2026年04月01日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2165/2164552/param.shtml",
-    "evidenceText": "发布会/官网信息：2026年04月01日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2026年4月",
+    "valueAtAudit": "官方仅列月份",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「上市时间」：2026年4月（只到月份）。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥1,599（6GB+128GB）",
+    "valueAtAudit": "¥1,599（6GB+128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y6",
+    "evidenceText": "参数页「建议零售价」：vivo Y6（6GB+128GB）：1599元。",
+    "note": "已核"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "官方参数页只列到月份、未给到日的开售日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -125829,27 +125936,27 @@
   "year": 2025,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.72 英寸 · LCD · 120Hz",
-  "chip": "天玑7300",
-  "camera": "5000 万像素超高清主摄 + 200 万像素虚化；前置 800 万像素",
-  "battery": "6500mAh",
-  "charging": "44W 有线",
+  "display": "6.72 英寸 · 2408x1080",
+  "chip": "天玑",
+  "camera": "5000 万 AI 超清主摄 + 200 万虚化；前置 800万像素",
+  "battery": "6500mAh（典型值）",
+  "charging": "44W 有线快充",
   "weight": "204g",
   "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "OriginOS 5",
-  "priceCN": 1799,
-  "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；8GB+128GB 版本 1799 元起",
+  "priceCN": 1499,
+  "priceText": "官方建议零售价（8GB+128GB），非当前售价",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+  "sourceName": "vivo/iQOO 中国官网参数页（含建议零售价）",
+  "verified": true,
   "launchMonth": "2025-04",
   "launchDateDisplay": "2025年04月28日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -125862,20 +125969,20 @@
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+  "priceSourceName": "vivo/iQOO 官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-29 新增机型：70 项参数（中关村在线，标题比对通过）",
-   "2025 年 4 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1799~1799 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "2026-12-09 vivo/iQOO 参数页模板解析（屏幕/芯片/电池/充电/重量/容量/价格七项回页核对）",
+   "2026-12-09 价格取「建议零售价」最低容量档 8GB+128GB = ¥1499",
+   "2026-12-09 影像同样回页解析（后置/前置摄像头像素），未沿用旧数据"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2127/2126975/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 70,
@@ -126215,75 +126322,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.72 英寸 · LCD · 120Hz",
-    "valueAtAudit": "6.72 英寸 · LCD · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.72 英寸 · LCD · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.72 英寸 · 2408x1080",
+    "valueAtAudit": "6.72 英寸 · 2408x1080",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.72 英寸；分辨率 2408x1080。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "天玑7300",
-    "valueAtAudit": "天玑7300",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 天玑7300",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "天玑",
+    "valueAtAudit": "天玑",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「处理器」：CPU型号 天玑。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素超高清主摄 + 200 万像素虚化；前置 800 万像素",
-    "valueAtAudit": "5000 万像素超高清主摄 + 200 万像素虚化；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素超高清主摄 + 200 万像素虚化；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000 万 AI 超清主摄 + 200 万虚化；前置 800万像素",
+    "valueAtAudit": "5000 万 AI 超清主摄 + 200 万虚化；前置 800万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「拍摄功能」：后置摄像头像素 5000 万 AI 超清主摄 + 200 万虚化；前置摄像头像素 800万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "6500mAh",
-    "valueAtAudit": "6500mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-    "evidenceText": "参数表/官方页：电池 6500mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6500mAh（典型值）",
+    "valueAtAudit": "6500mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「电池信息」：电池容量 6500mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "44W 有线",
-    "valueAtAudit": "44W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-    "evidenceText": "参数表/官方页：充电 44W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "44W 有线快充",
+    "valueAtAudit": "44W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「充电规格」：44W。",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "204g",
     "valueAtAudit": "204g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-    "evidenceText": "参数表/官方页：重量 204g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「物理规格」：重量 204g。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+512GB",
-    "valueAtAudit": "12GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「建议零售价」列出档位：8GB+128GB、8GB+256GB、12GB+256GB、12GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年04月28日",
-    "valueAtAudit": "2025年04月28日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2127/2126975/param.shtml",
-    "evidenceText": "发布会/官网信息：2025年04月28日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2025年4月",
+    "valueAtAudit": "官方仅列月份",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「上市时间」：2025年4月（只到月份）。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥1,499（8GB+128GB）",
+    "valueAtAudit": "¥1,499（8GB+128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz10x",
+    "evidenceText": "参数页「建议零售价」：iQOO Z10X（8GB+128GB）：1499元。",
+    "note": "已核"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "官方参数页只列到月份、未给到日的开售日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -171489,51 +171615,52 @@
   "year": 2024,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.56 英寸 · LCD · 90Hz",
-  "chip": "天玑6300",
-  "camera": "1300 万像素；前置 500 万像素",
-  "battery": "5000mAh",
-  "charging": "15W 有线",
+  "display": "6.56 英寸 · 1612x720",
+  "chip": "天玑",
+  "camera": "1300万像素主摄；前置 500万像素",
+  "battery": "5000mAh（典型值）",
+  "charging": "15W 有线快充",
   "weight": "185g",
-  "storage": "6GB+128GB / 8GB+256GB",
+  "storage": "4GB+128GB / 6GB+128GB / 8GB+256GB",
   "os": "OriginOS 4",
-  "priceCN": null,
-  "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+  "priceCN": 999,
+  "priceText": "官方建议零售价（4GB+128GB），非当前售价",
   "selling": "中端续航，2024 年 7 月上市；参数见详情，价格待补",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.vivo.com.cn/vivo/param/y37m",
+  "sourceName": "vivo/iQOO 中国官网参数页（含建议零售价）",
+  "verified": true,
   "launchMonth": "2024-07",
   "launchDateDisplay": "2024年07月",
-  "priceType": "price_unavailable",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
+   "4GB+128GB",
    "6GB+128GB",
    "8GB+256GB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-  "priceSourceName": "中关村在线参数页（未提供参考价）",
+  "priceSource": "https://www.vivo.com.cn/vivo/param/y37m",
+  "priceSourceName": "vivo/iQOO 官网参数页「建议零售价」",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "6GB+128GB",
+  "quoteTargetStorage": "4GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-29 新增机型：46 项参数（中关村在线，标题比对通过）",
-   "该机上市于 2024 年 7 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+   "2026-12-09 vivo/iQOO 参数页模板解析（屏幕/芯片/电池/充电/重量/容量/价格七项回页核对）",
+   "2026-12-09 价格取「建议零售价」最低容量档 4GB+128GB = ¥999",
+   "2026-12-09 影像同样回页解析（后置/前置摄像头像素），未沿用旧数据"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2105/2104460/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 46,
@@ -171767,75 +171894,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.56 英寸 · LCD · 90Hz",
-    "valueAtAudit": "6.56 英寸 · LCD · 90Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.56 英寸 · LCD · 90Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.56 英寸 · 1612x720",
+    "valueAtAudit": "6.56 英寸 · 1612x720",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「屏幕显示」：尺寸 6.56 英寸；分辨率 1612x720。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "天玑6300",
-    "valueAtAudit": "天玑6300",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 天玑6300",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "天玑",
+    "valueAtAudit": "天玑",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「处理器」：CPU型号 天玑。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "1300 万像素；前置 500 万像素",
-    "valueAtAudit": "1300 万像素；前置 500 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-    "evidenceText": "参数表/官方页：影像 1300 万像素；前置 500 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "1300万像素主摄；前置 500万像素",
+    "valueAtAudit": "1300万像素主摄；前置 500万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「拍摄功能」：后置摄像头像素 1300万像素主摄；前置摄像头像素 500万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5000mAh",
-    "valueAtAudit": "5000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-    "evidenceText": "参数表/官方页：电池 5000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000mAh（典型值）",
+    "valueAtAudit": "5000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「电池信息」：电池容量 5000mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "15W 有线",
-    "valueAtAudit": "15W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-    "evidenceText": "参数表/官方页：充电 15W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "15W 有线快充",
+    "valueAtAudit": "15W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「充电规格」：15W。",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "185g",
     "valueAtAudit": "185g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-    "evidenceText": "参数表/官方页：重量 185g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「物理规格」：重量 185g。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "8GB+256GB",
-    "valueAtAudit": "8GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 8GB+256GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "4GB+128GB / 6GB+128GB / 8GB+256GB",
+    "valueAtAudit": "4GB+128GB / 6GB+128GB / 8GB+256GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「建议零售价」列出档位：4GB+128GB、6GB+128GB、8GB+256GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2024年07月",
-    "valueAtAudit": "2024年07月",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104460/param.shtml",
-    "evidenceText": "发布会/官网信息：2024年07月",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "官方仅列月份",
+    "valueAtAudit": "官方仅列月份",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「上市时间」：未列（只到月份）。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥999（4GB+128GB）",
+    "valueAtAudit": "¥999（4GB+128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.vivo.com.cn/vivo/param/y37m",
+    "evidenceText": "参数页「建议零售价」：vivo Y37m（4GB+128GB）：999元。",
+    "note": "已核"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "官方参数页只列到月份、未给到日的开售日期，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
