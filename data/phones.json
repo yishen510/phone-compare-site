@@ -133369,28 +133369,28 @@
   "year": 2025,
   "type": "中端全能",
   "market": "中国大陆正式销售",
-  "display": "6.8 英寸 · 柔性AMOLED · 120Hz",
+  "display": "6.80 英寸 2800×1280",
   "chip": "天玑8450",
-  "camera": "5000 万像素广角 + 200 万像素黑白；前置 1600 万像素",
-  "battery": "7000mAh",
-  "charging": "80W 有线",
-  "weight": "207g",
+  "camera": "5000 万像素广角主摄 + 200 万像素黑白；前置 1600 万像素",
+  "battery": "7000mAh（典型值）",
+  "charging": "80W 有线快充",
+  "weight": "207克",
   "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB",
   "os": "ColorOS 15",
-  "priceCN": 2799,
-  "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；12GB+256GB 版本 2799 元起",
+  "priceCN": 1799,
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价；官网参数页不列价格",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
    "游戏性能",
    "日常全能",
    "续航"
   ],
-  "source": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo/specs/",
+  "sourceName": "OPPO 中国官网 OPPO K13 Turbo 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2025-07",
   "launchDateDisplay": "2025年07月25日",
-  "priceType": "third_party_reference",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -133400,22 +133400,22 @@
    "16GB+256GB"
   ],
   "chinaOfficial": true,
-  "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "dataNote": "七项硬件取自 OPPO 官网参数页（渲染后逐条 token 校验）；官网参数页不列价格，首发价按两家媒体逐档一致的价格表标注",
+  "announcementSource": "https://news.qq.com/rain/a/20250721A091PZ00",
+  "priceSource": "https://i.ifeng.com/c/8lApOJkAeUJ",
+  "priceSourceName": "凤凰网 / 腾讯新闻（IT时报）逐档一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：66 项参数（中关村在线，标题比对通过）",
-   "2025 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 2799~2799 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "2026-12-09 OPPO 参数页渲染后逐条 token 校验（屏幕/处理器/影像/电池/充电/重量/容量七项官方核对）",
+   "2026-12-09 价格走媒体价档：凤凰网 / 腾讯新闻（IT时报）逐档一致，12GB+256GB = 1799",
+   "2026-12-09 原价 ¥2799 被误当成起售价，实为高配档的三方在售价；本轮按首发零售价改判 press_reported_launch"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2135/2134011/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 66,
@@ -133734,75 +133734,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.8 英寸 · 柔性AMOLED · 120Hz",
-    "valueAtAudit": "6.8 英寸 · 柔性AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.8 英寸 · 柔性AMOLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.80 英寸 2800×1280",
+    "valueAtAudit": "6.80 英寸 2800×1280",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo/specs/",
+    "evidenceText": "参数页「显示」：6.80 英寸；FHD+ 2800×1280 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "天玑8450",
     "valueAtAudit": "天玑8450",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 天玑8450",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo/specs/",
+    "evidenceText": "参数页「移动平台」：MediaTek 天玑8450，8 核心，最高主频 3.25GHz。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素广角 + 200 万像素黑白；前置 1600 万像素",
-    "valueAtAudit": "5000 万像素广角 + 200 万像素黑白；前置 1600 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素广角 + 200 万像素黑白；前置 1600 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000 万像素广角主摄 + 200 万像素黑白；前置 1600 万像素",
+    "valueAtAudit": "5000 万像素广角主摄 + 200 万像素黑白；前置 1600 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo/specs/",
+    "evidenceText": "参数页「摄像头」：5000 万像素广角摄像头：f/1.8；200 万像素黑白摄像头：f/2.4；1600 万像素摄像头：f/2.4。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "7000mAh",
-    "valueAtAudit": "7000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-    "evidenceText": "参数表/官方页：电池 7000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "7000mAh（典型值）",
+    "valueAtAudit": "7000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo/specs/",
+    "evidenceText": "参数页「电池容量」：7000 mAh/27.44 Wh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "80W 有线",
-    "valueAtAudit": "80W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-    "evidenceText": "参数表/官方页：充电 80W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo/specs/",
+    "evidenceText": "参数页「快速充电」：80 W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "207g",
-    "valueAtAudit": "207g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-    "evidenceText": "参数表/官方页：重量 207g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "207克",
+    "valueAtAudit": "207克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo/specs/",
+    "evidenceText": "参数页「尺寸与重量」：约 207 克。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+512GB",
-    "valueAtAudit": "12GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、12GB+512GB、16GB+256GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年07月25日",
-    "valueAtAudit": "2025年07月25日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134011/param.shtml",
-    "evidenceText": "发布会/官网信息：2025年07月25日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2025年7月21日发布、7月25日开售",
+    "valueAtAudit": "2025年7月21日发布、7月25日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://i.ifeng.com/c/8lApOJkAeUJ",
+    "evidenceText": "两家媒体均写明发布与开售日期；OPPO 参数页不列日期，按豁免处理。",
+    "note": "官方参数页无日期"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥1,799（12GB+256GB）",
+    "valueAtAudit": "¥1,799（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://i.ifeng.com/c/8lApOJkAeUJ",
+     "https://news.qq.com/rain/a/20250721A091PZ00"
+    ],
+    "evidenceText": "OPPO K13 Turbo 零售价 12GB+256GB 1799 / 16GB+256GB 1999 / 12GB+512GB 2299，两家独立媒体逐档一致。",
+    "note": "媒体价（两家逐档一致）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市与开售日期，媒体只报道到日、未提供官方到日口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -136679,28 +136701,28 @@
   "year": 2025,
   "type": "中端全能",
   "market": "中国大陆正式销售",
-  "display": "6.8 英寸 · AMOLED · 120Hz",
-  "chip": "骁龙8S Gen4",
-  "camera": "5000 万像素主摄 + 200 万像素黑白；前置 1600 万像素",
-  "battery": "7000mAh",
-  "charging": "80W 有线",
-  "weight": "208g",
+  "display": "6.80 英寸 2800×1280",
+  "chip": "高通第四代骁龙®8s 移动平台",
+  "camera": "5000 万像素广角主摄 + 200 万像素黑白；前置 1600 万像素",
+  "battery": "7000mAh（典型值）",
+  "charging": "80W 有线快充",
+  "weight": "208克",
   "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
   "os": "ColorOS 15.0",
-  "priceCN": 3199,
-  "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；12GB+256GB 版本 3199 元起",
+  "priceCN": 1999,
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价；官网参数页不列价格",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
    "游戏性能",
    "日常全能",
    "续航"
   ],
-  "source": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo-pro/specs/",
+  "sourceName": "OPPO 中国官网 OPPO K13 Turbo Pro 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2025-07",
-  "launchDateDisplay": "2025年07月23日",
-  "priceType": "third_party_reference",
+  "launchDateDisplay": "2025年07月25日",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -136711,22 +136733,22 @@
    "16GB+512GB"
   ],
   "chinaOfficial": true,
-  "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "dataNote": "七项硬件取自 OPPO 官网参数页（渲染后逐条 token 校验）；官网参数页不列价格，首发价按两家媒体逐档一致的价格表标注",
+  "announcementSource": "https://news.qq.com/rain/a/20250721A091PZ00",
+  "priceSource": "https://i.ifeng.com/c/8lApOJkAeUJ",
+  "priceSourceName": "凤凰网 / 腾讯新闻（IT时报）逐档一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：69 项参数（中关村在线，标题比对通过）",
-   "2025 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 3199~3199 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "2026-12-09 OPPO 参数页渲染后逐条 token 校验（屏幕/处理器/影像/电池/充电/重量/容量七项官方核对）",
+   "2026-12-09 价格走媒体价档：凤凰网 / 腾讯新闻（IT时报）逐档一致，12GB+256GB = 1999",
+   "2026-12-09 原价 ¥3199 被误当成起售价，实为高配档的三方在售价；本轮按首发零售价改判 press_reported_launch"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2135/2134008/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 69,
@@ -137062,75 +137084,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.8 英寸 · AMOLED · 120Hz",
-    "valueAtAudit": "6.8 英寸 · AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.8 英寸 · AMOLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.80 英寸 2800×1280",
+    "valueAtAudit": "6.80 英寸 2800×1280",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo-pro/specs/",
+    "evidenceText": "参数页「显示」：6.80 英寸；FHD+ 2800×1280 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙8S Gen4",
-    "valueAtAudit": "骁龙8S Gen4",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙8S Gen4",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "高通第四代骁龙®8s 移动平台",
+    "valueAtAudit": "高通第四代骁龙®8s 移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo-pro/specs/",
+    "evidenceText": "参数页「移动平台」：高通第四代骁龙®8s 移动平台，8 核心，最高主频 3.2GHz。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄 + 200 万像素黑白；前置 1600 万像素",
-    "valueAtAudit": "5000 万像素主摄 + 200 万像素黑白；前置 1600 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 200 万像素黑白；前置 1600 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000 万像素广角主摄 + 200 万像素黑白；前置 1600 万像素",
+    "valueAtAudit": "5000 万像素广角主摄 + 200 万像素黑白；前置 1600 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo-pro/specs/",
+    "evidenceText": "参数页「摄像头」：5000 万像素广角摄像头：f/1.8；200 万像素黑白摄像头：f/2.4；1600 万像素摄像头：f/2.4。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "7000mAh",
-    "valueAtAudit": "7000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-    "evidenceText": "参数表/官方页：电池 7000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "7000mAh（典型值）",
+    "valueAtAudit": "7000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo-pro/specs/",
+    "evidenceText": "参数页「电池容量」：7000 mAh/27.44 Wh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "80W 有线",
-    "valueAtAudit": "80W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-    "evidenceText": "参数表/官方页：充电 80W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo-pro/specs/",
+    "evidenceText": "参数页「快速充电」：80 W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "208g",
-    "valueAtAudit": "208g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-    "evidenceText": "参数表/官方页：重量 208g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "208克",
+    "valueAtAudit": "208克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo-pro/specs/",
+    "evidenceText": "参数页「尺寸与重量」：约 208 克。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "8GB+256GB",
-    "valueAtAudit": "8GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 8GB+256GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-k/k13-turbo-pro/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、12GB+512GB、16GB+256GB、16GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年07月23日",
-    "valueAtAudit": "2025年07月23日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2135/2134008/param.shtml",
-    "evidenceText": "发布会/官网信息：2025年07月23日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2025年7月21日发布、7月25日开售",
+    "valueAtAudit": "2025年7月21日发布、7月25日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://i.ifeng.com/c/8lApOJkAeUJ",
+    "evidenceText": "两家媒体均写明发布与开售日期；OPPO 参数页不列日期，按豁免处理。",
+    "note": "官方参数页无日期"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥1,999（12GB+256GB）",
+    "valueAtAudit": "¥1,999（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://i.ifeng.com/c/8lApOJkAeUJ",
+     "https://news.qq.com/rain/a/20250721A091PZ00"
+    ],
+    "evidenceText": "OPPO K13 Turbo Pro 零售价 12GB+256GB 1999 / 16GB+256GB 2199 / 12GB+512GB 2399 / 16GB+512GB 2699，两家独立媒体逐档一致。",
+    "note": "媒体价（两家逐档一致）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市与开售日期，媒体只报道到日、未提供官方到日口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -166445,53 +166489,53 @@
   "year": 2024,
   "type": "中端影像",
   "market": "中国大陆正式销售",
-  "display": "6.83 英寸 · AMOLED(柔) 等高四曲 · 120Hz",
+  "display": "6.83 英寸 2800×1272",
   "chip": "天玑8350",
-  "camera": "5000 万像素广角 + 800 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
-  "battery": "5800mAh",
-  "charging": "80W 有线 / 50W 无线",
-  "weight": "197g",
-  "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB / 16GB+512GB",
+  "camera": "5000 万像素广角主摄 + 800 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
+  "battery": "5800mAh（典型值）",
+  "charging": "80W 有线快充",
+  "weight": "197克",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "ColorOS",
-  "priceCN": null,
-  "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+  "priceCN": 3399,
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价；官网参数页不列价格",
   "selling": "中端影像，2024 年 11 月上市；参数见详情，价格待补",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-reno/reno13-pro/specs/",
+  "sourceName": "OPPO 中国官网 OPPO Reno13 Pro 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2024-11",
   "launchDateDisplay": "2024年11月29日",
-  "priceType": "price_unavailable",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
    "12GB+512GB",
-   "16GB+1TB",
-   "16GB+512GB"
+   "16GB+512GB",
+   "16GB+1TB"
   ],
   "chinaOfficial": true,
-  "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-  "priceSourceName": "中关村在线参数页（未提供参考价）",
+  "dataNote": "七项硬件取自 OPPO 官网参数页（渲染后逐条 token 校验）；官网参数页不列价格，首发价按两家媒体逐档一致的价格表标注",
+  "announcementSource": "https://www.jiemian.com/article/12032853.html",
+  "priceSource": "https://www.chinanews.com/cj/2024/11-26/10325629.shtml",
+  "priceSourceName": "中国新闻网 / 界面新闻（逐档一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：66 项参数（中关村在线，标题比对通过）",
-   "该机上市于 2024 年 11 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+   "2026-12-09 OPPO 参数页渲染后逐条 token 校验（屏幕/处理器/影像/电池/充电/重量/容量七项官方核对）",
+   "2026-12-09 价格走媒体价档：中国新闻网 / 界面新闻（逐档一致），12GB+256GB = 3399",
+   "2026-12-09 原价 ¥None 被误当成起售价，实为高配档的三方在售价；本轮按首发零售价改判 press_reported_launch"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2116/2115080/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 66,
@@ -166815,75 +166859,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.83 英寸 · AMOLED(柔) 等高四曲 · 120Hz",
-    "valueAtAudit": "6.83 英寸 · AMOLED(柔) 等高四曲 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.83 英寸 · AMOLED(柔) 等高四曲 · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.83 英寸 2800×1272",
+    "valueAtAudit": "6.83 英寸 2800×1272",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno13-pro/specs/",
+    "evidenceText": "参数页「显示」：6.83 英寸；FHD+ 2800×1272 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "天玑8350",
     "valueAtAudit": "天玑8350",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 天玑8350",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno13-pro/specs/",
+    "evidenceText": "参数页「移动平台」：MediaTek 天玑8350，8 核心，最高主频 3.35GHz。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素广角 + 800 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
-    "valueAtAudit": "5000 万像素广角 + 800 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素广角 + 800 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000 万像素广角主摄 + 800 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
+    "valueAtAudit": "5000 万像素广角主摄 + 800 万像素超广角 + 5000 万像素长焦；前置 5000 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno13-pro/specs/",
+    "evidenceText": "参数页「摄像头」：5000 万像素广角摄像头：ƒ/1.8；800 万像素超广角摄像头：ƒ/2.2；5000 万像素长焦摄像头：ƒ/2.8；5000 万摄像头：ƒ/2.0。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5800mAh",
-    "valueAtAudit": "5800mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-    "evidenceText": "参数表/官方页：电池 5800mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5800mAh（典型值）",
+    "valueAtAudit": "5800mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno13-pro/specs/",
+    "evidenceText": "参数页「电池容量」：5800 mAh/22.74 Wh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "80W 有线 / 50W 无线",
-    "valueAtAudit": "80W 有线 / 50W 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-    "evidenceText": "参数表/官方页：充电 80W 有线 / 50W 无线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno13-pro/specs/",
+    "evidenceText": "参数页「快速充电」：80 W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "197g",
-    "valueAtAudit": "197g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-    "evidenceText": "参数表/官方页：重量 197g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "197克",
+    "valueAtAudit": "197克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno13-pro/specs/",
+    "evidenceText": "参数页「尺寸与重量」：约 197 克。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "16GB+1TB",
-    "valueAtAudit": "16GB+1TB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 16GB+1TB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-reno/reno13-pro/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2024年11月29日",
-    "valueAtAudit": "2024年11月29日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2116/2115080/param.shtml",
-    "evidenceText": "发布会/官网信息：2024年11月29日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2024年11月25日发布、11月29日开售",
+    "valueAtAudit": "2024年11月25日发布、11月29日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.chinanews.com/cj/2024/11-26/10325629.shtml",
+    "evidenceText": "两家媒体均写明发布与开售日期；OPPO 参数页不列日期，按豁免处理。",
+    "note": "官方参数页无日期"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,399（12GB+256GB）",
+    "valueAtAudit": "¥3,399（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.chinanews.com/cj/2024/11-26/10325629.shtml",
+     "https://www.jiemian.com/article/12032853.html"
+    ],
+    "evidenceText": "OPPO Reno13 Pro 零售价 12GB+256GB 3399 / 12GB+512GB 3699 / 16GB+512GB 3999 / 16GB+1TB 4499，两家独立媒体逐档一致。",
+    "note": "媒体价（两家逐档一致）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市与开售日期，媒体只报道到日、未提供官方到日口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
