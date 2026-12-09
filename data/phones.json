@@ -16482,27 +16482,27 @@
   "year": 2026,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.82 英寸 QHD+ OLED · 最高 144Hz（部分游戏场景）",
-  "chip": "第五代骁龙 8 至尊版移动平台",
-  "camera": "2 亿主摄 + 5000 万超广角 + 2 亿长焦 + 5000 万超长焦 + 第二代丹霞色彩还原镜头",
-  "battery": "7050mAh",
-  "charging": "100W 有线 / 50W 无线",
-  "weight": "约 235–236g",
+  "display": "6.82 英寸 3168×1440",
+  "chip": "第五代骁龙®8至尊版移动平台",
+  "camera": "2亿像素广角 + 5000万像素超广角 + 2亿像素长焦 + 5000万像素超长焦",
+  "battery": "7050mAh（典型值）",
+  "charging": "100W 有线快充",
+  "weight": "约236克（大地苔原） / 约235克（极地冰川，绒砂峡谷）",
   "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "ColorOS",
   "priceCN": 7499,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价",
   "selling": "多焦段影像、超长焦、哈苏色彩、视频",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
   "source": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
-  "sourceName": "OPPO 中国大陆官方规格",
+  "sourceName": "OPPO 中国官网 Find X9 Ultra 参数页（渲染后读取）",
   "verified": true,
   "launchMonth": "2026-04",
   "launchDateDisplay": "2026年04月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -16515,68 +16515,104 @@
   "chinaOfficial": true,
   "dataNote": "已链接官方中国大陆规格页；上市价与通路现价待核验",
   "announcementSource": null,
-  "priceSource": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
-  "priceSourceName": "新浪网多篇价格梳理（原新浪报道链接已无法访问，改用 OPPO 官方规格页）",
+  "priceSource": "https://www.ce.cn/cysc/tech/gd2012/202604/t20260421_2920094.shtml",
+  "priceSourceName": "中国经济网 / 网易（电脑报）两家一致报道",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 235–236 g → 约 235–236g（统一重量单位与空格写法（数值不变））",
-   "2026-10-20 回填官方首发价：7499元（12GB+256GB）（交叉核对）",
-   "2026-10-21 自动补录完整参数：10 组 / 74 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 74 项（中关村在线参数页（第三方核验））",
-   "2026-10-29 外链体检：priceSource 原地址已失效（404 或无法访问），已替换为当前可达的官方页面，取证结论未变。",
-   "2026-10-30 清空 battery 的「待录入」占位文案，改由页面显示「参数站未收录」。",
-   "2026-10-30 清空 charging 的「待录入」占位文案，改由页面显示「参数站未收录」。",
-   "2026-10-30 补录 battery：原为待录入占位，改由太平洋电脑网补齐。",
-   "2026-10-30 补录 charging：原为待录入占位，改由太平洋电脑网补齐。"
+   "2026-12-09 OPPO 参数页渲染后解析（屏幕/芯片/影像/电池/充电/重量/容量 七项官方核对）",
+   "2026-12-09 价格走媒体价档：中国经济网与网易(电脑报)两家逐档一致，取 12+256 = 7499",
+   "2026-12-09 OPPO 官网产品页不放价、对比页仅覆盖在售少数机型，故本机无法使用官方价"
   ],
-  "priceAuditStatus": "cross_checked_secondary",
-  "parameterAuditStatus": "needs_source_crosscheck",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
-    "field": "官方首发起售价",
-    "value": "7499元（12GB+256GB）",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.sina.cn/gc/article/niuwqpv5509071.html",
-    "evidenceText": "2026-04-21 发布会公布 Find X9 Ultra 12GB+256GB 7499 元、12GB+512GB 7999 元、16GB+512GB 8499 元、16GB+1TB 9299 元、16GB+1TB 卫星通信版 9499 元；OPPO 商城 16GB+512GB 当前标价 8499 元与该表一致。",
-    "note": "已核对中国大陆版与具体容量组合；首发价不等于当前售价。"
+    "field": "屏幕",
+    "value": "6.82 英寸 3168×1440",
+    "valueAtAudit": "6.82 英寸 3168×1440",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
+    "evidenceText": "参数页「屏幕」：6.82 英寸；分辨率 3168×1440。",
+    "note": "已核"
    },
    {
-    "field": "正式发布/开售日期",
-    "value": "2026年04月21日",
-    "valueAtAudit": "2026年04月21日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2164/2163011/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2026年04月21日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "处理器",
+    "value": "第五代骁龙®8至尊版移动平台",
+    "valueAtAudit": "第五代骁龙®8至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
+    "evidenceText": "参数页「芯片/移动平台」：第五代骁龙®8至尊版移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "2亿像素广角 + 5000万像素超广角 + 2亿像素长焦 + 5000万像素超长焦",
+    "valueAtAudit": "2亿像素广角 + 5000万像素超广角 + 2亿像素长焦 + 5000万像素超长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
+    "evidenceText": "参数页「摄像头」后置：2亿像素广角 + 5000万像素超广角 + 2亿像素长焦 + 5000万像素超长焦。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "7050mAh",
-    "valueAtAudit": "7050mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/oppo/",
-    "evidenceText": "太平洋电脑网 OPPO Find X9 Ultra 参数页：7050mAh"
+    "value": "7050mAh（典型值）",
+    "valueAtAudit": "7050mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
+    "evidenceText": "参数页「电池」：电池容量 7050mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 有线 / 50W 无线",
-    "valueAtAudit": "100W 有线 / 50W 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/oppo/",
-    "evidenceText": "太平洋电脑网 OPPO Find X9 Ultra 参数页：100W有线 + 50W无线"
+    "value": "100W 有线快充",
+    "valueAtAudit": "100W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
+    "evidenceText": "参数页「电池」：快速充电 最大支持 100W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 235–236g",
-    "valueAtAudit": "约 235–236g",
-    "status": "corrected",
+    "value": "约236克（大地苔原） / 约235克（极地冰川，绒砂峡谷）",
+    "valueAtAudit": "约236克（大地苔原） / 约235克（极地冰川，绒砂峡谷）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 235–236 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「尺寸与重量」：重量 约 236 克（大地苔原） 约 235 克（极地冰川，绒砂峡谷） 。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/specs/",
+    "evidenceText": "参数页「存储」：运行内存+机身存储 12GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2026年4月发布",
+    "valueAtAudit": "2026年4月发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.ce.cn/cysc/tech/gd2012/202604/t20260421_2920094.shtml",
+    "evidenceText": "媒体报道 4 月 21 日发布、4 月 24 日开售；未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥7,499（12GB+256GB）",
+    "valueAtAudit": "¥7,499（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.ce.cn/cysc/tech/gd2012/202604/t20260421_2920094.shtml",
+     "https://www.163.com/dy/article/KR2SC9PD051288MF.html"
+    ],
+    "evidenceText": "中国经济网：Find X9 Ultra 12GB+256GB 零售价 7499 元、12+512 7999、16+512 8499、16+1TB 9299、16+1TB 卫星通信版 9499；网易（电脑报）同口径。两家一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
    }
   ],
   "specs": [
@@ -16930,7 +16966,17 @@
   "specSource": "https://detail.zol.com.cn/2164/2163011/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 74,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报到日不到官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "apple-18p",
