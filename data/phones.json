@@ -30115,27 +30115,27 @@
   "year": 2024,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.82 英寸 QHD+ AMOLED LTPO · 1–120Hz",
-  "chip": "第三代骁龙 8 移动平台",
-  "camera": "5000 万一英寸主摄 + 5000 万超广角 + 5000 万潜望长焦 + 5000 万特写潜望长焦",
-  "battery": "5000mAh（典型值）",
-  "charging": "100W 有线 / 50W 无线",
-  "weight": "约 221g",
+  "display": "6.82 英寸 3168×1440",
+  "chip": "第三代骁龙®8移动平台",
+  "camera": "5000万像素 1 英寸大底广角 + 5000万像素超广角 + 5000万像素超光感潜望长焦",
+  "battery": "5000mAh（双电芯等效）",
+  "charging": "100W 有线快充",
+  "weight": "221g",
   "storage": "12GB+256GB / 16GB+256GB / 16GB+512GB",
   "os": "ColorOS",
   "priceCN": 5999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方首发价（12GB+256GB），非当前售价",
   "selling": "双潜望长焦、哈苏人像、夜景",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
   "source": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
-  "sourceName": "OPPO 中国大陆官方规格",
+  "sourceName": "OPPO 中国官网 Find X7 Ultra 参数页（渲染后读取）",
   "verified": true,
   "launchMonth": "2024-01",
   "launchDateDisplay": "2024年01月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -30147,8 +30147,8 @@
   "chinaOfficial": true,
   "dataNote": "以厂商中国大陆版页面为准",
   "announcementSource": null,
-  "priceSource": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
-  "priceSourceName": "官方产品页；历史首发价尚需交叉核对",
+  "priceSource": "https://ckxxapp.ckxx.net/pages/2024/01/09/3bfe85bde50f44539177440a74eac4a9.html",
+  "priceSourceName": "参考消息 / 华商网 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
@@ -30490,37 +30490,106 @@
   "specFieldCount": 70,
   "specCollectedAt": "2026-10-20",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 221 g → 约 221g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：10 组 / 70 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 70 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 OPPO 参数页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：参考消息 + 华商网 两家一致，12+256 = 5999"
   ],
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2024年01月12日",
-    "valueAtAudit": "2024年01月12日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1972/1971108/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年01月12日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "屏幕",
+    "value": "6.82 英寸 3168×1440",
+    "valueAtAudit": "6.82 英寸 3168×1440",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
+    "evidenceText": "参数页「显示」：尺寸 6.82 英寸；分辨率 3168×1440。",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": 5999,
-    "valueAtAudit": 5999,
-    "status": "cross_checked_secondary_source",
+    "field": "处理器",
+    "value": "第三代骁龙®8移动平台",
+    "valueAtAudit": "第三代骁龙®8移动平台",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
-    "evidenceText": "首发价来源：官方产品页；历史首发价尚需交叉核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "参数页「移动平台」：第三代骁龙®8移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000万像素 1 英寸大底广角 + 5000万像素超广角 + 5000万像素超光感潜望长焦",
+    "valueAtAudit": "5000万像素 1 英寸大底广角 + 5000万像素超广角 + 5000万像素超光感潜望长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
+    "evidenceText": "参数页「后置」：5000万像素 1 英寸大底广角 + 5000万像素超广角 + 5000万像素超光感潜望长焦。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "5000mAh（双电芯等效）",
+    "valueAtAudit": "5000mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
+    "evidenceText": "参数页「电池」：典型容量 2500mAh、等效于 5000mAh（双电芯串联）。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "100W 有线快充",
+    "valueAtAudit": "100W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
+    "evidenceText": "参数页「电池」：快速充电 100W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 221g",
-    "valueAtAudit": "约 221g",
-    "status": "corrected",
+    "value": "221g",
+    "valueAtAudit": "221g",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 221 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「尺寸与重量」：重量 221 克。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 16GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 16GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x7-ultra/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、16GB+256GB、16GB+512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2024年1月8日发布",
+    "valueAtAudit": "2024年1月8日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://ckxxapp.ckxx.net/pages/2024/01/09/3bfe85bde50f44539177440a74eac4a9.html",
+    "evidenceText": "媒体写明 1 月 8 日发布、1 月 12 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,999（12GB+256GB）",
+    "valueAtAudit": "¥5,999（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://ckxxapp.ckxx.net/pages/2024/01/09/3bfe85bde50f44539177440a74eac4a9.html",
+     "https://digi.hsw.cn/system/2024/0109/168724.shtml"
+    ],
+    "evidenceText": "参考消息与华商网均逐档列出「12+256 5999 / 16+256 6499 / 16+512 6999」，两家一致。",
+    "note": "媒体价（两家一致）"
+   }
+  ],
+  "auditStatus": "verified_press_price",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
