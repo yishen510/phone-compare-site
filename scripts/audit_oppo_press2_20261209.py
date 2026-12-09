@@ -21,6 +21,11 @@ CASES = [
          media=["https://news.qq.com/rain/a/20251017A00W8300",
                 "https://finance.sina.com.cn/roll/2026-12-03/doc-inkaviwm2225110.shtml.md"],
          token="5299"),
+    dict(id="oppo-n5", name="OPPO Find N5", slug="series-find-n/find-n5",
+         price=8999, entry="12GB+256GB",
+         media=["https://www.sh.chinanews.com.cn/chanjing/2025-02-24/133122.shtml",
+                "https://news.haiwainet.cn/n/2025/0221/c3541089-32839842.html"],
+         token="8999"),
     dict(id="oppo-findn6", name="OPPO Find N6", slug="series-find-n/find-n6",
          price=9999, entry="12GB+256GB",
          media=["https://k.sina.com.cn/article_5426766895_14375e42f001031mrl.html",
@@ -76,10 +81,17 @@ def main() -> int:
         chip = re.search(r"移动平台\s*([^，,]{3,40}?)(?:，|,\s*\d)", t)
         chip_s = chip.group(1).strip() if chip else None
         bat = re.search(r"等效\s*([0-9]{4})\s*mAh", t) or re.search(r"电池容量\s*\d?\s*([0-9]{4})\s*mAh", t)
-        chg = re.search(r"最大支持[：:]\s*([0-9]{2,3})\s*W", t).group(1)
+        m_chg = (re.search(r"最大支持[：:]\s*([0-9]{2,3})\s*W", t)
+                 or re.search(r"充电\s*([0-9]{2,3})\s*W\s*超级闪充", t))
+        chg = m_chg.group(1)
         wt = re.search(r"重量\s*(约\s*[0-9]+\s*克[^存]{0,30})", t)
         st = re.search(r"机身存储容量\s*((?:\d{1,2}GB\+\d{1,4}(?:GB|TB)[，,]?\s*)+)", t).group(1)
         combos = re.findall(r"\d{1,2}GB\+\d{1,4}(?:GB|TB)", st)
+
+        def _ck(c):
+            m2 = re.match(r"(\d{1,2})GB\+(\d{1,4})(GB|TB)", c)
+            return (int(m2.group(1)), int(m2.group(2)) * (1024 if m2.group(3) == "TB" else 1)) if m2 else (99, 99999)
+        combos = sorted(set(combos), key=_ck)   # 页面档位顺序不固定，按 RAM/ROM 排序后才能取到最小档
         i_r, i_f = t.find("后置"), t.find("前置")
         lens = re.findall(r"(\d+\s*亿|\d{4}\s*万)像素([^：:，,]{0,6}?)摄像头", t[i_r:i_f] if 0 <= i_r < i_f else "")
         camera = " + ".join(f"{a.replace(' ', '')}像素{b}" for a, b in lens) or "官方未列"

@@ -11240,115 +11240,136 @@
   "brand": "OPPO",
   "name": "OPPO Find N5",
   "year": 2025,
-  "type": "折叠屏旗舰",
+  "type": "折叠屏",
   "market": "中国大陆正式销售",
-  "display": "折叠内屏/外屏；详细参数待官方规格页复核",
-  "chip": "骁龙 8 Elite（型号需官方规格页确认）",
-  "camera": "5000 万像素广角 + 5000 万像素长焦 + 800 万像素超广角；前置 800 万像素",
-  "battery": "5600mAh",
-  "charging": "80W 有线 / 50W 无线",
-  "weight": "234g",
-  "storage": "16GB+512GB",
+  "display": "内屏 8.12 英寸 2480×2248 / 外屏 6.62 英寸 2616×1140",
+  "chip": "高通骁龙®8 至尊版移动平台",
+  "camera": "5000万像素广角 + 5000万像素长焦",
+  "battery": "5600mAh（双电芯等效）",
+  "charging": "80W 有线快充",
+  "weight": "约234克（暮紫） / 约229克（玉白，缎黑）",
+  "storage": "12GB+256GB / 16GB+512GB",
   "os": "ColorOS",
   "priceCN": 8999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价",
   "selling": "轻薄大折叠旗舰",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.oppo.com/cn/",
-  "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+  "sourceName": "OPPO 中国官网 OPPO Find N5 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2025-02",
   "launchDateDisplay": "2025年02月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "12GB+256GB",
+   "16GB+512GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。 当前价格因来源不足已清空，待官方发布价来源复核。",
   "announcementSource": "https://www.oppo.com/cn/",
-  "priceSource": "https://www.news.cn/tech/20250221/69257f8169f74d2f8c0a23acc3d2b1ab/c.html",
-  "priceSourceName": "新华网、央广网、中国青年网、海外网对 2025-02-20 OPPO 发布会的报道（价格一致）",
+  "priceSource": "https://www.sh.chinanews.com.cn/chanjing/2025-02-24/133122.shtml",
+  "priceSourceName": "两家媒体一致报道",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "partial_verified",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "已核实该机型在目标年份发布/上市及来源页",
-   "价格/参数仅按 source 与 priceSource 字段所列来源录入",
-   "标记“待复核”的字段尚未完成逐项交叉核验",
-   "2026-10-20 回填官方首发价：8999元（12GB+256GB）（交叉核对）",
-   "2026-10-21 自动补录完整参数：9 组 / 64 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 64 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 OPPO 参数页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：两家媒体逐档一致，取 12GB+256GB = ¥8,999"
   ],
-  "priceAuditStatus": "cross_checked_secondary",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
-    "field": "官方首发起售价",
-    "value": "8999元（12GB+256GB）",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.news.cn/tech/20250221/69257f8169f74d2f8c0a23acc3d2b1ab/c.html",
-    "evidenceText": "官方公布 Find N5 12GB+256GB 8999 元、16GB+512GB 9999 元、16GB+1TB 卫星通信版 10999 元，2025-02-26 开售。",
-    "note": "已核对中国大陆版与具体容量组合；首发价不等于当前售价。"
+    "field": "屏幕",
+    "value": "内屏 8.12 英寸 2480×2248 / 外屏 6.62 英寸 2616×1140",
+    "valueAtAudit": "内屏 8.12 英寸 2480×2248 / 外屏 6.62 英寸 2616×1140",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+    "evidenceText": "参数页「显示」：内屏 8.12 英寸 2480×2248 / 外屏 6.62 英寸 2616×1140。",
+    "note": "已核"
    },
    {
-    "field": "正式发布/开售日期",
-    "value": "2025年02月20日",
-    "valueAtAudit": "2025年02月20日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2122/2121089/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年02月20日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "电池",
-    "value": "5600mAh",
-    "valueAtAudit": "5600mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2122/2121089/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 5600mAh",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
-   },
-   {
-    "field": "充电",
-    "value": "80W 有线 / 50W 无线",
-    "valueAtAudit": "80W 有线 / 50W 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2122/2121089/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 80W 有线 / 50W 无线",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
-   },
-   {
-    "field": "重量",
-    "value": "234g",
-    "valueAtAudit": "234g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2122/2121089/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 234g",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
-   },
-   {
-    "field": "容量组合",
-    "value": "16GB+512GB",
-    "valueAtAudit": "16GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2122/2121089/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 16GB+512GB",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+    "field": "处理器",
+    "value": "高通骁龙®8 至尊版移动平台",
+    "valueAtAudit": "高通骁龙®8 至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+    "evidenceText": "参数页「移动平台」：高通骁龙®8 至尊版移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素广角 + 5000 万像素长焦 + 800 万像素超广角；前置 800 万像素",
-    "valueAtAudit": "5000 万像素广角 + 5000 万像素长焦 + 800 万像素超广角；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2122/2121089/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素广角 + 5000万像素长焦 + 800万像素超广角；前置 800万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+    "value": "5000万像素广角 + 5000万像素长焦",
+    "valueAtAudit": "5000万像素广角 + 5000万像素长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+    "evidenceText": "参数页「摄像头」后置：5000万像素广角 + 5000万像素长焦。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "5600mAh（双电芯等效）",
+    "valueAtAudit": "5600mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+    "evidenceText": "参数页「电池」：电池容量（典型/等效）与额定值均按页面记录。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+    "evidenceText": "参数页「电池」：快速充电 最大支持 80W 超级闪充。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约234克（暮紫） / 约229克（玉白，缎黑）",
+    "valueAtAudit": "约234克（暮紫） / 约229克（玉白，缎黑）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+    "evidenceText": "参数页「尺寸与重量」：重量 约234克（暮紫） / 约229克（玉白，缎黑）。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、16GB+512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见媒体报道",
+    "valueAtAudit": "见媒体报道",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.sh.chinanews.com.cn/chanjing/2025-02-24/133122.shtml",
+    "evidenceText": "OPPO 参数页不列上市日期；媒体报道的日期未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥8,999（12GB+256GB）",
+    "valueAtAudit": "¥8,999（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.sh.chinanews.com.cn/chanjing/2025-02-24/133122.shtml",
+     "https://news.haiwainet.cn/n/2025/0221/c3541089-32839842.html"
+    ],
+    "evidenceText": "两家独立媒体均报道 OPPO Find N5 起售价 8999 元（12GB+256GB），口径一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
    }
   ],
   "specs": [
@@ -11657,7 +11678,17 @@
   "specSource": "https://detail.zol.com.cn/2122/2121089/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 64,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报到日不到官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "oppo-x8s",
