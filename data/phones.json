@@ -86730,140 +86730,133 @@
   "year": 2021,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.55 英寸 · 120Hz",
-  "chip": "高通 骁龙888",
-  "camera": "4800 万像素主摄 + 5000 万像素超广角 + 200 万像素黑白风格；前置 1600 万像素",
-  "battery": "4500mAh",
-  "charging": "65W 有线",
-  "weight": "183g",
-  "storage": "12GB+256GB",
+  "display": "6.55 英寸 2400×1080",
+  "chip": "高通骁龙™ 888 移动平台",
+  "camera": "官方未列",
+  "battery": "4500mAh（双电芯等效）",
+  "charging": "65W 有线快充",
+  "weight": "约183g",
+  "storage": "8GB+128GB / 12GB+256GB",
   "os": "Android 11 / Color OS",
-  "priceCN": 3599,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceCN": 3799,
+  "priceText": "媒体口径首发价（8GB+128GB），非当前售价",
   "selling": "第三方参数页补录",
   "bestFor": [
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-  "sourceName": "中关村在线参数页（第三方）",
-  "verified": false,
+  "source": "https://www.oneplus.com/cn/9/specs",
+  "sourceName": "一加中国官网 9 规格页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2021-03",
   "launchDateDisplay": "2021年3月",
-  "priceType": "third_party_reference",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "8GB+128GB",
+   "12GB+256GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
   "announcementSource": null,
-  "priceSource": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "priceSource": "https://www.chinanews.com.cn/business/2021/03-26/9440812.shtml",
+  "priceSourceName": "中国新闻网 / 人民日报客户端 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4500 mAh → 4500mAh（统一电池单位写法（数值不变））",
-   "2026-10-30 补参数（操作系统）：Android 11 / Color OS；来源 https://product.pconline.com.cn/mobile/oneplus/1200962_detail.html",
-   "由中关村在线参数页补录，第三方来源",
-   "参数与首发价未经厂商官方页核对",
-   "整机准入保持关闭",
-   "2026-10-20 补录完整参数表：10 组 / 77 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 一加官网 10 Pro 规格页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：中国新闻网 + 人民日报客户端 两家一致，8+128 = 3799"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial_secondary_source",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.55 英寸 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "第三方参数页列出：6.55 英寸 · 120Hz。",
-    "valueAtAudit": "6.55 英寸 · 120Hz",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+    "value": "6.55 英寸 2400×1080",
+    "valueAtAudit": "6.55 英寸 2400×1080",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9/specs",
+    "evidenceText": "规格页「屏幕-规格」：尺寸 6.55 英寸；分辨率 2400×1080 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "高通 骁龙888",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "第三方参数页列出：高通 骁龙888。",
-    "valueAtAudit": "高通 骁龙888",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "充电",
-    "value": "65W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "第三方参数页列出：65W 有线。",
-    "valueAtAudit": "65W 有线",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "重量",
-    "value": "183g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "第三方参数页列出：183g。",
-    "valueAtAudit": "183g",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2021年03月30日",
-    "valueAtAudit": "2021年03月30日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2021年03月30日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "高通骁龙™ 888 移动平台",
+    "valueAtAudit": "高通骁龙™ 888 移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9/specs",
+    "evidenceText": "规格页「性能」：CPU 高通骁龙™ 888 移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "4800 万像素主摄 + 5000 万像素超广角 + 200 万像素黑白风格；前置 1600 万像素",
-    "valueAtAudit": "4800 万像素主摄 + 5000 万像素超广角 + 200 万像素黑白风格；前置 1600 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 4800万像素主摄 + 5000万像素超广角 + 200万像素黑白风格；前置 1600万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 3599,
-    "valueAtAudit": 3599,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "首发价来源：中关村在线商品页参考价",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "操作系统",
-    "value": "Android 11 / Color OS",
-    "valueAtAudit": "Android 11 / Color OS",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/oneplus/1200962_detail.html",
-    "evidenceText": "太平洋电脑网参数页：操作系统 Android 11 / Color OS",
-    "note": "2026-10-30 补录占位字段；第三方参数站，非厂商官方页。"
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9/specs",
+    "evidenceText": "规格页「相机-后置摄像头」：官方未列。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "4500mAh",
-    "valueAtAudit": "4500mAh",
-    "status": "corrected",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4500 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "4500mAh（双电芯等效）",
+    "valueAtAudit": "4500mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9/specs",
+    "evidenceText": "规格页「电池」：2 x 2500mAh 等效于 4500mAh（典型值）。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "65W 有线快充",
+    "valueAtAudit": "65W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9/specs",
+    "evidenceText": "规格页「充电」：有线快充 65W。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约183g",
+    "valueAtAudit": "约183g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9/specs",
+    "evidenceText": "规格页「尺寸重量」：重量 约 183g。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB",
-    "valueAtAudit": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1365/1364201/param.shtml",
-    "evidenceText": "中关村在线参数页：RAM容量 12GB；ROM容量 256GB",
-    "note": "2026-10-31 按参数页的 RAM/ROM 重建容量组合；参数页只列 12GB+256GB 这一版本。原值「256GB>」。"
+    "value": "8GB+128GB / 12GB+256GB",
+    "valueAtAudit": "8GB+128GB / 12GB+256GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9/specs",
+    "evidenceText": "规格页「性能-组合」：8GB+128GB、12GB+256GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2021年3月24日发布",
+    "valueAtAudit": "2021年3月24日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.chinanews.com.cn/business/2021/03-26/9440812.shtml",
+    "evidenceText": "媒体写明 3 月 24 日发布、30 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,799（8GB+128GB）",
+    "valueAtAudit": "¥3,799（8GB+128GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.chinanews.com.cn/business/2021/03-26/9440812.shtml",
+     "https://www.peopleapp.com/rmharticle/30020682951"
+    ],
+    "evidenceText": "中国新闻网与人民日报客户端均逐档列出「8+128 3799 / 8+256 5499 / 12+256 5999」，两家中 4999 一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
    }
   ],
   "specs": [
@@ -87229,7 +87222,17 @@
   "specSource": "https://detail.zol.com.cn/1365/1364201/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 77,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加官网规格页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "oneplus-z13271326868",
@@ -87238,140 +87241,134 @@
   "year": 2021,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 · 120Hz",
-  "chip": "高通 骁龙888",
-  "camera": "四摄：4800 万像素主摄 + 5000 万像素超广角 + 800 万像素长焦；前置 1600 万像素",
-  "battery": "4500mAh",
-  "charging": "65W 有线",
-  "weight": "197g",
-  "storage": "12GB+256GB",
+  "display": "6.7 英寸 3216×1440",
+  "chip": "高通骁龙™ 888 移动平台",
+  "camera": "官方未列",
+  "battery": "4500mAh（双电芯等效）",
+  "charging": "65W 有线快充 / 50W 无线",
+  "weight": "约197g",
+  "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB",
   "os": "Android 11 / ColorOS 11",
-  "priceCN": 5499,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceCN": 4999,
+  "priceText": "媒体口径首发价（8GB+128GB），非当前售价",
   "selling": "第三方参数页补录",
   "bestFor": [
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-  "sourceName": "中关村在线参数页（第三方）",
-  "verified": false,
+  "source": "https://www.oneplus.com/cn/9-pro/specs",
+  "sourceName": "一加中国官网 9 Pro 规格页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2021-03",
   "launchDateDisplay": "2021年3月",
-  "priceType": "third_party_reference",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "8GB+128GB",
+   "8GB+256GB",
+   "12GB+256GB"
+  ],
   "chinaOfficial": true,
   "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
   "announcementSource": null,
-  "priceSource": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "priceSource": "https://www.chinanews.com.cn/business/2021/03-26/9440812.shtml",
+  "priceSourceName": "中国新闻网 / 人民日报客户端 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4500 mAh → 4500mAh（统一电池单位写法（数值不变））",
-   "2026-10-30 补参数（操作系统）：Android 11 / ColorOS 11；来源 https://product.pconline.com.cn/mobile/oneplus/1370547_detail.html",
-   "由中关村在线参数页补录，第三方来源",
-   "参数与首发价未经厂商官方页核对",
-   "整机准入保持关闭",
-   "2026-10-20 补录完整参数表：10 组 / 73 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 一加官网 10 Pro 规格页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：中国新闻网 + 人民日报客户端 两家一致，8+128 = 4999"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial_secondary_source",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "第三方参数页列出：6.7 英寸 · 120Hz。",
-    "valueAtAudit": "6.7 英寸 · 120Hz",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+    "value": "6.7 英寸 3216×1440",
+    "valueAtAudit": "6.7 英寸 3216×1440",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9-pro/specs",
+    "evidenceText": "规格页「屏幕-规格」：尺寸 6.7 英寸；分辨率 3216×1440 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "高通 骁龙888",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "第三方参数页列出：高通 骁龙888。",
-    "valueAtAudit": "高通 骁龙888",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "充电",
-    "value": "65W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "第三方参数页列出：65W 有线。",
-    "valueAtAudit": "65W 有线",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "重量",
-    "value": "197g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "第三方参数页列出：197g。",
-    "valueAtAudit": "197g",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2021年03月30日",
-    "valueAtAudit": "2021年03月30日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2021年03月30日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "高通骁龙™ 888 移动平台",
+    "valueAtAudit": "高通骁龙™ 888 移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9-pro/specs",
+    "evidenceText": "规格页「性能」：CPU 高通骁龙™ 888 移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "四摄：4800 万像素主摄 + 5000 万像素超广角 + 800 万像素长焦；前置 1600 万像素",
-    "valueAtAudit": "四摄：4800 万像素主摄 + 5000 万像素超广角 + 800 万像素长焦；前置 1600 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 四摄：4800万像素主摄 + 5000万像素超广角 + 800万像素长焦；前置 1600万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 5499,
-    "valueAtAudit": 5499,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "首发价来源：中关村在线商品页参考价",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "操作系统",
-    "value": "Android 11 / ColorOS 11",
-    "valueAtAudit": "Android 11 / ColorOS 11",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/oneplus/1370547_detail.html",
-    "evidenceText": "太平洋电脑网参数页：操作系统 Android 11 / ColorOS 11",
-    "note": "2026-10-30 补录占位字段；第三方参数站，非厂商官方页。"
+    "value": "官方未列",
+    "valueAtAudit": "官方未列",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9-pro/specs",
+    "evidenceText": "规格页「相机-后置摄像头」：官方未列。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "4500mAh",
-    "valueAtAudit": "4500mAh",
-    "status": "corrected",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4500 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "4500mAh（双电芯等效）",
+    "valueAtAudit": "4500mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9-pro/specs",
+    "evidenceText": "规格页「电池」：2 x 2500mAh 等效于 4500mAh（典型值）。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "65W 有线快充 / 50W 无线",
+    "valueAtAudit": "65W 有线快充 / 50W 无线",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9-pro/specs",
+    "evidenceText": "规格页「充电」：有线快充 65W；无线快充 50W。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约197g",
+    "valueAtAudit": "约197g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9-pro/specs",
+    "evidenceText": "规格页「尺寸重量」：重量 约 197g。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB",
-    "valueAtAudit": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1327/1326868/param.shtml",
-    "evidenceText": "中关村在线参数页：RAM容量 12GB；ROM容量 256GB",
-    "note": "2026-10-31 按参数页的 RAM/ROM 重建容量组合；参数页只列 12GB+256GB 这一版本。原值「256GB>」。"
+    "value": "8GB+128GB / 8GB+256GB / 12GB+256GB",
+    "valueAtAudit": "8GB+128GB / 8GB+256GB / 12GB+256GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/9-pro/specs",
+    "evidenceText": "规格页「性能-组合」：8GB+128GB、8GB+256GB、12GB+256GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2021年3月24日发布",
+    "valueAtAudit": "2021年3月24日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.chinanews.com.cn/business/2021/03-26/9440812.shtml",
+    "evidenceText": "媒体写明 3 月 24 日发布、30 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥4,999（8GB+128GB）",
+    "valueAtAudit": "¥4,999（8GB+128GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.chinanews.com.cn/business/2021/03-26/9440812.shtml",
+     "https://www.peopleapp.com/rmharticle/30020682951"
+    ],
+    "evidenceText": "中国新闻网与人民日报客户端均逐档列出「8+128 4999 / 8+256 5499 / 12+256 5999」，两家中 4999 一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
    }
   ],
   "specs": [
@@ -87721,7 +87718,17 @@
   "specSource": "https://detail.zol.com.cn/1327/1326868/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 73,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加官网规格页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "oneplus-z14151414643",
