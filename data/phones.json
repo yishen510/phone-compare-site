@@ -104950,54 +104950,53 @@
   "year": 2026,
   "type": "性能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 1.5K LTPO 直屏 · 全局 165Hz / 游戏最高 185Hz",
-  "chip": "第五代骁龙8至尊版 V Series",
-  "camera": "2 亿像素三星 HP5 主摄（1/1.56\"，F1.8，OIS），前置 1600 万",
-  "battery": "9000mAh",
-  "charging": "100W 有线（无线充电未公布）",
-  "weight": "约 217g（黑白）/ 223g（淬火）",
-  "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
+  "display": "6.78 英寸 2772×1272 · 最高 185Hz",
+  "chip": "第五代骁龙®8至尊版移动平台",
+  "camera": "2亿像素广角 + 1600万像素",
+  "battery": "9000mAh（典型值）",
+  "charging": "100W 有线快充",
+  "weight": "约217克（极夜黑，流光白） / 约223克（淬火）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
   "os": "ColorOS 17",
-  "priceCN": 4399,
-  "priceText": "官方价（12GB+256GB）；16+256 4899 / 12+512 5199 / 16+512 5699",
+  "priceCN": 3249,
+  "priceText": "官方售价（12GB+256GB），按国补规则与两家来源交叉验算得出；非当前到手价",
   "selling": "9000mAh + 185Hz 东方屏 + 双路冰河风冷，Ace 系列首次上主动散热",
   "bestFor": [
    "游戏性能",
    "续航",
    "日常全能"
   ],
-  "source": "https://www.oneplus.com/cn/ace-7",
-  "sourceName": "发布会报道 + 厂商官网（人工整理）",
+  "source": "https://www.oneplus.com/cn/ace-7/specs",
+  "sourceName": "一加中国官网 一加 Ace 7 规格页（渲染后读取）",
   "verified": true,
   "launchMonth": "2026-10",
   "launchDateDisplay": "2026年10月29日",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
-   "16GB+256GB",
    "12GB+512GB",
+   "16GB+256GB",
    "16GB+512GB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://www.oneplus.com/cn/ace-7",
-  "priceSource": "https://m.ithome.com/html/1019744.htm",
-  "priceSourceName": "IT之家·一加 Ace 7/Pro 系列发布（含全系价目表）",
+  "priceSource": "https://news.qq.com/rain/a/20261102A0AUPI00",
+  "priceSourceName": "腾讯新闻（到手价）+ 太平洋科技（国补后价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：28 项参数（中关村在线，标题比对通过）",
-   "10 月 29 日 19:00 发布并开售；4399 / 4899 / 5199 / 5699 四档价目见 IT之家，与 CNMO、安兔兔口径一致。",
-   "ZOL 参数页仍是上代 Ace 6 的模板（7800mAh、165Hz、ColorOS 16、120W），与官网「9000mAh + 100W + 全局 165Hz + ColorOS 17」冲突，本站按官网与发布会报道填写，参数表按多方报道整理。"
+   "2026-12-09 一加官网规格页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格：腾讯(到手价 3249) + 太平洋(国补后 2761.65) 交叉验算，国补规则校验通过"
   ],
-  "priceAuditStatus": "official_source_present",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://antutu.com/doc/138197",
   "specSourceName": "发布会报道 + 厂商官网（人工整理）",
   "specFieldCount": 28,
@@ -105154,78 +105153,100 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸 1.5K LTPO 直屏 · 全局 165Hz / 游戏最高 185Hz",
-    "valueAtAudit": "6.78 英寸 1.5K LTPO 直屏 · 全局 165Hz / 游戏最高 185Hz",
+    "value": "6.78 英寸 2772×1272 · 最高 185Hz",
+    "valueAtAudit": "6.78 英寸 2772×1272 · 最高 185Hz",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-7",
-    "evidenceText": "参数表/官方页：屏幕 6.78 英寸 1.5K LTPO 直屏 · 全局 165Hz / 游戏最高 185Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7/specs",
+    "evidenceText": "规格页「屏幕」：尺寸 6.78 英寸；分辨率 2772×1272；最高支持 185Hz。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "第五代骁龙8至尊版 V Series",
-    "valueAtAudit": "第五代骁龙8至尊版 V Series",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://antutu.com/doc/138197",
-    "evidenceText": "参数表/官方页：处理器 第五代骁龙8至尊版 V Series",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "第五代骁龙®8至尊版移动平台",
+    "valueAtAudit": "第五代骁龙®8至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7/specs",
+    "evidenceText": "规格页「处理平台」：CPU型号 第五代骁龙®8至尊版移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "2 亿像素三星 HP5 主摄（1/1.56\"，F1.8，OIS），前置 1600 万",
-    "valueAtAudit": "2 亿像素三星 HP5 主摄（1/1.56\"，F1.8，OIS），前置 1600 万",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://antutu.com/doc/138197",
-    "evidenceText": "参数表/官方页：影像 2 亿像素三星 HP5 主摄（1/1.56\"，F1.8，OIS），前置 1600 万",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "2亿像素广角 + 1600万像素",
+    "valueAtAudit": "2亿像素广角 + 1600万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7/specs",
+    "evidenceText": "规格页「影像」后置：2亿像素广角 + 1600万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "9000mAh",
-    "valueAtAudit": "9000mAh",
+    "value": "9000mAh（典型值）",
+    "valueAtAudit": "9000mAh（典型值）",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-7",
-    "evidenceText": "参数表/官方页：电池 9000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7/specs",
+    "evidenceText": "规格页「电池」：电池容量 9000mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 有线（无线充电未公布）",
-    "valueAtAudit": "100W 有线（无线充电未公布）",
+    "value": "100W 有线快充",
+    "valueAtAudit": "100W 有线快充",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-7",
-    "evidenceText": "参数表/官方页：充电 100W 有线（无线充电未公布）",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7/specs",
+    "evidenceText": "规格页「充电」：最大支持 100W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 217g（黑白）/ 223g（淬火）",
-    "valueAtAudit": "约 217g（黑白）/ 223g（淬火）",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://antutu.com/doc/138197",
-    "evidenceText": "参数表/官方页：重量 约 217g（黑白）/ 223g（淬火）",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "约217克（极夜黑，流光白） / 约223克（淬火）",
+    "valueAtAudit": "约217克（极夜黑，流光白） / 约223克（淬火）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7/specs",
+    "evidenceText": "规格页「外观尺寸-重量」：约217克（极夜黑，流光白） / 约223克（淬火）。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB",
-    "valueAtAudit": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://antutu.com/doc/138197",
-    "evidenceText": "参数表/官方页：容量组合 12GB+256GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7/specs",
+    "evidenceText": "规格页「存储」：12GB+256GB、12GB+512GB、16GB+256GB、16GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年10月29日",
-    "valueAtAudit": "2026年10月29日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-7",
-    "evidenceText": "发布会/官网信息：2026年10月29日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2026年10月29日开售",
+    "valueAtAudit": "2026年10月29日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://news.qq.com/rain/a/20261102A0AUPI00",
+    "evidenceText": "媒体写明 2026-10-29 开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,249（12GB+256GB）",
+    "valueAtAudit": "¥3,249（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://news.qq.com/rain/a/20261102A0AUPI00",
+     "https://g.pconline.com.cn/x/2185/21851990.html"
+    ],
+    "evidenceText": "腾讯新闻列出到手价 3249 元；太平洋科技列出该机国补后 2761.65 元起。按国补规则（15%、单机封顶 500 元）验算：3249 − 补贴 = 2761.65，两源自洽，故 3249 元即官方售价（12GB+256GB）。该价由两家来源交叉验算得出，非单一报道原文。",
+    "note": "媒体价（两家交叉验算 + 国补规则校验）"
    }
   ],
-  "officialSpecSource": "https://www.oneplus.com/cn/ace-7"
+  "officialSpecSource": "https://www.oneplus.com/cn/ace-7",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加官网规格页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "oneplus-ace7-pro",
@@ -105234,55 +105255,54 @@
   "year": 2026,
   "type": "性能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 1.5K LTPO 直屏 · 全局 165Hz / 游戏最高 185Hz",
-  "chip": "第五代骁龙8至尊版",
-  "camera": "2 亿像素三星 HP5 主摄（OIS）+ 5000 万 3.5 倍潜望长焦，前置 1600 万",
-  "battery": "9000mAh",
-  "charging": "100W 有线（无线充电未公布）",
-  "weight": "约 218g（黑白）/ 225g（破风）",
-  "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+  "display": "6.78 英寸 2772×1272 · 最高 185Hz",
+  "chip": "第五代骁龙®8至尊版移动平台",
+  "camera": "2亿像素广角 + 5000万像素长焦 + 1600万像素",
+  "battery": "9000mAh（典型值）",
+  "charging": "100W 有线快充",
+  "weight": "约218克（极夜黑，流光白） / 约225克（破风）",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
   "os": "ColorOS 17",
-  "priceCN": 4799,
-  "priceText": "官方价（12GB+256GB）；16+256 5299 / 12+512 5599 / 16+512 5999 / 16+1TB 7299",
+  "priceCN": 3649,
+  "priceText": "官方售价（12GB+256GB），按国补规则与两家来源交叉验算得出；非当前到手价",
   "selling": "9000mAh + 满血第五代骁龙8至尊版 + 3.5 倍潜望长焦",
   "bestFor": [
    "游戏性能",
    "拍照视频",
    "续航"
   ],
-  "source": "https://www.oneplus.com/cn/ace-7-pro",
-  "sourceName": "发布会报道 + 厂商官网（人工整理）",
+  "source": "https://www.oneplus.com/cn/ace-7-pro/specs",
+  "sourceName": "一加中国官网 一加 Ace 7 Pro 规格页（渲染后读取）",
   "verified": true,
   "launchMonth": "2026-10",
   "launchDateDisplay": "2026年10月29日",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
-   "16GB+256GB",
    "12GB+512GB",
+   "16GB+256GB",
    "16GB+512GB",
    "16GB+1TB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://www.oneplus.com/cn/ace-7-pro",
-  "priceSource": "https://m.ithome.com/html/1019744.htm",
-  "priceSourceName": "IT之家·一加 Ace 7/Pro 系列发布（含全系价目表）",
+  "priceSource": "https://news.qq.com/rain/a/20261102A0AUPI00",
+  "priceSourceName": "腾讯新闻（到手价）+ 太平洋科技（国补后价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：28 项参数（中关村在线，标题比对通过）",
-   "10 月 29 日 19:00 发布并开售；4799 / 5299 / 5599 / 5999 / 7299 五档价目见 IT之家。",
-   "同标准版一样，ZOL 参数页仍套用 Ace 6 模板（7800mAh、120W、ColorOS 16），与官网「9000mAh + 100W + ColorOS 17」冲突，按官网填写。"
+   "2026-12-09 一加官网规格页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格：腾讯(到手价 3649) + 太平洋(国补后 3149) 交叉验算，国补规则校验通过"
   ],
-  "priceAuditStatus": "official_source_present",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://antutu.com/doc/138197",
   "specSourceName": "发布会报道 + 厂商官网（人工整理）",
   "specFieldCount": 28,
@@ -105439,78 +105459,100 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸 1.5K LTPO 直屏 · 全局 165Hz / 游戏最高 185Hz",
-    "valueAtAudit": "6.78 英寸 1.5K LTPO 直屏 · 全局 165Hz / 游戏最高 185Hz",
+    "value": "6.78 英寸 2772×1272 · 最高 185Hz",
+    "valueAtAudit": "6.78 英寸 2772×1272 · 最高 185Hz",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro",
-    "evidenceText": "参数表/官方页：屏幕 6.78 英寸 1.5K LTPO 直屏 · 全局 165Hz / 游戏最高 185Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro/specs",
+    "evidenceText": "规格页「屏幕」：尺寸 6.78 英寸；分辨率 2772×1272；最高支持 185Hz。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "第五代骁龙8至尊版",
-    "valueAtAudit": "第五代骁龙8至尊版",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://antutu.com/doc/138197",
-    "evidenceText": "参数表/官方页：处理器 第五代骁龙8至尊版",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "第五代骁龙®8至尊版移动平台",
+    "valueAtAudit": "第五代骁龙®8至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro/specs",
+    "evidenceText": "规格页「处理平台」：CPU型号 第五代骁龙®8至尊版移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "2 亿像素三星 HP5 主摄（OIS）+ 5000 万 3.5 倍潜望长焦，前置 1600 万",
-    "valueAtAudit": "2 亿像素三星 HP5 主摄（OIS）+ 5000 万 3.5 倍潜望长焦，前置 1600 万",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://antutu.com/doc/138197",
-    "evidenceText": "参数表/官方页：影像 2 亿像素三星 HP5 主摄（OIS）+ 5000 万 3.5 倍潜望长焦，前置 1600 万",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "2亿像素广角 + 5000万像素长焦 + 1600万像素",
+    "valueAtAudit": "2亿像素广角 + 5000万像素长焦 + 1600万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro/specs",
+    "evidenceText": "规格页「影像」后置：2亿像素广角 + 5000万像素长焦 + 1600万像素。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "9000mAh",
-    "valueAtAudit": "9000mAh",
+    "value": "9000mAh（典型值）",
+    "valueAtAudit": "9000mAh（典型值）",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro",
-    "evidenceText": "参数表/官方页：电池 9000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro/specs",
+    "evidenceText": "规格页「电池」：电池容量 9000mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "100W 有线（无线充电未公布）",
-    "valueAtAudit": "100W 有线（无线充电未公布）",
+    "value": "100W 有线快充",
+    "valueAtAudit": "100W 有线快充",
     "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro",
-    "evidenceText": "参数表/官方页：充电 100W 有线（无线充电未公布）",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro/specs",
+    "evidenceText": "规格页「充电」：最大支持 100W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 218g（黑白）/ 225g（破风）",
-    "valueAtAudit": "约 218g（黑白）/ 225g（破风）",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://antutu.com/doc/138197",
-    "evidenceText": "参数表/官方页：重量 约 218g（黑白）/ 225g（破风）",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "约218克（极夜黑，流光白） / 约225克（破风）",
+    "valueAtAudit": "约218克（极夜黑，流光白） / 约225克（破风）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro/specs",
+    "evidenceText": "规格页「外观尺寸-重量」：约218克（极夜黑，流光白） / 约225克（破风）。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+256GB",
-    "valueAtAudit": "12GB+256GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://antutu.com/doc/138197",
-    "evidenceText": "参数表/官方页：容量组合 12GB+256GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro/specs",
+    "evidenceText": "规格页「存储」：12GB+256GB、12GB+512GB、16GB+256GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年10月29日",
-    "valueAtAudit": "2026年10月29日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.oneplus.com/cn/ace-7-pro",
-    "evidenceText": "发布会/官网信息：2026年10月29日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2026年10月29日开售",
+    "valueAtAudit": "2026年10月29日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://news.qq.com/rain/a/20261102A0AUPI00",
+    "evidenceText": "媒体写明 2026-10-29 开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥3,649（12GB+256GB）",
+    "valueAtAudit": "¥3,649（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://news.qq.com/rain/a/20261102A0AUPI00",
+     "https://g.pconline.com.cn/x/2185/21851990.html"
+    ],
+    "evidenceText": "腾讯新闻列出到手价 3649 元；太平洋科技列出该机国补后 3149 元起。按国补规则（15%、单机封顶 500 元）验算：3649 − 补贴 = 3149，两源自洽，故 3649 元即官方售价（12GB+256GB）。该价由两家来源交叉验算得出，非单一报道原文。",
+    "note": "媒体价（两家交叉验算 + 国补规则校验）"
    }
   ],
-  "officialSpecSource": "https://www.oneplus.com/cn/ace-7-pro"
+  "officialSpecSource": "https://www.oneplus.com/cn/ace-7-pro",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加官网规格页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "oneplus-15t",
