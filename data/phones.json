@@ -36209,27 +36209,27 @@
   "year": 2023,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.82 英寸 QHD+ AMOLED · 1–120Hz",
-  "chip": "第二代骁龙 8 移动平台",
-  "camera": "5000 万一英寸主摄 + 5000 万自由曲面超广角 + 5000 万潜望长焦",
-  "battery": "5000mAh（典型值）",
-  "charging": "100W 有线 / 50W 无线",
-  "weight": "约 216–218g",
+  "display": "6.82 英寸 3168×1440",
+  "chip": "第二代骁龙®8 移动平台",
+  "camera": "5000万像素1 英寸大底广角 + 5000万像素自由曲面超广角 + 5000万像素超光感潜望长焦",
+  "battery": "5000mAh（双电芯等效）",
+  "charging": "100W 有线快充",
+  "weight": "218g",
   "storage": "12GB+256GB / 16GB+256GB / 16GB+512GB",
   "os": "ColorOS",
   "priceCN": 5999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方首发价（12GB+256GB），非当前售价",
   "selling": "夜景、人像、长焦、屏幕",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
   "source": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
-  "sourceName": "OPPO 中国大陆官方规格",
+  "sourceName": "OPPO 中国官网 OPPO Find X6 Pro 参数页（渲染后读取）",
   "verified": true,
   "launchMonth": "2023-03",
   "launchDateDisplay": "2023年03月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -36241,8 +36241,8 @@
   "chinaOfficial": true,
   "dataNote": "以厂商中国大陆版页面为准",
   "announcementSource": null,
-  "priceSource": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
-  "priceSourceName": "官方产品页；历史首发价尚需交叉核对",
+  "priceSource": "https://tech.cnr.cn/techph/20230321/t20230321_526189678.shtml",
+  "priceSourceName": "央广网 / 中证网 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
@@ -36603,37 +36603,106 @@
   "specFieldCount": 76,
   "specCollectedAt": "2026-10-20",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 216–218 g → 约 216–218g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：9 组 / 76 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 76 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 OPPO 参数页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：央广网 + 中证网 两家一致，12GB+256GB = 5999"
   ],
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2023年03月24日",
-    "valueAtAudit": "2023年03月24日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1426/1425497/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2023年03月24日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "屏幕",
+    "value": "6.82 英寸 3168×1440",
+    "valueAtAudit": "6.82 英寸 3168×1440",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
+    "evidenceText": "参数页「显示」：尺寸 6.82 英寸；分辨率 3168×1440。",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": 5999,
-    "valueAtAudit": 5999,
-    "status": "cross_checked_secondary_source",
+    "field": "处理器",
+    "value": "第二代骁龙®8 移动平台",
+    "valueAtAudit": "第二代骁龙®8 移动平台",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
-    "evidenceText": "首发价来源：官方产品页；历史首发价尚需交叉核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "参数页「移动平台」：第二代骁龙®8 移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000万像素1 英寸大底广角 + 5000万像素自由曲面超广角 + 5000万像素超光感潜望长焦",
+    "valueAtAudit": "5000万像素1 英寸大底广角 + 5000万像素自由曲面超广角 + 5000万像素超光感潜望长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
+    "evidenceText": "参数页「后置」：5000万像素1 英寸大底广角 + 5000万像素自由曲面超广角 + 5000万像素超光感潜望长焦。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "5000mAh（双电芯等效）",
+    "valueAtAudit": "5000mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
+    "evidenceText": "参数页「电池」：双电芯串联，等效于 5000mAh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "100W 有线快充",
+    "valueAtAudit": "100W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
+    "evidenceText": "参数页「电池」：快速充电 100W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 216–218g",
-    "valueAtAudit": "约 216–218g",
-    "status": "corrected",
+    "value": "218g",
+    "valueAtAudit": "218g",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 216–218 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「尺寸与重量」：重量 218 克。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 16GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 16GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6-pro/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、16GB+256GB、16GB+512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2023年3月21日发布",
+    "valueAtAudit": "2023年3月21日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://tech.cnr.cn/techph/20230321/t20230321_526189678.shtml",
+    "evidenceText": "媒体写明 3 月 21 日发布、24 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,999（12GB+256GB）",
+    "valueAtAudit": "¥5,999（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://tech.cnr.cn/techph/20230321/t20230321_526189678.shtml",
+     "https://www.cs.com.cn/5g/202303/t20230321_6331144.html"
+    ],
+    "evidenceText": "央广网与中证网均逐档列出 Find X6 Pro 5999/6499/6999、Find X6 4499/4999，两家一致。",
+    "note": "媒体价（两家一致）"
+   }
+  ],
+  "auditStatus": "verified_press_price",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -71508,27 +71577,27 @@
   "year": 2023,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.74 英寸 · 120Hz",
-  "chip": "天玑 9200",
-  "camera": "5000 万像素主摄 + 5000 万像素超广角 + 5000 万像素超光感潜望长焦；前置 3200 万像素",
-  "battery": "等效 4800mAh（典型值，双电芯）/ 等效 4700mAh（额定）",
-  "charging": "80W 超级闪充",
+  "display": "6.74 英寸 2772×1240",
+  "chip": "天玑9200 移动平台",
+  "camera": "5000万像素广角摄像头 + 5000万像素超广角摄像头 + 5000万像素超光感潜望长焦",
+  "battery": "4800mAh（双电芯等效）",
+  "charging": "80W 有线快充",
   "weight": "207g",
   "storage": "12GB+256GB / 16GB+512GB",
   "os": "ColorOS 13.1",
-  "priceCN": 4999,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceCN": 4499,
+  "priceText": "官方首发价（12GB+256GB），非当前售价",
   "selling": "哈苏影像的标准旗舰",
   "bestFor": [
    "拍照视频",
    "日常全能"
   ],
   "source": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "sourceName": "OPPO 中国官网 OPPO Find X6 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2023-03",
   "launchDateDisplay": "2023年03月",
-  "priceType": "third_party_reference",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -71539,105 +71608,103 @@
   "chinaOfficial": true,
   "dataNote": "主要参数已按厂商中国大陆官方规格页核对；未列出的字段仍待核验，整机准入保持关闭。",
   "announcementSource": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
-  "priceSource": "",
-  "priceSourceName": "用户按中关村在线参考价填写（2026-10-20 填写表；未附参数页链接）",
+  "priceSource": "https://tech.cnr.cn/techph/20230321/t20230321_526189678.shtml",
+  "priceSourceName": "央广网 / 中证网 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正电池写法：等效 4800 mAh（典型值，双电芯）/ 等效 4700 mAh（额定） → 等效 4800mAh（典型值，双电芯）/ 等效 4700mAh（额定）（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：207 克 → 207g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "主要参数已按厂商官方规格页核对（2026-10-20）",
-   "影像细节与首发价未核验，整机准入保持关闭",
-   "2026-10-20 按用户填写表补入参考价：4999元 / 256GB（第三方参考价，缺链接）",
-   "2026-10-21 自动补录完整参数：9 组 / 74 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 74 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 OPPO 参数页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：央广网 + 中证网 两家一致，12GB+256GB = 4499"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.74 英寸（对角线）",
+    "value": "6.74 英寸 2772×1240",
+    "valueAtAudit": "6.74 英寸 2772×1240",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
-    "evidenceText": "官方规格页列出 6.74 英寸屏幕。",
-    "valueAtAudit": "6.74 英寸（对角线）",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "参数页「显示」：尺寸 6.74 英寸；分辨率 2772×1240。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "天玑 9200",
+    "value": "天玑9200 移动平台",
+    "valueAtAudit": "天玑9200 移动平台",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
-    "evidenceText": "官方规格页列出天玑 9200 移动平台。",
-    "valueAtAudit": "天玑 9200",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "充电",
-    "value": "80W 超级闪充",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
-    "evidenceText": "官方规格页列出 80W 超级闪充。",
-    "valueAtAudit": "80W 超级闪充",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "容量组合",
-    "value": "12GB+256GB / 16GB+512GB",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
-    "evidenceText": "官方规格页列出两种容量组合。",
-    "valueAtAudit": "12GB+256GB / 16GB+512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": "4999元（256GB，第三方参考价）",
-    "status": "unverified_missing_or_insufficient_official_evidence",
-    "sourceUrl": "",
-    "evidenceText": "用户在《待补价格机型填写表》中填入参考价 4999 元、容量 256GB，来源为中关村在线页面；未提供参数页链接，故按第三方参考价记录，不作为官方首发价。",
-    "note": "第三方参考价，未经厂商官方页核对；缺参数页链接，待补。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2023年03月24日",
-    "valueAtAudit": "2023年03月24日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1426/1425427/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2023年03月24日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "evidenceText": "参数页「移动平台」：天玑9200 移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素主摄 + 5000 万像素超广角 + 5000 万像素超光感潜望长焦；前置 3200 万像素",
-    "valueAtAudit": "5000 万像素主摄 + 5000 万像素超广角 + 5000 万像素超光感潜望长焦；前置 3200 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1426/1425427/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素主摄 + 5000万像素超广角 + 5000万像素超光感潜望长焦；前置 3200万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+    "value": "5000万像素广角摄像头 + 5000万像素超广角摄像头 + 5000万像素超光感潜望长焦",
+    "valueAtAudit": "5000万像素广角摄像头 + 5000万像素超广角摄像头 + 5000万像素超光感潜望长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
+    "evidenceText": "参数页「后置」：5000万像素广角摄像头 + 5000万像素超广角摄像头 + 5000万像素超光感潜望长焦。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "4800mAh（双电芯等效）",
+    "valueAtAudit": "4800mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
+    "evidenceText": "参数页「电池」：双电芯串联，等效于 4800mAh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
+    "evidenceText": "参数页「电池」：快速充电 80W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "207g",
     "valueAtAudit": "207g",
-    "status": "corrected",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 207 克",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「尺寸与重量」：重量 207 克。",
+    "note": "已核"
    },
    {
-    "field": "电池",
-    "value": "等效 4800mAh（典型值，双电芯）/ 等效 4700mAh（额定）",
-    "valueAtAudit": "等效 4800mAh（典型值，双电芯）/ 等效 4700mAh（额定）",
-    "status": "corrected",
+    "field": "容量组合",
+    "value": "12GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x6/specs/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 等效 4800 mAh（典型值，双电芯）/ 等效 4700 mAh（额定）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「存储」：12GB+256GB、16GB+512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2023年3月21日发布",
+    "valueAtAudit": "2023年3月21日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://tech.cnr.cn/techph/20230321/t20230321_526189678.shtml",
+    "evidenceText": "媒体写明 3 月 21 日发布、24 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥4,499（12GB+256GB）",
+    "valueAtAudit": "¥4,499（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://tech.cnr.cn/techph/20230321/t20230321_526189678.shtml",
+     "https://www.cs.com.cn/5g/202303/t20230321_6331144.html"
+    ],
+    "evidenceText": "央广网与中证网均逐档列出 Find X6 Pro 5999/6499/6999、Find X6 4499/4999，两家一致。",
+    "note": "媒体价（两家一致）"
    }
   ],
   "specs": [
@@ -71986,7 +72053,17 @@
   "specSource": "https://detail.zol.com.cn/1426/1425427/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 74,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "redmi-k70",
