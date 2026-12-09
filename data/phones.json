@@ -37902,16 +37902,16 @@
   "year": 2023,
   "type": "性能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.82 英寸 QHD+ LTPO AMOLED · 1–120Hz",
-  "chip": "第三代骁龙 8 移动平台",
-  "camera": "5000 万主摄 + 6400 万长焦 + 4800 万超广角",
-  "battery": "5400mAh",
-  "charging": "100W 有线 / 50W 无线",
-  "weight": "约 220g",
+  "display": "6.82 英寸 3168×1440",
+  "chip": "第三代高通骁龙® 8 移动平台",
+  "camera": "5000万像素主 + 6400万像素长焦 + 4800万像素超广角",
+  "battery": "5400mAh（双电芯等效）",
+  "charging": "100W 有线快充 / 50W 无线",
+  "weight": "约220g",
   "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
   "os": "ColorOS / OxygenOS",
   "priceCN": 4299,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价",
   "selling": "性能、大容量电池、长焦和快充",
   "bestFor": [
    "游戏性能",
@@ -37919,11 +37919,11 @@
    "日常全能"
   ],
   "source": "https://www.oneplus.com/cn/12/specs",
-  "sourceName": "一加中国大陆官方规格",
+  "sourceName": "一加中国官网 12 规格页（渲染后读取）",
   "verified": true,
   "launchMonth": "2023-12",
   "launchDateDisplay": "2023年12月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -37936,8 +37936,8 @@
   "chinaOfficial": true,
   "dataNote": "历史款部分存储组合/上市日仍需逐项复核",
   "announcementSource": null,
-  "priceSource": "https://www.oneplus.com/cn/12/specs",
-  "priceSourceName": "官方产品页；历史首发价尚需交叉核对",
+  "priceSource": "https://news.qq.com/rain/a/20231207A08RQO00",
+  "priceSourceName": "腾讯新闻 / 中国商报网 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
@@ -38299,36 +38299,106 @@
   "specFieldCount": 75,
   "specCollectedAt": "2026-10-21",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 220 g → 约 220g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：10 组 / 75 项（中关村在线，标题比对通过）"
+   "2026-12-09 一加官网规格页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：腾讯新闻 + 中国商报网 两家一致，12+256 = 4299"
   ],
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2023年12月11日",
-    "valueAtAudit": "2023年12月11日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1509/1508912/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2023年12月11日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "屏幕",
+    "value": "6.82 英寸 3168×1440",
+    "valueAtAudit": "6.82 英寸 3168×1440",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/12/specs",
+    "evidenceText": "规格页「屏幕」：尺寸 6.82 英寸；分辨率 3168×1440。",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": 4299,
-    "valueAtAudit": 4299,
-    "status": "cross_checked_secondary_source",
+    "field": "处理器",
+    "value": "第三代高通骁龙® 8 移动平台",
+    "valueAtAudit": "第三代高通骁龙® 8 移动平台",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oneplus.com/cn/12/specs",
-    "evidenceText": "首发价来源：官方产品页；历史首发价尚需交叉核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "规格页「处理平台」：第三代高通骁龙® 8 移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000万像素主 + 6400万像素长焦 + 4800万像素超广角",
+    "valueAtAudit": "5000万像素主 + 6400万像素长焦 + 4800万像素超广角",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/12/specs",
+    "evidenceText": "规格页「影像」后置：5000万像素主 + 6400万像素长焦 + 4800万像素超广角。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "5400mAh（双电芯等效）",
+    "valueAtAudit": "5400mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/12/specs",
+    "evidenceText": "规格页「电池」：双电芯等效 5400mAh。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "100W 有线快充 / 50W 无线",
+    "valueAtAudit": "100W 有线快充 / 50W 无线",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/12/specs",
+    "evidenceText": "规格页「充电」：有线快充 100W；无线快充 50W。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 220g",
-    "valueAtAudit": "约 220g",
-    "status": "corrected",
+    "value": "约220g",
+    "valueAtAudit": "约220g",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oneplus.com/cn/12/specs",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 220 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "规格页「重量」：约220g。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
+    "valueAtAudit": "12GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/12/specs",
+    "evidenceText": "规格页「存储-配置组合」：12GB+256GB、16GB+512GB、16GB+1TB、24GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2023年12月5日发布",
+    "valueAtAudit": "2023年12月5日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://news.qq.com/rain/a/20231207A08RQO00",
+    "evidenceText": "媒体写明 12 月 5 日发布、12 月 11 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥4,299（12GB+256GB）",
+    "valueAtAudit": "¥4,299（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://news.qq.com/rain/a/20231207A08RQO00",
+     "https://www.zgswcn.com/article/202312/202312060917451001.html"
+    ],
+    "evidenceText": "腾讯新闻与中国商报网均写明「一加12 起售价 4299 元」，且两家都逐档列出 4299/4799/5299/5799。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
+   }
+  ],
+  "auditStatus": "verified_press_price",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加官网规格页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
