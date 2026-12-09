@@ -38924,27 +38924,27 @@
   "year": 2022,
   "type": "性能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 2K LTPO AMOLED · 1–120Hz",
-  "chip": "骁龙 8 Gen 1",
-  "camera": "4800 万主摄 + 5000 万超广角 + 800 万 3.3× 长焦",
-  "battery": "5000mAh",
-  "charging": "80W 有线 / 50W 无线（版本相关）",
-  "weight": "约 200g",
+  "display": "6.7 英寸 3216×1440",
+  "chip": "高通全新一代骁龙®8 5G 移动平台",
+  "camera": "4800万像素广角 + 5000万像素超广角 + 800万像素长焦",
+  "battery": "5000mAh（双电芯等效）",
+  "charging": "80W 有线快充 / 50W 无线",
+  "weight": "约200.5g",
   "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "ColorOS / OxygenOS",
   "priceCN": 4699,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "媒体口径首发价（8GB+128GB），非当前售价",
   "selling": "屏幕、快充、哈苏色彩",
   "bestFor": [
    "游戏性能",
    "日常全能"
   ],
   "source": "https://www.oneplus.com/cn/10-pro/specs",
-  "sourceName": "一加中国大陆官方规格页",
+  "sourceName": "一加中国官网 10 Pro 规格页（渲染后读取）",
   "verified": true,
   "launchMonth": "2022-01",
   "launchDateDisplay": "2022年01月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -38957,18 +38957,15 @@
   "chinaOfficial": true,
   "dataNote": "一加中国大陆官方规格页可查；该链接包含国行存储组合与主要规格。",
   "announcementSource": null,
-  "priceSource": "https://www.oneplus.com/",
-  "priceSourceName": "官方产品页；历史首发价尚需交叉核对",
+  "priceSource": "https://www.peopleapp.com/rmharticle/30026044606",
+  "priceSourceName": "人民日报客户端 / 网易 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
   "auditNotes": [
-   "2026-10-31 修正电池写法：5000 mAh → 5000mAh（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：约 200 g → 约 200g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：3 组 / 9 项（中关村在线，标题比对通过）",
-   "2026-10-21 回扫剔除误匹配参数（来源页非手机或型号不符）：【佳维若10Pro参数】佳维若 10Pro移动电源(充电宝)参数_规格_性能_功能-ZOL中关村在线",
-   "2026-10-21 自动补录完整参数：10 组 / 72 项（中关村在线，标题比对通过）"
+   "2026-12-09 一加官网 10 Pro 规格页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：人民日报客户端 + 网易 两家一致，8+128 = 4699"
   ],
   "specs": [
    {
@@ -39316,40 +39313,101 @@
   "specCollectedAt": "2026-10-21",
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2022年01月13日",
-    "valueAtAudit": "2022年01月13日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1384/1383992/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2022年01月13日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 4699,
-    "valueAtAudit": 4699,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.oneplus.com/",
-    "evidenceText": "首发价来源：官方产品页；历史首发价尚需交叉核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "重量",
-    "value": "约 200g",
-    "valueAtAudit": "约 200g",
-    "status": "corrected",
+    "field": "屏幕",
+    "value": "6.7 英寸 3216×1440",
+    "valueAtAudit": "6.7 英寸 3216×1440",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oneplus.com/cn/10-pro/specs",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 200 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "规格页「屏幕-规格」：尺寸 6.7 英寸；分辨率 3216×1440 像素。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "高通全新一代骁龙®8 5G 移动平台",
+    "valueAtAudit": "高通全新一代骁龙®8 5G 移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/10-pro/specs",
+    "evidenceText": "规格页「性能」：CPU 高通全新一代骁龙®8 5G 移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "4800万像素广角 + 5000万像素超广角 + 800万像素长焦",
+    "valueAtAudit": "4800万像素广角 + 5000万像素超广角 + 800万像素长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/10-pro/specs",
+    "evidenceText": "规格页「相机-后置摄像头」：4800万像素广角 + 5000万像素超广角 + 800万像素长焦。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5000mAh",
-    "valueAtAudit": "5000mAh",
-    "status": "corrected",
+    "value": "5000mAh（双电芯等效）",
+    "valueAtAudit": "5000mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oneplus.com/cn/10-pro/specs",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 5000 mAh",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "规格页「电池」：2 x 2500mAh 等效于 5000mAh（典型值）。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "80W 有线快充 / 50W 无线",
+    "valueAtAudit": "80W 有线快充 / 50W 无线",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/10-pro/specs",
+    "evidenceText": "规格页「充电」：有线快充 80W；无线快充 50W。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "约200.5g",
+    "valueAtAudit": "约200.5g",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/10-pro/specs",
+    "evidenceText": "规格页「尺寸重量」：重量 约 200.5g。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oneplus.com/cn/10-pro/specs",
+    "evidenceText": "规格页「性能-组合」：8GB+128GB、8GB+256GB、12GB+256GB、12GB+512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2022年1月11日发布",
+    "valueAtAudit": "2022年1月11日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.peopleapp.com/rmharticle/30026044606",
+    "evidenceText": "媒体写明 1 月 11 日发布、13 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥4,699（8GB+128GB）",
+    "valueAtAudit": "¥4,699（8GB+128GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.peopleapp.com/rmharticle/30026044606",
+     "https://www.163.com/dy/article/GTENN9LI051288MF.html"
+    ],
+    "evidenceText": "人民日报客户端与网易均逐档列出「8+128 4699 / 8+256 4999 / 12+256 5299 / 12+512 5799」，口径一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
+   }
+  ],
+  "auditStatus": "verified_press_price",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "一加官网规格页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
