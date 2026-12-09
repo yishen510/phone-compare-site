@@ -62581,28 +62581,28 @@
   "year": 2023,
   "type": "折叠屏旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.80 英寸内屏 + 3.26 英寸外屏",
-  "chip": "天玑 9200",
-  "camera": "5000 万主摄 + 4800 万超广角 + 3200 万长焦",
-  "battery": "4300mAh（典型值）/ 4170mAh（额定值）",
-  "charging": "44W 超级闪充",
+  "display": "内屏 6.80 英寸 2520×1080 / 外屏 3.26 英寸 720×382",
+  "chip": "天玑9200",
+  "camera": "5000万像素主摄像头 + 3200万像素长焦摄像头 + 4800万像素超广角摄像头",
+  "battery": "4300mAh（典型值）",
+  "charging": "44W 有线快充",
   "weight": "198g",
   "storage": "12GB+256GB / 12GB+512GB",
   "os": "ColorOS 13.2",
   "priceCN": 6799,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
+  "priceText": "官方首发价（12GB+256GB），非当前售价",
   "selling": "小折叠加入独立长焦，哈苏人像",
   "bestFor": [
    "拍照视频",
    "小屏手感",
    "日常全能"
   ],
-  "source": "https://www.oppo.com/cn/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
+  "sourceName": "OPPO 中国官网 OPPO Find N3 Flip 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2023-08",
   "launchDateDisplay": "2023年08月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -62613,87 +62613,103 @@
   "chinaOfficial": true,
   "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.oppo.com/cn/",
-  "priceSource": "https://www.oppo.com/cn/",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "priceSource": "https://tech.cnr.cn/techph/20230829/t20230829_526401375.shtml",
+  "priceSourceName": "央广网 / 中国新闻网 两家一致",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4300 mAh（典型值）/ 4170 mAh（额定值） → 4300mAh（典型值）/ 4170mAh（额定值）（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：198 克 → 198g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
-   "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-   "2026-10-21 自动补录完整参数：9 组 / 59 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 59 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 OPPO 参数页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：央广网 + 中国新闻网 两家一致，12+256 = 6799"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.80 英寸内屏 + 3.26 英寸外屏",
+    "value": "内屏 6.80 英寸 2520×1080 / 外屏 3.26 英寸 720×382",
+    "valueAtAudit": "内屏 6.80 英寸 2520×1080 / 外屏 3.26 英寸 720×382",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
-    "evidenceText": "官方规格页明确列出：6.80 英寸内屏 + 3.26 英寸外屏。",
-    "valueAtAudit": "6.80 英寸内屏 + 3.26 英寸外屏",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "参数页「显示」：内屏 6.80 英寸 2520×1080；外屏 3.26 英寸 720×382。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "天玑9200",
+    "valueAtAudit": "天玑9200",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
+    "evidenceText": "参数页「移动平台」：天玑9200。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000万像素主摄像头 + 3200万像素长焦摄像头 + 4800万像素超广角摄像头",
+    "valueAtAudit": "5000万像素主摄像头 + 3200万像素长焦摄像头 + 4800万像素超广角摄像头",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
+    "evidenceText": "参数页「后置」：5000万像素主摄像头 + 3200万像素长焦摄像头 + 4800万像素超广角摄像头。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "4300mAh（典型值）",
+    "valueAtAudit": "4300mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
+    "evidenceText": "参数页「电池」：双电芯串联，等效于 4300mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "44W 超级闪充",
+    "value": "44W 有线快充",
+    "valueAtAudit": "44W 有线快充",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
-    "evidenceText": "官方规格页明确列出：44W 超级闪充。",
-    "valueAtAudit": "44W 超级闪充",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "容量组合",
-    "value": "12GB+256GB / 12GB+512GB",
-    "status": "verified_official_page_reviewed",
-    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
-    "evidenceText": "官方规格页明确列出：12GB+256GB / 12GB+512GB。",
-    "valueAtAudit": "12GB+256GB / 12GB+512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2023年09月08日",
-    "valueAtAudit": "2023年09月08日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1850/1849601/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2023年09月08日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": 6799,
-    "valueAtAudit": 6799,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "参数页「电池」：快速充电 44W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
     "value": "198g",
     "valueAtAudit": "198g",
-    "status": "corrected",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 198 克",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
+    "evidenceText": "参数页「尺寸与重量」：重量 198 克。",
+    "note": "已核"
    },
    {
-    "field": "电池",
-    "value": "4300mAh（典型值）/ 4170mAh（额定值）",
-    "valueAtAudit": "4300mAh（典型值）/ 4170mAh（额定值）",
-    "status": "corrected",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4300 mAh（典型值）/ 4170 mAh（额定值）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3-flip/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、12GB+512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2023年8月29日发布",
+    "valueAtAudit": "2023年8月29日发布",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://tech.cnr.cn/techph/20230829/t20230829_526401375.shtml",
+    "evidenceText": "媒体写明 8 月 29 日发布、9 月 8 日开售，未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥6,799（12GB+256GB）",
+    "valueAtAudit": "¥6,799（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://tech.cnr.cn/techph/20230829/t20230829_526401375.shtml",
+     "https://www.chinanews.com.cn/cj/2023/08-30/10069288.shtml"
+    ],
+    "evidenceText": "央广网与中国新闻网均给出 Find N3 Flip「12+256 6799 元 / 12+512 7599 元」，两家一致。",
+    "note": "媒体价（两家一致）"
    }
   ],
   "specs": [
@@ -62982,7 +62998,17 @@
   "specSource": "https://detail.zol.com.cn/1850/1849601/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 59,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报道到日未提供官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "oppo-n2",
