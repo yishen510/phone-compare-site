@@ -24877,16 +24877,16 @@
   "year": 2025,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 AMOLED · 最高 120Hz",
-  "chip": "天玑 9500",
-  "camera": "5000 万主摄 + 5000 万超广角 + 2 亿像素长焦",
+  "display": "6.78 英寸 2772×1272",
+  "chip": "MediaTek 天玑9500",
+  "camera": "5000万像素广角 + 5000万像素超广角 + 2亿像素长焦",
   "battery": "7500mAh（典型值）",
-  "charging": "80W 有线 / 50W 无线",
-  "weight": "约 224g",
+  "charging": "80W 有线快充",
+  "weight": "约224克",
   "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "Android / ColorOS 16",
   "priceCN": 5299,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价",
   "selling": "哈苏影像、2 亿像素长焦与大电池",
   "bestFor": [
    "拍照视频",
@@ -24894,11 +24894,11 @@
    "续航"
   ],
   "source": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
-  "sourceName": "OPPO 中国大陆官方规格页",
+  "sourceName": "OPPO 中国官网 OPPO Find X9 Pro 参数页（渲染后读取）",
   "verified": true,
   "launchMonth": "2025-10",
   "launchDateDisplay": "2025年10月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -24911,21 +24911,19 @@
   "chinaOfficial": true,
   "dataNote": "机型与上市时间依据厂商大陆官网核对；参数仅录入已能从官方页面确认的概要。首发价不是当前成交价。",
   "announcementSource": "https://www.oppo.com/en/newsroom/press/oppo-find-x9-series-coloros-16-global-launch-upcoming/",
-  "priceSource": "https://www.oppo.com/en/newsroom/press/oppo-find-x9-series-coloros-16-global-launch-upcoming/",
-  "priceSourceName": "厂商官方发布信息",
+  "priceSource": "https://news.qq.com/rain/a/20251017A00W8300",
+  "priceSourceName": "两家媒体一致报道",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 224 g → 约 224g（统一重量单位与空格写法（数值不变））",
-   "2026-10-30 补参数（操作系统）：Android / ColorOS 16；来源 https://product.pconline.com.cn/mobile/oppo/2706760_detail.html",
-   "2026-10-21 自动补录完整参数：10 组 / 79 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 79 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 OPPO 参数页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：两家媒体逐档一致，取 12GB+256GB = ¥5,299"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "needs_source_crosscheck",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specs": [
    {
     "group": "基本参数",
@@ -25300,40 +25298,98 @@
   "specCollectedAt": "2026-10-20",
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2025年10月22日",
-    "valueAtAudit": "2025年10月22日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2145/2144019/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2025年10月22日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "屏幕",
+    "value": "6.78 英寸 2772×1272",
+    "valueAtAudit": "6.78 英寸 2772×1272",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
+    "evidenceText": "参数页「显示」：6.78 英寸 2772×1272。",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": 5299,
-    "valueAtAudit": 5299,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.oppo.com/en/newsroom/press/oppo-find-x9-series-coloros-16-global-launch-upcoming/",
-    "evidenceText": "首发价来源：厂商官方发布信息",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "field": "处理器",
+    "value": "MediaTek 天玑9500",
+    "valueAtAudit": "MediaTek 天玑9500",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
+    "evidenceText": "参数页「移动平台」：MediaTek 天玑9500。",
+    "note": "已核"
    },
    {
-    "field": "操作系统",
-    "value": "Android / ColorOS 16",
-    "valueAtAudit": "Android / ColorOS 16",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://product.pconline.com.cn/mobile/oppo/2706760_detail.html",
-    "evidenceText": "太平洋电脑网参数页：操作系统 Android / ColorOS 16",
-    "note": "2026-10-30 补录占位字段；第三方参数站，非厂商官方页。"
+    "field": "影像",
+    "value": "5000万像素广角 + 5000万像素超广角 + 2亿像素长焦",
+    "valueAtAudit": "5000万像素广角 + 5000万像素超广角 + 2亿像素长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
+    "evidenceText": "参数页「摄像头」后置：5000万像素广角 + 5000万像素超广角 + 2亿像素长焦。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "7500mAh（典型值）",
+    "valueAtAudit": "7500mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
+    "evidenceText": "参数页「电池」：电池容量（典型/等效）与额定值均按页面记录。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
+    "evidenceText": "参数页「电池」：快速充电 最大支持 80W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 224g",
-    "valueAtAudit": "约 224g",
-    "status": "corrected",
+    "value": "约224克",
+    "valueAtAudit": "约224克",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 224 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "参数页「尺寸与重量」：重量 约224克。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、12GB+512GB、16GB+512GB、16GB+1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见媒体报道",
+    "valueAtAudit": "见媒体报道",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://news.qq.com/rain/a/20251017A00W8300",
+    "evidenceText": "OPPO 参数页不列上市日期；媒体报道的日期未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,299（12GB+256GB）",
+    "valueAtAudit": "¥5,299（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://news.qq.com/rain/a/20251017A00W8300",
+     "https://finance.sina.com.cn/roll/2026-12-03/doc-inkaviwm2225110.shtml.md"
+    ],
+    "evidenceText": "两家独立媒体均报道 OPPO Find X9 Pro 起售价 5299 元（12GB+256GB），口径一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报到日不到官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -204128,53 +204184,53 @@
   "brand": "OPPO",
   "name": "OPPO Find N6",
   "year": 2026,
-  "type": "折叠屏旗舰",
+  "type": "折叠屏",
   "market": "中国大陆正式销售",
-  "display": "主屏 8.12 英寸 + 副屏 6.62 英寸 · AMOLED · 120Hz",
-  "chip": "骁龙 8 Elite Gen5",
-  "camera": "四摄：2 亿像素广角 + 5000 万像素超广角 + 5000 万像素长焦；前置 2000 万像素",
-  "battery": "6000mAh",
-  "charging": "80W 有线 / 50W 无线",
-  "weight": "225g",
-  "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+  "display": "内屏 8.12 英寸 2480×2248 / 外屏 6.62 英寸 2616×1140",
+  "chip": "第五代骁龙®8至尊版移动平台",
+  "camera": "2亿像素广角 + 5000万像素超广角 + 5000万像素长焦",
+  "battery": "6000mAh（双电芯等效）",
+  "charging": "80W 有线快充",
+  "weight": "约225克",
+  "storage": "12GB+256GB / 16GB+512GB",
   "os": "Android 16 / ColorOS 16",
-  "priceCN": 10999,
-  "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
+  "priceCN": 9999,
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价",
   "selling": "8.12 英寸内屏 + 6.62 英寸外屏，2 亿主摄 / 6000mAh",
   "bestFor": [
    "大屏办公",
    "拍照视频",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+  "sourceName": "OPPO 中国官网 OPPO Find N6 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2026-03",
   "launchDateDisplay": "2026年03月20日",
-  "priceType": "third_party_reference",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
-   "16GB+512GB",
-   "16GB+1TB"
+   "16GB+512GB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
   "announcementSource": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2160/2160878/",
-  "priceSourceName": "中关村在线商品页（站内参考报价）",
+  "priceSource": "https://k.sina.com.cn/article_5426766895_14375e42f001031mrl.html",
+  "priceSourceName": "两家媒体一致报道",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 新增机型：72 项参数（中关村在线，标题比对通过）"
+   "2026-12-09 OPPO 参数页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：两家媒体逐档一致，取 12GB+256GB = ¥9,999"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2160/2160878/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 72,
@@ -204517,75 +204573,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "主屏 8.12 英寸 + 副屏 6.62 英寸 · AMOLED · 120Hz",
-    "valueAtAudit": "主屏 8.12 英寸 + 副屏 6.62 英寸 · AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 主屏 8.12 英寸 + 副屏 6.62 英寸 · AMOLED · 120Hz",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "内屏 8.12 英寸 2480×2248 / 外屏 6.62 英寸 2616×1140",
+    "valueAtAudit": "内屏 8.12 英寸 2480×2248 / 外屏 6.62 英寸 2616×1140",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+    "evidenceText": "参数页「显示」：内屏 8.12 英寸 2480×2248 / 外屏 6.62 英寸 2616×1140。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙 8 Elite Gen5",
-    "valueAtAudit": "骁龙 8 Elite Gen5",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-    "evidenceText": "中关村在线参数页：处理器 骁龙 8 Elite Gen5",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "第五代骁龙®8至尊版移动平台",
+    "valueAtAudit": "第五代骁龙®8至尊版移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+    "evidenceText": "参数页「移动平台」：第五代骁龙®8至尊版移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "四摄：2 亿像素广角 + 5000 万像素超广角 + 5000 万像素长焦；前置 2000 万像素",
-    "valueAtAudit": "四摄：2 亿像素广角 + 5000 万像素超广角 + 5000 万像素长焦；前置 2000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-    "evidenceText": "中关村在线参数页：影像 四摄：2 亿像素广角 + 5000 万像素超广角 + 5000 万像素长焦；前置 2000 万像素",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "2亿像素广角 + 5000万像素超广角 + 5000万像素长焦",
+    "valueAtAudit": "2亿像素广角 + 5000万像素超广角 + 5000万像素长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+    "evidenceText": "参数页「摄像头」后置：2亿像素广角 + 5000万像素超广角 + 5000万像素长焦。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "6000mAh",
-    "valueAtAudit": "6000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 6000mAh",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "6000mAh（双电芯等效）",
+    "valueAtAudit": "6000mAh（双电芯等效）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+    "evidenceText": "参数页「电池」：电池容量（典型/等效）与额定值均按页面记录。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "80W 有线 / 50W 无线",
-    "valueAtAudit": "80W 有线 / 50W 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 80W 有线 / 50W 无线",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+    "evidenceText": "参数页「电池」：快速充电 最大支持 80W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "225g",
-    "valueAtAudit": "225g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 225g",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "约225克",
+    "valueAtAudit": "约225克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+    "evidenceText": "参数页「尺寸与重量」：重量 约225克。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "16GB+1TB",
-    "valueAtAudit": "16GB+1TB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 16GB+1TB",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "12GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
+    "evidenceText": "参数页「存储」：12GB+256GB、16GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年03月20日",
-    "valueAtAudit": "2026年03月20日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2160/2160878/param.shtml",
-    "evidenceText": "中关村在线参数页上市日期：2026年03月20日",
-    "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+    "value": "见媒体报道",
+    "valueAtAudit": "见媒体报道",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://k.sina.com.cn/article_5426766895_14375e42f001031mrl.html",
+    "evidenceText": "OPPO 参数页不列上市日期；媒体报道的日期未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥9,999（12GB+256GB）",
+    "valueAtAudit": "¥9,999（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://k.sina.com.cn/article_5426766895_14375e42f001031mrl.html",
+     "https://pad.zol.com.cn/1281/12813424.html"
+    ],
+    "evidenceText": "两家独立媒体均报道 OPPO Find N6 起售价 9999 元（12GB+256GB），口径一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报到日不到官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
