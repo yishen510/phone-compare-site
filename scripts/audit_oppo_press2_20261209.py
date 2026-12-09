@@ -26,6 +26,11 @@ CASES = [
          media=["https://www.sh.chinanews.com.cn/chanjing/2025-02-24/133122.shtml",
                 "https://news.haiwainet.cn/n/2025/0221/c3541089-32839842.html"],
          token="8999"),
+    dict(id="oppo-n3", name="OPPO Find N3", slug="series-find-n/find-n3",
+         price=9999, entry="12GB+512GB",
+         media=["https://tech.cnr.cn/techph/20231019/t20231019_526456958.shtml",
+                "https://www.chinanews.com.cn/cj/2023/10-20/10097443.shtml"],
+         token="9999"),
     dict(id="oppo-findn6", name="OPPO Find N6", slug="series-find-n/find-n6",
          price=9999, entry="12GB+256GB",
          media=["https://k.sina.com.cn/article_5426766895_14375e42f001031mrl.html",
@@ -66,10 +71,11 @@ def main() -> int:
             continue
 
         if c["slug"].startswith("series-find-n"):
-            m_in = re.search(r"主屏[：:]\s*([0-9.]+)\s*英寸", t)
-            m_out = re.search(r"副屏[：:]\s*([0-9.]+)\s*英寸", t)
-            r_in = re.search(r"主屏[：:](?:QXGA\+|QHD\+|FHD\+)?\s*([0-9]{3,4}×[0-9]{3,4})", t)
-            r_out = re.search(r"副屏[：:](?:QXGA\+|QHD\+|FHD\+)?\s*([0-9]{3,4}×[0-9]{3,4})", t)
+            # 页面有的写「主屏/副屏」，有的写「内屏/外屏」，两种都要认
+            m_in = re.search(r"(?:主屏|内屏)[：:]\s*([0-9.]+)\s*英寸", t)
+            m_out = re.search(r"(?:副屏|外屏)[：:]\s*([0-9.]+)\s*英寸", t)
+            r_in = re.search(r"(?:主屏|内屏)[：:](?:QXGA\+|QHD\+|FHD\+)?\s*([0-9]{3,4}×[0-9]{3,4})", t)
+            r_out = re.search(r"(?:副屏|外屏)[：:](?:QXGA\+|QHD\+|FHD\+)?\s*([0-9]{3,4}×[0-9]{3,4})", t)
             display = (f"内屏 {m_in.group(1)} 英寸 {r_in.group(1)} / 外屏 {m_out.group(1)} 英寸 {r_out.group(1)}")
             fold = True
         else:
@@ -80,11 +86,14 @@ def main() -> int:
 
         chip = re.search(r"移动平台\s*([^，,]{3,40}?)(?:，|,\s*\d)", t)
         chip_s = chip.group(1).strip() if chip else None
-        bat = re.search(r"等效\s*([0-9]{4})\s*mAh", t) or re.search(r"电池容量\s*\d?\s*([0-9]{4})\s*mAh", t)
+        bat = (re.search(r"等效\s*([0-9]{4})\s*mAh", t)
+               or re.search(r"典型容量[：:]\s*([0-9]{4})\s*mAh", t)
+               or re.search(r"电池容量\s*\d?\s*([0-9]{4})\s*mAh", t))
         m_chg = (re.search(r"最大支持[：:]\s*([0-9]{2,3})\s*W", t)
                  or re.search(r"充电\s*([0-9]{2,3})\s*W\s*超级闪充", t))
         chg = m_chg.group(1)
-        wt = re.search(r"重量\s*(约\s*[0-9]+\s*克[^存]{0,30})", t)
+        # 有的页面写成「重量2 245 克（玻璃版） 239 克（皮革版）」，脚注数字要跳过
+        wt = re.search(r"重量\s*\d?\s*((?:约\s*)?[0-9]+\s*克[^存]{0,40})", t)
         st = re.search(r"机身存储容量\s*((?:\d{1,2}GB\+\d{1,4}(?:GB|TB)[，,]?\s*)+)", t).group(1)
         combos = re.findall(r"\d{1,2}GB\+\d{1,4}(?:GB|TB)", st)
 
