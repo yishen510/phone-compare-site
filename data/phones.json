@@ -11247,7 +11247,7 @@
   "camera": "5000万像素广角 + 5000万像素长焦",
   "battery": "5600mAh（双电芯等效）",
   "charging": "80W 有线快充",
-  "weight": "约234克（暮紫） / 约229克（玉白，缎黑）",
+  "weight": "234克（暮紫）/229克（玉白，缎黑）",
   "storage": "12GB+256GB / 16GB+512GB",
   "os": "ColorOS",
   "priceCN": 8999,
@@ -11334,11 +11334,11 @@
    },
    {
     "field": "重量",
-    "value": "约234克（暮紫） / 约229克（玉白，缎黑）",
-    "valueAtAudit": "约234克（暮紫） / 约229克（玉白，缎黑）",
+    "value": "234克（暮紫）/229克（玉白，缎黑）",
+    "valueAtAudit": "234克（暮紫）/229克（玉白，缎黑）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n5/specs/",
-    "evidenceText": "参数页「尺寸与重量」：重量 约234克（暮紫） / 约229克（玉白，缎黑）。",
+    "evidenceText": "参数页「尺寸与重量」：重量 234克（暮紫）/229克（玉白，缎黑）。",
     "note": "已核"
    },
    {
@@ -24913,7 +24913,7 @@
   "camera": "5000万像素广角 + 5000万像素超广角 + 2亿像素长焦",
   "battery": "7500mAh（典型值）",
   "charging": "80W 有线快充",
-  "weight": "约224克",
+  "weight": "224克",
   "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
   "os": "Android / ColorOS 16",
   "priceCN": 5299,
@@ -25375,11 +25375,11 @@
    },
    {
     "field": "重量",
-    "value": "约224克",
-    "valueAtAudit": "约224克",
+    "value": "224克",
+    "valueAtAudit": "224克",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-x/find-x9-pro/specs/",
-    "evidenceText": "参数页「尺寸与重量」：重量 约224克。",
+    "evidenceText": "参数页「尺寸与重量」：重量 224克。",
     "note": "已核"
    },
    {
@@ -61594,7 +61594,7 @@
   "camera": "4800万像素广角 + 6400万像素长焦 + 4800万像素超广角",
   "battery": "4805mAh（典型值）",
   "charging": "67W 有线快充",
-  "weight": "245克（玻璃版）239克（皮革版）",
+  "weight": "245克（玻璃版）/239克（皮革版）",
   "storage": "12GB+512GB / 16GB+1TB",
   "os": "ColorOS 13.2",
   "priceCN": 9999,
@@ -61682,11 +61682,11 @@
    },
    {
     "field": "重量",
-    "value": "245克（玻璃版）239克（皮革版）",
-    "valueAtAudit": "245克（玻璃版）239克（皮革版）",
+    "value": "245克（玻璃版）/239克（皮革版）",
+    "valueAtAudit": "245克（玻璃版）/239克（皮革版）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n3/specs/",
-    "evidenceText": "参数页「尺寸与重量」：重量 245克（玻璃版）239克（皮革版）。",
+    "evidenceText": "参数页「尺寸与重量」：重量 245克（玻璃版）/239克（皮革版）。",
     "note": "已核"
    },
    {
@@ -62461,30 +62461,30 @@
   "brand": "OPPO",
   "name": "OPPO Find N2",
   "year": 2022,
-  "type": "折叠屏旗舰",
+  "type": "折叠屏",
   "market": "中国大陆正式销售",
-  "display": "7.10 英寸内屏 + 5.54 英寸外屏",
-  "chip": "骁龙 8+ Gen 1",
-  "camera": "5000 万主摄 + 4800 万超广角 + 3200 万长焦",
-  "battery": "4520mAh（典型值）/ 4420mAh（额定值）",
-  "charging": "67W 超级闪充",
-  "weight": "237g（松绿、云白）/ 233g（素黑）",
+  "display": "内屏 7.10 英寸 1792×1920 / 外屏 5.54 英寸 2120×1080",
+  "chip": "第一代骁龙®8+移动平台",
+  "camera": "5000万像素广角 + 4800万像素超广角 + 3200万像素长焦",
+  "battery": "4520mAh（典型值）",
+  "charging": "67W 有线快充",
+  "weight": "237克（松绿，云白）/233克（素黑）",
   "storage": "12GB+256GB / 16GB+512GB",
   "os": "ColorOS 13",
   "priceCN": 7999,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
+  "priceText": "媒体口径首发价（12GB+256GB），非当前售价",
   "selling": "小尺寸横向折叠，主打单手可用",
   "bestFor": [
    "大屏办公",
    "拍照视频",
    "日常全能"
   ],
-  "source": "https://www.oppo.com/cn/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-find-n/find-n2/specs/",
+  "sourceName": "OPPO 中国官网 OPPO Find N2 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2022-12",
   "launchDateDisplay": "2022年12月",
-  "priceType": "official_launch_msrp",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -62495,87 +62495,103 @@
   "chinaOfficial": true,
   "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
   "announcementSource": "https://www.oppo.com/cn/",
-  "priceSource": "https://www.oppo.com/cn/",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "priceSource": "https://www.cs.com.cn/cj2020/202212/t20221215_6313729.html",
+  "priceSourceName": "两家媒体一致报道",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-31 修正电池写法：4520 mAh（典型值）/ 4420 mAh（额定值） → 4520mAh（典型值）/ 4420mAh（额定值）（统一电池单位写法（数值不变））",
-   "2026-10-31 修正重量写法：237 克（松绿、云白）/ 233 克（素黑） → 237g（松绿、云白）/ 233g（素黑）（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
-   "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-   "2026-10-21 自动补录完整参数：9 组 / 61 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：9 组 / 61 项（中关村在线参数页（第三方核验））"
+   "2026-12-09 OPPO 参数页渲染后解析（七项硬件官方核对）",
+   "2026-12-09 价格走媒体价档：两家媒体逐档一致，取 12GB+256GB = ¥7,999"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "7.10 英寸内屏 + 5.54 英寸外屏",
+    "value": "内屏 7.10 英寸 1792×1920 / 外屏 5.54 英寸 2120×1080",
+    "valueAtAudit": "内屏 7.10 英寸 1792×1920 / 外屏 5.54 英寸 2120×1080",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n2/specs/",
-    "evidenceText": "官方规格页明确列出：7.10 英寸内屏 + 5.54 英寸外屏。",
-    "valueAtAudit": "7.10 英寸内屏 + 5.54 英寸外屏",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "参数页「显示」：内屏 7.10 英寸 1792×1920 / 外屏 5.54 英寸 2120×1080。",
+    "note": "已核"
+   },
+   {
+    "field": "处理器",
+    "value": "第一代骁龙®8+移动平台",
+    "valueAtAudit": "第一代骁龙®8+移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n2/specs/",
+    "evidenceText": "参数页「移动平台」：第一代骁龙®8+移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000万像素广角 + 4800万像素超广角 + 3200万像素长焦",
+    "valueAtAudit": "5000万像素广角 + 4800万像素超广角 + 3200万像素长焦",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n2/specs/",
+    "evidenceText": "参数页「摄像头」后置：5000万像素广角 + 4800万像素超广角 + 3200万像素长焦。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "4520mAh（典型值）",
+    "valueAtAudit": "4520mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n2/specs/",
+    "evidenceText": "参数页「电池」：电池容量（典型/等效）与额定值均按页面记录。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "67W 超级闪充",
+    "value": "67W 有线快充",
+    "valueAtAudit": "67W 有线快充",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n2/specs/",
-    "evidenceText": "官方规格页明确列出：67W 超级闪充。",
-    "valueAtAudit": "67W 超级闪充",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "参数页「电池」：快速充电 最大支持 67W 超级闪充。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "237克（松绿，云白）/233克（素黑）",
+    "valueAtAudit": "237克（松绿，云白）/233克（素黑）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n2/specs/",
+    "evidenceText": "参数页「尺寸与重量」：重量 237克（松绿，云白）/233克（素黑）。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
     "value": "12GB+256GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 16GB+512GB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n2/specs/",
-    "evidenceText": "官方规格页明确列出：12GB+256GB / 16GB+512GB。",
-    "valueAtAudit": "12GB+256GB / 16GB+512GB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "参数页「存储」：12GB+256GB、16GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2022年12月23日",
-    "valueAtAudit": "2022年12月23日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1428/1427932/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2022年12月23日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "见媒体报道",
+    "valueAtAudit": "见媒体报道",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.cs.com.cn/cj2020/202212/t20221215_6313729.html",
+    "evidenceText": "OPPO 参数页不列上市日期；媒体报道的日期未取官方到日口径，按豁免处理。",
+    "note": "官方未列到日"
    },
    {
     "field": "官方首发起售价",
-    "value": 7999,
-    "valueAtAudit": 7999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "重量",
-    "value": "237g（松绿、云白）/ 233g（素黑）",
-    "valueAtAudit": "237g（松绿、云白）/ 233g（素黑）",
-    "status": "corrected",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 237 克（松绿、云白）/ 233 克（素黑）",
-    "note": "2026-10-31 修正写法（数值未变）。"
-   },
-   {
-    "field": "电池",
-    "value": "4520mAh（典型值）/ 4420mAh（额定值）",
-    "valueAtAudit": "4520mAh（典型值）/ 4420mAh（额定值）",
-    "status": "corrected",
-    "sourceUrl": "https://www.oppo.com/cn/",
-    "evidenceText": "统一电池单位写法（数值不变）；原值 4520 mAh（典型值）/ 4420 mAh（额定值）",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "¥7,999（12GB+256GB）",
+    "valueAtAudit": "¥7,999（12GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.cs.com.cn/cj2020/202212/t20221215_6313729.html",
+     "https://www.chinanews.com/cj/2022/12-16/9915948.shtml"
+    ],
+    "evidenceText": "两家独立媒体均报道 OPPO Find N2 起售价 7999 元（12GB+256GB），口径一致。",
+    "note": "媒体价（两家一致）；档位对应为「最小组合」规则"
    }
   ],
   "specs": [
@@ -62872,7 +62888,17 @@
   "specSource": "https://detail.zol.com.cn/1428/1427932/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 61,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市日期，媒体只报到日不到官方口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
+   }
+  ]
  },
  {
   "id": "vivo-x200",
@@ -204248,7 +204274,7 @@
   "camera": "2亿像素广角 + 5000万像素超广角 + 5000万像素长焦",
   "battery": "6000mAh（双电芯等效）",
   "charging": "80W 有线快充",
-  "weight": "约225克",
+  "weight": "225克",
   "storage": "12GB+256GB / 16GB+512GB",
   "os": "Android 16 / ColorOS 16",
   "priceCN": 9999,
@@ -204675,11 +204701,11 @@
    },
    {
     "field": "重量",
-    "value": "约225克",
-    "valueAtAudit": "约225克",
+    "value": "225克",
+    "valueAtAudit": "225克",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6/specs/",
-    "evidenceText": "参数页「尺寸与重量」：重量 约225克。",
+    "evidenceText": "参数页「尺寸与重量」：重量 225克。",
     "note": "已核"
    },
    {

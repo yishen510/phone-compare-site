@@ -26,6 +26,11 @@ CASES = [
          media=["https://www.sh.chinanews.com.cn/chanjing/2025-02-24/133122.shtml",
                 "https://news.haiwainet.cn/n/2025/0221/c3541089-32839842.html"],
          token="8999"),
+    dict(id="oppo-n2", name="OPPO Find N2", slug="series-find-n/find-n2",
+         price=7999, entry="12GB+256GB",
+         media=["https://www.cs.com.cn/cj2020/202212/t20221215_6313729.html",
+                "https://www.chinanews.com/cj/2022/12-16/9915948.shtml"],
+         token="7999"),
     dict(id="oppo-n3", name="OPPO Find N3", slug="series-find-n/find-n3",
          price=9999, entry="12GB+512GB",
          media=["https://tech.cnr.cn/techph/20231019/t20231019_526456958.shtml",
@@ -92,8 +97,16 @@ def main() -> int:
         m_chg = (re.search(r"最大支持[：:]\s*([0-9]{2,3})\s*W", t)
                  or re.search(r"充电\s*([0-9]{2,3})\s*W\s*超级闪充", t))
         chg = m_chg.group(1)
-        # 有的页面写成「重量2 245 克（玻璃版） 239 克（皮革版）」，脚注数字要跳过
-        wt = re.search(r"重量\s*\d?\s*((?:约\s*)?[0-9]+\s*克[^存]{0,40})", t)
+        # 重量段可能写「重量2 237 克（松绿，云白）233 克（素黑）」：脚注数字+多配色，
+        # 直接抓第一个数字会把 237 截成 37，改为把「数值+括注」成对取出来再拼
+        seg_w = t[t.find("重量"): t.find("存储")] if t.find("重量") >= 0 and t.find("存储") > t.find("重量") else ""
+        pairs = re.findall(r"(\d{2,3})\s*克(?:[（(]([^）)]*)[）)])?", seg_w)
+        pairs = [(n, c) for n, c in pairs if 120 <= int(n) <= 350]
+        wt = " / ".join(f"{n}克" + (f"（{c}）" if c else "") for n, c in pairs[:3]) if pairs else None
+        class _W:
+            def __init__(self, v): self.v = v
+            def group(self, i=1): return self.v
+        wt = _W(wt) if wt else None
         st = re.search(r"机身存储容量\s*((?:\d{1,2}GB\+\d{1,4}(?:GB|TB)[，,]?\s*)+)", t).group(1)
         combos = re.findall(r"\d{1,2}GB\+\d{1,4}(?:GB|TB)", st)
 
