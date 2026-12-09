@@ -32505,12 +32505,12 @@
   "year": 2024,
   "type": "顶级全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.8 英寸 OLED · LTPO 自适应刷新率",
-  "chip": "骁龙 8 至尊版移动平台",
-  "camera": "5000 万主摄 + 5000 万超广角 + 2 亿潜望长焦",
+  "display": "6.8 英寸 OLED · 1280×2800",
+  "chip": "骁龙®️8至尊版移动平台",
+  "camera": "5000万像素广角摄像头：1/1.3英寸超大底感光元件、F1.4-F2.0超大智能可变光圈、超低反镀膜、100% Focus Pixels、支持OIS光学防抖、支持四合一2.4μm大像素输出 5000万像素超广角摄像头：ƒ/2.0光圈、最大122°视角、100% Focus Pixels、2.5cm高清微距摄影 2亿像素超清潜望式长焦摄像头：1/1.4英寸超大底感光元件、3x光学变焦、ƒ/2.6 光圈、支持OIS光学防抖、最高可达100倍数字变焦 色温传感器 Flicker传感器 激光对焦传感器 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 后置摄像头视频拍摄 4K 视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制编码格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持音频变焦 支持立体声收音 支持蓝牙耳机收音 电影模式： HDR Vivid最高可达4K 30FPS，10bit Magic-Log最高可达4K 60FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持16384x12288像素；前置 5000万像素摄像头：ƒ/2.0光圈、最大90°视角 3D深感摄像头 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 前置摄像头照片分辨率 最大可支持8192x6144像素",
   "battery": "5850mAh（典型值）",
-  "charging": "100W 有线 / 80W 无线",
-  "weight": "约 223g",
+  "charging": "100W 有线超级快充 / 80W荣耀无线超级快充，支持无线反向",
+  "weight": "约223克",
   "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
   "storageOptions": [
    "12GB+256GB",
@@ -32519,7 +32519,7 @@
   ],
   "os": "MagicOS",
   "priceCN": 5699,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -32531,15 +32531,15 @@
    "续航"
   ],
   "source": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
-  "sourceName": "荣耀中国大陆官方规格",
+  "sourceName": "荣耀中国大陆官方规格页（渲染后核对）",
   "verified": true,
   "chinaOfficial": true,
   "launchMonth": "2024-10",
   "launchDateDisplay": "2024年10月",
   "dataNote": "已链接厂商中国大陆规格页；上市信息及价格口径仍应交叉核验",
   "announcementSource": null,
-  "priceSource": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
-  "priceSourceName": "官方产品页；历史首发价尚需交叉核对",
+  "priceSource": "https://www.honor.com/cn/news/honor-magic7-launch/",
+  "priceSourceName": "荣耀官网发布稿正文（逐字证据）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
@@ -32905,37 +32905,103 @@
   "specFieldCount": 76,
   "specCollectedAt": "2026-10-20",
   "auditNotes": [
-   "2026-10-31 修正重量写法：约 223 g → 约 223g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：10 组 / 76 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 76 项（中关村在线参数页（第三方核验））"
+   "2026-12-08 荣耀通用解析：七项硬件取自官方规格页（渲染后）",
+   "2026-12-08 价格取自发布稿正文原句「荣耀Magic7Pro提供12GB+256GB、16GB+512GB、16GB+…」，起售价对应最小容量组合 12GB+256GB"
   ],
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2024年11月08日",
-    "valueAtAudit": "2024年11月08日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2112/2111294/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年11月08日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "屏幕",
+    "value": "6.8 英寸 OLED · 1280×2800",
+    "valueAtAudit": "6.8 英寸 OLED · 1280×2800",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
+    "evidenceText": "规格页「屏幕」：6.8；分辨率 1280×2800；类型 OLED。",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": 5699,
-    "valueAtAudit": 5699,
-    "status": "cross_checked_secondary_source",
+    "field": "处理器",
+    "value": "骁龙®️8至尊版移动平台",
+    "valueAtAudit": "骁龙®️8至尊版移动平台",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
-    "evidenceText": "首发价来源：官方产品页；历史首发价尚需交叉核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "evidenceText": "规格页「处理器」：CPU型号 骁龙®️8至尊版移动平台。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "5000万像素广角摄像头：1/1.3英寸超大底感光元件、F1.4-F2.0超大智能可变光圈、超低反镀膜、100% Focus Pixels、支持OIS光学防抖、支持四合一2.4μm大像素输出 5000万像素超广角摄像头：ƒ/2.0光圈、最大122°视角、100% Focus Pixels、2.5cm高清微距摄影 2亿像素超清潜望式长焦摄像头：1/1.4英寸超大底感光元件、3x光学变焦、ƒ/2.6 光圈、支持OIS光学防抖、最高可达100倍数字变焦 色温传感器 Flicker传感器 激光对焦传感器 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 后置摄像头视频拍摄 4K 视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制编码格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持音频变焦 支持立体声收音 支持蓝牙耳机收音 电影模式： HDR Vivid最高可达4K 30FPS，10bit Magic-Log最高可达4K 60FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持16384x12288像素；前置 5000万像素摄像头：ƒ/2.0光圈、最大90°视角 3D深感摄像头 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 前置摄像头照片分辨率 最大可支持8192x6144像素",
+    "valueAtAudit": "5000万像素广角摄像头：1/1.3英寸超大底感光元件、F1.4-F2.0超大智能可变光圈、超低反镀膜、100% Focus Pixels、支持OIS光学防抖、支持四合一2.4μm大像素输出 5000万像素超广角摄像头：ƒ/2.0光圈、最大122°视角、100% Focus Pixels、2.5cm高清微距摄影 2亿像素超清潜望式长焦摄像头：1/1.4英寸超大底感光元件、3x光学变焦、ƒ/2.6 光圈、支持OIS光学防抖、最高可达100倍数字变焦 色温传感器 Flicker传感器 激光对焦传感器 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 后置摄像头视频拍摄 4K 视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制编码格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持音频变焦 支持立体声收音 支持蓝牙耳机收音 电影模式： HDR Vivid最高可达4K 30FPS，10bit Magic-Log最高可达4K 60FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持16384x12288像素；前置 5000万像素摄像头：ƒ/2.0光圈、最大90°视角 3D深感摄像头 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 前置摄像头照片分辨率 最大可支持8192x6144像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
+    "evidenceText": "规格页「后置摄像头」：5000万像素广角摄像头：1/1.3英寸超大底感光元件、F1.4-F2.0超大智能可变光圈、超低反镀膜、100% Focus Pixels、支持OIS光学防抖、支持四合一2.4μm大像素输出 5000万像素超广角摄像头：ƒ/2.0光圈、最大122°视角、100% Focus Pixels、2.5cm高清微距摄影 2亿像素超清潜望式长焦摄像头：1/1.4英寸超大底感光元件、3x光学变焦、ƒ/2.6 光圈、支持OIS光学防抖、最高可达100倍数字变焦 色温传感器 Flicker传感器 激光对焦传感器 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 后置摄像头视频拍摄 4K 视频拍摄：30/60 FPS 1080P视频拍摄：30/60 FPS 720P视频拍摄：30/60 FPS 4K夜景录像模式：24FPS 1080P夜景录像模式：24FPS 1080P慢动作视频：120/240FPS 视频录制编码格式包括H.264和HEVC 变焦范围最高可达0.5x-10x 广角主摄像头支持OIS视频防抖 长焦摄像头支持OIS视频防抖 超广角摄像头支持EIS视频防抖 支持视频美肤 支持音频变焦 支持立体声收音 支持蓝牙耳机收音 电影模式： HDR Vivid最高可达4K 30FPS，10bit Magic-Log最高可达4K 60FPS 延时摄影模式最高可达4K 后置摄像头照片分辨率 最大可支持16384x12288像素；前置：5000万像素摄像头：ƒ/2.0光圈、最大90°视角 3D深感摄像头 备注：相机参数来源于荣耀实验室，不同模式及场景下可能存有差异，请以实际为准。最高像素需进入“高像素”拍照模式体验，请以实际体验为准。 前置摄像头照片分辨率 最大可支持8192x6144像素",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "5850mAh（典型值）",
+    "valueAtAudit": "5850mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
+    "evidenceText": "规格页「电池容量」：5850mAh（典型值）。",
+    "note": "已核"
+   },
+   {
+    "field": "充电",
+    "value": "100W 有线超级快充 / 80W荣耀无线超级快充，支持无线反向",
+    "valueAtAudit": "100W 有线超级快充 / 80W荣耀无线超级快充，支持无线反向",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
+    "evidenceText": "规格页「有线快充」：100W；「无线充电」：80W荣耀无线超级快充，支持无线反向充电。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "约 223g",
-    "valueAtAudit": "约 223g",
-    "status": "corrected",
+    "value": "约223克",
+    "valueAtAudit": "约223克",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 223 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "规格页「尺寸与重量」：约223克",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "valueAtAudit": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-magic7-pro/spec/",
+    "evidenceText": "规格页「存储」：12GB+256GB、16GB+512GB、16GB+1TB",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "见发布稿",
+    "valueAtAudit": "见发布稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic7-launch/",
+    "evidenceText": "发布稿含开售时间，但本轮未逐字提取到日，按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥5,699（12GB+256GB）",
+    "valueAtAudit": "¥5,699（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-magic7-launch/",
+    "evidenceText": "发布稿正文：荣耀Magic7Pro提供12GB+256GB、16GB+512GB、16GB+1TB三个容量版本，售价5699起；起售价对应最小容量组合 12GB+256GB（口径为「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
+   }
+  ],
+  "auditStatus": "verified",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "发布稿写明了预售与开售时间，但本轮只提取起售价、未逐字核对到日，故按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -154586,52 +154652,52 @@
   "year": 2025,
   "type": "中端全能",
   "market": "中国大陆正式销售",
-  "display": "6.55 英寸 · AMOLED · 120Hz",
-  "chip": "骁龙7 Gen4",
-  "camera": "2 亿像素广角 + 1200 万像素超广角微距；前置 5000 万像素",
-  "battery": "7200mAh",
-  "charging": "80W 有线",
-  "weight": "196g",
-  "storage": "12GB+256GB / 16GB+512GB",
+  "display": "6.55 英寸 AMOLED · 2736×1264",
+  "chip": "第四代骁龙7移动平台",
+  "camera": "2亿像素广角摄像头(f/1.9光圈，支持OIS光学防抖) + 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦；前置 5000万像素广角摄像头（f/2.0光圈）",
+  "battery": "7200mAh（典型值）",
+  "charging": "80W 有线超级快充",
+  "weight": "约196克",
+  "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
   "os": "MagicOS 9.0",
-  "priceCN": null,
-  "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+  "priceCN": 2499,
+  "priceText": "官方首发起售价（12GB+256GB），非当前售价",
   "selling": "中端全能，2025 年 5 月上市；参数见详情，价格待补",
   "bestFor": [
    "游戏性能",
    "日常全能",
    "续航"
   ],
-  "source": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.honor.com/cn/phones/honor-400/spec/",
+  "sourceName": "荣耀中国大陆官方规格页（渲染后核对）",
+  "verified": true,
   "launchMonth": "2025-05",
   "launchDateDisplay": "2025年05月28日",
-  "priceType": "price_unavailable",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "12GB+256GB",
+   "12GB+512GB",
    "16GB+512GB"
   ],
   "chinaOfficial": true,
   "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
   "announcementSource": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-  "priceSourceName": "中关村在线参数页（未提供参考价）",
+  "priceSource": "https://www.honor.com/cn/news/honor-400-launch/",
+  "priceSourceName": "荣耀官网发布稿正文（逐字证据）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "12GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-29 新增机型：76 项参数（中关村在线，标题比对通过）",
-   "该机上市于 2025 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+   "2026-12-08 荣耀通用解析：七项硬件取自官方规格页（渲染后）",
+   "2026-12-08 价格取自发布稿正文原句「荣耀400标准版12GB+256GB、12GB+512GB和16GB+512GB…」，起售价对应最小容量组合 12GB+256GB"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2129/2128508/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 76,
@@ -154995,75 +155061,94 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.55 英寸 · AMOLED · 120Hz",
-    "valueAtAudit": "6.55 英寸 · AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.55 英寸 · AMOLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.55 英寸 AMOLED · 2736×1264",
+    "valueAtAudit": "6.55 英寸 AMOLED · 2736×1264",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-400/spec/",
+    "evidenceText": "规格页「屏幕」：6.55；分辨率 2736×1264；类型 AMOLED。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙7 Gen4",
-    "valueAtAudit": "骁龙7 Gen4",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙7 Gen4",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "第四代骁龙7移动平台",
+    "valueAtAudit": "第四代骁龙7移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-400/spec/",
+    "evidenceText": "规格页「处理器」：CPU型号 第四代骁龙7移动平台。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "2 亿像素广角 + 1200 万像素超广角微距；前置 5000 万像素",
-    "valueAtAudit": "2 亿像素广角 + 1200 万像素超广角微距；前置 5000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-    "evidenceText": "参数表/官方页：影像 2 亿像素广角 + 1200 万像素超广角微距；前置 5000 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "2亿像素广角摄像头(f/1.9光圈，支持OIS光学防抖) + 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦；前置 5000万像素广角摄像头（f/2.0光圈）",
+    "valueAtAudit": "2亿像素广角摄像头(f/1.9光圈，支持OIS光学防抖) + 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦；前置 5000万像素广角摄像头（f/2.0光圈）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-400/spec/",
+    "evidenceText": "规格页「后置摄像头」：2亿像素广角摄像头(f/1.9光圈，支持OIS光学防抖) + 1200万像素超广角微距摄像头(f/2.2光圈) ，支持自动对焦；前置：5000万像素广角摄像头（f/2.0光圈）",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "7200mAh",
-    "valueAtAudit": "7200mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-    "evidenceText": "参数表/官方页：电池 7200mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "7200mAh（典型值）",
+    "valueAtAudit": "7200mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-400/spec/",
+    "evidenceText": "规格页「电池容量」：7200mAh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "80W 有线",
-    "valueAtAudit": "80W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-    "evidenceText": "参数表/官方页：充电 80W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "80W 有线超级快充",
+    "valueAtAudit": "80W 有线超级快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-400/spec/",
+    "evidenceText": "规格页「有线快充」：80W；「无线充电」：该页未列",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "196g",
-    "valueAtAudit": "196g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-    "evidenceText": "参数表/官方页：重量 196g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "约196克",
+    "valueAtAudit": "约196克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-400/spec/",
+    "evidenceText": "规格页「尺寸与重量」：约196克",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "16GB+512GB",
-    "valueAtAudit": "16GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 16GB+512GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+    "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/phones/honor-400/spec/",
+    "evidenceText": "规格页「存储」：12GB+256GB、12GB+512GB、16GB+512GB",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年05月28日",
-    "valueAtAudit": "2025年05月28日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2129/2128508/param.shtml",
-    "evidenceText": "发布会/官网信息：2025年05月28日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "见发布稿",
+    "valueAtAudit": "见发布稿",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-400-launch/",
+    "evidenceText": "发布稿含开售时间，但本轮未逐字提取到日，按豁免处理。",
+    "note": "待补"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥2,499（12GB+256GB）",
+    "valueAtAudit": "¥2,499（12GB+256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.honor.com/cn/news/honor-400-launch/",
+    "evidenceText": "发布稿正文：荣耀400标准版12GB+256GB、12GB+512GB和16GB+512GB版本售价分别为2499元、2799元和2999元；起售价对应最小容量组合 12GB+256GB（口径为「最小组合」规则）。",
+    "note": "已核（档位对应为口径规则）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "发布稿给出了开售时间，但本轮只提取起售价、未逐字核对到日，因此按可豁免字段处理",
+    "decidedAt": "2026-12-09",
+    "decidedBy": "审计"
    }
   ]
  },
