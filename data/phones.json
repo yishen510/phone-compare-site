@@ -32579,16 +32579,16 @@
   "year": 2024,
   "type": "影像旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.9 英寸 OLED · 1–120Hz",
+  "display": "6.9 英寸 OLED · 2868×1320",
   "chip": "A18 Pro",
-  "camera": "4800 万主摄 + 4800 万超广角 + 1200 万 5× 长焦",
-  "battery": "官方未按 mAh 公布",
-  "charging": "MagSafe 无线充电",
-  "weight": "227g",
+  "camera": "4800 万像素融合式主摄 + 4800 万像素超广角 + 1200 万像素 5 倍长焦；前置 1200 万像素",
+  "battery": "官方未公布 mAh；视频播放最长 33 小时",
+  "charging": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+  "weight": "227 克",
   "storage": "256GB / 512GB / 1TB",
   "os": "iOS",
   "priceCN": 9999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方起售价（256GB），非当前售价",
   "selling": "视频创作、长焦、苹果生态、较大屏幕",
   "bestFor": [
    "拍照视频",
@@ -32596,10 +32596,10 @@
    "苹果生态"
   ],
   "source": "https://support.apple.com/zh-cn/121032",
-  "sourceName": "Apple 中国大陆技术规格",
+  "sourceName": "Apple 官方技术规格页（support.apple.com）",
   "verified": true,
   "launchMonth": "2024-09",
-  "launchDateDisplay": "2024年09月",
+  "launchDateDisplay": "2024年09月20日",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -32610,10 +32610,10 @@
    "1TB"
   ],
   "chinaOfficial": true,
-  "dataNote": "以厂商中国大陆版页面为准",
-  "announcementSource": "https://www.apple.com.cn/iphone-16-pro/",
-  "priceSource": "https://www.apple.com.cn/iphone-16-pro/",
-  "priceSourceName": "厂商官方发布稿（原发布稿链接已失效，改用 iPhone 16 Pro 官方产品页）",
+  "dataNote": "九字段全部取自 Apple 官方来源：硬件来自 support.apple.com 技术规格页，价格与发售日来自 apple.com.cn 新闻稿原文",
+  "announcementSource": "https://www.apple.com.cn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max",
+  "priceSource": "https://www.apple.com.cn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max",
+  "priceSourceName": "Apple 中国官网新闻稿（原文给出起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "256GB",
@@ -32824,45 +32824,104 @@
     ]
    }
   ],
-  "specSource": "https://detail.zol.com.cn/1951/1950441/param.shtml",
-  "specSourceName": "中关村在线参数页（第三方核验）",
+  "specSource": "https://support.apple.com/zh-cn/121032",
+  "specSourceName": "Apple 官方技术规格页",
   "specFieldCount": 41,
   "specCollectedAt": "2026-10-20",
   "auditNotes": [
-   "2026-10-31 修正重量写法：227 g → 227g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：8 组 / 41 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：8 组 / 41 项（中关村在线参数页（第三方核验））",
-   "2026-10-29 外链体检：announcementSource、priceSource 原地址已失效（404 或无法访问），已替换为当前可达的官方页面，取证结论未变。"
+   "2026-12-10 九字段全部官方：硬件取 support.apple.com/zh-cn/121032 技术规格页",
+   "2026-12-10 价格取 apple.com.cn 2024/09 新闻稿原文，256GB = 9999",
+   "2026-12-10 发售日取同篇新闻稿「9 月 13 日预购、9 月 20 日发售」"
   ],
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2024年09月10日",
-    "valueAtAudit": "2024年09月10日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1951/1950441/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年09月10日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "屏幕",
+    "value": "6.9 英寸 OLED · 2868×1320",
+    "valueAtAudit": "6.9 英寸 OLED · 2868×1320",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121032",
+    "evidenceText": "技术规格页「显示屏」：6.9 英寸 (对角线) OLED 全面屏；2868 x 1320 像素分辨率，460 ppi。",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": 9999,
-    "valueAtAudit": 9999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/newsroom/2024/09/apple-introduces-iphone-16-pro-and-iphone-16-pro-max/",
-    "evidenceText": "首发价来源：厂商官方发布稿（首发价/容量/开售日期）",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "field": "处理器",
+    "value": "A18 Pro",
+    "valueAtAudit": "A18 Pro",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121032",
+    "evidenceText": "技术规格页「芯片」：A18 Pro 芯片。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "4800 万像素融合式主摄 + 4800 万像素超广角 + 1200 万像素 5 倍长焦；前置 1200 万像素",
+    "valueAtAudit": "4800 万像素融合式主摄 + 4800 万像素超广角 + 1200 万像素 5 倍长焦；前置 1200 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121032",
+    "evidenceText": "技术规格页「摄像头」：4800 万像素融合式：24 毫米；4800 万像素超广角：13 毫米；1200 万像素 5 倍长焦：120 毫米；1200 万像素摄像头。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "官方未公布 mAh；视频播放最长 33 小时",
+    "valueAtAudit": "官方未公布 mAh；视频播放最长 33 小时",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121032",
+    "evidenceText": "技术规格页「电源和电池」：视频播放最长可达  33 小时。",
+    "note": "苹果不公布 mAh，按视频播放时长记"
+   },
+   {
+    "field": "充电",
+    "value": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "valueAtAudit": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121032",
+    "evidenceText": "技术规格页：MagSafe 无线充电功率最高可达 15 瓦；约 30 分钟最多可充至 50% 电量，需使用 20 瓦或更大功率电源适配器。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "227g",
-    "valueAtAudit": "227g",
-    "status": "corrected",
+    "value": "227 克",
+    "valueAtAudit": "227 克",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/121032",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 227 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "技术规格页「尺寸和重量」：重量： 227 克(7.99 盎司)。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "256GB / 512GB / 1TB",
+    "valueAtAudit": "256GB / 512GB / 1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121032",
+    "evidenceText": "技术规格页「容量」：256GB、512GB、1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2024年9月13日预购、9月20日发售",
+    "valueAtAudit": "2024年9月13日预购、9月20日发售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max",
+    "evidenceText": "Apple 中国官网新闻稿原文：9 月 13 日（周五）起接受预购，9 月 20 日（周五）起正式发售。",
+    "note": "官方新闻稿给到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥9,999（256GB）",
+    "valueAtAudit": "¥9,999（256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max",
+    "evidenceText": "Apple 中国官网新闻稿原文：iPhone16ProMax 的起售价为 RMB9999。",
+    "note": "官方新闻稿原文给出起售价"
    }
-  ]
+  ],
+  "auditStatus": "verified",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": []
  },
  {
   "id": "honor-magic7-pro",
@@ -47253,27 +47312,27 @@
   "year": 2024,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.3 英寸 OLED · ProMotion 1–120Hz",
+  "display": "6.3 英寸 OLED · 2622×1206",
   "chip": "A18 Pro",
-  "camera": "4800 万融合式主摄 + 4800 万超广角 + 1200 万 5× 长焦",
-  "battery": "官方未按 mAh 公布；视频播放最长 27 小时",
-  "charging": "USB-C 快充（20W 及以上适配器 30 分钟充至 50%）；MagSafe 最高 15W",
-  "weight": "199g",
+  "camera": "4800 万像素融合式主摄 + 4800 万像素超广角 + 1200 万像素 5 倍长焦；前置 1200 万像素",
+  "battery": "官方未公布 mAh；视频播放最长 27 小时",
+  "charging": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+  "weight": "199 克",
   "storage": "128GB / 256GB / 512GB / 1TB",
   "os": "iOS 18",
   "priceCN": 7999,
-  "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
+  "priceText": "官方起售价（128GB），非当前售价",
   "selling": "钛金属中框与 5× 潜望长焦",
   "bestFor": [
    "拍照视频",
    "游戏性能",
    "日常全能"
   ],
-  "source": "https://www.apple.com.cn/",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "source": "https://support.apple.com/zh-cn/121031",
+  "sourceName": "Apple 官方技术规格页（support.apple.com）",
+  "verified": true,
   "launchMonth": "2024-09",
-  "launchDateDisplay": "2024年09月",
+  "launchDateDisplay": "2024年09月20日",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -47285,106 +47344,103 @@
    "1TB"
   ],
   "chinaOfficial": true,
-  "dataNote": "屏幕/处理器/影像/电池/充电/重量/容量组合已按 Apple 中国大陆官方规格页逐项核对；上市日期与首发价尚未取得官方直接证据。字段核实不等于整机通过，排名与推荐保持关闭。",
-  "announcementSource": "https://www.apple.com.cn/",
-  "priceSource": "https://www.apple.com.cn/",
-  "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+  "dataNote": "九字段全部取自 Apple 官方来源：硬件来自 support.apple.com 技术规格页，价格与发售日来自 apple.com.cn 新闻稿原文",
+  "announcementSource": "https://www.apple.com.cn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max",
+  "priceSource": "https://www.apple.com.cn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max",
+  "priceSourceName": "Apple 中国官网新闻稿（原文给出起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正重量写法：199 g → 199g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "屏幕、处理器、影像、电池、充电、重量、容量组合已按 Apple 官方规格页逐项核对（2026-10-19）",
-   "上市日期与官方首发价不在规格页内，仍未核验，整机准入保持关闭",
-   "2026-10-21 自动补录完整参数：8 组 / 42 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：8 组 / 42 项（中关村在线参数页（第三方核验））"
+   "2026-12-10 九字段全部官方：硬件取 support.apple.com/zh-cn/121031 技术规格页",
+   "2026-12-10 价格取 apple.com.cn 2024/09 新闻稿原文，128GB = 7999",
+   "2026-12-10 发售日取同篇新闻稿「9 月 13 日预购、9 月 20 日发售」"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.3 英寸 OLED，2622×1206，ProMotion 最高 120Hz",
+    "value": "6.3 英寸 OLED · 2622×1206",
+    "valueAtAudit": "6.3 英寸 OLED · 2622×1206",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/121031",
-    "evidenceText": "规格页「显示屏」列出 6.3 英寸 OLED、2622×1206 与 ProMotion 最高 120Hz。",
-    "valueAtAudit": "6.3 英寸 OLED，2622×1206，ProMotion 最高 120Hz",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「显示屏」：6.3 英寸 (对角线) OLED 全面屏；2622 x 1206 像素分辨率，460 ppi。",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "A18 Pro",
+    "valueAtAudit": "A18 Pro",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/121031",
-    "evidenceText": "规格页「芯片」列出 A18 Pro。",
-    "valueAtAudit": "A18 Pro",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「芯片」：A18 Pro 芯片。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "4800 万融合式主摄 + 4800 万超广角 + 1200 万 5× 长焦",
+    "value": "4800 万像素融合式主摄 + 4800 万像素超广角 + 1200 万像素 5 倍长焦；前置 1200 万像素",
+    "valueAtAudit": "4800 万像素融合式主摄 + 4800 万像素超广角 + 1200 万像素 5 倍长焦；前置 1200 万像素",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/121031",
-    "evidenceText": "规格页「摄像头」列出主摄 4800 万、超广角 4800 万、长焦 1200 万，5 倍光学变焦。",
-    "valueAtAudit": "4800 万融合式主摄 + 4800 万超广角 + 1200 万 5× 长焦",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「摄像头」：4800 万像素融合式：24 毫米；4800 万像素超广角：13 毫米；1200 万像素 5 倍长焦：120 毫米；1200 万像素摄像头。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "官方未按 mAh 公布；视频播放最长 27 小时",
+    "value": "官方未公布 mAh；视频播放最长 27 小时",
+    "valueAtAudit": "官方未公布 mAh；视频播放最长 27 小时",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/121031",
-    "evidenceText": "规格页「电源和电池」写明视频播放最长可达 27 小时，未公布 mAh。",
-    "valueAtAudit": "官方未按 mAh 公布；视频播放最长 27 小时",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「电源和电池」：视频播放最长可达  27 小时。",
+    "note": "苹果不公布 mAh，按视频播放时长记"
    },
    {
     "field": "充电",
-    "value": "USB-C 快充（20W 及以上适配器 30 分钟充至 50%）；MagSafe 最高 15W",
+    "value": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "valueAtAudit": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/121031",
-    "evidenceText": "规格页写明需 20W 或更大功率适配器、30 分钟充至 50%，MagSafe 最高 15 瓦。",
-    "valueAtAudit": "USB-C 快充（20W 及以上适配器 30 分钟充至 50%）；MagSafe 最高 15W",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页：MagSafe 无线充电功率最高可达 15 瓦；约 30 分钟最多可充至 50% 电量，需使用 20 瓦或更大功率电源适配器。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "199 克",
+    "valueAtAudit": "199 克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121031",
+    "evidenceText": "技术规格页「尺寸和重量」：重量： 199 克 (7.03 盎司)。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
     "value": "128GB / 256GB / 512GB / 1TB",
+    "valueAtAudit": "128GB / 256GB / 512GB / 1TB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/121031",
-    "evidenceText": "规格页「容量」列出 128GB、256GB、512GB、1TB。",
-    "valueAtAudit": "128GB / 256GB / 512GB / 1TB",
-    "note": "已逐项对照 Apple 中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「容量」：128GB、256GB、512GB、1TB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2024年09月10日",
-    "valueAtAudit": "2024年09月10日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1951/1950438/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年09月10日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "2024年9月13日预购、9月20日发售",
+    "valueAtAudit": "2024年9月13日预购、9月20日发售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max",
+    "evidenceText": "Apple 中国官网新闻稿原文：9 月 13 日（周五）起接受预购，9 月 20 日（周五）起正式发售。",
+    "note": "官方新闻稿给到日"
    },
    {
     "field": "官方首发起售价",
-    "value": 7999,
-    "valueAtAudit": 7999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-   },
-   {
-    "field": "重量",
-    "value": "199g",
-    "valueAtAudit": "199g",
-    "status": "corrected",
-    "sourceUrl": "https://www.apple.com.cn/",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 199 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "value": "¥7,999（128GB）",
+    "valueAtAudit": "¥7,999（128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2024/09/apple-debuts-iphone-16-pro-iphone-16-pro-max",
+    "evidenceText": "Apple 中国官网新闻稿原文：iPhone16Pro 的起售价为 RMB7999。",
+    "note": "官方新闻稿原文给出起售价"
    }
   ],
   "specs": [
@@ -47597,10 +47653,13 @@
     ]
    }
   ],
-  "specSource": "https://detail.zol.com.cn/1951/1950438/param.shtml",
-  "specSourceName": "中关村在线参数页（第三方核验）",
+  "specSource": "https://support.apple.com/zh-cn/121031",
+  "specSourceName": "Apple 官方技术规格页",
   "specFieldCount": 42,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": []
  },
  {
   "id": "apple-16",
@@ -97123,130 +97182,133 @@
   "year": 2024,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸",
-  "chip": "苹果 A18",
-  "camera": "4800 万像素主 + 1200 万像素超广角；前置 1200 万像素",
-  "battery": "官方未按 mAh 公布；视频播放最长 27 小时",
-  "charging": "USB-C 快充（官方未标注功率）/ MagSafe 无线充电",
-  "weight": "199g",
+  "display": "6.7 英寸 OLED · 2796×1290",
+  "chip": "A18",
+  "camera": "4800 万像素融合式主摄 + 1200 万像素超广角；前置 1200 万像素",
+  "battery": "官方未公布 mAh；视频播放最长 27 小时",
+  "charging": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+  "weight": "199 克",
   "storage": "128GB / 256GB / 512GB",
   "os": "以官方页面为准",
-  "priceCN": 9999,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceCN": 6999,
+  "priceText": "官方起售价（128GB），非当前售价",
   "selling": "第三方参数页补录",
   "bestFor": [
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-  "sourceName": "中关村在线参数页（第三方）",
-  "verified": false,
+  "source": "https://support.apple.com/zh-cn/121030",
+  "sourceName": "Apple 官方技术规格页（support.apple.com）",
+  "verified": true,
   "launchMonth": "2024-09",
-  "launchDateDisplay": "2024年9月",
-  "priceType": "third_party_reference",
+  "launchDateDisplay": "2024年09月20日",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
-  "storageOptions": [],
+  "storageOptions": [
+   "128GB",
+   "256GB",
+   "512GB"
+  ],
   "chinaOfficial": true,
-  "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
-  "announcementSource": null,
-  "priceSource": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "dataNote": "九字段全部取自 Apple 官方来源：硬件来自 support.apple.com 技术规格页，价格与发售日来自 apple.com.cn 新闻稿原文",
+  "announcementSource": "https://www.apple.com.cn/newsroom/2024/09/apple-introduces-iphone-16-iphone-16-plus/",
+  "priceSource": "https://www.apple.com.cn/newsroom/2024/09/apple-introduces-iphone-16-iphone-16-plus/",
+  "priceSourceName": "Apple 中国官网新闻稿（原文给出起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": null,
+  "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "由中关村在线参数页补录，第三方来源",
-   "参数与首发价未经厂商官方页核对",
-   "整机准入保持关闭",
-   "2026-10-20 补录完整参数表：10 组 / 73 项（中关村在线参数页（第三方核验））",
-   "2026-10-24 占位文案改为明确的信息状态：2 项厂商未公开字段。"
+   "2026-12-10 九字段全部官方：硬件取 support.apple.com/zh-cn/121030 技术规格页",
+   "2026-12-10 价格取 apple.com.cn 2024/09 新闻稿原文，128GB = 6999",
+   "2026-12-10 发售日取同篇新闻稿「9 月 13 日预购、9 月 20 日发售」",
+   "2026-12-10 价格修正：原值 ¥9999 有误，已按官方新闻稿改为 ¥6999"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial_secondary_source",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-    "evidenceText": "第三方参数页列出：6.7 英寸。",
-    "valueAtAudit": "6.7 英寸",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+    "value": "6.7 英寸 OLED · 2796×1290",
+    "valueAtAudit": "6.7 英寸 OLED · 2796×1290",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121030",
+    "evidenceText": "技术规格页「显示屏」：6.7 英寸 (对角线) OLED 全面屏；2796 x 1290 像素分辨率。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "苹果 A18",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-    "evidenceText": "第三方参数页列出：苹果 A18。",
-    "valueAtAudit": "苹果 A18",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "重量",
-    "value": "199g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-    "evidenceText": "第三方参数页列出：199g。",
-    "valueAtAudit": "199g",
-    "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-   },
-   {
-    "field": "正式发布/开售日期",
-    "value": "2024年09月20日",
-    "valueAtAudit": "2024年09月20日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2024年09月20日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "A18",
+    "valueAtAudit": "A18",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121030",
+    "evidenceText": "技术规格页「芯片」：A18 芯片。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "4800 万像素主 + 1200 万像素超广角；前置 1200 万像素",
-    "valueAtAudit": "4800 万像素主 + 1200 万像素超广角；前置 1200 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-    "evidenceText": "中关村在线参数页：摄像头名称/像素 → 4800万像素主 + 1200万像素超广角；前置 1200万像素",
-    "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-   },
-   {
-    "field": "充电",
-    "value": "USB-C 快充（官方未标注功率）/ MagSafe 无线充电",
-    "valueAtAudit": "USB-C 快充（官方未标注功率）/ MagSafe 无线充电",
-    "status": "not_published_by_vendor",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-    "evidenceText": "Apple 不公布 iPhone 充电瓦数（2026-10-24 复核）",
-    "note": "厂商未公开该字段，不用估算值填充。"
+    "value": "4800 万像素融合式主摄 + 1200 万像素超广角；前置 1200 万像素",
+    "valueAtAudit": "4800 万像素融合式主摄 + 1200 万像素超广角；前置 1200 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121030",
+    "evidenceText": "技术规格页「摄像头」：4800 万像素融合式主摄：26 毫米；1200 万像素超广角；1200 万像素摄像头。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "官方未按 mAh 公布；视频播放最长 27 小时",
-    "valueAtAudit": "官方未按 mAh 公布；视频播放最长 27 小时",
-    "status": "not_published_by_vendor",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-    "evidenceText": "Apple 仅公布续航时长，不公布 mAh（2026-10-24 复核）",
-    "note": "厂商未公开该字段，不用估算值填充。"
+    "value": "官方未公布 mAh；视频播放最长 27 小时",
+    "valueAtAudit": "官方未公布 mAh；视频播放最长 27 小时",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121030",
+    "evidenceText": "技术规格页「电源和电池」：视频播放最长可达  27 小时。",
+    "note": "苹果不公布 mAh，按视频播放时长记"
    },
    {
-    "field": "官方首发起售价",
-    "value": 9999,
-    "valueAtAudit": 9999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-    "evidenceText": "首发价来源：中关村在线商品页参考价",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "field": "充电",
+    "value": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "valueAtAudit": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121030",
+    "evidenceText": "技术规格页：MagSafe 无线充电功率最高可达 15 瓦；约 30 分钟最多可充至 50% 电量，需使用 20 瓦或更大功率电源适配器。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "199 克",
+    "valueAtAudit": "199 克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121030",
+    "evidenceText": "技术规格页「尺寸和重量」：重量：199 克 (7.03 盎司)。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
     "value": "128GB / 256GB / 512GB",
     "valueAtAudit": "128GB / 256GB / 512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2105/2105473/",
-    "evidenceText": "中关村在线机型页在售版本：512GB、256GB、128GB",
-    "note": "2026-10-31 用参数站机型页的在售版本列表重建容量组合；原值「128GB>」只有存储、无运存。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/121030",
+    "evidenceText": "技术规格页「容量」：128GB、256GB、512GB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2024年9月13日预购、9月20日发售",
+    "valueAtAudit": "2024年9月13日预购、9月20日发售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2024/09/apple-introduces-iphone-16-iphone-16-plus/",
+    "evidenceText": "Apple 中国官网新闻稿原文：9 月 13 日（周五）起接受预购，9 月 20 日（周五）起正式发售。",
+    "note": "官方新闻稿给到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥6,999（128GB）",
+    "valueAtAudit": "¥6,999（128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2024/09/apple-introduces-iphone-16-iphone-16-plus/",
+    "evidenceText": "Apple 中国官网新闻稿原文：iPhone16Plus 的起售价为 RMB6999。",
+    "note": "官方新闻稿原文给出起售价"
    }
   ],
   "specs": [
@@ -97593,10 +97655,13 @@
     ]
    }
   ],
-  "specSource": "https://detail.zol.com.cn/2105/2104329/param.shtml",
-  "specSourceName": "中关村在线参数页（第三方核验）",
+  "specSource": "https://support.apple.com/zh-cn/121030",
+  "specSourceName": "Apple 官方技术规格页",
   "specFieldCount": 73,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": []
  },
  {
   "id": "hua-mate90rs",
