@@ -364,7 +364,24 @@ function makeDom(opts = {}) {
       const rec = (window.PHONE_DATA || []).find(p => p.name === name);
       ok(!!rec && /至尊|Elite|天玑\s*9[45]00/.test(String(rec.chip || '')), '游戏首位是旗舰芯片机型', name.slice(0, 24));
     }
-    ok(/超能版/.test(await topOf('续航')), '续航首位是 11000mAh 那台');
+    /* 同理按电池容量断言：原来写死「超能版」机型名，荣耀 X80 Pro Max 11000mAh 过审后首位换成它，
+       断言就从"验行为"退化成"验数据巧合"。改成"首位必须是当前库内最大电池"。
+       battery 字段是「11000mAh（典型值）/ 10690mAh（额定）」这种写法，取第一个 mAh 数。 */
+    {
+      const raw = await topOf('续航');
+      const name = raw.replace(/^\s*\d+\s*/, '').trim();
+      const rec = (window.PHONE_DATA || []).find(p => p.name === name);
+      const mAhOf = v => {
+        const m = String(v || '').match(/(\d{3,5})\s*mAh/i);
+        return m ? Number(m[1]) : 0;
+      };
+      /* 只跟"已过审"的机型比：库里还有未过审的 12070mAh（荣耀 WIN RT2），它们不进排名 */
+      const passed = (window.PHONE_DATA || []).filter(p =>
+        p.eligibleForRanking === true || p.auditStatus === 'verified' || p.auditStatus === 'verified_press_price');
+      const maxOf = passed.reduce((a, p) => Math.max(a, mAhOf(p.battery)), 0);
+      ok(!!rec && mAhOf(rec.battery) >= maxOf, '续航首位是库内最大电池机型',
+        rec ? `${mAhOf(rec.battery)}mAh / 库内最大 ${maxOf}mAh` : name.slice(0, 24));
+    }
 
     /* 分数不能退化成"所有机型同一个数"——运存加分曾经因为读不到 specs 恒为 0，
        表现就是同一需求下 6 台分数完全一致。 */
