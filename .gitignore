@@ -37,3 +37,6 @@ _jst/_n*.png
 _jst/_cmp2*
 _jst/_g[0-9]*.png
 _jst/tmp/
+
+# 抓取中间产物（体积大、可重跑）
+_huawei_probe/
