@@ -170740,54 +170740,52 @@
   "year": 2024,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 · 柔性AMOLED · 120Hz",
-  "chip": "骁龙695",
+  "display": "6.70 英寸 2412×1080",
+  "chip": "高通骁龙695",
   "camera": "5000 万像素主摄 + 200 万像素人像；前置 800 万像素",
-  "battery": "5000mAh",
-  "charging": "45W 有线",
-  "weight": "178g",
-  "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+  "battery": "5000mAh（典型值）",
+  "charging": "45W 有线快充",
+  "weight": "178克",
+  "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "ColorOS 14.0",
-  "priceCN": null,
-  "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+  "priceCN": 1599,
+  "priceText": "媒体口径首发价（8GB+256GB），非当前售价；官网参数页不列价格",
   "selling": "中端续航，2024 年 7 月上市；参数见详情，价格待补",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
+  "sourceName": "OPPO 中国官网 OPPO A3 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2024-07",
   "launchDateDisplay": "2024年07月05日",
-  "priceType": "price_unavailable",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
-   "8GB+128GB",
    "8GB+256GB",
    "12GB+256GB",
    "12GB+512GB"
   ],
   "chinaOfficial": true,
-  "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-  "priceSourceName": "中关村在线参数页（未提供参考价）",
+  "dataNote": "七项硬件取自 OPPO 官网参数页（渲染后逐条 token 校验）；官网参数页不列价格，首发价按新浪财经与天极网逐档一致的价格表标注",
+  "announcementSource": "https://mobile.yesky.com/114/195114.shtml",
+  "priceSource": "https://finance.sina.com.cn/tech/roll/2024-07-02/doc-incatrin0730321.shtml",
+  "priceSourceName": "新浪财经 / 天极网（逐档一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "8GB+128GB",
+  "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-30 补参数（操作系统）：ColorOS 14.0；来源 https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
-   "2026-10-29 新增机型：46 项参数（中关村在线，标题比对通过）",
-   "该机上市于 2024 年 7 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+   "2026-12-10 OPPO 参数页渲染后逐条 token 校验（屏幕/处理器/影像/电池/充电/重量/容量七项官方核对）",
+   "2026-12-10 价格走媒体价档：新浪财经 + 天极网逐档一致，8GB+256GB = 1599",
+   "2026-12-10 本条未使用放宽档：2024 年机型有完整两家媒体档位表2026-12-10 官网页只列 3 档，ZOL 另有 8+128 在售档，官网无此档故不写入"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2107/2106501/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 46,
@@ -171021,84 +171019,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 · 柔性AMOLED · 120Hz",
-    "valueAtAudit": "6.7 英寸 · 柔性AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.7 英寸 · 柔性AMOLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.70 英寸 2412×1080",
+    "valueAtAudit": "6.70 英寸 2412×1080",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
+    "evidenceText": "参数页「显示」：6.70 英寸（对角线）；2412×1080 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙695",
-    "valueAtAudit": "骁龙695",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙695",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "高通骁龙695",
+    "valueAtAudit": "高通骁龙695",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
+    "evidenceText": "参数页「移动平台」：高通骁龙695 5G八核，8 核心，最高主频 2.2GHz。",
+    "note": "已核"
    },
    {
     "field": "影像",
     "value": "5000 万像素主摄 + 200 万像素人像；前置 800 万像素",
     "valueAtAudit": "5000 万像素主摄 + 200 万像素人像；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 200 万像素人像；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
+    "evidenceText": "参数页「摄像头」：5000 万主摄镜头：ƒ/1.8；200 万人像镜头：ƒ/2.4；800 万像素摄像头：ƒ/2.0。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5000mAh",
-    "valueAtAudit": "5000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-    "evidenceText": "参数表/官方页：电池 5000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000mAh（典型值）",
+    "valueAtAudit": "5000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
+    "evidenceText": "参数页「电池容量」：典型容量：5000 mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "45W 有线",
-    "valueAtAudit": "45W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-    "evidenceText": "参数表/官方页：充电 45W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "45W 有线快充",
+    "valueAtAudit": "45W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
+    "evidenceText": "参数页「快速充电」：45 W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "178g",
-    "valueAtAudit": "178g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-    "evidenceText": "参数表/官方页：重量 178g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "178克",
+    "valueAtAudit": "178克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
+    "evidenceText": "参数页「尺寸与重量」：约 178 克。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "8GB+128GB",
-    "valueAtAudit": "8GB+128GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 8GB+128GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
+    "evidenceText": "参数页「存储」：8GB+256GB、12GB+256GB、12GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2024年07月05日",
-    "valueAtAudit": "2024年07月05日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2107/2106501/param.shtml",
-    "evidenceText": "发布会/官网信息：2024年07月05日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2024年7月2日发布、7月5日开售",
+    "valueAtAudit": "2024年7月2日发布、7月5日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://mobile.yesky.com/114/195114.shtml",
+    "evidenceText": "新浪财经写明 7 月 2 日开启预售、7 月 5 日 9:00 全面开售；OPPO 参数页不列日期，按豁免处理。",
+    "note": "官方参数页无日期"
    },
    {
-    "field": "操作系统",
-    "value": "ColorOS 14.0",
-    "valueAtAudit": "ColorOS 14.0",
-    "status": "official_source",
-    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/",
-    "evidenceText": "OPPO 官网产品参数页：操作系统 ColorOS 14.0",
-    "note": "2026-10-30 由厂商官方规格页补录/改写。"
+    "field": "官方首发起售价",
+    "value": "¥1,599（8GB+256GB）",
+    "valueAtAudit": "¥1,599（8GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://finance.sina.com.cn/tech/roll/2024-07-02/doc-incatrin0730321.shtml",
+     "https://mobile.yesky.com/114/195114.shtml"
+    ],
+    "evidenceText": "OPPO A3 8+256GB 1599 / 12+256GB 1799 / 12+512GB 2099，新浪财经与天极网逐档一致。",
+    "note": "媒体价（两家逐档一致）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市与开售日期，媒体只报道到日、未提供官方到日口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-10",
+    "decidedBy": "审计"
    }
   ]
  },
@@ -187191,27 +187202,27 @@
   "year": 2024,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 · OLED · 120Hz",
+  "display": "6.70 英寸 2412×1080",
   "chip": "天玑7050",
   "camera": "6400 万像素主摄 + 200 万像素人像；前置 800 万像素",
-  "battery": "5000mAh",
-  "charging": "67W 有线",
-  "weight": "182g",
+  "battery": "5000mAh（典型值）",
+  "charging": "67W 有线快充",
+  "weight": "182克（天青）/177克（云锦粉，远山蓝）",
   "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "ColorOS 14.0",
-  "priceCN": null,
-  "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+  "priceCN": 1999,
+  "priceText": "媒体口径首发价（8GB+256GB），非当前售价；官网参数页不列价格",
   "selling": "中端续航，2024 年 4 月上市；参数见详情，价格待补",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-a/a3-pro/specs/",
+  "sourceName": "OPPO 中国官网 OPPO A3 Pro 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2024-04",
   "launchDateDisplay": "2024年04月19日",
-  "priceType": "price_unavailable",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -187221,22 +187232,22 @@
    "12GB+512GB"
   ],
   "chinaOfficial": true,
-  "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-  "priceSourceName": "中关村在线参数页（未提供参考价）",
+  "dataNote": "七项硬件取自 OPPO 官网参数页（渲染后逐条 token 校验）；官网参数页不列价格，首发价按经济网与腾讯新闻逐档一致的价格表标注",
+  "announcementSource": "https://news.qq.com/rain/a/20240415A034W100",
+  "priceSource": "https://www.ceweekly.cn/life/2024/0415/441553.html",
+  "priceSourceName": "经济网 / 腾讯新闻（逐档一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "8GB+256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：69 项参数（中关村在线，标题比对通过）",
-   "该机上市于 2024 年 4 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+   "2026-12-10 OPPO 参数页渲染后逐条 token 校验（屏幕/处理器/影像/电池/充电/重量/容量七项官方核对）",
+   "2026-12-10 价格走媒体价档：经济网 + 腾讯新闻逐档一致，8GB+256GB = 1999",
+   "2026-12-10 本条未使用放宽档：2024 年机型有完整两家媒体档位表"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/1995/1994645/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 69,
@@ -187572,75 +187583,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 · OLED · 120Hz",
-    "valueAtAudit": "6.7 英寸 · OLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.7 英寸 · OLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.70 英寸 2412×1080",
+    "valueAtAudit": "6.70 英寸 2412×1080",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3-pro/specs/",
+    "evidenceText": "参数页「显示」：6.70 英寸（对角线）；2412×1080 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "天玑7050",
     "valueAtAudit": "天玑7050",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 天玑7050",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3-pro/specs/",
+    "evidenceText": "参数页「移动平台」：天玑7050，8 核心，最高主频 2.6GHz。",
+    "note": "已核"
    },
    {
     "field": "影像",
     "value": "6400 万像素主摄 + 200 万像素人像；前置 800 万像素",
     "valueAtAudit": "6400 万像素主摄 + 200 万像素人像；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-    "evidenceText": "参数表/官方页：影像 6400 万像素主摄 + 200 万像素人像；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3-pro/specs/",
+    "evidenceText": "参数页「摄像头」：6400 万像素主摄像头：ƒ/1.7；200 万像素人像摄像头：ƒ/2.4；800 万像素摄像头：ƒ/2.0。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "5000mAh",
-    "valueAtAudit": "5000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-    "evidenceText": "参数表/官方页：电池 5000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000mAh（典型值）",
+    "valueAtAudit": "5000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3-pro/specs/",
+    "evidenceText": "参数页「电池容量」：典型容量：5000 mAh。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "67W 有线",
-    "valueAtAudit": "67W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-    "evidenceText": "参数表/官方页：充电 67W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "67W 有线快充",
+    "valueAtAudit": "67W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3-pro/specs/",
+    "evidenceText": "参数页「快速充电」：67 W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "182g",
-    "valueAtAudit": "182g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-    "evidenceText": "参数表/官方页：重量 182g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "182克（天青）/177克（云锦粉，远山蓝）",
+    "valueAtAudit": "182克（天青）/177克（云锦粉，远山蓝）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3-pro/specs/",
+    "evidenceText": "参数页「尺寸与重量」：182 克（天青）。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+512GB",
-    "valueAtAudit": "12GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a3-pro/specs/",
+    "evidenceText": "参数页「存储」：8GB+256GB、12GB+256GB、12GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2024年04月19日",
-    "valueAtAudit": "2024年04月19日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1995/1994645/param.shtml",
-    "evidenceText": "发布会/官网信息：2024年04月19日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2024年4月12日发布、4月19日开售",
+    "valueAtAudit": "2024年4月12日发布、4月19日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://news.qq.com/rain/a/20240415A034W100",
+    "evidenceText": "腾讯新闻写明 4 月 12 日预售、4 月 19 日 10:00 全面开售；OPPO 参数页不列日期，按豁免处理。",
+    "note": "官方参数页无日期"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥1,999（8GB+256GB）",
+    "valueAtAudit": "¥1,999（8GB+256GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.ceweekly.cn/life/2024/0415/441553.html",
+     "https://news.qq.com/rain/a/20240415A034W100"
+    ],
+    "evidenceText": "OPPO A3 Pro 8+256GB 1999 / 12+256GB 2199 / 12+512GB 2499，经济网与腾讯新闻逐档一致。",
+    "note": "媒体价（两家逐档一致）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市与开售日期，媒体只报道到日、未提供官方到日口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-10",
+    "decidedBy": "审计"
    }
   ]
  },
