@@ -159355,27 +159355,27 @@
   "year": 2025,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 · AMOLED · 120Hz",
-  "chip": "骁龙6 Gen1",
-  "camera": "5000 万像素广角 + 200 万像素黑白；前置 800 万像素",
-  "battery": "6500mAh",
-  "charging": "45W 有线",
-  "weight": "189g",
+  "display": "6.70 英寸 2412×1080",
+  "chip": "高通第一代骁龙®6 移动平台",
+  "camera": "5000 万像素广角主摄 + 200 万像素黑白；前置 800 万像素",
+  "battery": "6500mAh（典型值）",
+  "charging": "45W 有线快充",
+  "weight": "189克",
   "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "ColorOS 15",
-  "priceCN": null,
-  "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+  "priceCN": 1299,
+  "priceText": "媒体口径首发价（8GB+128GB），非当前售价；官网参数页不列价格",
   "selling": "中端续航，2025 年 3 月上市；参数见详情，价格待补",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-a/a5/specs/",
+  "sourceName": "OPPO 中国官网 OPPO A5 5G 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2025-03",
-  "launchDateDisplay": "2025年03月18日",
-  "priceType": "price_unavailable",
+  "launchDateDisplay": "2025年03月21日",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -159386,22 +159386,22 @@
    "12GB+512GB"
   ],
   "chinaOfficial": true,
-  "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-  "priceSourceName": "中关村在线参数页（未提供参考价）",
+  "dataNote": "七项硬件取自 OPPO 官网参数页（渲染后逐条 token 校验）；官网参数页不列价格，首发价按深圳新闻网与凤凰网逐档一致的价格表标注",
+  "announcementSource": "https://i.ifeng.com/c/8hpG7OcXXnK",
+  "priceSource": "https://www.sznews.com/news/content/2025-03/19/content_31492535.htm",
+  "priceSourceName": "深圳新闻网 / 凤凰网（逐档一致）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：69 项参数（中关村在线，标题比对通过）",
-   "该机上市于 2025 年 3 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-   "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+   "2026-12-10 OPPO 参数页渲染后逐条 token 校验（屏幕/处理器/影像/电池/充电/重量/容量七项官方核对）",
+   "2026-12-10 价格走媒体价档：深圳新闻网 + 凤凰网逐档一致，8GB+128GB = 1299",
+   "2026-12-10 本条未使用放宽档：2024 年机型有完整两家媒体档位表2026-12-10 同批 A5 活力版无独立官网参数页（series-a/a5 是 A5 5G 页面），故本轮只做 A5 5G"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2124/2123712/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 69,
@@ -159737,75 +159737,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.7 英寸 · AMOLED · 120Hz",
-    "valueAtAudit": "6.7 英寸 · AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.7 英寸 · AMOLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.70 英寸 2412×1080",
+    "valueAtAudit": "6.70 英寸 2412×1080",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a5/specs/",
+    "evidenceText": "参数页「显示」：6.70 英寸；FHD+ 2412×1080 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙6 Gen1",
-    "valueAtAudit": "骁龙6 Gen1",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙6 Gen1",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "高通第一代骁龙®6 移动平台",
+    "valueAtAudit": "高通第一代骁龙®6 移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a5/specs/",
+    "evidenceText": "参数页「移动平台」：高通第一代骁龙®6 移动平台，8 核心，最高主频 2.2GHz。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素广角 + 200 万像素黑白；前置 800 万像素",
-    "valueAtAudit": "5000 万像素广角 + 200 万像素黑白；前置 800 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素广角 + 200 万像素黑白；前置 800 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000 万像素广角主摄 + 200 万像素黑白；前置 800 万像素",
+    "valueAtAudit": "5000 万像素广角主摄 + 200 万像素黑白；前置 800 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a5/specs/",
+    "evidenceText": "参数页「摄像头」：5000 万像素广角摄像头：ƒ/1.8；200 万像素黑白摄像头：ƒ/2.4；800 万像素摄像头：ƒ/2.0。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "6500mAh",
-    "valueAtAudit": "6500mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-    "evidenceText": "参数表/官方页：电池 6500mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6500mAh（典型值）",
+    "valueAtAudit": "6500mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a5/specs/",
+    "evidenceText": "参数页「电池容量」：6500 mAh/25.48 Wh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "45W 有线",
-    "valueAtAudit": "45W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-    "evidenceText": "参数表/官方页：充电 45W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "45W 有线快充",
+    "valueAtAudit": "45W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a5/specs/",
+    "evidenceText": "参数页「快速充电」：45 W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "189g",
-    "valueAtAudit": "189g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-    "evidenceText": "参数表/官方页：重量 189g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "189克",
+    "valueAtAudit": "189克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a5/specs/",
+    "evidenceText": "参数页「尺寸与重量」：约 189 克。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "12GB+512GB",
-    "valueAtAudit": "12GB+512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a5/specs/",
+    "evidenceText": "参数页「存储」：8GB+128GB、8GB+256GB、12GB+256GB、12GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2025年03月18日",
-    "valueAtAudit": "2025年03月18日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2124/2123712/param.shtml",
-    "evidenceText": "发布会/官网信息：2025年03月18日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2025年3月18日发布、3月21日开售",
+    "valueAtAudit": "2025年3月18日发布、3月21日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://www.sznews.com/news/content/2025-03/19/content_31492535.htm",
+    "evidenceText": "深圳新闻网写明 3 月 18 日发布、3 月 21 日 10:00 全面开售；OPPO 参数页不列日期，按豁免处理。",
+    "note": "官方参数页无日期"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥1,299（8GB+128GB）",
+    "valueAtAudit": "¥1,299（8GB+128GB）",
+    "status": "cross_checked_press_reports",
+    "sourceUrls": [
+     "https://www.sznews.com/news/content/2025-03/19/content_31492535.htm",
+     "https://i.ifeng.com/c/8hpG7OcXXnK"
+    ],
+    "evidenceText": "OPPO A5 5G 8+128GB 1299 / 8+256GB 1499 / 12+256GB 1799 / 12+512GB 1999，深圳新闻网与凤凰网逐档一致。",
+    "note": "媒体价（两家逐档一致）"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市与开售日期，媒体只报道到日、未提供官方到日口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-10",
+    "decidedBy": "审计"
    }
   ]
  },
