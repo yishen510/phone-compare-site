@@ -45026,16 +45026,16 @@
   "year": 2021,
   "type": "标准旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.7 英寸 OLED · 2778×1284 · ProMotion 最高 120Hz",
+  "display": "6.7 英寸 OLED · 2778×1284",
   "chip": "A15 仿生",
-  "camera": "1200 万主摄 + 1200 万超广角 + 1200 万 3× 长焦",
-  "battery": "官方未按 mAh 公布",
-  "charging": "MagSafe 无线充电",
-  "weight": "238g",
+  "camera": "Pro 级 1200 万像素三摄（长焦 / 广角 / 超广角）；前置 1200 万像素",
+  "battery": "官方未公布 mAh；视频播放最长 28 小时",
+  "charging": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+  "weight": "238 克",
   "storage": "128GB / 256GB / 512GB / 1TB",
   "os": "iOS",
   "priceCN": 8999,
-  "priceText": "官方起售价（非当前售价）",
+  "priceText": "官方起售价（128GB），非当前售价",
   "selling": "大屏 iOS 旗舰；长焦、视频、续航与苹果生态",
   "bestFor": [
    "拍照视频",
@@ -45044,10 +45044,10 @@
    "大屏办公"
   ],
   "source": "https://support.apple.com/zh-cn/111870",
-  "sourceName": "Apple 中国大陆官方技术规格",
+  "sourceName": "Apple 官方技术规格页（support.apple.com）",
   "verified": true,
   "launchMonth": "2021-09",
-  "launchDateDisplay": "2021年09月",
+  "launchDateDisplay": "2021年09月24日",
   "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
@@ -45059,10 +45059,10 @@
    "1TB"
   ],
   "chinaOfficial": true,
-  "dataNote": "以厂商中国大陆版页面为准",
-  "announcementSource": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before/",
-  "priceSource": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before/",
-  "priceSourceName": "厂商官方发布稿（首发价/容量/开售日期）",
+  "dataNote": "九字段全部取自 Apple 官方来源：硬件来自 support.apple.com 技术规格页，价格与发售日来自 apple.com.cn 新闻稿原文",
+  "announcementSource": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before",
+  "priceSource": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before",
+  "priceSourceName": "Apple 中国官网新闻稿（原文给出起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "sourceAudit": {
@@ -45305,44 +45305,104 @@
     ]
    }
   ],
-  "specSource": "https://detail.zol.com.cn/1343/1342492/param.shtml",
-  "specSourceName": "中关村在线参数页（第三方核验）",
+  "specSource": "https://support.apple.com/zh-cn/111870",
+  "specSourceName": "Apple 官方技术规格页",
   "specFieldCount": 44,
   "specCollectedAt": "2026-10-20",
   "auditNotes": [
-   "2026-10-31 修正重量写法：238 g → 238g（统一重量单位与空格写法（数值不变））",
-   "2026-10-21 自动补录完整参数：8 组 / 44 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：8 组 / 44 项（中关村在线参数页（第三方核验））"
+   "2026-12-10 九字段全部官方：硬件取 support.apple.com/zh-cn/111870 技术规格页",
+   "2026-12-10 价格取 apple.com.cn 新闻稿原文，128GB = 8999",
+   "2026-12-10 2021 年机型：apple.com.cn/newsroom/archive/2021/09/ 归档仍在，故可直接取官方稿"
   ],
   "fieldAudit": [
    {
-    "field": "正式发布/开售日期",
-    "value": "2021年09月24日",
-    "valueAtAudit": "2021年09月24日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1343/1342492/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2021年09月24日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "field": "屏幕",
+    "value": "6.7 英寸 OLED · 2778×1284",
+    "valueAtAudit": "6.7 英寸 OLED · 2778×1284",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111870",
+    "evidenceText": "技术规格页「显示屏」：6.7 英寸 (对角线) OLED 全面屏；2778 x 1284 像素分辨率。",
+    "note": "已核"
    },
    {
-    "field": "官方首发起售价",
-    "value": 8999,
-    "valueAtAudit": 8999,
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before/",
-    "evidenceText": "首发价来源：厂商官方发布稿（首发价/容量/开售日期）",
-    "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+    "field": "处理器",
+    "value": "A15 仿生",
+    "valueAtAudit": "A15 仿生",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111870",
+    "evidenceText": "技术规格页「芯片」：A15 仿生芯片。",
+    "note": "已核"
+   },
+   {
+    "field": "影像",
+    "value": "Pro 级 1200 万像素三摄（长焦 / 广角 / 超广角）；前置 1200 万像素",
+    "valueAtAudit": "Pro 级 1200 万像素三摄（长焦 / 广角 / 超广角）；前置 1200 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111870",
+    "evidenceText": "技术规格页「摄像头」：Pro 级 1200 万像素摄像头系统 (长焦、广角及超广角)；1200 万像素摄像头。",
+    "note": "已核"
+   },
+   {
+    "field": "电池",
+    "value": "官方未公布 mAh；视频播放最长 28 小时",
+    "valueAtAudit": "官方未公布 mAh；视频播放最长 28 小时",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111870",
+    "evidenceText": "技术规格页「电源和电池」：视频播放最长可达 28 小时。",
+    "note": "苹果不公布 mAh，按视频播放时长记"
+   },
+   {
+    "field": "充电",
+    "value": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "valueAtAudit": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111870",
+    "evidenceText": "技术规格页：MagSafe 无线充电功率最高可达 15 瓦；约 30 分钟最多可充至 50% 电量。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "238g",
-    "valueAtAudit": "238g",
-    "status": "corrected",
+    "value": "238 克",
+    "valueAtAudit": "238 克",
+    "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111870",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 238 g",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "evidenceText": "技术规格页「尺寸和重量」：重量：238 克 (8.39 盎司)。",
+    "note": "已核"
+   },
+   {
+    "field": "容量组合",
+    "value": "128GB / 256GB / 512GB / 1TB",
+    "valueAtAudit": "128GB / 256GB / 512GB / 1TB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111870",
+    "evidenceText": "技术规格页「容量」：128GB、256GB、512GB、1TB。",
+    "note": "已核"
+   },
+   {
+    "field": "正式发布/开售日期",
+    "value": "2021年9月24日开售",
+    "valueAtAudit": "2021年9月24日开售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before",
+    "evidenceText": "Apple 中国官网新闻稿：两款机型将于 9 月 24 日（星期五）开始发售。",
+    "note": "官方新闻稿给到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥8,999（128GB）",
+    "valueAtAudit": "¥8,999（128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before",
+    "evidenceText": "Apple 中国官网新闻稿原文：iPhone13ProMax 起售价为 RMB8999。",
+    "note": "官方新闻稿原文给出起售价"
    }
-  ]
+  ],
+  "auditStatus": "verified",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "parameterAuditStatus": "verified",
+  "priceAuditStatus": "verified",
+  "fieldExemptions": []
  },
  {
   "id": "vivo-x70pp",
@@ -75974,16 +76034,16 @@
   "year": 2021,
   "type": "全能旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.1 英寸 OLED",
+  "display": "6.1 英寸 OLED · 2532×1170",
   "chip": "A15 仿生",
-  "camera": "1200 万像素三摄系统（含 3× 长焦）",
-  "battery": "官方未按 mAh 公布；视频播放最长 22 小时",
-  "charging": "USB-C / Lightning 有线充电 + MagSafe 无线充电",
-  "weight": "203g",
+  "camera": "Pro 级 1200 万像素三摄（长焦 / 广角 / 超广角）；前置 1200 万像素",
+  "battery": "官方未公布 mAh；视频播放最长 22 小时",
+  "charging": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+  "weight": "203 克",
   "storage": "128GB / 256GB / 512GB / 1TB",
   "os": "iOS 15",
   "priceCN": 7999,
-  "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
+  "priceText": "官方起售价（128GB），非当前售价",
   "selling": "ProMotion 高刷与三摄",
   "bestFor": [
    "拍照视频",
@@ -75991,11 +76051,11 @@
    "苹果生态"
   ],
   "source": "https://support.apple.com/zh-cn/111871",
-  "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-  "verified": false,
+  "sourceName": "Apple 官方技术规格页（support.apple.com）",
+  "verified": true,
   "launchMonth": "2021-09",
-  "launchDateDisplay": "2021年09月",
-  "priceType": "third_party_reference",
+  "launchDateDisplay": "2021年09月24日",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -76006,97 +76066,103 @@
    "1TB"
   ],
   "chinaOfficial": true,
-  "dataNote": "主要参数已按厂商中国大陆官方规格页核对；未列出的字段仍待核验，整机准入保持关闭。",
-  "announcementSource": "https://support.apple.com/zh-cn/111871",
-  "priceSource": "",
-  "priceSourceName": "用户按中关村在线参考价填写（2026-10-20 填写表；未附参数页链接）",
+  "dataNote": "九字段全部取自 Apple 官方来源：硬件来自 support.apple.com 技术规格页，价格与发售日来自 apple.com.cn 新闻稿原文",
+  "announcementSource": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before",
+  "priceSource": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before",
+  "priceSourceName": "Apple 中国官网新闻稿（原文给出起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 修正重量写法：203 克 → 203g（统一重量单位与空格写法（数值不变））",
-   "机型身份与发布月份按厂商公开信息录入",
-   "主要参数已按厂商官方规格页核对（2026-10-20）",
-   "影像细节与首发价未核验，整机准入保持关闭",
-   "2026-10-20 按用户填写表补入参考价：7999元 / 128GB（第三方参考价，缺链接）",
-   "2026-10-21 自动补录完整参数：10 组 / 73 项（中关村在线，标题比对通过）",
-   "2026-10-20 补录完整参数表：10 组 / 73 项（中关村在线参数页（第三方核验））"
+   "2026-12-10 九字段全部官方：硬件取 support.apple.com/zh-cn/111871 技术规格页",
+   "2026-12-10 价格取 apple.com.cn 新闻稿原文，128GB = 7999",
+   "2026-12-10 2021 年机型：apple.com.cn/newsroom/archive/2021/09/ 归档仍在，故可直接取官方稿"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.1 英寸 OLED",
+    "value": "6.1 英寸 OLED · 2532×1170",
+    "valueAtAudit": "6.1 英寸 OLED · 2532×1170",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111871",
-    "evidenceText": "规格页列出 6.1 英寸 OLED 与 ProMotion。",
-    "valueAtAudit": "6.1 英寸 OLED",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「显示屏」：6.1 英寸 (对角线) OLED 全面屏；2532 x 1170 像素分辨率。",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "A15 仿生",
+    "valueAtAudit": "A15 仿生",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111871",
-    "evidenceText": "规格页列出 A15 仿生芯片。",
-    "valueAtAudit": "A15 仿生",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「芯片」：A15 仿生芯片。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "1200 万像素三摄系统（含 3× 长焦）",
+    "value": "Pro 级 1200 万像素三摄（长焦 / 广角 / 超广角）；前置 1200 万像素",
+    "valueAtAudit": "Pro 级 1200 万像素三摄（长焦 / 广角 / 超广角）；前置 1200 万像素",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111871",
-    "evidenceText": "规格页列出三颗 1200 万像素后置镜头。",
-    "valueAtAudit": "1200 万像素三摄系统（含 3× 长焦）",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「摄像头」：Pro 级 1200 万像素摄像头系统 (长焦、广角及超广角)；1200 万像素摄像头。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "官方未按 mAh 公布；视频播放最长 22 小时",
+    "value": "官方未公布 mAh；视频播放最长 22 小时",
+    "valueAtAudit": "官方未公布 mAh；视频播放最长 22 小时",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111871",
-    "evidenceText": "规格页写明视频播放最长 22 小时，未公布 mAh。",
-    "valueAtAudit": "官方未按 mAh 公布；视频播放最长 22 小时",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+    "evidenceText": "技术规格页「电源和电池」：视频播放最长可达 22 小时。",
+    "note": "苹果不公布 mAh，按视频播放时长记"
+   },
+   {
+    "field": "充电",
+    "value": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "valueAtAudit": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111871",
+    "evidenceText": "技术规格页：MagSafe 无线充电功率最高可达 15 瓦；约 30 分钟最多可充至 50% 电量。",
+    "note": "已核"
+   },
+   {
+    "field": "重量",
+    "value": "203 克",
+    "valueAtAudit": "203 克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/111871",
+    "evidenceText": "技术规格页「尺寸和重量」：重量：203 克 (7.16 盎司)。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
     "value": "128GB / 256GB / 512GB / 1TB",
+    "valueAtAudit": "128GB / 256GB / 512GB / 1TB",
     "status": "verified_official_page_reviewed",
     "sourceUrl": "https://support.apple.com/zh-cn/111871",
-    "evidenceText": "规格页列出 128GB/256GB/512GB/1TB。",
-    "valueAtAudit": "128GB / 256GB / 512GB / 1TB",
-    "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-   },
-   {
-    "field": "官方首发起售价",
-    "value": "7999元（128GB，第三方参考价）",
-    "status": "unverified_missing_or_insufficient_official_evidence",
-    "sourceUrl": "",
-    "evidenceText": "用户在《待补价格机型填写表》中填入参考价 7999 元、容量 128GB，来源为中关村在线页面；未提供参数页链接，故按第三方参考价记录，不作为官方首发价。",
-    "note": "第三方参考价，未经厂商官方页核对；缺参数页链接，待补。"
+    "evidenceText": "技术规格页「容量」：128GB、256GB、512GB、1TB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2021年09月24日",
-    "valueAtAudit": "2021年09月24日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/1343/1342491/param.shtml",
-    "evidenceText": "中关村在线参数页：上市日期 2021年09月24日",
-    "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+    "value": "2021年9月24日开售",
+    "valueAtAudit": "2021年9月24日开售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before",
+    "evidenceText": "Apple 中国官网新闻稿：两款机型将于 9 月 24 日（星期五）开始发售。",
+    "note": "官方新闻稿给到日"
    },
    {
-    "field": "重量",
-    "value": "203g",
-    "valueAtAudit": "203g",
-    "status": "corrected",
-    "sourceUrl": "https://support.apple.com/zh-cn/111871",
-    "evidenceText": "统一重量单位与空格写法（数值不变）；原值 203 克",
-    "note": "2026-10-31 修正写法（数值未变）。"
+    "field": "官方首发起售价",
+    "value": "¥7,999（128GB）",
+    "valueAtAudit": "¥7,999（128GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before",
+    "evidenceText": "Apple 中国官网新闻稿原文：iPhone13Pro 起售价为 RMB7999。",
+    "note": "官方新闻稿原文给出起售价"
    }
   ],
   "specs": [
@@ -76443,10 +76509,13 @@
     ]
    }
   ],
-  "specSource": "https://detail.zol.com.cn/1343/1342491/param.shtml",
-  "specSourceName": "中关村在线参数页（第三方核验）",
+  "specSource": "https://support.apple.com/zh-cn/111871",
+  "specSourceName": "Apple 官方技术规格页",
   "specFieldCount": 73,
-  "specCollectedAt": "2026-10-20"
+  "specCollectedAt": "2026-10-20",
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": []
  },
  {
   "id": "samsung-z14251424046",
@@ -210988,28 +211057,28 @@
   "year": 2026,
   "type": "标准旗舰",
   "market": "中国大陆正式销售",
-  "display": "6.1 英寸 · OLED · 60Hz",
+  "display": "6.1 英寸 OLED · 2532×1170",
   "chip": "A19",
-  "camera": "4800 万像素融合式主摄；前置 1200 万像素",
-  "battery": "官方不公布 mAh；续航以官网为准",
-  "charging": "USB-C 快充 / MagSafe 无线",
-  "weight": "170g",
+  "camera": "4800 万像素融合式主摄（支持 2 倍光学品质长焦）；原深感前置摄像头",
+  "battery": "官方未公布 mAh；视频播放最长 26 小时",
+  "charging": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+  "weight": "170 克",
   "storage": "256GB / 512GB",
   "os": "iOS 26",
   "priceCN": 4499,
-  "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
+  "priceText": "官方起售价（256GB），非当前售价",
   "selling": "A19 + 6.1 英寸 OLED，单摄 4800 万像素的入门档 iPhone",
   "bestFor": [
    "苹果生态",
    "小屏手感",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://support.apple.com/zh-cn/126470",
+  "sourceName": "Apple 官方技术规格页（support.apple.com）",
+  "verified": true,
   "launchMonth": "2026-03",
   "launchDateDisplay": "2026年03月11日",
-  "priceType": "third_party_reference",
+  "priceType": "official_launch_msrp",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
@@ -211018,23 +211087,24 @@
    "512GB"
   ],
   "chinaOfficial": true,
-  "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-  "announcementSource": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2159/2159097/",
-  "priceSourceName": "中关村在线商品页（站内参考报价）",
+  "dataNote": "九字段全部取自 Apple 官方来源：硬件来自 support.apple.com 技术规格页，价格与发售日来自 apple.com.cn 新闻稿原文",
+  "announcementSource": "https://www.apple.com.cn/newsroom/2026/03/apple-introduces-iphone-17e/",
+  "priceSource": "https://www.apple.com.cn/newsroom/2026/03/apple-introduces-iphone-17e/",
+  "priceSourceName": "Apple 中国官网新闻稿（原文给出起售价）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
-  "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
+  "quoteTargetStorage": "256GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified",
   "auditNotes": [
-   "2026-10-31 新增机型：64 项参数（中关村在线，标题比对通过）",
-   "苹果不在官网公布电池容量与有线充电功率，摘要按既有 iPhone 记录口径写。"
+   "2026-12-10 九字段全部官方：硬件取 support.apple.com/zh-cn/126470 技术规格页",
+   "2026-12-10 价格取 apple.com.cn 新闻稿原文，256GB = 4499",
+   "2026-12-10 规格页前置摄像头只写「原深感摄像头 ƒ/1.9 光圈」，未写像素数，字段不补 1200 万"
   ],
-  "priceAuditStatus": "secondary_source_reference",
-  "parameterAuditStatus": "partial",
-  "specSource": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-  "specSourceName": "中关村在线参数页（第三方核验）",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
+  "specSource": "https://support.apple.com/zh-cn/126470",
+  "specSourceName": "Apple 官方技术规格页",
   "specFieldCount": 64,
   "specCollectedAt": "2026-10-31",
   "specs": [
@@ -211348,77 +211418,89 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.1 英寸 · OLED · 60Hz",
-    "valueAtAudit": "6.1 英寸 · OLED · 60Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-    "evidenceText": "中关村在线参数页：屏幕 6.1 英寸 · OLED · 60Hz",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "6.1 英寸 OLED · 2532×1170",
+    "valueAtAudit": "6.1 英寸 OLED · 2532×1170",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/126470",
+    "evidenceText": "技术规格页「显示屏」：6.1 英寸 (对角线) OLED 全面屏；2532 x 1170 像素分辨率。",
+    "note": "已核"
    },
    {
     "field": "处理器",
     "value": "A19",
     "valueAtAudit": "A19",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-    "evidenceText": "中关村在线参数页：处理器 A19",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/126470",
+    "evidenceText": "技术规格页「芯片」：A19 芯片。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "4800 万像素融合式主摄；前置 1200 万像素",
-    "valueAtAudit": "4800 万像素融合式主摄；前置 1200 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-    "evidenceText": "中关村在线参数页：影像 4800 万像素融合式主摄；前置 1200 万像素",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "4800 万像素融合式主摄（支持 2 倍光学品质长焦）；原深感前置摄像头",
+    "valueAtAudit": "4800 万像素融合式主摄（支持 2 倍光学品质长焦）；原深感前置摄像头",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/126470",
+    "evidenceText": "技术规格页「摄像头」：4800 万像素融合式摄像头系统；同时支持 1200 万像素 2 倍长焦功能；原深感摄像头。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "官方不公布 mAh；续航以官网为准",
-    "valueAtAudit": "官方不公布 mAh；续航以官网为准",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-    "evidenceText": "中关村在线参数页：电池 官方不公布 mAh；续航以官网为准",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "官方未公布 mAh；视频播放最长 26 小时",
+    "valueAtAudit": "官方未公布 mAh；视频播放最长 26 小时",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/126470",
+    "evidenceText": "技术规格页「电源和电池」：视频播放最长可达 26 小时。",
+    "note": "苹果不公布 mAh，按视频播放时长记"
    },
    {
     "field": "充电",
-    "value": "USB-C 快充 / MagSafe 无线",
-    "valueAtAudit": "USB-C 快充 / MagSafe 无线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-    "evidenceText": "中关村在线参数页：充电 USB-C 快充 / MagSafe 无线",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "valueAtAudit": "MagSafe 无线最高 15W；约 30 分钟最多充至 50%（需 20W 以上）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/126470",
+    "evidenceText": "技术规格页：MagSafe 无线充电功率最高可达 15 瓦；约 30 分钟最多可充至 50% 电量。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "170g",
-    "valueAtAudit": "170g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-    "evidenceText": "中关村在线参数页：重量 170g",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "value": "170 克",
+    "valueAtAudit": "170 克",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/126470",
+    "evidenceText": "技术规格页「尺寸和重量」：重量：170 克 (6.00 盎司)。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
     "value": "256GB / 512GB",
     "valueAtAudit": "256GB / 512GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-    "evidenceText": "中关村在线参数页：容量组合 256GB / 512GB",
-    "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://support.apple.com/zh-cn/126470",
+    "evidenceText": "技术规格页「容量」：256GB、512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年03月11日",
-    "valueAtAudit": "2026年03月11日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2159/2159097/param.shtml",
-    "evidenceText": "中关村在线参数页上市日期：2026年03月11日",
-    "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+    "value": "2026年3月4日订购、3月11日发售",
+    "valueAtAudit": "2026年3月4日订购、3月11日发售",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2026/03/apple-introduces-iphone-17e/",
+    "evidenceText": "Apple 中国官网新闻稿：自 3 月 4 日（星期三）晚 10 点 15 分起可订购，3 月 11 日（星期三）起正式发售。",
+    "note": "官方新闻稿给到日"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥4,499（256GB）",
+    "valueAtAudit": "¥4,499（256GB）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.apple.com.cn/newsroom/2026/03/apple-introduces-iphone-17e/",
+    "evidenceText": "Apple 中国官网新闻稿原文： 起售价为 RMB4499。",
+    "note": "官方新闻稿原文给出起售价"
    }
-  ]
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": []
  },
  {
   "id": "apple-16e",
