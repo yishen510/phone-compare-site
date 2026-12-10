@@ -72,7 +72,7 @@ def snip(txt: str, start: str, n: int = 170, what: str = "") -> str:
 
 def card_price_json(txt: str, title_prefix: str, price: str) -> str:
     """2026 版发布会页：productTitle 后 900 字内必须出现 "price":"<price>"。"""
-    i = txt.find('"productTitle":"' + title_prefix)
+    i = txt.find('"productTitle":"' + title_prefix + '"')
     if i < 0:
         raise SystemExit(f"[中止] 发布会页找不到产品卡「{title_prefix}」")
     win = txt[i : i + 900]
