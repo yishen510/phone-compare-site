@@ -147,7 +147,10 @@ for r in targets:
             errors.append(prefix + "auditStatus=verified 但资格/标志不齐全")
     elif is_press:
         # 媒体价档：硬件仍须官方核验，只有价格一项可以来自 ≥2 家媒体的一致报道
-        press = [f for f in fields if f.get("status") == "cross_checked_press_reports"]
+        # 2026-12-10 起新增「电商官方旗舰店 + 一家资讯源」档（用户授权放宽），
+        # 与「两家媒体一致」同属媒体价准入，但证据强度低一档，须在 auditNotes 里注明。
+        PRESS_STATUSES = {"cross_checked_press_reports", "cross_checked_retail_and_press"}
+        press = [f for f in fields if f.get("status") in PRESS_STATUSES]
         if len(press) != 1 or press[0].get("field") != "官方首发起售价":
             errors.append(prefix + "媒体价档只允许「官方首发起售价」一项使用媒体口径")
         else:

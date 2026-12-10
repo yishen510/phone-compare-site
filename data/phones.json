@@ -115189,52 +115189,54 @@
   "year": 2026,
   "type": "中端续航",
   "market": "中国大陆正式销售",
-  "display": "6.78 英寸 · 柔性AMOLED · 120Hz",
-  "chip": "骁龙4 Gen5",
-  "camera": "5000 万像素广角 + 200 万像素黑白；前置 5000 万像素",
-  "battery": "10000mAh",
-  "charging": "80W 有线",
-  "weight": "226g",
-  "storage": "8GB+128GB / 12GB+256GB / 12GB+512GB",
+  "display": "6.78 英寸 2772×1272",
+  "chip": "高通第五代骁龙®4移动平台",
+  "camera": "5000 万像素广角主摄 + 200 万像素黑白；前置 5000 万像素",
+  "battery": "10000mAh（典型值）",
+  "charging": "80W 有线快充",
+  "weight": "226克（乘风破浪）/224克（前橙似锦，远山黑）",
+  "storage": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
   "os": "ColorOS 16",
   "priceCN": 2199,
-  "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；8GB+128GB 版本 2199 元起",
+  "priceText": "首发价（8GB+128GB），非当前售价；官网参数页不列价格，按电商官方店 + 媒体一致口径标注",
   "selling": "中端价位机型，参数与参考报价见详情",
   "bestFor": [
    "续航",
    "日常全能"
   ],
-  "source": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-  "sourceName": "中关村在线参数页（第三方核验）",
-  "verified": false,
+  "source": "https://www.oppo.com/cn/smartphones/series-a/a7-pro-max/specs/",
+  "sourceName": "OPPO 中国官网 OPPO A7 Pro Max 参数页（渲染后读取）",
+  "verified": true,
   "launchMonth": "2026-08",
-  "launchDateDisplay": "2026年08月04日",
-  "priceType": "third_party_reference",
+  "launchDateDisplay": "2026年08月07日",
+  "priceType": "press_reported_launch",
   "livePrice": null,
   "livePriceStatus": "not_connected",
   "livePriceCheckedAt": null,
   "storageOptions": [
    "8GB+128GB",
+   "8GB+256GB",
    "12GB+256GB",
    "12GB+512GB"
   ],
   "chinaOfficial": true,
-  "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-  "announcementSource": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-  "priceSource": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-  "priceSourceName": "中关村在线商品页参考价",
+  "dataNote": "硬件七项取自 OPPO 官网参数页（渲染后逐条 token 校验）；官网参数页不列价格，起售价按「电商官方旗舰店常卖价 + 媒体一致数字」标注，属放宽档，证据强度低于两家媒体一致",
+  "announcementSource": "https://news.qq.com/rain/a/20260804A0EDDO00",
+  "priceSource": "https://news.qq.com/rain/a/20260804A0EDDO00",
+  "priceSourceName": "腾讯新闻 / 中关村在线比价页（放宽档）",
   "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
   "scoreMethod": "heuristic_preliminary",
   "quoteTargetStorage": "8GB+128GB",
   "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-  "auditStatus": "needs_parameter_price_audit",
+  "auditStatus": "verified_press_price",
   "auditNotes": [
-   "2026-10-29 新增机型：71 项参数（中关村在线，标题比对通过）",
-   "2026 年 8 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 2199~2999 元。",
-   "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+   "2026-12-10 OPPO 参数页渲染后逐条 token 校验（七项硬件官方核对）",
+   "2026-12-10 本条走放宽档：电商官方旗舰店 + 单一资讯源，弱于两家媒体一致；已在 evidenceText 写明店铺与媒体名",
+   "2026-12-10 腾讯稿档位标注有冲突（写 8GB+256GB 2699，实际 12GB+256GB 才是 2699，8GB+256GB 是 2599），只采信起售档 8GB+128GB = 2199，其余档位不标价",
+   "2026-12-10 搜索只能拿到 union-click.jd.com 推广跳转链，无干净 item.jd.com 商品页 URL，故第二条来源改用中关村在线比价页"
   ],
-  "priceAuditStatus": "source_present_needs_crosscheck",
-  "parameterAuditStatus": "partial",
+  "priceAuditStatus": "verified",
+  "parameterAuditStatus": "verified",
   "specSource": "https://detail.zol.com.cn/2173/2172971/param.shtml",
   "specSourceName": "中关村在线参数页（第三方核验）",
   "specFieldCount": 71,
@@ -115578,75 +115580,97 @@
   "fieldAudit": [
    {
     "field": "屏幕",
-    "value": "6.78 英寸 · 柔性AMOLED · 120Hz",
-    "valueAtAudit": "6.78 英寸 · 柔性AMOLED · 120Hz",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-    "evidenceText": "参数表/官方页：屏幕 6.78 英寸 · 柔性AMOLED · 120Hz",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "6.78 英寸 2772×1272",
+    "valueAtAudit": "6.78 英寸 2772×1272",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a7-pro-max/specs/",
+    "evidenceText": "参数页「显示」：6.78 英寸；FHD+ 2772×1272 像素。",
+    "note": "已核"
    },
    {
     "field": "处理器",
-    "value": "骁龙4 Gen5",
-    "valueAtAudit": "骁龙4 Gen5",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-    "evidenceText": "参数表/官方页：处理器 骁龙4 Gen5",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "高通第五代骁龙®4移动平台",
+    "valueAtAudit": "高通第五代骁龙®4移动平台",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a7-pro-max/specs/",
+    "evidenceText": "参数页「移动平台」：高通第五代骁龙®4移动平台，8 核心，最高主频 2.4GHz。",
+    "note": "已核"
    },
    {
     "field": "影像",
-    "value": "5000 万像素广角 + 200 万像素黑白；前置 5000 万像素",
-    "valueAtAudit": "5000 万像素广角 + 200 万像素黑白；前置 5000 万像素",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-    "evidenceText": "参数表/官方页：影像 5000 万像素广角 + 200 万像素黑白；前置 5000 万像素",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "5000 万像素广角主摄 + 200 万像素黑白；前置 5000 万像素",
+    "valueAtAudit": "5000 万像素广角主摄 + 200 万像素黑白；前置 5000 万像素",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a7-pro-max/specs/",
+    "evidenceText": "参数页「摄像头」：5000 万像素广角摄像头：f/1.8；200 万像素黑白摄像头：f/2.4；5000 万像素摄像头：f/2.0。",
+    "note": "已核"
    },
    {
     "field": "电池",
-    "value": "10000mAh",
-    "valueAtAudit": "10000mAh",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-    "evidenceText": "参数表/官方页：电池 10000mAh",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "10000mAh（典型值）",
+    "valueAtAudit": "10000mAh（典型值）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a7-pro-max/specs/",
+    "evidenceText": "参数页「电池容量」：10000 mAh/37.50 Wh（典型值）。",
+    "note": "已核"
    },
    {
     "field": "充电",
-    "value": "80W 有线",
-    "valueAtAudit": "80W 有线",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-    "evidenceText": "参数表/官方页：充电 80W 有线",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "80W 有线快充",
+    "valueAtAudit": "80W 有线快充",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a7-pro-max/specs/",
+    "evidenceText": "参数页「快速充电」：80 W 超级闪充。",
+    "note": "已核"
    },
    {
     "field": "重量",
-    "value": "226g",
-    "valueAtAudit": "226g",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-    "evidenceText": "参数表/官方页：重量 226g",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "226克（乘风破浪）/224克（前橙似锦，远山黑）",
+    "valueAtAudit": "226克（乘风破浪）/224克（前橙似锦，远山黑）",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a7-pro-max/specs/",
+    "evidenceText": "参数页「尺寸与重量」：约 226 克（乘风破浪）。",
+    "note": "已核"
    },
    {
     "field": "容量组合",
-    "value": "8GB+128GB",
-    "valueAtAudit": "8GB+128GB",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-    "evidenceText": "参数表/官方页：容量组合 8GB+128GB",
-    "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+    "value": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "valueAtAudit": "8GB+128GB / 8GB+256GB / 12GB+256GB / 12GB+512GB",
+    "status": "verified_official_page_reviewed",
+    "sourceUrl": "https://www.oppo.com/cn/smartphones/series-a/a7-pro-max/specs/",
+    "evidenceText": "参数页「存储」：8GB+128GB、8GB+256GB、12GB+256GB、12GB+512GB。",
+    "note": "已核"
    },
    {
     "field": "正式发布/开售日期",
-    "value": "2026年08月04日",
-    "valueAtAudit": "2026年08月04日",
-    "status": "cross_checked_secondary_source",
-    "sourceUrl": "https://detail.zol.com.cn/2173/2172971/param.shtml",
-    "evidenceText": "发布会/官网信息：2026年08月04日",
-    "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+    "value": "2026年8月4日发布、8月7日开售",
+    "valueAtAudit": "2026年8月4日发布、8月7日开售",
+    "status": "unverified_missing_or_insufficient_official_evidence",
+    "sourceUrl": "https://news.qq.com/rain/a/20260804A0EDDO00",
+    "evidenceText": "腾讯新闻写明 8 月 4 日发布、8 月 7 日十点开售；OPPO 参数页不列日期，按豁免处理。",
+    "note": "官方参数页无日期"
+   },
+   {
+    "field": "官方首发起售价",
+    "value": "¥2,199（8GB+128GB）",
+    "valueAtAudit": "¥2,199（8GB+128GB）",
+    "status": "cross_checked_retail_and_press",
+    "sourceUrls": [
+     "https://news.qq.com/rain/a/20260804A0EDDO00",
+     "https://detail.zol.com.cn/lens/index2173760.shtml"
+    ],
+    "evidenceText": "腾讯新闻：8GB+128GB 2199 元（同稿 8 月 7 日开售）；中关村在线比价页 8GB/128GB 标 ￥2199；京东「OPPO官方旗舰店」该档常卖价亦为 2199。三方数字一致。",
+    "note": "放宽档：电商官方店 + 一家资讯源"
+   }
+  ],
+  "eligibleForRanking": true,
+  "eligibleForRecommendation": true,
+  "fieldExemptions": [
+   {
+    "field": "正式发布/开售日期",
+    "reason": "OPPO 官网参数页不列上市与开售日期，媒体只报道到日、未提供官方到日口径，故按可豁免字段处理",
+    "decidedAt": "2026-12-10",
+    "decidedBy": "审计"
    }
   ]
  },
