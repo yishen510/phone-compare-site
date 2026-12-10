@@ -40,3 +40,4 @@ _jst/tmp/
 
 # 抓取中间产物（体积大、可重跑）
 _huawei_probe/
+p.html
