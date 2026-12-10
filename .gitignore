@@ -41,3 +41,9 @@ _jst/tmp/
 # 抓取中间产物（体积大、可重跑）
 _huawei_probe/
 p.html
+# 抓取临时文件（单字母/短名 scratch）
+/?.html
+/??.html
+/???.html
+/????.html
+/?????.html
