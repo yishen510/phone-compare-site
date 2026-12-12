@@ -1,0 +1,1010 @@
+{
+ "minPid": 2050000,
+ "count": 125,
+ "confirmed": [
+  {
+   "brand": "Honor",
+   "name": "Robot Phone",
+   "pid": 2174819,
+   "raw": "荣耀Robot Phone（16GB/1TB）钛合金灵巧云台，ARRI电影，YOYO机器人模式",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-robot-phone/"
+  },
+  {
+   "brand": "Samsung",
+   "name": "Galaxy Z Fold8 Ultra",
+   "pid": 2173065,
+   "raw": "三星Galaxy Z Fold8 Ultra(16GB/1TB)215g 4.1mm超轻薄，旗舰性能两亿影像，高亮超清大屏",
+   "verdict": "official_confirmed",
+   "url": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/"
+  },
+  {
+   "brand": "Samsung",
+   "name": "Galaxy Z Flip8",
+   "pid": 2173062,
+   "raw": "三星Galaxy Z Flip8(12GB/512GB)智能外屏，超轻薄掌心折叠，5000万像素",
+   "verdict": "official_confirmed",
+   "url": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/"
+  },
+  {
+   "brand": "Samsung",
+   "name": "Galaxy Z Fold8",
+   "pid": 2173060,
+   "raw": "三星Galaxy Z Fold8（16GB/1TB）第五代骁龙8至尊版，4:3宽幅内屏，4.5mm口袋便携",
+   "verdict": "official_confirmed",
+   "url": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/"
+  },
+  {
+   "brand": "Honor",
+   "name": "WIN Turbo",
+   "pid": 2167618,
+   "raw": "荣耀WIN Turbo(16GB/512GB)10000mAh青海湖电池， 荣耀鸿燕信号王，天玑8500竞速版芯片",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-win-turbo/"
+  },
+  {
+   "brand": "Honor",
+   "name": "600 Pro",
+   "pid": 2166091,
+   "raw": "荣耀600 Pro(16GB/512GB)2亿超清大底影像，三重星光幻彩设计，8600mAh青海湖大电池",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-600-pro/"
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "Pura X Max",
+   "pid": 2163927,
+   "raw": "华为Pura X Max(16GB/1TB/典藏版)双面阔型屏，AI 灵感妙创，小艺伴随式 AI",
+   "verdict": "official_confirmed",
+   "url": "https://consumer.huawei.com/cn/phones/pura-x-max/"
+  },
+  {
+   "brand": "Honor",
+   "name": "Magic8 Pro Air",
+   "pid": 2154912,
+   "raw": "荣耀Magic8 Pro Air(16GB/1TB)Pro 级影像旗舰级三摄，青海湖电池，天玑9500芯片",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-magic8-pro-air/"
+  },
+  {
+   "brand": "Honor",
+   "name": "WIN RT",
+   "pid": 2152410,
+   "raw": "荣耀WIN RT(16GB/1TB)骁龙8至尊旗舰芯，10000mAh青海湖电池，荣耀AI绿洲护眼电竞屏",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-win-rt/"
+  },
+  {
+   "brand": "vivo",
+   "name": "S50 Pro mini",
+   "pid": 2150594,
+   "raw": "vivo S50 Pro mini(16GB/512GB)长焦Live神器，高通第五代骁龙 8，超声波指纹 2.0",
+   "verdict": "official_confirmed",
+   "url": "https://www.vivo.com.cn/vivo/s50promini/param"
+  },
+  {
+   "brand": "Honor",
+   "name": "Magic V Flip2 高定款",
+   "pid": 2139082,
+   "raw": "荣耀Magic V Flip2 高定款（16GB+1TB）2亿超清写真自拍，5500mAh青海湖电池，4英寸大外屏",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-magic-v-flip2/"
+  },
+  {
+   "brand": "Honor",
+   "name": "Magic V Flip2",
+   "pid": 2139066,
+   "raw": "荣耀Magic V Flip2（12GB+1TB）2亿超清写真自拍，5500mAh青海湖电池，4英寸大外屏",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-magic-v-flip2/"
+  },
+  {
+   "brand": "Honor",
+   "name": "X60 GT",
+   "pid": 2129710,
+   "raw": "荣耀X60 GT（16GB/512GB）骁龙旗舰芯片，荣耀绿洲护眼屏，6300mAh青海湖电池",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-x60-gt/"
+  },
+  {
+   "brand": "vivo",
+   "name": "Y300 GT",
+   "pid": 2128161,
+   "raw": "vivo Y300 GT(12GB/512GB)7620mAh超薄蓝海电池，天玑8400满血版，军工级耐用品质",
+   "verdict": "official_confirmed",
+   "url": "https://www.vivo.com.cn/vivo/y300gt/param"
+  },
+  {
+   "brand": "Honor",
+   "name": "Power",
+   "pid": 2126000,
+   "raw": "荣耀Power(12GB/512GB)8000mAh青海湖电池，荣耀自研C1+通讯芯片，十面抗摔 ",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-power/"
+  },
+  {
+   "brand": "vivo",
+   "name": "Y300 Pro+",
+   "pid": 2124716,
+   "raw": "vivo Y300 Pro+(12GB/512GB)7300mAh超薄蓝海电池，超耐用金刚磐石架构，高效强芯第三代骁龙7s",
+   "verdict": "official_confirmed",
+   "url": "https://www.vivo.com.cn/vivo/y300proplus/param"
+  },
+  {
+   "brand": "Honor",
+   "name": "GT",
+   "pid": 2116593,
+   "raw": "荣耀GT(16GB/256GB)第三代骁龙8，绿洲护眼屏，荣耀幻影引擎",
+   "verdict": "official_confirmed",
+   "url": "https://www.honor.com/cn/phones/honor-gt/"
+  },
+  {
+   "brand": "vivo",
+   "name": "S18 Pro",
+   "pid": 2105718,
+   "raw": "vivo S18 Pro （12GB/512GB）天玑9200+,影棚级柔光环,超薄蓝海电池 ",
+   "verdict": "official_confirmed",
+   "url": "https://www.vivo.com.cn/vivo/s18pro/param"
+  },
+  {
+   "brand": "vivo",
+   "name": "Y300 Pro",
+   "pid": 2105044,
+   "raw": "vivo Y300 Pro(12GB/512GB)6500mAh超薄蓝海电池+80W，全等深微四曲屏，SGS五星抗摔认证",
+   "verdict": "official_confirmed",
+   "url": "https://www.vivo.com.cn/vivo/y300pro/param"
+  },
+  {
+   "brand": "vivo",
+   "name": "Y37 Pro",
+   "pid": 2103755,
+   "raw": "vivo Y37 Pro(8GB/256GB)",
+   "verdict": "official_confirmed",
+   "url": "https://www.vivo.com.cn/vivo/y37pro/param"
+  }
+ ],
+ "pageOnly": [
+  {
+   "brand": "Xiaomi",
+   "name": "K100狂暴双芯",
+   "pid": 2181679,
+   "raw": "Redmi K100狂暴双芯，10000mAh小米金沙江电池，165Hz高刷电竞屏",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/k100/"
+  },
+  {
+   "brand": "OPPO",
+   "name": "Find X10 E",
+   "pid": 2178471,
+   "raw": "OPPO Find X10 E(16GB/512GB)天玑9500s，哈苏超清影像系统，7025mAh冰川电池",
+   "verdict": "official_page_only",
+   "url": "https://www.oppo.com/cn/smartphones/series-find-x/find-x10-e/specs/"
+  },
+  {
+   "brand": "iQOO",
+   "name": "Neo11 至尊版",
+   "pid": 2175417,
+   "raw": "iQOO Neo11 至尊版(16GB/512GB)新一代2K护眼超冠屏，9100mAh蓝海大电池，天玑9500M",
+   "verdict": "official_page_only",
+   "url": "https://www.vivo.com.cn/vivo/neo11/param"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "K90至尊版",
+   "pid": 2170819,
+   "raw": "Redmi K90至尊版（12GB/256GB）骁龙8至尊版，165Hz高刷电竞屏，AI 游戏独显",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/k90/"
+  },
+  {
+   "brand": "vivo",
+   "name": "S50t",
+   "pid": 2167622,
+   "raw": "vivo S50t(16GB/512GB)长焦Live神器，高通第三代骁龙 8s，湿手秒开超声波指纹 2.0",
+   "verdict": "official_page_only",
+   "url": "https://www.vivo.com.cn/vivo/s50t/param"
+  },
+  {
+   "brand": "OPPO",
+   "name": "Reno16 Pro",
+   "pid": 2167300,
+   "raw": "OPPO Reno16 Pro(16GB/512GB)2亿超清云台主摄，实况随心贴，AI 一键闪记",
+   "verdict": "official_page_only",
+   "url": "https://www.oppo.com/cn/smartphones/series-reno/reno16-pro/specs/"
+  },
+  {
+   "brand": "OPPO",
+   "name": "K15 Pro",
+   "pid": 2161711,
+   "raw": "OPPO K15 Pro(12GB/512GB)IPX9满级防水 ，7500mAh大电池 ，5000万像素",
+   "verdict": "official_page_only",
+   "url": "https://www.oppo.com/cn/smartphones/series-k/k15-pro/specs/"
+  },
+  {
+   "brand": "iQOO",
+   "name": "Z11 Turbo",
+   "pid": 2154430,
+   "raw": "iQOO Z11 Turbo(16GB/1TB)骁龙8Gen5，自研电竞芯片Q2，2亿大底超级主摄 ",
+   "verdict": "official_page_only",
+   "url": "https://www.vivo.com.cn/vivo/z11turbo/param"
+  },
+  {
+   "brand": "OPPO",
+   "name": "Reno15 Pro",
+   "pid": 2147424,
+   "raw": "OPPO Reno15 Pro(16GB/1TB)天玑8450，2亿像素超清影像，出圈实况",
+   "verdict": "official_page_only",
+   "url": "https://www.oppo.com/cn/smartphones/series-reno/reno15-pro/specs/"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Note 15 Pro+",
+   "pid": 2139064,
+   "raw": "Redmi Note 15 Pro+(16GB/512GB)真抗摔，真防水，长续航",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/note-15-pro-plus/"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "K80至尊版",
+   "pid": 2131613,
+   "raw": "Redmi  K80至尊版(16GB/1TB)天玑9400+，独显芯片 D2，3D 冰封循环冷泵",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/k80/"
+  },
+  {
+   "brand": "OnePlus",
+   "name": "Ace 5 至尊版",
+   "pid": 2128561,
+   "raw": "一加Ace 5 至尊版(16GB/1TB)天玑9400+旗舰芯，风驰游戏内核，144Hz电竞高刷屏",
+   "verdict": "official_page_only",
+   "url": "https://www.oneplus.com/cn/ace-5/specs"
+  },
+  {
+   "brand": "iQOO",
+   "name": "Neo10 Pro+",
+   "pid": 2128454,
+   "raw": "iQOO Neo10 Pro+（16GB/1TB）骁龙8至尊版，2K Q10珠峰屏，自研电竞芯片Q2",
+   "verdict": "official_page_only",
+   "url": "https://www.vivo.com.cn/vivo/neo10proplus/param"
+  },
+  {
+   "brand": "iQOO",
+   "name": "Z10 Turbo",
+   "pid": 2126968,
+   "raw": "iQOO Z10 Turbo(16GB/512GB)天玑8400满血版 ，7620mAh超薄蓝海电池，144Hz护眼屏",
+   "verdict": "official_page_only",
+   "url": "https://www.vivo.com.cn/vivo/z10turbo/param"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Turbo 4 Pro",
+   "pid": 2126620,
+   "raw": "Redmi Turbo 4 Pro(16GB/512GB/哈利·波特版)第四代骁龙 8s，双环路3D冰封散热，6.83英寸极窄边大屏",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/turbo-4-pro/"
+  },
+  {
+   "brand": "OPPO",
+   "name": "K12s",
+   "pid": 2126310,
+   "raw": "OPPO K12s(12GB/512GB)7000mAh五年长寿大电池，80W超级闪充，5G AI",
+   "verdict": "official_page_only",
+   "url": "https://www.oppo.com/cn/smartphones/series-k/k12s/specs/"
+  },
+  {
+   "brand": "OPPO",
+   "name": "A5 Pro",
+   "pid": 2116747,
+   "raw": "OPPO A5 Pro(12GB/512GB) 满级防水2.0，耐用大电池，天玑7300",
+   "verdict": "official_page_only",
+   "url": "https://www.oppo.com/cn/smartphones/series-a/a5-pro/specs/"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Note 14 Pro",
+   "pid": 2108938,
+   "raw": "Redmi  Note 14 Pro(12GB/512GB)IP68防尘防水，固态电解质电池，高光护眼屏",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/note-14-pro/"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Note 14 Pro+",
+   "pid": 2108934,
+   "raw": "Redmi Note 14 Pro+(16GB/512GB)金刚架构，大猩猩玻璃，IP68防尘防水",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/note-14-pro-plus/"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "14T Pro",
+   "pid": 2106120,
+   "raw": "小米14T Pro",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/14t-pro/"
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "14T",
+   "pid": 2106119,
+   "raw": "小米14T",
+   "verdict": "official_page_only",
+   "url": "https://www.mi.com/product/14t/"
+  },
+  {
+   "brand": "OPPO",
+   "name": "A3x",
+   "pid": 2102537,
+   "raw": "OPPO A3x(8GB/512GB)超抗摔金刚石架构，超亮阳光屏，45W超级闪充",
+   "verdict": "official_page_only",
+   "url": "https://www.oppo.com/cn/smartphones/series-a/a3x/specs/"
+  },
+  {
+   "brand": "OPPO",
+   "name": "A3 活力版",
+   "pid": 2101047,
+   "raw": "OPPO A3 活力版(12GB/512GB)天玑6300，超抗摔金刚石架构，生活防水溅",
+   "verdict": "official_page_only",
+   "url": "https://www.oppo.com/cn/smartphones/series-a/a3/specs/"
+  },
+  {
+   "brand": "vivo",
+   "name": "Y37 5G版",
+   "pid": 2099548,
+   "raw": "vivo Y37 5G版(12GB/256GB)灵动外观，5000mAh电池，90Hz高亮护眼屏",
+   "verdict": "official_page_only",
+   "url": "https://www.vivo.com.cn/vivo/y375g/param"
+  },
+  {
+   "brand": "iQOO",
+   "name": "Neo9S Pro+",
+   "pid": 2081480,
+   "raw": "iQOO Neo9S Pro+(16GB/1TB)第三代骁龙8 旗舰芯，自研电竞芯片 Q1，超声波3D指纹",
+   "verdict": "official_page_only",
+   "url": "https://www.vivo.com.cn/vivo/neo9sproplus/param"
+  }
+ ],
+ "notFound": [
+  {
+   "brand": "HUAWEI",
+   "name": "Pura 90 Plus",
+   "pid": 2181818,
+   "raw": "华为Pura 90 Plus(12GB/1TB)等深四曲屏，一英寸超大底主摄，全新鸿蒙操作系统 7",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "STEPX Neo 先行版",
+   "pid": 2180524,
+   "raw": "STEPX Neo 先行版（16GB/256GB）第五代骁龙8，1.5K OLED全面屏，AI智能体",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "nova 16 Pro",
+   "pid": 2179281,
+   "raw": "华为nova 16 Pro（12GB/256GB/泡泡玛特Hirono小野联名款）",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Samsung",
+   "name": "Galaxy S26 FE",
+   "pid": 2176189,
+   "raw": "三星Galaxy S26 FE（8GB/256GB）Exynos 2500处理器，Dynamic AMOLED 2X屏幕，Galaxy AI",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "亮见SJ-LJ02",
+   "pid": 2169032,
+   "raw": "亮见SJ-LJ02（4GB/64GB）紫光展锐T606，超级续航，高防护",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "nova 16 Ultra",
+   "pid": 2167871,
+   "raw": "华为nova 16 Ultra（12GB/512GB）2亿红枫影像，麒麟9010S芯片，7000mAh巨鲸电池",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "razr 70 Ultra",
+   "pid": 2166780,
+   "raw": "Moto razr 70 Ultra（16GB/1TB）AI掌镜，前后三5000万超清镜头，第七代折叠屏",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "联想拯救者手机 Y70 新一代",
+   "pid": 2166717,
+   "raw": "联想拯救者手机 Y70 新一代(16GB/1TB)掌心玩端游，2K猎速电竞屏，乾坤液金散热 掌心玩端游，2K猎速电竞屏，乾坤液金散热 ",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "Razr Fold",
+   "pid": 2166714,
+   "raw": "Moto Razr Fold（16GB/512GB/2026FIFA世界杯鎏金限定版）口袋AI笔记本，一爪跨全端，万事AI接管",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "nubia",
+   "name": "红魔11S Pro",
+   "pid": 2165516,
+   "raw": "努比亚红魔11S Pro（12GB/256GB）第五代骁龙8至尊领先版，新思触控芯片，悟空屏2.0",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "Pura 90超轻薄长续航",
+   "pid": 2162693,
+   "raw": "华为Pura 90超轻薄长续航，AI 智拍，红枫影像",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "畅享90 Plus 256GB",
+   "pid": 2161469,
+   "raw": "华为畅享90 Plus 256GB",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "Mate 80 Pro Max 风驰版",
+   "pid": 2161459,
+   "raw": "HUAWEI Mate 80 Pro Max 风驰版(16GB/1TB)麒麟9030 Pro芯片，风驰散热架构，超空间内存技术",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "g100s",
+   "pid": 2161457,
+   "raw": "Moto g100s(8GB/256GB)千元小钢炮，护眼强续航，多功能NFC",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "g100",
+   "pid": 2161455,
+   "raw": "Moto g100(12GB/256GB)7000mAh星海电池，高通骁龙7系，多摄多能",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "畅享90 Plus 128GB",
+   "pid": 2160695,
+   "raw": "华为畅享90 Plus 128GB",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "X70 Air Pro",
+   "pid": 2155046,
+   "raw": "Moto X70 Air Pro(16GB/1TB)轻薄最强AI影像，双8K AI云台影像，清晰防抖新标准",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Honor",
+   "name": "Magic8 RSR保时捷设计",
+   "pid": 2154914,
+   "raw": "荣耀Magic8 RSR保时捷设计(24GB/1TB)第五代骁龙8至尊版，保时捷设计，2亿超夜神长焦",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "nova 15 Ultra",
+   "pid": 2151925,
+   "raw": "华为nova 15 Ultra（1TB）麒麟9系芯片，前后红枫影像，鸿蒙AI",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "WIKO",
+   "name": "X70",
+   "pid": 2146211,
+   "raw": "WIKO X70(12GB/512GB)昆仑品质，一键北斗鸿蒙，AI智慧助手",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "X70 Air",
+   "pid": 2145871,
+   "raw": "Moto X70 Air(12GB/512GB)超轻薄直屏，多面耐摔，强力抗水",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Maimang",
+   "name": "40",
+   "pid": 2145487,
+   "raw": "麦芒40(12GB/512GB)一键AI，智慧通话助手，6100mAh长续航",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "OPPO",
+   "name": "K13s",
+   "pid": 2145350,
+   "raw": "OPPO K13s（12GB/512GB）第三代骁龙7，山海通信增强芯片，超流畅ColorOS 15",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "nubia",
+   "name": "红魔11Pro",
+   "pid": 2144838,
+   "raw": "努比亚红魔11Pro（16GB+512GB）第五代骁龙8至尊版，新思触控芯片，悟空屏2.0",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "nova Flip S 512GB SGS 120万次弯折耐久认证",
+   "pid": 2144837,
+   "raw": "HUAWEI nova Flip S 512GB SGS 120万次弯折耐久认证，鸿蒙AI趣玩，后置5000万悬停自拍",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "nova Flip S 256GB SGS 120万次弯折耐久认证",
+   "pid": 2144836,
+   "raw": "HUAWEI nova Flip S 256GB SGS 120万次弯折耐久认证，鸿蒙AI趣玩，后置5000万悬停自拍",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "realme",
+   "name": "14 Pro",
+   "pid": 2142215,
+   "raw": "真我14 Pro(16GB/512GB)天玑7300，IMX882主摄，IP66满级防水",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "realme",
+   "name": "15T",
+   "pid": 2142210,
+   "raw": "真我15T（12GB+512GB）前后5000万超清拍照，7000mAh泰坦电池，4000nits阳光屏",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "realme",
+   "name": "14",
+   "pid": 2142194,
+   "raw": "真我14（16GB/512GB）航空跑道设计120Hz，电竞直屏6000mAh，泰坦电池IP69",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "realme",
+   "name": "15 Pro",
+   "pid": 2142185,
+   "raw": "真我15 Pro（16GB+512GB）前后5000万超清三摄，7000mAh泰坦电池，144Hz天际屏",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "realme",
+   "name": "15",
+   "pid": 2142183,
+   "raw": "真我15（16GB/256GB）前后5000万超清拍照，7000mAh泰坦电池，IP69满级防水",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "OPPO",
+   "name": "A6 GT",
+   "pid": 2141543,
+   "raw": "OPPO A6 GT(12GB/512GB)IP69防水，超抗摔金刚石架构，第三代高通骁龙7",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "Mate XTs 非凡大师",
+   "pid": 2140609,
+   "raw": "华为Mate XTs 非凡大师（16GB/1TB）三折叠大屏，鸿蒙大屏AI，红枫原色影像",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "WIKO",
+   "name": "Hi畅享 80 Pro",
+   "pid": 2133443,
+   "raw": "WIKO Hi畅享 80 Pro （12GB/512GB）OLED臻彩护眼屏，鸿蒙AI智慧助手，6100mAh巨鲸续航",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "g100 Pro",
+   "pid": 2132743,
+   "raw": "Moto g100 Pro(12GB/512GB)6720mAh大电池强续航，杜比双扬1.5K高刷超清屏，湿手触控防水防污",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "朵唯R17Pro",
+   "pid": 2128416,
+   "raw": "朵唯R17Pro(4GB/64GB)3.5英寸大屏，扫码支付，可微信",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "朵唯Q99 32GB内存视频通话",
+   "pid": 2128217,
+   "raw": "朵唯Q99 32GB内存视频通话，GPS定位，扫码支付",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "朵唯Q99 旗舰版视频通话",
+   "pid": 2128216,
+   "raw": "朵唯Q99 旗舰版视频通话，GPS定位，扫码支付",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "朵唯W8 4G全网通精准定位",
+   "pid": 2128211,
+   "raw": "朵唯W8 4G全网通精准定位，上课免打扰，没有游戏",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "朵唯W8 移动版精准定位",
+   "pid": 2128210,
+   "raw": "朵唯W8 移动版精准定位，上课免打扰，没有游戏",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "朵唯V114G全网通",
+   "pid": 2128208,
+   "raw": "朵唯V114G全网通，无游戏，精准定位",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "索尼移动Xperia 1 VII",
+   "pid": 2127923,
+   "raw": "索尼移动Xperia 1 VII（16GB/512GB）",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "WIKO",
+   "name": "Hi畅享 80S",
+   "pid": 2127547,
+   "raw": "WIKO Hi畅享 80S(8GB/256GB)5G鸿蒙生态手机，双五星耐摔防水，22.5W快充",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "WIKO",
+   "name": "Hi畅享 80",
+   "pid": 2127543,
+   "raw": "WIKO Hi畅享 80(8GB/512GB)鸿蒙安全守护，双五星耐摔防水，6.56 英寸轻巧护眼直屏",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "razr 60 pro",
+   "pid": 2127508,
+   "raw": "Moto razr 60 pro(12GB/512GB)快充强劲续航，索尼五千万影像系统，DXO金标认证超长续航",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "razr 60 Ultra",
+   "pid": 2127504,
+   "raw": "Moto razr 60 Ultra(16GB/1TB)4英寸大外屏，第六代折叠屏，30W无线充",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "edge 60s",
+   "pid": 2127501,
+   "raw": "Moto edge 60s （12GB/512GB）1.5K护眼柔性屏，悬浮四曲机身，天禧个人超级智能体",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "edge 60",
+   "pid": 2127499,
+   "raw": "Moto edge 60（12GB/512GB）1.5K超分辨率护眼，天禧个人超级智能体，5000万超清前摄",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "edge 60 Pro",
+   "pid": 2127497,
+   "raw": "Moto edge 60 Pro（12GB/512GB）索尼5000万影像系统，悬浮四曲机身，全生态直觉交互",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "天语i16 mini",
+   "pid": 2127196,
+   "raw": "天语i16 mini(8核/64GB)4.5英寸高清屏，大内存，面部识别",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "天语Y9",
+   "pid": 2127193,
+   "raw": "天语Y9(8GB/256GB)水滴屏，八核处理器，1300万像素",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "金立G320超长待机",
+   "pid": 2126883,
+   "raw": "金立G320超长待机，独立大按键，大字大音量",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "金立X18promax",
+   "pid": 2126882,
+   "raw": "金立X18promax(4GB/256GB)256GB大内存，8核处理器，AI人脸识别秒解锁",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "金立G510",
+   "pid": 2126876,
+   "raw": "金立G510",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Coolpad",
+   "name": "锋尚 60pro",
+   "pid": 2126872,
+   "raw": "酷派锋尚 60pro(4GB/256GB)疾速八核处理器，6.5英寸高清大屏，4400mAh大电池",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "Mate 70 Pro 优享版",
+   "pid": 2124214,
+   "raw": "华为Mate 70 Pro 优享版(12GB/1TB)鸿蒙AI，红枫原色影像，超可靠玄武架构",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Honor",
+   "name": "Magic7 RSR",
+   "pid": 2116749,
+   "raw": "荣耀Magic7 RSR(24GB/1TB)2亿超感光潜望长焦，骁龙8至尊版，双卫星通信",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "OPPO",
+   "name": "Reno 13",
+   "pid": 2115084,
+   "raw": "OPPO Reno 13(16GB/1TB)AI实况照，IP69防水，双芯抢网",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "ASUS",
+   "name": "游戏手机9 Pro",
+   "pid": 2114499,
+   "raw": "ROG 游戏手机9 Pro(24GB/1TB)光显矩阵屏，185Hz高刷，SoC中置架构",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "ASUS",
+   "name": "游戏手机9",
+   "pid": 2114497,
+   "raw": "ROG 游戏手机9(12GB/512GB)光显矩阵屏，185Hz高刷，SoC中置架构",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "nubia",
+   "name": "红魔10 Pro+",
+   "pid": 2113579,
+   "raw": "努比亚红魔10 Pro+(16GB+512GB/氘锋透明银翼)骁龙8至尊版，144Hz屏下前摄，7050mAh电池",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "g75",
+   "pid": 2112007,
+   "raw": "Moto g75(8GB/256GB)护眼大屏，抗冻耐摔，第三代骁龙6",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "ZTE",
+   "name": "畅行60 Plus",
+   "pid": 2111998,
+   "raw": "中兴畅行60 Plus(8GB/128GB)八核国产芯，护眼大屏，双面玻璃机身",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "nova 13 Pro",
+   "pid": 2111328,
+   "raw": "HUAWEI nova 13 Pro（1TB）前后多焦段人像，AI修图，北斗卫星图片信息",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "g55",
+   "pid": 2110093,
+   "raw": "Moto g55(8GB/256GB)抗疲劳大屏，光学防抖影像，应用6开",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "realme",
+   "name": "13",
+   "pid": 2105895,
+   "raw": "真我13(12GB/512GB)大容量电池，电竞护眼屏，生活防水",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "WIKO",
+   "name": "Hi畅享 70m",
+   "pid": 2105894,
+   "raw": "WIKO Hi畅享 70m(8GB/256GB)鸿蒙安全守护，超能续航，超大存储",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "WIKO",
+   "name": "Hi畅享 70",
+   "pid": 2105891,
+   "raw": "WIKO Hi畅享 70(8GB/256GB)鸿蒙安全守护，星环美学设计，长续航电池",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "Google Pixel 9 Pro Fold",
+   "pid": 2105889,
+   "raw": "Google Pixel 9 Pro Fold(16GB/512GB)Tensor G4，防刮耐用，安卓14",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "Google Pixel 9",
+   "pid": 2105887,
+   "raw": "Google Pixel 9(12GB/256GB)Tensor G4，后置双摄，安卓14",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "Google Pixel 9 Pro XL",
+   "pid": 2105885,
+   "raw": "Google Pixel 9 Pro XL(16GB/1TB)Tensor G4，后置3摄，安卓14",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "razr 50 Ultra",
+   "pid": 2105806,
+   "raw": "Moto razr 50 Ultra(16GB/1TB)无界AI大屏，潘通色彩定制，新五代星轨转轴",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "Mate XT 非凡大师",
+   "pid": 2105552,
+   "raw": "华为Mate XT 非凡大师(16GB/256GB)全球首个三折叠屏手机，10.2 英寸，首发十档可变光圈折暨影像",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "其他",
+   "name": "HMD Barbie Phone",
+   "pid": 2105039,
+   "raw": "HMD Barbie Phone",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "Motorola",
+   "name": "S50",
+   "pid": 2104957,
+   "raw": "Moto S50(12GB/512GB)天玑 7300，68W 快充，6.36英寸OLED屏幕",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "realme",
+   "name": "13 Pro",
+   "pid": 2104770,
+   "raw": "真我13 Pro(12GB/256GB)天玑7300，电竞护眼直屏，80W智慧闪充",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "nova Flip 1TB6.88mm轻薄可靠",
+   "pid": 2101568,
+   "raw": "华为nova Flip 1TB6.88mm轻薄可靠，鸿蒙AI趣玩，后置5000万悬停自拍",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "nova Flip 512GB6.88mm轻薄可靠",
+   "pid": 2101567,
+   "raw": "华为nova Flip 512GB6.88mm轻薄可靠，鸿蒙AI趣玩，后置5000万悬停自拍",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "HUAWEI",
+   "name": "novaFlip6.88mm轻薄可靠",
+   "pid": 2100886,
+   "raw": "华为novaFlip6.88mm轻薄可靠，鸿蒙AI趣玩，后置5000万悬停自拍",
+   "verdict": "not_found",
+   "url": ""
+  },
+  {
+   "brand": "ASUS",
+   "name": "8",
+   "pid": 2085289,
+   "raw": "ROG 8(12GB/256GB/QQ飞车手游定制限量版)骁龙8Gen3，矩阵式液冷散热8.0，QQ飞车手游定制限量版",
+   "verdict": "not_found",
+   "url": ""
+  }
+ ]
+}
