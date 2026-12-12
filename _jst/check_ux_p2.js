@@ -93,33 +93,54 @@ function makeDom(opts = {}) {
   console.log('\n② 详情加载失败与重试');
   {
     const dom = makeDom();
-    await sleep(2300);
-    const { window } = dom, doc = window.document;
-    window.__failDetail = true;                     // 先让所有详情请求失败
+    const w = dom.window, doc = w.document;
+    const settle = async () => {
+      for (let i = 0; i < 400; i++) {
+        const g = doc.getElementById('phoneGrid');
+        if (g && g.dataset.painting === '0') return;
+        await sleep(20);
+      }
+    };
+    for (let i = 0; i < 60; i++) {
+      if (doc.querySelector('#phoneGrid [data-detail]')) break;
+      await sleep(200);
+    }
+    await settle();
 
-    /* 榜单初始化会预取过审机型的规格，这些机器再打开不会发请求。
-       要验"请求失败→重试"，得挑一台没被预取过的（非过审机型）。 */
-    const gatedIds = new Set((window.PHONE_DATA || [])
-      .filter(p => window.PhoneEligibility && window.PhoneEligibility.modelPassed(p))
+    /* 榜单初始化会预取「已过审」机型的规格，这些机器再打开不会发请求。
+       2026-12-12 改：别再从首屏卡片里挑 —— 首屏 24 张现在全是已过审机型（被预取过），
+       挑谁都不会发请求，测试就失效了。改成从 PHONE_DATA 里直接取一台未过审的，
+       用搜索框把它筛出来再点。 */
+    const gated = new Set((w.PHONE_DATA || [])
+      .filter(p => w.PhoneEligibility && w.PhoneEligibility.modelPassed(p))
       .map(p => p.id));
-    const cards = [...doc.querySelectorAll('#phoneGrid [data-detail]')];
-    const first = cards.find(el => !gatedIds.has(el.getAttribute('data-detail'))) || cards[0];
-    const id = first.getAttribute('data-detail');
-    first.click();
+    const target = (w.PHONE_DATA || []).find(p => !gated.has(p.id) && p.name);
+    ok(!!target, '库里有未过审机型可作弱网样本', target ? target.name : '—');
+
+    const si = doc.getElementById('searchInput');
+    si.value = target.name;
+    si.dispatchEvent(new w.Event('input', { bubbles: true }));
+    await sleep(350); await settle();
+
+    const id = target.id;
+    const card = doc.querySelector(`#phoneGrid [data-detail="${id}"]`);
+    ok(!!card, '搜索能定位到该机型卡片', target.name);
+    w.__failDetail = true;                          // 先让详情请求失败
+    card.click();
     await sleep(900);
 
     const modal = doc.getElementById('detailModal');
     ok(modal && !modal.hidden, '弱网下详情仍能打开（不卡死）');
     const retry = modal.querySelector('[data-dl-retry]');
-    ok(!!retry, '出现「重新载入规格」按钮');
+    ok(!!retry, '出现「重新载入规格」按钮', id);
 
-    window.__failDetail = false;                    // 网络恢复
-    retry.click();
+    w.__failDetail = false;                         // 网络恢复
+    if (retry) retry.click();
     await sleep(900);
     const groups = doc.querySelectorAll('#detailModal .spec-group').length;
     ok(groups > 0, '点重试后规格成功渲染', `${groups} 组`);
     ok(!doc.querySelector('#detailModal [data-dl-retry]'), '成功后重试按钮消失', id);
-    dom.window.close();
+    w.close();
   }
 
   /* ================= ③ 弹层焦点 ================= */
