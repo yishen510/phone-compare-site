@@ -47,3 +47,8 @@ p.html
 /???.html
 /????.html
 /?????.html
+
+# 抓取临时 HTML：只保留站点自身两个页面
+/*.html
+!/index.html
+!/phone-compare-demo.html
