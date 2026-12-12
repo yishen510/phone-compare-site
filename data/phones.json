@@ -51995,29 +51995,28 @@
     "brand": "Samsung",
     "name": "三星 Galaxy S25 Edge",
     "year": 2025,
-    "type": "全能旗舰",
+    "type": "超薄旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.7 英寸（直角）/ 6.5 英寸（圆角）",
-    "chip": "骁龙 8 至尊版 for Galaxy",
-    "camera": "2 亿像素主摄 + 1200 万像素超广角",
+    "display": "6.7 英寸（直角）/ 6.5 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
+    "chip": "骁龙8至尊版（for Galaxy）",
+    "camera": "后置 2 亿像素（F1.7，OIS）+ 1200 万像素（F2.2）；前置 1200 万像素（F2.2）；8K 30fps 视频",
     "battery": "3900mAh（典型值）",
-    "charging": "25W 有线 / 无线充电",
+    "charging": "官方未列（三星中国规格页与发布稿均不含充电功率）",
     "weight": "163g",
     "storage": "12GB+256GB / 12GB+512GB",
-    "os": "Android / One UI 7",
+    "os": "Android（三星 One UI）",
     "priceCN": 7999,
-    "priceText": "官方起售价（非当前售价）",
-    "selling": "5.8mm 级超薄机身，主打轻薄手感",
+    "priceText": "官方建议零售价（12GB+256GB），非当前售价",
+    "selling": "三星超薄旗舰（5.8mm / 163g）",
     "bestFor": [
-      "拍照视频",
-      "日常全能",
-      "小屏手感"
+      "轻薄便携",
+      "拍照视频"
     ],
-    "source": "https://www.samsung.com.cn/",
-    "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-    "verified": false,
+    "source": "https://www.samsung.com.cn/smartphones/galaxy-s25-edge/specs/",
+    "sourceName": "三星中国官网规格页",
+    "verified": true,
     "launchMonth": "2025-05",
-    "launchDateDisplay": "2025年05月",
+    "launchDateDisplay": "2025年5月23日 0 时开售（官网发布稿）",
     "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
@@ -52027,15 +52026,15 @@
       "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
-    "announcementSource": "https://www.samsung.com.cn/",
-    "priceSource": "https://support-cn.samsung.com.cn/campaign/event/psg/2025/promotion/july/index.html",
-    "priceSourceName": "三星电子中国官方活动页（厂商建议零售价价目）",
+    "dataNote": "屏幕/影像/电池/重量/容量组合取自三星中国官网规格页；处理器、发布日期与「建议零售价」取自三星中国发布稿（samsung.com.cn/news/product/galaxy-s25-edge/），两处均在厂商自有域名。充电功率官方未列，按可豁免字段处理。",
+    "announcementSource": "https://www.samsung.com.cn/news/product/galaxy-s25-edge/",
+    "priceSource": "https://www.samsung.com.cn/news/product/galaxy-s25-edge/",
+    "priceSourceName": "三星中国发布稿（「建议零售价」）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-31 修正电池写法：3900 mAh（典型值） → 3900mAh（典型值）（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：163 g → 163g（统一重量单位与空格写法（数值不变））",
@@ -52044,63 +52043,93 @@
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
       "2026-10-20 回填官方首发价：7999元（12GB+256GB）（官网核验）",
       "2026-10-21 自动补录完整参数：10 组 / 58 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 58 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 58 项（中关村在线参数页（第三方核验））",
+      "2026-12-12 屏幕/影像/电池/重量/容量组合对照三星中国规格页；处理器与价格取同站发布稿原文（骁龙8至尊版 for Galaxy、建议零售价 7999/8999）",
+      "2026-12-12 三星这条线此前判定「规格页只有主频无芯片」——补上发布稿后芯片与价格都是官方口径；充电功率官方确实不列，走豁免"
     ],
     "priceAuditStatus": "verified",
-    "parameterAuditStatus": "partial",
+    "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.7 英寸（直角）/ 6.5 英寸（圆角）",
+        "value": "6.7 英寸（直角）/ 6.5 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
+        "valueAtAudit": "6.7 英寸（直角）/ 6.5 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-edge/specs/",
-        "evidenceText": "官方规格页明确列出：6.7 英寸（直角）/ 6.5 英寸（圆角）。",
-        "valueAtAudit": "6.7 英寸（直角）/ 6.5 英寸（圆角）",
-        "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
+        "evidenceText": "6.7英寸(直角)/6.5英寸(圆角) 分辨率 3120 x 1440 (Quad HD+) 类型 第二代动态AMOLED 色彩 1600万色 最高刷新率 120 Hz 摄像头 后置摄像头 - 分辨率 (多重) 2亿像素+1200万像素 后置摄像头 - 光圈 ",
+        "note": "已核"
       },
       {
-        "field": "容量组合",
-        "value": "12GB+256GB / 12GB+512GB",
+        "field": "处理器",
+        "value": "骁龙8至尊版（for Galaxy）",
+        "valueAtAudit": "骁龙8至尊版（for Galaxy）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-edge/",
+        "evidenceText": "骁龙8至尊版移动平台（for Galaxy）， 能够提供强大的AI处理能力，并确保高速流畅的持久使用体验。搭载的新型均热",
+        "note": "已核"
+      },
+      {
+        "field": "影像",
+        "value": "后置 2 亿像素（F1.7，OIS）+ 1200 万像素（F2.2）；前置 1200 万像素（F2.2）；8K 30fps 视频",
+        "valueAtAudit": "后置 2 亿像素（F1.7，OIS）+ 1200 万像素（F2.2）；前置 1200 万像素（F2.2）；8K 30fps 视频",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-edge/specs/",
-        "evidenceText": "官方规格页明确列出：12GB+256GB / 12GB+512GB。",
-        "valueAtAudit": "12GB+256GB / 12GB+512GB",
-        "note": "已逐项对照厂商中国大陆官方规格页；字段核实不等于整机准入通过。"
-      },
-      {
-        "field": "官方首发起售价",
-        "value": "7999元（12GB+256GB）",
-        "status": "verified_official_page_reviewed",
-        "sourceUrl": "https://support-cn.samsung.com.cn/campaign/event/psg/2025/promotion/july/index.html",
-        "evidenceText": "三星中国官方活动页列出 Galaxy S25 Edge 12GB+256GB 厂商建议零售价 ￥7,999、12GB+512GB ￥8,999。",
-        "note": "已核对中国大陆版与具体容量组合；首发价不等于当前售价。"
-      },
-      {
-        "field": "正式发布/开售日期",
-        "value": "2025年05月20日",
-        "valueAtAudit": "2025年05月20日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127800/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2025年05月20日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-      },
-      {
-        "field": "重量",
-        "value": "163g",
-        "valueAtAudit": "163g",
-        "status": "corrected",
-        "sourceUrl": "https://www.samsung.com.cn/",
-        "evidenceText": "统一重量单位与空格写法（数值不变）；原值 163 g",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "evidenceText": "2亿像素+1200万像素 后置摄像头 - 光圈 (多重) F1.7 , F2.2 后置摄像头 - 自动对焦 支持 后置摄像头 - OIS 支持 后置摄像头 - 变焦 光学品质变焦2倍 (通过自适应像素传感器实现),数码变焦高达10倍 前置摄",
+        "note": "已核"
       },
       {
         "field": "电池",
         "value": "3900mAh（典型值）",
         "valueAtAudit": "3900mAh（典型值）",
-        "status": "corrected",
-        "sourceUrl": "https://www.samsung.com.cn/",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 3900 mAh（典型值）",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-edge/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值) 3900 音频和视频 立体声 支持 视频播放格式",
+        "note": "已核"
+      },
+      {
+        "field": "充电",
+        "value": "官方未列（三星中国规格页与发布稿均不含充电功率）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-edge/specs/",
+        "evidenceText": "三星中国 S25 Edge 规格页无「充电/快充」字段，发布稿亦未给出充电功率。",
+        "note": "官方未公布，按可豁免字段处理（与库内 sam-25 / sam-zf7 同口径）"
+      },
+      {
+        "field": "重量",
+        "value": "163g",
+        "valueAtAudit": "163g",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-edge/specs/",
+        "evidenceText": "重量 (g) 163 电池 电池容量 (",
+        "note": "已核"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-edge/specs/",
+        "evidenceText": "Galaxy S25 Edge (12GB+256GB) Galaxy S25 Edge (12GB+512GB) 处理器 CPU 主频 4.47GHz, 3.",
+        "note": "已核"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2025年5月23日 0 时开售（官网发布稿「上市信息」）",
+        "valueAtAudit": "5月23日0时",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-edge/",
+        "evidenceText": "5月23日0时，三星Galaxy S25系列全渠道正式开售。选购三星Galaxy",
+        "note": "已核（三星中国发布稿）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥7,999（12GB+256GB，建议零售价）",
+        "valueAtAudit": "¥7,999",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-edge/",
+        "evidenceText": "12GB+256GB版本建议零售价7,999元，12GB+512GB版本建议零售",
+        "note": "已核（官网发布稿「建议零售价」）"
       }
     ],
     "specs": [
@@ -52390,7 +52419,17 @@
     "specSource": "https://detail.zol.com.cn/2128/2127800/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 58,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网规格页与发布稿均不列充电功率，与库内 sam-25 / sam-zf7 同情况，无可引用官方数值",
+        "decidedAt": "2026-12-12",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "xia-14",
