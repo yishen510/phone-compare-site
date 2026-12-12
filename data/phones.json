@@ -14291,9 +14291,10 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
-      "16GB+256GB",
       "12GB+512GB",
-      "16GB+512GB"
+      "16GB+256GB",
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
     "dataNote": "该机于 2024 年发布、2025 年仍有销售；作为邻近年度参考保留，不计入 2025 新发布机型。",
@@ -23934,7 +23935,8 @@
     "storageOptions": [
       "12GB+256GB",
       "12GB+512GB",
-      "16GB+512GB"
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
     "dataNote": "机型与上市时间依据厂商大陆官网核对；参数仅录入已能从官方页面确认的概要。首发价不是当前成交价。",
@@ -24407,6 +24409,7 @@
     "weight": "约 219g（含电池）",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
     "storageOptions": [
+      "12GB+256GB",
       "12GB+512GB",
       "16GB+512GB",
       "16GB+1TB"
@@ -24438,7 +24441,7 @@
     "scoreMethod": "heuristic_preliminary",
     "livePriceChannel": "荣耀商城",
     "livePriceUrl": "https://www.honor.com/cn/shop/product/10086048644581.html?cid=132349",
-    "quoteTargetStorage": "12GB+512GB",
+    "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
     "auditStatus": "verified",
     "auditNotes": [
@@ -28407,8 +28410,10 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
+      "12GB+256GB",
+      "12GB+512GB",
       "16GB+512GB",
-      "16GB+1TB"
+      "16GB+512GB"
     ],
     "chinaOfficial": true,
     "dataNote": "机型与上市时间依据厂商大陆官网核对；参数仅录入已能从官方页面确认的概要。首发价不是当前成交价。",
@@ -52597,7 +52602,7 @@
     "priceSourceName": "环球网 / 中国青年网发布会报道（口径一致）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
     "auditStatus": "verified_press_price",
     "auditNotes": [
@@ -59654,7 +59659,7 @@
     "source": "https://www.honor.com/cn/phones/honor-magic7/spec/",
     "sourceName": "荣耀中国大陆官方规格页",
     "verified": true,
-    "launchMonth": "2024-11",
+    "launchMonth": "2024-10",
     "launchDateDisplay": "2024年10月30日预售，11月8日开售",
     "priceType": "official_launch_msrp",
     "livePrice": null,
@@ -59662,6 +59667,7 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
+      "12GB+512GB",
       "16GB+512GB",
       "16GB+1TB"
     ],
@@ -65518,6 +65524,7 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
+      "16GB+256GB",
       "16GB+512GB",
       "16GB+1TB"
     ],
@@ -65982,8 +65989,8 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
-      "16GB+512GB",
-      "16GB+1TB"
+      "16GB+256GB",
+      "16GB+512GB"
     ],
     "chinaOfficial": true,
     "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
@@ -67924,6 +67931,8 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
+      "12GB+512GB",
+      "16GB+256GB",
       "16GB+512GB",
       "16GB+1TB"
     ],
@@ -68354,6 +68363,7 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
+      "12GB+512GB",
       "16GB+512GB",
       "16GB+1TB"
     ],
@@ -119448,6 +119458,7 @@
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
+      "8GB+256GB",
       "12GB+256GB",
       "12GB+512GB"
     ],
@@ -119894,6 +119905,7 @@
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
+      "8GB+128GB",
       "8GB+256GB",
       "8GB+512GB",
       "12GB+256GB",
@@ -121702,7 +121714,7 @@
     "storage": "6GB+128GB / 6GB+256GB",
     "os": "HarmonyOS 7.0",
     "priceCN": 1399,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1399 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 1399 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "续航",
@@ -122141,7 +122153,7 @@
     "storage": "128GB / 256GB / 512GB（厂商未公布运存）",
     "os": "HarmonyOS 7.0",
     "priceCN": 1999,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1999 元起",
+    "priceText": "中关村在线参考报价（128GB）；以在售版本为准 版本 1999 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "续航",
@@ -122157,7 +122169,9 @@
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "以在售版本为准"
+      "128GB",
+      "256GB",
+      "512GB"
     ],
     "chinaOfficial": true,
     "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
@@ -122166,7 +122180,7 @@
     "priceSourceName": "中关村在线商品页参考价",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以在售版本为准",
+    "quoteTargetStorage": "128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
     "auditStatus": "verified",
     "auditNotes": [
@@ -124542,7 +124556,7 @@
     "storage": "12GB+256GB",
     "os": "Xiaomi HyperOS 2",
     "priceCN": 1499,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1499 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 1499 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "游戏性能",
@@ -124956,7 +124970,7 @@
     "storage": "128GB / 256GB（厂商未公布运存）",
     "os": "HarmonyOS 6.0",
     "priceCN": 1299,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1599 元起",
+    "priceText": "中关村在线参考报价（128GB）；以在售版本为准 版本 1599 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "续航",
@@ -124972,7 +124986,8 @@
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "以在售版本为准"
+      "128GB",
+      "256GB"
     ],
     "chinaOfficial": true,
     "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
@@ -124981,7 +124996,7 @@
     "priceSourceName": "中关村在线商品页参考价",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以在售版本为准",
+    "quoteTargetStorage": "128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
     "auditStatus": "verified",
     "auditNotes": [
@@ -126224,7 +126239,7 @@
     "storage": "128GB / 256GB（厂商未公布运存）",
     "os": "HarmonyOS 6.0",
     "priceCN": 1799,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1719 元起",
+    "priceText": "中关村在线参考报价（128GB）；以在售版本为准 版本 1719 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "续航",
@@ -126240,7 +126255,8 @@
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "以在售版本为准"
+      "128GB",
+      "256GB"
     ],
     "chinaOfficial": true,
     "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
@@ -126249,7 +126265,7 @@
     "priceSourceName": "中关村在线商品页参考价",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以在售版本为准",
+    "quoteTargetStorage": "128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
     "auditStatus": "verified",
     "auditNotes": [
@@ -128082,7 +128098,7 @@
     "storage": "128GB / 256GB / 512GB（运存未收录）",
     "os": "HarmonyOS 4.2",
     "priceCN": 1799,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1799 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 1799 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "续航",
@@ -128845,7 +128861,7 @@
     "storage": "256GB / 512GB（厂商未公布运存）",
     "os": "HarmonyOS 5.1",
     "priceCN": 2148,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 2148 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 2148 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "拍照视频",
@@ -138263,7 +138279,7 @@
     "storage": "12GB+512GB",
     "os": "Flyme AIOS",
     "priceCN": 1199,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1199 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 1199 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "续航",
@@ -138594,7 +138610,7 @@
     "storage": "12GB+256GB",
     "os": "Flyme AIOS",
     "priceCN": 1399,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1399 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 1399 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "续航",
@@ -138983,7 +138999,7 @@
     "storage": "16GB+512GB",
     "os": "Flyme AIOS",
     "priceCN": 1849,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 1849 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 1849 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "续航",
@@ -139396,7 +139412,7 @@
     "storage": "12GB+512GB",
     "os": "Android 13",
     "priceCN": 2629,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 2629 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 2629 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "大屏办公",
@@ -139749,7 +139765,7 @@
     "storage": "16GB+512GB",
     "os": "Flyme AIOS",
     "priceCN": 2799,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 2799 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 2799 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "游戏性能",
@@ -140150,7 +140166,7 @@
     "storage": "16GB+512GB",
     "os": "REDMAGIC OS 10.0",
     "priceCN": 3299,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 3299 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 3299 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "游戏性能",
@@ -140522,7 +140538,7 @@
     "storage": "16GB+1TB",
     "os": "Flyme AIOS 2",
     "priceCN": 4199,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 4199 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 4199 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "日常全能",
@@ -141013,7 +141029,7 @@
     "storage": "24GB+1TB",
     "os": "REDMAGIC OS 9.5",
     "priceCN": 5299,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 5299 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 5299 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "游戏性能",
@@ -141384,7 +141400,7 @@
     "storage": "16GB+1TB",
     "os": "Android 16",
     "priceCN": 7479,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 7479 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 7479 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "日常全能",
@@ -141785,7 +141801,7 @@
     "storage": "24GB+1TB",
     "os": "REDMAGIC OS 10.0",
     "priceCN": 7499,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 7499 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 7499 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "游戏性能",
@@ -142210,7 +142226,7 @@
     "storage": "24GB+1TB",
     "os": "REDMAGIC OS 11",
     "priceCN": 7699,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 7699 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 7699 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "游戏性能",
@@ -142610,7 +142626,7 @@
     "storage": "16GB+1TB",
     "os": "One UI 9",
     "priceCN": 21999,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；以在售版本为准 版本 21999 元起",
+    "priceText": "中关村在线参考报价（以在售版本为准）；以在售版本为准 版本 21999 元起",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "大屏办公",
@@ -163447,6 +163463,7 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "8GB+128GB",
+      "8GB+256GB",
       "12GB+256GB",
       "12GB+512GB"
     ],
@@ -184170,6 +184187,7 @@
     "storageOptions": [
       "8GB+128GB",
       "8GB+256GB",
+      "12GB+256GB",
       "12GB+512GB"
     ],
     "chinaOfficial": true,
@@ -206755,6 +206773,7 @@
     "storageOptions": [
       "8GB+256GB",
       "12GB+256GB",
+      "12GB+512GB",
       "16GB+512GB"
     ],
     "chinaOfficial": true,
@@ -208638,7 +208657,8 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
-      "16GB+1TB"
+      "12GB+512GB",
+      "16GB+512GB"
     ],
     "chinaOfficial": true,
     "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
@@ -209135,10 +209155,10 @@
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "12GB+512GB",
+      "12GB+256GB",
       "16GB+256GB",
-      "16GB+512GB",
-      "16GB+1TB"
+      "12GB+512GB",
+      "16GB+512GB"
     ],
     "chinaOfficial": true,
     "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
@@ -210100,6 +210120,7 @@
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
+      "12GB+256GB",
       "12GB+512GB",
       "16GB+256GB",
       "16GB+512GB",
