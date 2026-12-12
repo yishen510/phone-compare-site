@@ -348,28 +348,28 @@
     "brand": "Samsung",
     "name": "三星 Galaxy S25+",
     "year": 2025,
-    "type": "全能旗舰",
+    "type": "旗舰大屏",
     "market": "中国大陆正式销售",
-    "display": "6.7 英寸 Dynamic AMOLED 2X · 1–120Hz",
-    "chip": "骁龙 8 Elite for Galaxy",
-    "camera": "5000 万像素广角 + 1200 万像素超广角 + 1000 万像素光学变焦；前置 1200 万像素",
-    "battery": "4900mAh",
-    "charging": "有线快充 / 无线充电",
-    "weight": "约 190g",
+    "display": "6.7 英寸（直角）/ 6.5 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
+    "chip": "骁龙8至尊版（for Galaxy）",
+    "camera": "后置 5000 万像素（F1.8）+ 1000 万像素（F2.4）+ 1200 万像素（F2.2），3 倍光学变焦；前置 1200 万像素（F2.2）",
+    "battery": "4900mAh（典型值）",
+    "charging": "官方未列（三星中国规格页与发布稿均不含充电功率）",
+    "weight": "190g",
     "storage": "12GB+256GB / 12GB+512GB",
-    "os": "Android / One UI",
+    "os": "Android（三星 One UI）",
     "priceCN": 6999,
-    "priceText": "官方起售价（非当前售价）",
-    "selling": "大屏旗舰，性能与显示",
+    "priceText": "官方建议零售价（12GB+256GB），非当前售价",
+    "selling": "S25 系列大屏款（4900mAh / 190g）",
     "bestFor": [
-      "游戏性能",
-      "日常全能"
+      "日常全能",
+      "拍照视频"
     ],
-    "source": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-    "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-    "verified": false,
-    "launchMonth": "2025-01",
-    "launchDateDisplay": "2025年01月",
+    "source": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+    "sourceName": "三星中国官网规格页",
+    "verified": true,
+    "launchMonth": "2025-02",
+    "launchDateDisplay": "2025年2月14日 全渠道开售",
     "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
@@ -379,15 +379,15 @@
       "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
+    "dataNote": "屏幕/影像/电池/重量/容量组合取自三星中国官网规格页（S25+ 需切到「Galaxy S25+」页签）；处理器、发布日期与建议零售价取自三星中国同站发布稿 galaxy-s25-ai。充电功率官方未列，按可豁免字段处理。",
     "announcementSource": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
     "priceSource": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-    "priceSourceName": "官方发布稿/官方产品资料；价格仍需二次核对",
+    "priceSourceName": "三星中国发布稿（「建议零售价」）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "partial_verified",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-31 修正电池写法：4900 mAh → 4900mAh（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：约 190 g → 约 190g（统一重量单位与空格写法（数值不变））",
@@ -395,10 +395,12 @@
       "价格/参数仅按 source 与 priceSource 字段所列来源录入",
       "标记“待复核”的字段尚未完成逐项交叉核验",
       "2026-10-21 自动补录完整参数：8 组 / 38 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：8 组 / 38 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：8 组 / 38 项（中关村在线参数页（第三方核验））",
+      "2026-12-12 硬件对照三星中国规格页（S25+ 切页签取 6.7″/4900mAh/190g，避开 S25 的 6.2″/4000mAh/162g）；处理器与建议零售价取同站发布稿原文",
+      "2026-12-12 三星待办 34 台的 news slug 已批量试过（54 个候选仅 5 篇命中），本篇是唯一同时给芯片型号与文字价格的"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
     "specs": [
       {
         "group": "基本参数",
@@ -599,33 +601,97 @@
     "specCollectedAt": "2026-10-20",
     "fieldAudit": [
       {
-        "field": "官方首发起售价",
-        "value": 6999,
-        "valueAtAudit": 6999,
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-        "evidenceText": "首发价来源：官方发布稿/官方产品资料；价格仍需二次核对",
-        "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+        "field": "屏幕",
+        "value": "6.7 英寸（直角）/ 6.5 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
+        "valueAtAudit": "6.7 英寸（直角）/ 6.5 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+        "evidenceText": "6.7英寸(直角)/6.5英寸(圆角) 分辨率 3120 x 1440 (Quad HD+) 类型 第二代动态AMOLED 色彩 1600万色 最高刷新率 120 Hz 摄像头 后置摄像头 - 分辨率",
+        "note": "已核"
       },
       {
-        "field": "重量",
-        "value": "约 190g",
-        "valueAtAudit": "约 190g",
-        "status": "corrected",
+        "field": "处理器",
+        "value": "骁龙8至尊版（for Galaxy）",
+        "valueAtAudit": "骁龙8至尊版移动平台（for Galaxy）",
+        "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-        "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 190 g",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "evidenceText": "骁龙8至尊版移动平台（for Galaxy） 10 。通过与高通深度合作，这款3",
+        "note": "已核（三星中国发布稿）"
+      },
+      {
+        "field": "影像",
+        "value": "后置 5000 万像素（F1.8）+ 1000 万像素（F2.4）+ 1200 万像素（F2.2），3 倍光学变焦；前置 1200 万像素（F2.2）",
+        "valueAtAudit": "后置 5000 万像素（F1.8）+ 1000 万像素（F2.4）+ 1200 万像素（F2.2），3 倍光学变焦；前置 1200 万像素（F2.2）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+        "evidenceText": "5000万像素+1000万像素+1200万像素 后置摄像头 - 光圈 (多重) F1.8 , F2.4 , F2.2 后置摄像头 - 自动对焦 支持 后置摄像头 - OIS 支持 后置摄像头 - 变焦 光学变焦3倍，光学品质变焦2倍 (通过自适应像素传感器实现",
+        "note": "已核"
       },
       {
         "field": "电池",
-        "value": "4900mAh",
-        "valueAtAudit": "4900mAh",
-        "status": "corrected",
+        "value": "4900mAh（典型值）",
+        "valueAtAudit": "4900mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值) 4900 音频和视频 立体声 支持 视频播放格式",
+        "note": "已核"
+      },
+      {
+        "field": "充电",
+        "value": "官方未列（三星中国规格页与发布稿均不含充电功率）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+        "evidenceText": "三星中国 S25 系列规格页无「充电/快充」字段，发布稿亦未给出充电功率。",
+        "note": "官方未公布，按可豁免字段处理（与库内 sam-25 / sam-zf7 / sam-25e 同口径）"
+      },
+      {
+        "field": "重量",
+        "value": "190g",
+        "valueAtAudit": "190g",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+        "evidenceText": "重量 (g) 190 电池 电池容量 (",
+        "note": "已核"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25/specs/",
+        "evidenceText": "Galaxy S25+ (12GB+256GB) Galaxy S25+ (12GB+512GB) Galaxy S25 Ultra (12GB+256GB) ",
+        "note": "已核"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2025年2月14日 全渠道正式开售",
+        "valueAtAudit": "2月14日 全渠道正式开售",
+        "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 4900 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "evidenceText": "2月14日 全渠道正式开售。成功预约并选购Galax",
+        "note": "已核（三星中国发布稿）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥6,999（12GB+256GB，建议零售价）",
+        "valueAtAudit": "¥6,999",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
+        "evidenceText": "Galaxy S25+建议零售价6,999元起，Galaxy",
+        "note": "已核（发布稿「建议零售价」）"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网规格页与发布稿均不列充电功率，与库内 sam-25 / sam-zf7 / sam-25e 同情况，无可引用官方数值",
+        "decidedAt": "2026-12-12",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "sam-zf7",
@@ -19695,30 +19761,28 @@
     "brand": "Samsung",
     "name": "三星 Galaxy S25 Ultra",
     "year": 2025,
-    "type": "顶级全能旗舰",
+    "type": "顶级影像旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.9 英寸 Dynamic AMOLED 2X · 1–120Hz",
-    "chip": "骁龙 8 至尊版 for Galaxy",
-    "camera": "2 亿主摄 + 5000 万超广角 + 5000 万 5× 长焦 + 1000 万 3× 长焦",
-    "battery": "5000mAh",
-    "charging": "45W 有线 / 15W 无线（规格因版本而异）",
+    "display": "6.9 英寸（直角）/ 6.8 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
+    "chip": "骁龙8至尊版（for Galaxy）",
+    "camera": "后置 2 亿像素（F1.7）+ 5000 万像素（F3.4）+ 5000 万像素（F1.9）+ 1000 万像素（F2.4），3 倍与 5 倍光学变焦；前置 1200 万像素（F2.2）",
+    "battery": "5000mAh（典型值）",
+    "charging": "官方未列（三星中国规格页与发布稿均不含充电功率）",
     "weight": "218g",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
-    "os": "Android / One UI",
+    "os": "Android（三星 One UI）",
     "priceCN": 9699,
-    "priceText": "官方首发建议零售价（非当前售价）",
-    "selling": "S Pen、长焦、生产力、AI 功能",
+    "priceText": "官方建议零售价（12GB+256GB），非当前售价",
+    "selling": "S25 系列顶配（2 亿四摄 + S Pen）",
     "bestFor": [
       "拍照视频",
-      "游戏性能",
-      "大屏办公",
       "日常全能"
     ],
     "source": "https://www.samsung.com.cn/smartphones/galaxy-s25-ultra/specs/",
-    "sourceName": "三星中国大陆官方规格",
+    "sourceName": "三星中国官网规格页",
     "verified": true,
-    "launchMonth": "2025-01",
-    "launchDateDisplay": "2025年01月",
+    "launchMonth": "2025-02",
+    "launchDateDisplay": "2025年2月14日 全渠道开售",
     "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
@@ -19729,23 +19793,25 @@
       "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "三星中国官方发布稿列出 S25 Ultra 建议零售价 9699 元起；非当前成交价。",
-    "announcementSource": null,
+    "dataNote": "屏幕/影像/电池/重量/容量组合取自三星中国官网规格页（S25+ 需切到「Galaxy S25+」页签）；处理器、发布日期与建议零售价取自三星中国同站发布稿 galaxy-s25-ai。充电功率官方未列，按可豁免字段处理。",
+    "announcementSource": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
     "priceSource": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-    "priceSourceName": "三星中国官方发布稿（S25 Ultra 9699 元起）",
+    "priceSourceName": "三星中国发布稿（「建议零售价」）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-31 修正电池写法：5000 mAh → 5000mAh（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：218 g → 218g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 54 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 54 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 54 项（中关村在线参数页（第三方核验））",
+      "2026-12-12 硬件对照三星中国规格页（S25+ 切页签取 6.7″/4900mAh/190g，避开 S25 的 6.2″/4000mAh/162g）；处理器与建议零售价取同站发布稿原文",
+      "2026-12-12 三星待办 34 台的 news slug 已批量试过（54 个候选仅 5 篇命中），本篇是唯一同时给芯片型号与文字价格的"
     ],
-    "priceAuditStatus": "official_source_present",
-    "parameterAuditStatus": "needs_source_crosscheck",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
     "specs": [
       {
         "group": "基本参数",
@@ -20020,42 +20086,97 @@
     "specCollectedAt": "2026-10-20",
     "fieldAudit": [
       {
-        "field": "正式发布/开售日期",
-        "value": "2025年01月23日",
-        "valueAtAudit": "2025年01月23日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099705/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2025年01月23日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "field": "屏幕",
+        "value": "6.9 英寸（直角）/ 6.8 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
+        "valueAtAudit": "6.9 英寸（直角）/ 6.8 英寸（圆角）第二代动态 AMOLED · 3120 × 1440（Quad HD+）· 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-ultra/specs/",
+        "evidenceText": "6.9英寸(直角)/6.8英寸(圆角) 分辨率 3120 x 1440 (Quad HD+) 类型 第二代动态AMOLED 色彩 1600万色 最高刷新率 120 Hz 摄像头 后置摄像头 - 分辨率",
+        "note": "已核"
       },
       {
-        "field": "官方首发起售价",
-        "value": 9699,
-        "valueAtAudit": 9699,
-        "status": "cross_checked_secondary_source",
+        "field": "处理器",
+        "value": "骁龙8至尊版（for Galaxy）",
+        "valueAtAudit": "骁龙8至尊版移动平台（for Galaxy）",
+        "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
-        "evidenceText": "首发价来源：三星中国官方发布稿（S25 Ultra 9699 元起）",
-        "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+        "evidenceText": "骁龙8至尊版移动平台（for Galaxy） 10 。通过与高通深度合作，这款3",
+        "note": "已核（三星中国发布稿）"
+      },
+      {
+        "field": "影像",
+        "value": "后置 2 亿像素（F1.7）+ 5000 万像素（F3.4）+ 5000 万像素（F1.9）+ 1000 万像素（F2.4），3 倍与 5 倍光学变焦；前置 1200 万像素（F2.2）",
+        "valueAtAudit": "后置 2 亿像素（F1.7）+ 5000 万像素（F3.4）+ 5000 万像素（F1.9）+ 1000 万像素（F2.4），3 倍与 5 倍光学变焦；前置 1200 万像素（F2.2）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-ultra/specs/",
+        "evidenceText": "2亿像素+5000万像素+5000万像素+1000万像素 后置摄像头 - 光圈 (多重) F1.7 , F3.4 , F1.9 , F2.4 后置摄像头 - 自动对焦 支持 后置摄像头 - OIS 支持 后置摄像头 - 变焦 光学变焦3倍和5倍，光学品质变焦2倍和10倍 (通过自",
+        "note": "已核"
+      },
+      {
+        "field": "电池",
+        "value": "5000mAh（典型值）",
+        "valueAtAudit": "5000mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-ultra/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值) 5000 音频和视频 立体声 支持 视频播放格式",
+        "note": "已核"
+      },
+      {
+        "field": "充电",
+        "value": "官方未列（三星中国规格页与发布稿均不含充电功率）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-ultra/specs/",
+        "evidenceText": "三星中国 S25 系列规格页无「充电/快充」字段，发布稿亦未给出充电功率。",
+        "note": "官方未公布，按可豁免字段处理（与库内 sam-25 / sam-zf7 / sam-25e 同口径）"
       },
       {
         "field": "重量",
         "value": "218g",
         "valueAtAudit": "218g",
-        "status": "corrected",
+        "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-ultra/specs/",
-        "evidenceText": "统一重量单位与空格写法（数值不变）；原值 218 g",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "evidenceText": "重量 (g) 218 电池 电池容量 (",
+        "note": "已核"
       },
       {
-        "field": "电池",
-        "value": "5000mAh",
-        "valueAtAudit": "5000mAh",
-        "status": "corrected",
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s25-ultra/specs/",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 5000 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "evidenceText": "Galaxy S25 Ultra (12GB+256GB) Galaxy S25 Ultra (12GB+512GB) Galaxy S25 Ultra (16GB+1TB) Galaxy S25+ (12GB+256GB) Galaxy S25+ (12GB",
+        "note": "已核"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2025年2月14日 全渠道正式开售",
+        "valueAtAudit": "2月14日 全渠道正式开售",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
+        "evidenceText": "2月14日 全渠道正式开售。成功预约并选购Galax",
+        "note": "已核（三星中国发布稿）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥9,699（12GB+256GB，建议零售价）",
+        "valueAtAudit": "¥9,699",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s25-ai/",
+        "evidenceText": "建议零售价9,699元起，至高提供16GB+1TB存储规格；",
+        "note": "已核（发布稿「建议零售价」）"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网规格页与发布稿均不列充电功率，与库内 sam-25 / sam-zf7 / sam-25e 同情况，无可引用官方数值",
+        "decidedAt": "2026-12-12",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "xia-15u",
