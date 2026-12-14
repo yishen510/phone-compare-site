@@ -14720,7 +14720,7 @@
     "battery": "7400mAh（典型）",
     "charging": "100W超快闪充",
     "weight": "227g",
-    "storage": "16GB+512GB",
+    "storage": "16GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
     "os": "OriginOS",
     "priceCN": 6499,
     "priceText": "官方建议零售价（16GB+256GB），非当前售价",
@@ -14740,7 +14740,9 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "16GB+256GB",
-      "16GB+512GB"
+      "16GB+512GB",
+      "16GB+1TB",
+      "24GB+1TB"
     ],
     "chinaOfficial": true,
     "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
@@ -14758,7 +14760,8 @@
       "2026-12-07 体检修正：报价档由「16GB+256GB」订正为「16GB+512GB」（依据该记录「官方首发起售价」证据中 16GB+512GB=6999 元）",
       "2026-12-07 体检复核：报价档 16GB+512GB → 16GB+512GB（官方页该档 ¥6999）；页面最低价档为 16GB+256GB=¥6499",
       "2026-12-07 体检价格订正：¥6999（16GB+512GB）→ ¥6499（16GB+256GB）。原价等于官方页次低档，页面另有更便宜的 16GB+256GB；根因是当年解析漏掉「6499. 00元」这种小数点后带空格的写法",
-      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变"
+      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -15214,11 +15217,11 @@
       },
       {
         "field": "容量组合",
-        "value": "16GB+512GB",
-        "valueAtAudit": "16GB+512GB",
+        "value": "16GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
+        "valueAtAudit": "16GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqoo15ultra",
-        "evidenceText": "建议零售价 全网通（V2546A）： 16GB+256GB：6499. 00元 16GB+512GB：6999.00元 16GB+1TB：7999.00元 24GB+1TB：8199.00元 上市时间 2026年2月 处",
+        "evidenceText": "官方参数页「建议零售价」逐档：16GB+256GB；16GB+512GB；16GB+1TB；24GB+1TB",
         "note": "已核"
       },
       {
@@ -19358,7 +19361,7 @@
     "battery": "6510mAh（典型）",
     "charging": "手机支持的充电器最大输出功率90W&40W无线闪充 注：充电器最大输出功率为90W",
     "weight": "摄夜：192g大地回声、晴天、览霞：197g",
-    "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+    "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 12GB+1TB / 16GB+1TB",
     "os": "Android 17 / OriginOS 7",
     "priceCN": 6499,
     "priceText": "官方建议零售价（12GB+256GB），非当前售价",
@@ -19380,7 +19383,9 @@
     "storageOptions": [
       "12GB+256GB",
       "12GB+512GB",
-      "12GB+1TB"
+      "16GB+512GB",
+      "12GB+1TB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
     "dataNote": "机型与上市时间依据厂商大陆官网核对；参数仅录入已能从官方页面确认的概要。首发价不是当前成交价。",
@@ -19395,7 +19400,8 @@
     "auditNotes": [
       "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
       "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 6499 元；原库 6499 元（一致）",
-      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变"
+      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -19799,11 +19805,11 @@
       },
       {
         "field": "容量组合",
-        "value": "12GB+256GB / 12GB+512GB / 16GB+512GB",
-        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+        "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 12GB+1TB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 12GB+1TB / 16GB+1TB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/x500pro",
-        "evidenceText": "建议零售价 全网通（V2608A、V2608DA）： vivo X500 Pro（12GB+256GB）：6499.00元 vivo X500 Pro（12GB+512GB）：7499.00元 vivo X500 Pro",
+        "evidenceText": "官方参数页「建议零售价」逐档：12GB+256GB；12GB+512GB；16GB+512GB；12GB+1TB；16GB+1TB",
         "note": "已核"
       },
       {
@@ -32421,7 +32427,7 @@
     "battery": "5500mAh（典型）",
     "charging": "80W有线闪充&30W无线闪充 80W (支持11V/7.3A",
     "weight": "约229g",
-    "storage": "12GB+256GB / 16GB+512GB",
+    "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
     "os": "OriginOS",
     "priceCN": 6499,
     "priceText": "官方建议零售价（12GB+256GB），非当前售价",
@@ -32754,7 +32760,8 @@
     "auditNotes": [
       "2026-12-04 九字段按 vivo 官方参数页模板批量解析，逐项断言数值与组合（脚本 audit_vivo_batch.py）",
       "2026-12-04 价格取官方「建议零售价」最低容量组合：12GB+256GB 6499 元；原库 6499 元（一致）",
-      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变"
+      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "fieldAudit": [
       {
@@ -32813,11 +32820,11 @@
       },
       {
         "field": "容量组合",
-        "value": "12GB+256GB / 16GB+512GB",
-        "valueAtAudit": "12GB+256GB / 16GB+512GB",
+        "value": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 16GB+512GB / 16GB+1TB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/x100ultra",
-        "evidenceText": "建议零售价 全网通（V2366GA、V2366HA）： vivo X100 Ultra（12GB+256GB）：6499.00元 vivo X100 Ultra（16GB+512GB）：7299.00元 vivo X10",
+        "evidenceText": "官方参数页「建议零售价」逐档：12GB+256GB；16GB+512GB；16GB+1TB",
         "note": "已核"
       },
       {
@@ -64310,6 +64317,7 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
+      "12GB+512GB",
       "16GB+512GB",
       "16GB+1TB"
     ],
@@ -64326,7 +64334,8 @@
     "auditNotes": [
       "2026-12-04 九字段逐项对照厂商官方页面复核，来源与原文证据写入 fieldAudit",
       "2026-12-04 价格口径：官方首发起售价 4299 元，非当前售价",
-      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变"
+      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -64391,7 +64400,7 @@
         "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/x200",
-        "evidenceText": "参数页「建议零售价」按容量列出四种组合。",
+        "evidenceText": "官方参数页「建议零售价」逐档：12GB+256GB；12GB+512GB；16GB+512GB；16GB+1TB",
         "note": "已核"
       },
       {
@@ -69416,6 +69425,8 @@
     "livePriceCheckedAt": null,
     "storageOptions": [
       "12GB+256GB",
+      "12GB+512GB",
+      "16GB+256GB",
       "16GB+512GB",
       "16GB+1TB"
     ],
@@ -69433,7 +69444,8 @@
       "2026-12-02 九字段逐项对照 vivo 官方参数页复核，来源与原文证据写入 fieldAudit",
       "2026-12-02 首发价与容量组合取自官方页「建议零售价」栏；X300 采用官方新闻稿口径的 4399 元起",
       "2026-12-02 官方页未列无线充电的机型，充电字段按「有线功率 + 官方页未列无线」如实记录",
-      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变"
+      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -69498,7 +69510,7 @@
         "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+256GB / 16GB+512GB / 16GB+1TB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo10pro",
-        "evidenceText": "参数页「建议零售价」按容量列出五种组合，与 RAM/ROM 规格一致。",
+        "evidenceText": "官方参数页「建议零售价」逐档：12GB+256GB；12GB+512GB；16GB+256GB；16GB+512GB；16GB+1TB",
         "note": "已核"
       },
       {
@@ -92929,7 +92941,8 @@
     "storageOptions": [
       "12GB+256GB",
       "12GB+512GB",
-      "16GB+512GB"
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
     "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
@@ -92946,7 +92959,8 @@
       "2026-12-03 价格由第三方参考价改为官方建议零售价：2999 → 2999",
       "2026-12-03 官方页未列无线充电的机型，充电字段按「有线功率 + 官方页未列无线」如实记录",
       "2026-12-07 体检补齐容量口径：storageOptions 按官方 param 页建议零售价补为 12GB+256GB/12GB+512GB/16GB+512GB；报价档确认为 12GB+256GB",
-      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变"
+      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -93011,7 +93025,7 @@
         "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo9pro",
-        "evidenceText": "参数页「建议零售价」按容量列出四种组合，起步为 12GB+256GB。",
+        "evidenceText": "官方参数页「建议零售价」逐档：12GB+256GB；12GB+512GB；16GB+512GB；16GB+1TB",
         "note": "已核"
       },
       {
@@ -105739,7 +105753,7 @@
     "priceSourceName": "荣耀商城手机分类页",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
     "auditStatus": "verified",
     "auditNotes": [
@@ -209873,7 +209887,7 @@
     "battery": "9020mAh（典型值）",
     "charging": "90W闪充，支持最大输入充电规格11V/8.2A，",
     "weight": "约216.5g",
-    "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
+    "storage": "8GB+256GB / 12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
     "os": "Android 16 / OriginOS 6",
     "priceCN": 2699,
     "priceText": "官方建议零售价（8GB+256GB），非当前售价",
@@ -209914,7 +209928,8 @@
       "2026-12-05 纠正：第三方聚合页此前给的是 ¥2699，对不上官方任一容量档，已按官方页改为 ¥2899",
       "2026-12-07 体检复核：报价档 12GB+256GB → 12GB+256GB（官方页该档 ¥2899）；页面最低价档为 8GB+256GB=¥2699",
       "2026-12-07 体检价格订正：¥2899（12GB+256GB）→ ¥2699（8GB+256GB）。原价等于官方页次低档，页面另有更便宜的 8GB+256GB；根因是当年解析漏掉「2699. 00元」这种小数点后带空格的写法",
-      "2026-12-12 影像字段原为「5000万像素主摄 + 200万像素景深镜头；前置 1600 万像素」，本轮按同一 vivo 参数页补全像素/光圈/变焦，来源未变"
+      "2026-12-12 影像字段原为「5000万像素主摄 + 200万像素景深镜头；前置 1600 万像素」，本轮按同一 vivo 参数页补全像素/光圈/变焦，来源未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -210331,11 +210346,11 @@
       },
       {
         "field": "容量组合",
-        "value": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
-        "valueAtAudit": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
+        "value": "8GB+256GB / 12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
+        "valueAtAudit": "8GB+256GB / 12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooz11",
-        "evidenceText": "参数页「建议零售价」按容量列出 12GB+256GB、16GB+256GB、12GB+512GB、16GB+512GB 等组合。",
+        "evidenceText": "官方参数页「建议零售价」逐档：8GB+256GB；12GB+256GB；16GB+256GB；12GB+512GB；16GB+512GB",
         "note": "已核"
       },
       {
@@ -210854,7 +210869,7 @@
     "battery": "9000mAh（典型值）",
     "charging": "最大支持100W VFCP闪充（100W VFCP闪充，指充电器最大输出功率为100W；实际充电功率会随场景变化而动态调节，请以实际使用情况为准。）",
     "weight": "霜刃蓝：226g 疾影黑：225g 争锋：229g",
-    "storage": "16GB+256GB / 12GB+512GB / 16GB+512GB",
+    "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
     "os": "Android 17 / OriginOS 7",
     "priceCN": 4399,
     "priceText": "官方建议零售价（12GB+256GB），非当前售价",
@@ -210877,7 +210892,8 @@
       "12GB+256GB",
       "16GB+256GB",
       "12GB+512GB",
-      "16GB+512GB"
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
     "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
@@ -210895,7 +210911,8 @@
       "2026-12-05 纠正：第三方聚合页此前给的是 ¥4199，对不上官方任一容量档，已按官方页改为 ¥4799",
       "2026-12-07 体检复核：报价档 16GB+256GB → 16GB+256GB（官方页该档 ¥4799）；页面最低价档为 12GB+256GB=¥4399",
       "2026-12-07 体检价格订正：¥4799（16GB+256GB）→ ¥4399（12GB+256GB）。原价等于官方页次低档，页面另有更便宜的 12GB+256GB；根因是当年解析漏掉「4399. 00元」这种小数点后带空格的写法",
-      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变"
+      "2026-12-14 影像字段原只有像素与镜头名，按官网参数页补齐光圈/前置/防抖；来源页未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -211295,11 +211312,11 @@
       },
       {
         "field": "容量组合",
-        "value": "16GB+256GB / 12GB+512GB / 16GB+512GB",
-        "valueAtAudit": "16GB+256GB / 12GB+512GB / 16GB+512GB",
+        "value": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqooneo12",
-        "evidenceText": "参数页「建议零售价」按容量列出 16GB+256GB、12GB+512GB、16GB+512GB 等组合。",
+        "evidenceText": "官方参数页「建议零售价」逐档：12GB+256GB；16GB+256GB；12GB+512GB；16GB+512GB；16GB+1TB",
         "note": "已核"
       },
       {
@@ -211338,7 +211355,7 @@
     "battery": "8000mAh（典型值）",
     "charging": "100W超快闪充，支持最大输入充电规格11V/9.1A，",
     "weight": "赛道版：216g 传奇版、青云：223g",
-    "storage": "16GB+256GB / 12GB+512GB / 16GB+512GB",
+    "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
     "os": "Android 16 / OriginOS 6",
     "priceCN": 4099,
     "priceText": "官方建议零售价（12GB+256GB），非当前售价",
@@ -211361,7 +211378,8 @@
       "12GB+256GB",
       "16GB+256GB",
       "12GB+512GB",
-      "16GB+512GB"
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
     "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
@@ -211379,7 +211397,8 @@
       "2026-12-05 纠正：第三方聚合页此前给的是 ¥4099，对不上官方任一容量档，已按官方页改为 ¥4499",
       "2026-12-07 体检复核：报价档 16GB+256GB → 16GB+256GB（官方页该档 ¥4499）；页面最低价档为 12GB+256GB=¥4099",
       "2026-12-07 体检价格订正：¥4499（16GB+256GB）→ ¥4099（12GB+256GB）。原价等于官方页次低档，页面另有更便宜的 12GB+256GB；根因是当年解析漏掉「4099. 00元」这种小数点后带空格的写法",
-      "2026-12-12 影像字段原为「2亿像素 大底超级主摄+5000万像素 旗舰超广角；前置 1600万像素」，本轮按同一 vivo 参数页补全像素/光圈/变焦，来源未变"
+      "2026-12-12 影像字段原为「2亿像素 大底超级主摄+5000万像素 旗舰超广角；前置 1600万像素」，本轮按同一 vivo 参数页补全像素/光圈/变焦，来源未变",
+      "2026-12-14 容量组合按官方参数页建议零售价逐档重写（原 storage 与 storageOptions 不一致）"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -211767,11 +211786,11 @@
       },
       {
         "field": "容量组合",
-        "value": "16GB+256GB / 12GB+512GB / 16GB+512GB",
-        "valueAtAudit": "16GB+256GB / 12GB+512GB / 16GB+512GB",
+        "value": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.vivo.com.cn/vivo/param/iqoo15t",
-        "evidenceText": "参数页「建议零售价」按容量列出 16GB+256GB、12GB+512GB、16GB+512GB 等组合。",
+        "evidenceText": "官方参数页「建议零售价」逐档：12GB+256GB；16GB+256GB；12GB+512GB；16GB+512GB；16GB+1TB",
         "note": "已核"
       },
       {
@@ -216849,7 +216868,7 @@
       "12GB+256GB",
       "12GB+512GB",
       "12GB+1TB",
-      "16GB+1TB（高定款）"
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
     "dataNote": "九字段中的硬件七项来自官网规格页，价格与日期来自官网新闻稿；两处价格口径见 auditNotes。",
@@ -216862,7 +216881,8 @@
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
     "auditStatus": "verified",
     "auditNotes": [
-      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿"
+      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿",
+      "2026-12-14 容量选项统一为「16GB+1TB」，高定款说明仅保留在 storage 文本"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
@@ -216927,7 +216947,7 @@
         "valueAtAudit": "12GB+256GB / 12GB+512GB / 12GB+1TB / 16GB+1TB（高定款）",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.honor.com/cn/phones/honor-magic-v-flip2/spec/",
-        "evidenceText": "存储：12GB+256GB；12GB+512GB；12GB+1TB；16GB+1TB（高定款）",
+        "evidenceText": "存储：12GB+256GB；12GB+512GB；12GB+1TB；16GB+1TB（高定款）｜高定款单独列一档（官网规格页存储段：12GB+1TB、16GB+1TB（高定款））",
         "note": "已核"
       },
       {
