@@ -302,12 +302,15 @@ function makeDom(opts = {}) {
     const gotIds = cands.map(p => p.id);
     ok(ids.every(id => gotIds.includes(id)), '四款样本通过九字段准入', `候选 ${cands.length} 台`);
     /* 准入分两档：官方价（verified）与媒体价（verified_press_price）。
-       媒体价机型必须真的只有价格一项走了媒体口径，不能顺手放宽硬件字段。 */
+       媒体价机型必须真的只有价格一项走了媒体口径，不能顺手放宽硬件字段。
+       媒体价字段状态有两个合法值：两家媒体一致，以及 AUDIT_POLICY「电商官方旗舰店 +
+       一家资讯源」放宽档——后者证据弱一档，但同属媒体价准入，别把它判成违规。 */
     ok(cands.every(p => ['verified','verified_press_price'].includes(p.auditStatus) && p.eligibleForRanking && p.eligibleForRecommendation),
       '准入记录的资格标志一致');
+    const PRESS_FIELD_STATUSES = ['cross_checked_press_reports', 'cross_checked_retail_and_press'];
     ok(cands.filter(p => p.auditStatus === 'verified_press_price').every(p => {
       const fa = p.fieldAudit || [];
-      const press = fa.filter(a => a.status === 'cross_checked_press_reports');
+      const press = fa.filter(a => PRESS_FIELD_STATUSES.includes(a.status));
       return press.length === 1 && press[0].field === '官方首发起售价' && (press[0].sourceUrls || []).length >= 2;
     }), '媒体价机型只有价格一项走媒体口径且来源 ≥2 家');
 
@@ -569,6 +572,31 @@ function makeDom(opts = {}) {
     const subIdx = names.indexOf('荣耀 600 超级版');
     ok(subIdx > -1 && firstUnknown > -1 && subIdx >= firstUnknown,
       '国补后价不参与价格排序（落在未公布段）', `国补机位次 ${subIdx} / 首个未公布 ${firstUnknown}`);
+    dom.window.close();
+  }
+
+  /* ================= ⑫ 页面准入必须与库内标记一致 ================= */
+  /* 内联数据为了瘦身会抽走 fieldAudit，只给"还需要它判准入"的记录留一份。
+     抽错人不会有任何报错：pressPriceOk / isPressPrice 读不到台账 → 卡片写「未公布」、
+     modelPassed 恒 false，而徽标还写着「已核 7/9 · 媒体价」，两句自相矛盾。
+     2026-12-14 就出现过一次（只给 auditStatus=verified 留台账，61 台媒体价机型集体掉队）。
+     这里不写死机型名，只测"两边数得一样"，数据怎么增删都不会失效。 */
+  console.log('\n⑫ 准入一致性（内联台账 vs 库内资格标记）');
+  {
+    const dom = makeDom();
+    await sleep(2400);
+    const { window } = dom;
+    const P = window.PHONE_DATA || [];
+    const press = P.filter(p => p.auditStatus === 'verified_press_price');
+    const noLedger = press.filter(p => !Array.isArray(p.fieldAudit) || !p.fieldAudit.length);
+    ok(press.length > 0 && noLedger.length === 0, '媒体价机型的内联台账没被构建脚本抽走',
+      noLedger.length ? noLedger.map(p => p.id).join(',') : `${press.length} 台齐全`);
+
+    const eligible = P.filter(p => p.eligibleForRanking === true || p.eligibleForRecommendation === true);
+    const inPage = P.filter(p => window.PhoneEligibility.modelPassed(p));
+    const missing = eligible.filter(p => !window.PhoneEligibility.modelPassed(p));
+    ok(eligible.length === inPage.length, '页面准入台数与库内资格标记一致',
+      `页面 ${inPage.length} / 库内 ${eligible.length}${missing.length ? ' 缺：' + missing.map(p => p.id).join(',') : ''}`);
     dom.window.close();
   }
 

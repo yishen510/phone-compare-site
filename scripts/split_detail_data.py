@@ -215,7 +215,11 @@ for p in arr:
         # 已核验的记录必须把 fieldAudit 留在内联数据里：
         # PhoneEligibility 在首屏就要用它判准入，而详情是按需加载的——
         # 一旦抽走，rankingCandidates() 首屏恒为 0，补再多样本也等于没接。
-        if rec.get("auditStatus") == "verified":
+        # 媒体价的机型同样要留：pressPriceOk()/isPressPrice() 都要在内联台账里
+        # 找到「官方首发起售价 → cross_checked_press_reports + ≥2 条来源」才认这个价。
+        # 之前只判 == "verified"，61 台媒体价机型首屏台账为空 → 卡片写「未公布」、
+        # modelPassed 恒 false、导出状态列写「未通过」，和「已核 7/9 · 媒体价」徽标自相矛盾。
+        if rec.get("auditStatus") in ("verified", "verified_press_price"):
             rec["fieldAudit"] = fa_keep
     detail_files[str(rec.get("id"))] = detail
     for k in INLINE_DROP:
