@@ -45,7 +45,7 @@ SECONDARY = "cross_checked_secondary_source"
 # 厂商自有域名（含官方商城/支持站）。实测出现过的全部收录，别再漏：
 # support.apple.com / support-cn.samsung.com.cn / www.vmall.com 都是厂商自己的站。
 OFFICIAL_HOSTS = (
-    "honor.com", "hihonor.com", "huawei.com", "vmall.com",
+    "honor.com", "hihonor.com", "huawei.com", "huawei.com.cn", "vmall.com",
     "oppo.com", "vivo.com.cn", "vivo.com", "mi.com",
     "apple.com.cn", "apple.com", "samsung.com.cn",
     "oneplus.com", "realme.com", "iqoo.com", "meizu.com",
