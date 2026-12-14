@@ -1149,7 +1149,9 @@
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "12GB+256GB"
+    ],
     "chinaOfficial": true,
     "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。",
     "announcementSource": "https://www.samsung.com.cn/offer/galaxy-foldable2025/",
@@ -1167,7 +1169,8 @@
       "标记“待复核”的字段尚未完成逐项交叉核验",
       "2026-10-20 回填官方首发价：7999元（12GB+256GB）（官网核验）",
       "2026-10-21 自动补录完整参数：9 组 / 50 项（中关村在线，标题比对通过）",
-      "2026-10-24 占位文案改为明确的信息状态：2 项厂商未公开字段。"
+      "2026-10-24 占位文案改为明确的信息状态：2 项厂商未公开字段。",
+      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合 改为官网规格页/产品页/购买页证据"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
@@ -1191,39 +1194,39 @@
       },
       {
         "field": "电池",
-        "value": "4300mAh",
-        "valueAtAudit": "4300mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2132978/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 4300mAh",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+        "value": "4300mAh（典型值）",
+        "valueAtAudit": "4300mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值)：4300",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "重量",
         "value": "188g",
         "valueAtAudit": "188g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2132978/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 188g",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7/specs/",
+        "evidenceText": "重量 (g)：188｜尺寸：166.7 x 75.2 x 6.5",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "容量组合",
         "value": "12GB+256GB",
         "valueAtAudit": "12GB+256GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2132978/param.shtml",
-        "evidenceText": "中关村在线参数页：容量组合 12GB+256GB",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7/specs/",
+        "evidenceText": "内存(GB)：12｜存储 (GB)：256",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素广角 + 1200 万像素超广角；前置 1000 万像素",
-        "valueAtAudit": "5000 万像素广角 + 1200 万像素超广角；前置 1000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2132978/param.shtml",
-        "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素广角 + 1200万像素超广角；前置 1000万像素",
-        "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+        "value": "后置 5000 万像素广角（F1.8）；1200 万像素超广角（F2.2）；前置 1000万像素（F2.2）（支持 OIS）",
+        "valueAtAudit": "后置 5000 万像素广角（F1.8）；1200 万像素超广角（F2.2）；前置 1000万像素（F2.2）（支持 OIS）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7/specs/",
+        "evidenceText": "后置：5000万像素+1200万像素（F1.8 , F2.2）｜前置：1000万像素（F2.2）",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "处理器",
@@ -1245,12 +1248,12 @@
       },
       {
         "field": "屏幕",
-        "value": "内屏 6.9 英寸 · AMOLED · 120Hz",
-        "valueAtAudit": "内屏 6.9 英寸 · AMOLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://product.pconline.com.cn/mobile/samsung/2688879_detail.html",
-        "evidenceText": "太平洋电脑网参数页：屏幕大小 6.9 英寸（内屏）；副屏尺寸未收录",
-        "note": "2026-10-30 补录缺失参数；来源：product.pconline.com.cn。"
+        "value": "6.9英寸(直角)/6.8英寸(圆角) 第二代动态AMOLED · 2520 x 1080 (FHD+) · 120 Hz",
+        "valueAtAudit": "6.9英寸(直角)/6.8英寸(圆角) 第二代动态AMOLED · 2520 x 1080 (FHD+) · 120 Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7/specs/",
+        "evidenceText": "尺寸：6.9英寸(直角)/6.8英寸(圆角)｜分辨率：2520 x 1080 (FHD+)｜类型：第二代动态AMOLED｜最高刷新率：120 Hz",
+        "note": "已核（2026-12-14 转官方来源）"
       }
     ],
     "specs": [
@@ -1557,7 +1560,8 @@
       "标记“待复核”的字段尚未完成逐项交叉核验",
       "2026-10-21 自动补录完整参数：9 组 / 53 项（中关村在线，标题比对通过）",
       "2026-10-20 补录完整参数表：9 组 / 53 项（中关村在线参数页（第三方核验））",
-      "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。"
+      "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。",
+      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合/处理器 改为官网规格页/产品页/购买页证据"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -1827,39 +1831,39 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.3 英寸 · 全面屏 · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2159/2158490/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.3 英寸 · 全面屏 · 120Hz",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-        "valueAtAudit": "6.3 英寸 · 全面屏 · 120Hz"
+        "value": "6.3英寸(直角)/6.1英寸(圆角) 第二代动态AMOLED · 2340 x 1080 (FHD+) · 120 Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26/specs/",
+        "evidenceText": "尺寸：6.3英寸(直角)/6.1英寸(圆角)｜分辨率：2340 x 1080 (FHD+)｜类型：第二代动态AMOLED｜最高刷新率：120 Hz",
+        "note": "已核（2026-12-14 转官方来源）",
+        "valueAtAudit": "6.3英寸(直角)/6.1英寸(圆角) 第二代动态AMOLED · 2340 x 1080 (FHD+) · 120 Hz"
       },
       {
         "field": "电池",
-        "value": "4300mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2159/2158490/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 4300mAh",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
-        "valueAtAudit": "4300mAh"
+        "value": "4300mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值)：4300",
+        "note": "已核（2026-12-14 转官方来源）",
+        "valueAtAudit": "4300mAh（典型值）"
       },
       {
         "field": "重量",
         "value": "167g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2159/2158490/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 167g",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26/specs/",
+        "evidenceText": "重量 (g)：167｜尺寸：149.6 x 71.7 x 7.2",
+        "note": "已核（2026-12-14 转官方来源）",
         "valueAtAudit": "167g"
       },
       {
         "field": "影像",
-        "value": "5000 万像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 1200 万像素",
-        "valueAtAudit": "5000 万像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 1200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2159/2158490/param.shtml",
-        "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素广角 + 1200万像素超广角 + 1000万像素长焦；前置 1200万像素",
-        "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+        "value": "后置 5000 万像素广角（F1.8）；1200 万像素超广角（F2.4）；1000 万像素长焦（F2.2）；前置 1200万像素（F2.2）（支持 OIS）",
+        "valueAtAudit": "后置 5000 万像素广角（F1.8）；1200 万像素超广角（F2.4）；1000 万像素长焦（F2.2）；前置 1200万像素（F2.2）（支持 OIS）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26/specs/",
+        "evidenceText": "后置：5000万像素+1000万像素+1200万像素（F1.8 , F2.4 , F2.2）｜前置：1200万像素（F2.2）",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "充电",
@@ -1883,10 +1887,19 @@
         "field": "处理器",
         "value": "骁龙 8 至尊版 Gen 5",
         "valueAtAudit": "骁龙 8 至尊版 Gen 5",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://product.pconline.com.cn/mobile/samsung/2727479_detail.html",
-        "evidenceText": "太平洋电脑网参数页：处理器 骁龙 8 至尊版 Gen 5",
-        "note": "2026-10-30 补录缺失参数；来源：product.pconline.com.cn。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26/",
+        "evidenceText": "Galaxy S26与Galaxy S26+搭载第五代骁龙8至尊版（for Galaxy）处理器，在研发设计上实现了CPU、GPU、NPU及AI能力的性能提升。",
+        "note": "已核（2026-12-14 转官方来源）"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26/specs/",
+        "evidenceText": "内存(GB)：12｜存储 (GB)：256",
+        "note": "已核（2026-12-14 转官方来源）"
       }
     ]
   },
@@ -16033,7 +16046,8 @@
       "2026-10-31 修正重量写法：约 214 g → 约 214g（统一重量单位与空格写法（数值不变））",
       "2026-10-20 回填官方首发价：9999元（12GB+256GB）（交叉核对）",
       "2026-10-21 自动补录完整参数：10 组 / 52 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 52 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 52 项（中关村在线参数页（第三方核验））",
+      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合/处理器 改为官网规格页/产品页/购买页证据"
     ],
     "priceAuditStatus": "cross_checked_secondary",
     "parameterAuditStatus": "needs_source_crosscheck",
@@ -16048,21 +16062,57 @@
       },
       {
         "field": "重量",
-        "value": "约 214g",
-        "valueAtAudit": "约 214g",
-        "status": "corrected",
+        "value": "214g",
+        "valueAtAudit": "214g",
+        "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26-ultra/specs/",
-        "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 214 g",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "evidenceText": "重量 (g)：214｜尺寸：163.6 x 78.1 x 7.9",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "电池",
-        "value": "5000mAh（以地区规格页为准）",
-        "valueAtAudit": "5000mAh（以地区规格页为准）",
-        "status": "corrected",
+        "value": "5000mAh（典型值）",
+        "valueAtAudit": "5000mAh（典型值）",
+        "status": "verified_official_page_reviewed",
         "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26-ultra/specs/",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 5000 mAh（以地区规格页为准）",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "evidenceText": "电池容量 (mAh, 典型值)：5000",
+        "note": "已核（2026-12-14 转官方来源）"
+      },
+      {
+        "field": "屏幕",
+        "value": "6.9英寸(直角)/6.7英寸(圆角) 第二代动态AMOLED · 3120 x 1440 (Quad HD+) · 120 Hz",
+        "valueAtAudit": "6.9英寸(直角)/6.7英寸(圆角) 第二代动态AMOLED · 3120 x 1440 (Quad HD+) · 120 Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26-ultra/specs/",
+        "evidenceText": "尺寸：6.9英寸(直角)/6.7英寸(圆角)｜分辨率：3120 x 1440 (Quad HD+)｜类型：第二代动态AMOLED｜最高刷新率：120 Hz",
+        "note": "已核（2026-12-14 转官方来源）"
+      },
+      {
+        "field": "影像",
+        "value": "后置 2亿像素（F1.4）；5000万像素（F2.9）；5000万像素（F1.9）；1000万像素（F2.4）；前置 1200万像素（F2.2）（支持 OIS）",
+        "valueAtAudit": "后置 2亿像素（F1.4）；5000万像素（F2.9）；5000万像素（F1.9）；1000万像素（F2.4）；前置 1200万像素（F2.2）（支持 OIS）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26-ultra/specs/",
+        "evidenceText": "后置：2亿像素+5000万像素+5000万像素+1000万像素（F1.4 , F2.9 , F1.9 , F2.4）｜前置：1200万像素（F2.2）",
+        "note": "已核（2026-12-14 转官方来源）"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26-ultra/specs/",
+        "evidenceText": "内存(GB)：12｜存储 (GB)：256",
+        "note": "已核（2026-12-14 转官方来源）"
+      },
+      {
+        "field": "处理器",
+        "value": "骁龙 8 Elite Gen 5 for Galaxy（中国版以官网为准）",
+        "valueAtAudit": "骁龙 8 Elite Gen 5 for Galaxy（中国版以官网为准）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26-ultra/",
+        "evidenceText": "Galaxy S26 Ultra所搭载的第五代骁龙8至尊版（for Galaxy）处理器，通过综合升级NPU、GPU与CPU架构，为您带来更加优秀的AI性能表现",
+        "note": "已核（2026-12-14 转官方来源）"
       }
     ],
     "specs": [
@@ -144043,6 +144093,7 @@
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
+      "8GB+256GB",
       "以在售版本为准"
     ],
     "chinaOfficial": true,
@@ -144058,7 +144109,8 @@
     "auditNotes": [
       "2026-10-29 新增机型：50 项参数（中关村在线，标题比对通过）",
       "2025 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合 改为官网规格页/产品页/购买页证据"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -144316,12 +144368,12 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主 6.7 英寸 + 副 3.4 英寸 · 第二代动态AMOLED · 120Hz",
-        "valueAtAudit": "主 6.7 英寸 + 副 3.4 英寸 · 第二代动态AMOLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 主 6.7 英寸 + 副 3.4 英寸 · 第二代动态AMOLED · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.7英寸(直角)/6.6英寸(圆角) 第二代动态AMOLED · 2640 x 1080 (FHD+) · 120 Hz",
+        "valueAtAudit": "6.7英寸(直角)/6.6英寸(圆角) 第二代动态AMOLED · 2640 x 1080 (FHD+) · 120 Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7-fe/specs/",
+        "evidenceText": "尺寸：6.7英寸(直角)/6.6英寸(圆角)｜分辨率：2640 x 1080 (FHD+)｜类型：第二代动态AMOLED｜最高刷新率：120 Hz",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "处理器",
@@ -144334,39 +144386,39 @@
       },
       {
         "field": "影像",
-        "value": "5000 万像素广角 + 1200 万像素超广角；前置 1000 万像素",
-        "valueAtAudit": "5000 万像素广角 + 1200 万像素超广角；前置 1000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素广角 + 1200 万像素超广角；前置 1000 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素广角（F1.8）；1200 万像素超广角（F2.2）；前置 1000万像素（F2.2）（支持 OIS）",
+        "valueAtAudit": "后置 5000 万像素广角（F1.8）；1200 万像素超广角（F2.2）；前置 1000万像素（F2.2）（支持 OIS）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7-fe/specs/",
+        "evidenceText": "后置：5000万像素+1200万像素（F1.8 , F2.2）｜前置：1000万像素（F2.2）",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "电池",
-        "value": "4000mAh",
-        "valueAtAudit": "4000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4000mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "4000mAh（典型值）",
+        "valueAtAudit": "4000mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7-fe/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值)：4000",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "重量",
         "value": "187g",
         "valueAtAudit": "187g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-        "evidenceText": "参数表/官方页：重量 187g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7-fe/specs/",
+        "evidenceText": "重量 (g)：187｜尺寸：165.1 x 71.9 x 6.9",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "容量组合",
         "value": "8GB+256GB",
         "valueAtAudit": "8GB+256GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 8GB+256GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip7-fe/specs/",
+        "evidenceText": "内存(GB)：8｜存储 (GB)：256",
+        "note": "已核（2026-12-14 转官方来源）"
       },
       {
         "field": "正式发布/开售日期",
