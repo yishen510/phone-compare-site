@@ -217810,5 +217810,583 @@
     "specSourceName": "vivo 官网产品参数页",
     "specFieldCount": 10,
     "specCollectedAt": "2026-12-14"
+  },
+  {
+    "id": "sam-zfold8",
+    "brand": "Samsung",
+    "name": "三星 Galaxy Z Fold8",
+    "year": 2026,
+    "type": "横向折叠旗舰",
+    "market": "中国大陆正式销售",
+    "display": "7.6英寸(直角)/7.6英寸(圆角) 第二代动态AMOLED · 1848 x 2448 (QXGA+) · 120 Hz；外屏 5.5英寸(直角)/5.4英寸(圆角) · 1972 x 1248 (WUXGA+)",
+    "chip": "第五代骁龙8至尊版（for Galaxy）",
+    "camera": "后置 5000万像素+5000万像素（F1.8 , F1.9，支持 OIS）；前置 1000万像素（F2.2）；外部前置 1000万像素",
+    "battery": "4800mAh（典型值）",
+    "charging": "厂商未公布（三星中国规格页未列充电功率）",
+    "weight": "201g",
+    "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+    "os": "OS",
+    "priceCN": 12999,
+    "priceText": "官方售价（12GB+256GB），非分期价/换新补贴价",
+    "selling": "",
+    "bestFor": [],
+    "source": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/specs/",
+    "sourceName": "三星中国官网规格页",
+    "verified": true,
+    "launchMonth": "2026-07",
+    "launchDateDisplay": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+    "priceType": "official_launch_msrp",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [
+      "12GB+256GB",
+      "12GB+512GB",
+      "16GB+1TB"
+    ],
+    "chinaOfficial": true,
+    "dataNote": "屏幕/影像/电池/重量/容量来自官网规格页，处理器型号来自产品页，售价来自官方购买页；充电官方未列。",
+    "announcementSource": "https://www.samsung.com.cn/news/product/galaxy-z-fold8/",
+    "priceSource": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/buy/",
+    "priceSourceName": "三星中国官网购买页",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
+    "auditStatus": "verified",
+    "auditNotes": [
+      "2026-12-14 由《遗漏机型检查》清单入库；三星三段式来源：规格页+产品页+购买页，发布日期取新闻稿",
+      "2026-12-14 充电字段官方未公布，按可豁免字段记豁免（三星中国规格页只列电池容量与 USB 版本）"
+    ],
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "7.6英寸(直角)/7.6英寸(圆角) 第二代动态AMOLED · 1848 x 2448 (QXGA+) · 120 Hz；外屏 5.5英寸(直角)/5.4英寸(圆角) · 1972 x 1248 (WUXGA+)",
+        "valueAtAudit": "7.6英寸(直角)/7.6英寸(圆角) 第二代动态AMOLED · 1848 x 2448 (QXGA+) · 120 Hz；外屏 5.5英寸(直角)/5.4英寸(圆角) · 1972 x 1248 (WUXGA+)",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/specs/",
+        "evidenceText": "尺寸：7.6英寸(直角)/7.6英寸(圆角)｜分辨率：1848 x 2448 (QXGA+)｜类型：第二代动态AMOLED｜最高刷新率：120 Hz｜外屏：5.5英寸(直角)/5.4英寸(圆角) 1972 x 1248 (WUXGA+)",
+        "note": "已核"
+      },
+      {
+        "field": "处理器",
+        "value": "第五代骁龙8至尊版（for Galaxy）",
+        "valueAtAudit": "第五代骁龙8至尊版（for Galaxy）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/",
+        "evidenceText": "画面中，搭载CPU、GPU与NPU集成模组的处理器基板上，Galaxy Z Fold8处理器清晰可见。然后，处理器光影流转，变化为AI标识，随即嵌入折叠屏Galaxy Z Fold8机身背部。其搭载了专为Samsung Galaxy系列设备量身打造的第五代骁龙8至尊版（for Galaxy）处理器。",
+        "note": "规格页只给主频/核数，型号取产品页原句"
+      },
+      {
+        "field": "影像",
+        "value": "后置 5000万像素+5000万像素（F1.8 , F1.9，支持 OIS）；前置 1000万像素（F2.2）；外部前置 1000万像素",
+        "valueAtAudit": "后置 5000万像素+5000万像素（F1.8 , F1.9，支持 OIS）；前置 1000万像素（F2.2）；外部前置 1000万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/specs/",
+        "evidenceText": "后置：5000万像素+5000万像素（F1.8 , F1.9），OIS 支持｜前置：1000万像素（F2.2）｜外部前置：1000万像素",
+        "note": "已核"
+      },
+      {
+        "field": "电池",
+        "value": "4800mAh（典型值）",
+        "valueAtAudit": "4800mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值)：4800",
+        "note": "已核"
+      },
+      {
+        "field": "充电",
+        "value": "厂商未公布（三星中国规格页未列充电功率）",
+        "valueAtAudit": "厂商未公布（三星中国规格页未列充电功率）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/specs/",
+        "evidenceText": "规格页「电池」段只有电池容量 (mAh, 典型值)，无充电功率条目",
+        "note": "已按可豁免字段登记，原因见 fieldExemptions"
+      },
+      {
+        "field": "重量",
+        "value": "201g",
+        "valueAtAudit": "201g",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/specs/",
+        "evidenceText": "重量 (g)：201｜尺寸：123.9 x 161.4 x 4.5｜折叠尺寸：123.9 x 81.9 x 9.7",
+        "note": "已核"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/specs/",
+        "evidenceText": "版本行：Galaxy Z Fold8 (12GB+256GB) Galaxy Z Fold8 (12GB+512GB) Galaxy Z Fold8 (16GB+1TB)",
+        "note": "已核"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+        "valueAtAudit": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-z-fold8/",
+        "evidenceText": "2026年7月22日，三星电子正式发布新一代Galaxy Z系列折叠屏手机",
+        "note": "已核"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "12999 元（12GB+256GB）",
+        "valueAtAudit": "12999 元（12GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/buy/",
+        "evidenceText": "¥1,083.25/每期，或 ¥12,999.00；¥1,083.25/每期，或；¥12,999.00；24期免息 每日低至¥17.81；¥1,216.58/每期，或；¥14,599.00；¥1,483.25/每期，或；¥17,799.00；¥541.63/每期；¥1,083.25/每期；¥27.83/每期，或 ¥334.00 ¥379.00；¥58.58/每期，或 ¥703.00 ¥799.00；¥80.58/每期，或 ¥967.00 ¥1,099.00；¥95.25/每期，或 ¥1,143.00 ¥1,299.00；¥117.25/每期，或 ¥1,407.00 ¥1,599.00；¥12,999.00；¥1,083.25/每期，或 ¥12,999.00",
+        "note": "官方购买页整机价，已剔除分期价"
+      }
+    ],
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网规格页不列充电功率，仅标注电池容量与 USB 版本，官方无可用原文",
+        "decidedAt": "2026-12-14"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "specs": [
+      {
+        "group": "官方规格（已核验字段）",
+        "items": [
+          [
+            "上市时间",
+            "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）"
+          ],
+          [
+            "屏幕",
+            "7.6英寸(直角)/7.6英寸(圆角) 第二代动态AMOLED · 1848 x 2448 (QXGA+) · 120 Hz；外屏 5.5英寸(直角)/5.4英寸(圆角) · 1972 x 1248 (WUXGA+)"
+          ],
+          [
+            "处理器",
+            "第五代骁龙8至尊版（for Galaxy）（八核，主频 4.74GHz, 3.6GHz）"
+          ],
+          [
+            "后置摄像头",
+            "5000万像素+5000万像素（F1.8 , F1.9）"
+          ],
+          [
+            "前置摄像头",
+            "1000万像素（F2.2）；外部前置 1000万像素"
+          ],
+          [
+            "电池",
+            "4800mAh（典型值）"
+          ],
+          [
+            "充电",
+            "官方规格页未列充电功率"
+          ],
+          [
+            "尺寸与重量",
+            "123.9 x 161.4 x 4.5（折叠 123.9 x 81.9 x 9.7）· 201g"
+          ],
+          [
+            "存储组合",
+            "12GB+256GB / 12GB+512GB / 16GB+1TB"
+          ],
+          [
+            "操作系统",
+            "OS"
+          ]
+        ]
+      }
+    ],
+    "specSource": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8/specs/",
+    "specSourceName": "三星中国官网规格页",
+    "specFieldCount": 10,
+    "specCollectedAt": "2026-12-14"
+  },
+  {
+    "id": "sam-zfold8u",
+    "brand": "Samsung",
+    "name": "三星 Galaxy Z Fold8 Ultra",
+    "year": 2026,
+    "type": "横向折叠超旗舰",
+    "market": "中国大陆正式销售",
+    "display": "8.0英寸(直角)/8.0英寸(圆角) 第二代动态AMOLED · 2504 x 2256 (QXGA+) · 120 Hz；外屏 6.5英寸(直角)/6.5英寸(圆角) · 2520 x 1080 (FHD+)",
+    "chip": "第五代骁龙8至尊版（for Galaxy）",
+    "camera": "后置 2亿像素+5000万像素+1000万像素（F1.7 , F1.9 , F2.4，支持 OIS）；前置 1000万像素（F2.2）；外部前置 1000万像素",
+    "battery": "5000mAh（典型值）",
+    "charging": "厂商未公布（三星中国规格页未列充电功率）",
+    "weight": "215g",
+    "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+    "os": "OS",
+    "priceCN": 14999,
+    "priceText": "官方售价（12GB+256GB），非分期价/换新补贴价",
+    "selling": "",
+    "bestFor": [],
+    "source": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/",
+    "sourceName": "三星中国官网规格页",
+    "verified": true,
+    "launchMonth": "2026-07",
+    "launchDateDisplay": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+    "priceType": "official_launch_msrp",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [
+      "12GB+256GB",
+      "12GB+512GB",
+      "16GB+1TB"
+    ],
+    "chinaOfficial": true,
+    "dataNote": "屏幕/影像/电池/重量/容量来自官网规格页，处理器型号来自产品页，售价来自官方购买页；充电官方未列。",
+    "announcementSource": "https://www.samsung.com.cn/news/product/galaxy-z-fold8/",
+    "priceSource": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/buy/",
+    "priceSourceName": "三星中国官网购买页",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
+    "auditStatus": "verified",
+    "auditNotes": [
+      "2026-12-14 由《遗漏机型检查》清单入库；三星三段式来源：规格页+产品页+购买页，发布日期取新闻稿",
+      "2026-12-14 充电字段官方未公布，按可豁免字段记豁免（三星中国规格页只列电池容量与 USB 版本）"
+    ],
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "8.0英寸(直角)/8.0英寸(圆角) 第二代动态AMOLED · 2504 x 2256 (QXGA+) · 120 Hz；外屏 6.5英寸(直角)/6.5英寸(圆角) · 2520 x 1080 (FHD+)",
+        "valueAtAudit": "8.0英寸(直角)/8.0英寸(圆角) 第二代动态AMOLED · 2504 x 2256 (QXGA+) · 120 Hz；外屏 6.5英寸(直角)/6.5英寸(圆角) · 2520 x 1080 (FHD+)",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/",
+        "evidenceText": "尺寸：8.0英寸(直角)/8.0英寸(圆角)｜分辨率：2504 x 2256 (QXGA+)｜类型：第二代动态AMOLED｜最高刷新率：120 Hz｜外屏：6.5英寸(直角)/6.5英寸(圆角) 2520 x 1080 (FHD+)",
+        "note": "已核"
+      },
+      {
+        "field": "处理器",
+        "value": "第五代骁龙8至尊版（for Galaxy）",
+        "valueAtAudit": "第五代骁龙8至尊版（for Galaxy）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/",
+        "evidenceText": "画面中，搭载CPU、GPU与NPU集成模组的处理器基板上，Galaxy Z Fold8 Ultra处理器清晰可见。然后，处理器光影流转，变化出AI标识，随即嵌入折叠屏Galaxy Z Fold8 Ultra机身背部。搭载专为Samsung Galaxy系列设备量身打造的第五代骁龙8至尊版（for Galaxy）处理器。",
+        "note": "规格页只给主频/核数，型号取产品页原句"
+      },
+      {
+        "field": "影像",
+        "value": "后置 2亿像素+5000万像素+1000万像素（F1.7 , F1.9 , F2.4，支持 OIS）；前置 1000万像素（F2.2）；外部前置 1000万像素",
+        "valueAtAudit": "后置 2亿像素+5000万像素+1000万像素（F1.7 , F1.9 , F2.4，支持 OIS）；前置 1000万像素（F2.2）；外部前置 1000万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/",
+        "evidenceText": "后置：2亿像素+5000万像素+1000万像素（F1.7 , F1.9 , F2.4），OIS 支持｜前置：1000万像素（F2.2）｜外部前置：1000万像素",
+        "note": "已核"
+      },
+      {
+        "field": "电池",
+        "value": "5000mAh（典型值）",
+        "valueAtAudit": "5000mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值)：5000",
+        "note": "已核"
+      },
+      {
+        "field": "充电",
+        "value": "厂商未公布（三星中国规格页未列充电功率）",
+        "valueAtAudit": "厂商未公布（三星中国规格页未列充电功率）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/",
+        "evidenceText": "规格页「电池」段只有电池容量 (mAh, 典型值)，无充电功率条目",
+        "note": "已按可豁免字段登记，原因见 fieldExemptions"
+      },
+      {
+        "field": "重量",
+        "value": "215g",
+        "valueAtAudit": "215g",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/",
+        "evidenceText": "重量 (g)：215｜尺寸：158.4 x 143.2 x 4.1｜折叠尺寸：158.4 x 72.8 x 8.9",
+        "note": "已核"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/",
+        "evidenceText": "版本行：Galaxy Z Fold8 Ultra (12GB+256GB) Galaxy Z Fold8 Ultra (12GB+512GB) Galaxy Z Fold8 Ultra (16GB+1TB)",
+        "note": "已核"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+        "valueAtAudit": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-z-fold8/",
+        "evidenceText": "2026年7月22日，三星电子正式发布新一代Galaxy Z系列折叠屏手机",
+        "note": "已核"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "14999 元（12GB+256GB）",
+        "valueAtAudit": "14999 元（12GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/buy/",
+        "evidenceText": "¥1,249.92/每期，或 ¥14,999.00；¥1,249.92/每期，或；¥14,999.00；24期免息 每日低至¥20.55；¥1,383.25/每期，或；¥16,599.00；¥1,649.92/每期，或；¥19,799.00；¥624.96/每期；¥1,249.92/每期；¥29.25/每期，或 ¥351.00 ¥399.00；¥65.92/每期，或 ¥791.00 ¥899.00；¥87.92/每期，或 ¥1,055.00 ¥1,199.00；¥109.92/每期，或 ¥1,319.00 ¥1,499.00；¥131.92/每期，或 ¥1,583.00 ¥1,799.00；¥14,999.00；¥1,249.92/每期，或 ¥14,999.00",
+        "note": "官方购买页整机价，已剔除分期价"
+      }
+    ],
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网规格页不列充电功率，仅标注电池容量与 USB 版本，官方无可用原文",
+        "decidedAt": "2026-12-14"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "specs": [
+      {
+        "group": "官方规格（已核验字段）",
+        "items": [
+          [
+            "上市时间",
+            "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）"
+          ],
+          [
+            "屏幕",
+            "8.0英寸(直角)/8.0英寸(圆角) 第二代动态AMOLED · 2504 x 2256 (QXGA+) · 120 Hz；外屏 6.5英寸(直角)/6.5英寸(圆角) · 2520 x 1080 (FHD+)"
+          ],
+          [
+            "处理器",
+            "第五代骁龙8至尊版（for Galaxy）（八核，主频 4.74GHz, 3.6GHz）"
+          ],
+          [
+            "后置摄像头",
+            "2亿像素+5000万像素+1000万像素（F1.7 , F1.9 , F2.4）"
+          ],
+          [
+            "前置摄像头",
+            "1000万像素（F2.2）；外部前置 1000万像素"
+          ],
+          [
+            "电池",
+            "5000mAh（典型值）"
+          ],
+          [
+            "充电",
+            "官方规格页未列充电功率"
+          ],
+          [
+            "尺寸与重量",
+            "158.4 x 143.2 x 4.1（折叠 158.4 x 72.8 x 8.9）· 215g"
+          ],
+          [
+            "存储组合",
+            "12GB+256GB / 12GB+512GB / 16GB+1TB"
+          ],
+          [
+            "操作系统",
+            "OS"
+          ]
+        ]
+      }
+    ],
+    "specSource": "https://www.samsung.com.cn/smartphones/galaxy-z-fold8-ultra/specs/",
+    "specSourceName": "三星中国官网规格页",
+    "specFieldCount": 10,
+    "specCollectedAt": "2026-12-14"
+  },
+  {
+    "id": "sam-zflip8",
+    "brand": "Samsung",
+    "name": "三星 Galaxy Z Flip8",
+    "year": 2026,
+    "type": "竖向小折叠",
+    "market": "中国大陆正式销售",
+    "display": "6.9英寸(直角)/6.8英寸(圆角) 第二代动态AMOLED · 2520 x 1080 (FHD+) · 120 Hz；外屏 4.1英寸(直角)/4.0英寸(圆角) · 1048 x 948",
+    "chip": "第五代骁龙8至尊版（for Galaxy）",
+    "camera": "后置 5000万像素+1200万像素（F1.8 , F2.2，支持 OIS）；前置 1000万像素（F2.2）",
+    "battery": "4300mAh（典型值）",
+    "charging": "厂商未公布（三星中国规格页未列充电功率）",
+    "weight": "180g",
+    "storage": "12GB+256GB / 12GB+512GB",
+    "os": "OS",
+    "priceCN": 8999,
+    "priceText": "官方售价（12GB+256GB），非分期价/换新补贴价",
+    "selling": "",
+    "bestFor": [],
+    "source": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/specs/",
+    "sourceName": "三星中国官网规格页",
+    "verified": true,
+    "launchMonth": "2026-07",
+    "launchDateDisplay": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+    "priceType": "official_launch_msrp",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [
+      "12GB+256GB",
+      "12GB+512GB"
+    ],
+    "chinaOfficial": true,
+    "dataNote": "屏幕/影像/电池/重量/容量来自官网规格页，处理器型号来自产品页，售价来自官方购买页；充电官方未列。",
+    "announcementSource": "https://www.samsung.com.cn/news/product/galaxy-z-fold8/",
+    "priceSource": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/buy/",
+    "priceSourceName": "三星中国官网购买页",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
+    "auditStatus": "verified",
+    "auditNotes": [
+      "2026-12-14 由《遗漏机型检查》清单入库；三星三段式来源：规格页+产品页+购买页，发布日期取新闻稿",
+      "2026-12-14 充电字段官方未公布，按可豁免字段记豁免（三星中国规格页只列电池容量与 USB 版本）"
+    ],
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "6.9英寸(直角)/6.8英寸(圆角) 第二代动态AMOLED · 2520 x 1080 (FHD+) · 120 Hz；外屏 4.1英寸(直角)/4.0英寸(圆角) · 1048 x 948",
+        "valueAtAudit": "6.9英寸(直角)/6.8英寸(圆角) 第二代动态AMOLED · 2520 x 1080 (FHD+) · 120 Hz；外屏 4.1英寸(直角)/4.0英寸(圆角) · 1048 x 948",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/specs/",
+        "evidenceText": "尺寸：6.9英寸(直角)/6.8英寸(圆角)｜分辨率：2520 x 1080 (FHD+)｜类型：第二代动态AMOLED｜最高刷新率：120 Hz｜外屏：4.1英寸(直角)/4.0英寸(圆角) 1048 x 948",
+        "note": "已核"
+      },
+      {
+        "field": "处理器",
+        "value": "第五代骁龙8至尊版（for Galaxy）",
+        "valueAtAudit": "第五代骁龙8至尊版（for Galaxy）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/",
+        "evidenceText": "Galaxy Z Flip8搭载强劲性能，充分释放创作潜能，随心挥洒您的个性创意。整机搭载专为Samsung Galaxy系列量身定制的第五代骁龙8至尊版（for Galaxy）处理器，其集成了新一代CPU、GPU与NPU。",
+        "note": "规格页只给主频/核数，型号取产品页原句"
+      },
+      {
+        "field": "影像",
+        "value": "后置 5000万像素+1200万像素（F1.8 , F2.2，支持 OIS）；前置 1000万像素（F2.2）",
+        "valueAtAudit": "后置 5000万像素+1200万像素（F1.8 , F2.2，支持 OIS）；前置 1000万像素（F2.2）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/specs/",
+        "evidenceText": "后置：5000万像素+1200万像素（F1.8 , F2.2），OIS 支持｜前置：1000万像素（F2.2）｜外部前置：",
+        "note": "已核"
+      },
+      {
+        "field": "电池",
+        "value": "4300mAh（典型值）",
+        "valueAtAudit": "4300mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值)：4300",
+        "note": "已核"
+      },
+      {
+        "field": "充电",
+        "value": "厂商未公布（三星中国规格页未列充电功率）",
+        "valueAtAudit": "厂商未公布（三星中国规格页未列充电功率）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/specs/",
+        "evidenceText": "规格页「电池」段只有电池容量 (mAh, 典型值)，无充电功率条目",
+        "note": "已按可豁免字段登记，原因见 fieldExemptions"
+      },
+      {
+        "field": "重量",
+        "value": "180g",
+        "valueAtAudit": "180g",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/specs/",
+        "evidenceText": "重量 (g)：180｜尺寸：166.9 x 75.4 x 6.1｜折叠尺寸：85.7 x 75.4 x 13.1",
+        "note": "已核"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/specs/",
+        "evidenceText": "版本行：Galaxy Z Flip8 (12GB+256GB) Galaxy Z Flip8 (12GB+512GB)",
+        "note": "已核"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+        "valueAtAudit": "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-z-fold8/",
+        "evidenceText": "2026年7月22日，三星电子正式发布新一代Galaxy Z系列折叠屏手机",
+        "note": "已核"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "8999 元（12GB+256GB）",
+        "valueAtAudit": "8999 元（12GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/buy/",
+        "evidenceText": "¥374.96/每期，或 ¥8,999.00；24期免息 每日低至￥12.33 Expand；24期免息 每日低至￥12.33；24期免息 每日低至￥12.33 Expand；24期免息 每日低至￥12.33 Expand；24期免息 每日低至￥12.33 Expand；24期免息 每日低至￥12.33；24期免息 每日低至￥12.33 Expand；¥374.96/每期，或；¥8,999.00；24期免息 每日低至￥12.33；¥441.63/每期，或；¥10,599.00；¥374.96/每期；¥749.92/每期；¥13.17/每期，或 ¥316.00 ¥359.00；¥25.63/每期，或 ¥615.00 ¥699.00；¥36.63/每期，或 ¥879.00 ¥999.00；¥40.29/每期，或 ¥967.00 ¥1,099.00；¥51.29/每期，或 ¥1,231.00 ¥",
+        "note": "官方购买页整机价，已剔除分期价"
+      }
+    ],
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网规格页不列充电功率，仅标注电池容量与 USB 版本，官方无可用原文",
+        "decidedAt": "2026-12-14"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "specs": [
+      {
+        "group": "官方规格（已核验字段）",
+        "items": [
+          [
+            "上市时间",
+            "2026年7月22日发布（官网新闻稿原文「2026年7月22日，三星电子正式发布」）"
+          ],
+          [
+            "屏幕",
+            "6.9英寸(直角)/6.8英寸(圆角) 第二代动态AMOLED · 2520 x 1080 (FHD+) · 120 Hz；外屏 4.1英寸(直角)/4.0英寸(圆角) · 1048 x 948"
+          ],
+          [
+            "处理器",
+            "第五代骁龙8至尊版（for Galaxy）（八核，主频 4.74GHz, 3.6GHz）"
+          ],
+          [
+            "后置摄像头",
+            "5000万像素+1200万像素（F1.8 , F2.2）"
+          ],
+          [
+            "前置摄像头",
+            "1000万像素（F2.2）"
+          ],
+          [
+            "电池",
+            "4300mAh（典型值）"
+          ],
+          [
+            "充电",
+            "官方规格页未列充电功率"
+          ],
+          [
+            "尺寸与重量",
+            "166.9 x 75.4 x 6.1（折叠 85.7 x 75.4 x 13.1）· 180g"
+          ],
+          [
+            "存储组合",
+            "12GB+256GB / 12GB+512GB"
+          ],
+          [
+            "操作系统",
+            "OS"
+          ]
+        ]
+      }
+    ],
+    "specSource": "https://www.samsung.com.cn/smartphones/galaxy-z-flip8/specs/",
+    "specSourceName": "三星中国官网规格页",
+    "specFieldCount": 10,
+    "specCollectedAt": "2026-12-14"
   }
 ]
