@@ -1,0 +1,28 @@
+/* 用真浏览器验证详情页「数据缺口」块：本地起服务后打开 ?q= 搜索，点第一张卡，读 .gap-note */
+const { spawn } = require('child_process');
+const fs=require('fs'),os=require('os'),path=require('path'),http=require('http');const WebSocket=require('ws');
+const EDGE='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const [URL_, QUERY] = process.argv.slice(2);
+const PORT=9500+Math.floor(Math.random()*40);const prof=fs.mkdtempSync(path.join(os.tmpdir(),'gap-'));
+const child=spawn(EDGE,['--headless=new','--disable-gpu','--no-first-run','--no-default-browser-check','--disable-sync','--disable-extensions',`--remote-debugging-port=${PORT}`,`--user-data-dir=${prof}`,'about:blank'],{stdio:'ignore'});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const get=u=>new Promise((res,rej)=>{http.get(u,r=>{let b='';r.on('data',d=>b+=d);r.on('end',()=>{try{res(JSON.parse(b))}catch(e){rej(e)}})}).on('error',rej)});
+(async()=>{await sleep(2200);
+ const list=await get(`http://127.0.0.1:${PORT}/json/list`);const page=list.find(t=>t.type==='page');
+ const ws=new WebSocket(page.webSocketDebuggerUrl);await new Promise(r=>ws.on('open',r));let seq=0;
+ const call=(m,p)=>new Promise(res=>{const id=++seq;const on=raw=>{const x=JSON.parse(raw);if(x.id===id){ws.off('message',on);res(x.result)}};ws.on('message',on);ws.send(JSON.stringify({id,method:m,params:p||{}}))});
+ await call('Page.enable');await call('Runtime.enable');
+ const url=QUERY? URL_+'?q='+encodeURIComponent(QUERY) : URL_;
+ await call('Page.navigate',{url});await sleep(4500);
+ const ev=async e=>{const r=await call('Runtime.evaluate',{expression:e,returnByValue:true});return r.result&&r.result.value;};
+ const n=await ev(`document.querySelectorAll('#phoneGrid [data-detail]').length`);
+ await ev(`document.querySelector('#phoneGrid [data-detail]')?.click()`);
+ await sleep(1800);
+ const name=await ev(`document.querySelector('#detailModal h2,#detailModal h3')?.textContent.trim()`);
+ await ev(`document.querySelector('#detailModal .gap-note')?.setAttribute('open','')`);
+ await sleep(200);
+ const gap=await ev(`document.querySelector('#detailModal .gap-note')?.innerText.replace(/\\s+/g,' ')||''`);
+ console.log('卡片数',n,'| 机型',name);
+ console.log('缺口块：',gap? gap.slice(0,260) : '（无）');
+ ws.close();child.kill();process.exit(0);
+})().catch(e=>{console.log('ERR',e.message);child.kill();process.exit(1)});

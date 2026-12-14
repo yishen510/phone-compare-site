@@ -703,6 +703,10 @@ html[data-theme="light"] .alt-card{background:rgba(20,24,32,.03)}
 /* 详情加载失败时的重试块 */
 .detail-retry{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px;padding:12px 14px;border-radius:var(--radius-sm);background:var(--glass-2);border:1px solid var(--line)}
 .detail-audit-note{margin:0 0 12px;padding:9px 12px;border-left:2px solid var(--line-strong);font-size:12px;color:var(--muted);line-height:1.6}
+.gap-note{margin:0 0 12px;font-size:12px;color:var(--muted)}
+.gap-note summary{cursor:pointer;padding:6px 0;color:var(--ink-soft,var(--muted))}
+.gap-note ul{margin:6px 0 0;padding-left:18px;line-height:1.7}
+.gap-note li b{color:var(--ink);font-weight:600}
 .detail-retry b{display:block;color:var(--ink);font-size:13px}
 .detail-retry span{display:block;color:var(--muted);font-size:13px;margin-top:2px}
 .results-divider{opacity:.35;margin:0 2px}
@@ -3336,6 +3340,26 @@ function alternativesFor(p){
  });
  return cand.slice(0,3);
 }
+/* 缺口说明：详情页每一行都能点来源，但「为什么这项没有官方原文」看不出来，
+   读者只会以为是我们漏采。这里把 fieldAudit 里非 verified 的字段摊开，
+   有豁免原因的优先用豁免原因。默认收起，不占版面。 */
+const GAP_STATUS_TEXT={
+ cross_checked_secondary_source:'仅有第三方/媒体口径，未拿到厂商官网原文',
+ cross_checked_press_reports:'仅有媒体发布稿口径，未拿到厂商官网原文',
+ unverified_missing_or_insufficient_official_evidence:'厂商官网无对应原文（审计记录里留了证）',
+ not_published_by_vendor:'厂商未公布该项',
+ corrected:'已按官方页修正，来源见该行'
+};
+function buildGapNoteHtml(p){
+ const fa=Array.isArray(p&&p.fieldAudit)?p.fieldAudit:[];
+ if(!fa.length)return '';
+ const VER='verified_official_page_reviewed';
+ const ex=(Array.isArray(p.fieldExemptions)?p.fieldExemptions:[]).reduce((m,e)=>{if(e&&e.field)m[e.field]=e.reason||'';return m;},{});
+ const gaps=fa.filter(f=>f&&f.status&&f.status!==VER);
+ if(!gaps.length)return '';
+ const rows=gaps.map(f=>`<li><b>${esc(f.field)}</b>：${esc(ex[f.field]||GAP_STATUS_TEXT[f.status]||'未核验')}</li>`).join('');
+ return `<details class="gap-note"><summary>数据缺口 ${gaps.length} 项 · 点开看原因</summary><ul>${rows}</ul></details>`;
+}
 function detail(id){
  const p=phones.find(x=>x.id===id);if(!p)return;
  /* 失败过就别再自动重试——loadDetail 失败不再标记已加载，这里再自动调一次会死循环。
@@ -3376,7 +3400,7 @@ function detail(id){
   ? `<div class="detail-retry"><div><b>规格没能载入</b><span>多半是网络波动，参数本身是有的。点右侧重试即可，不用关掉重开。</span></div><button class="button button-light button-small" type="button" data-dl-retry="${esc(p.id)}">重新载入规格</button></div>`
   : '';
  const nav=totalNav>1?`<div class="detail-nav"><button class="detail-nav-btn" type="button" data-nav="-1" ${navPos<=0?'disabled':''} aria-label="上一台机型">← 上一台</button><span class="detail-nav-pos">${navPos+1} / ${totalNav}</span><button class="detail-nav-btn" type="button" data-nav="1" ${navPos>=totalNav-1?'disabled':''} aria-label="下一台机型">下一台 →</button><span class="detail-nav-hint">← → 切换</span></div>`:'';
- openModal('detailModal',`<button class="modal-close" data-close aria-label="关闭">×</button><h2 id="detailTitle">${esc(p.name)}</h2><p>${esc(p.selling||'')}</p><div class="audit-line">${auditBadge(p,true)}<span>${(p.fieldExemptions||[]).length?`${(p.fieldExemptions||[]).length} 项按豁免处理，其余字段可点「来源」核对`:'已核字段可点「来源」逐条核对'}</span></div>${nav}${retryBlock}<div class="price-pair"><div class="price-card official"><span class="price-tag">${priceTagText(p)}</span><strong class="price-number${hasDisplayablePrice(p)?'':' is-empty'}">${priceNumberText(p)}</strong><span class="price-sub">${hasDisplayablePrice(p)?esc(p.priceText||'官方起售价，不代表当前成交价'):'厂商未公布起售价，本站不以第三方报价替代'}</span>${field(p,'price')==='待核验'?'':`<span class="price-sub ${priceLabelTone(field(p,'price'))}">价格核验：${field(p,'price')}</span>${subsidyLine(p)}`}${p.priceSource?`<a class="quote-link" href="${esc(safeUrl(p.priceSource))}" target="_blank" rel="noopener">价格来源：${priceSourceKind(p.priceSource)} ↗</a>`:''}</div>${channel}</div><div class="detail-actions"><button class="button button-light button-small" type="button" data-dfav="${esc(p.id)}" aria-pressed="${state.favs.has(p.id)}">${state.favs.has(p.id)?'♥ 已收藏':'♡ 收藏'}</button><button class="button button-light button-small" type="button" data-dcmpr="${esc(p.id)}">${state.compare.includes(p.id)?'已加入对比':'加入对比'}</button></div><div class="detail-share"><button class="text-button" type="button" data-copy-link>复制链接</button><button class="text-button" type="button" data-print>打印参数卡</button><span>链接含当前机型，打开直达详情</span></div>${auditNote}${peerBlockHtml(p)}<div class="detail-grid">${keys.map(k=>{const a=auditEntry(p,k);const st=field(p,k);return `<div class="detail-row"><span>${labels[k]}</span><b>${esc(a?.valueAtAudit??(k==='launchDate'?(p.launchDateDisplay||p.launchMonth||'待核验'):(realText(p[k])||missingNote(p,k)||'待核验')))}</b><div class="detail-meta">${st==='待核验'?'':`<small class="${st==='已核验'?'verified':'secondary'}" title="${esc(a?.evidenceText||'')}">${st}</small>`}${a?.sourceUrl?`<a href="${esc(safeUrl(a.sourceUrl))}" target="_blank" rel="noopener" title="${esc(a?.evidenceText||'')}">来源 ↗</a>`:''}</div></div>`}).join('')}</div>${specBlock}${(()=>{const alts=alternativesFor(p);return alts.length?`<div class="alt-block"><h3>同价位还可以看</h3><div class="alt-grid">${alts.map(a=>`<button type="button" class="alt-card" data-detail="${esc(a.id)}"><strong>${esc(a.name)}</strong><small>${esc(money(a.priceCN))} · ${esc(realText(a.chip)||a.brand)}</small></button>`).join('')}</div></div>`:'';})()}${(()=>{
+ openModal('detailModal',`<button class="modal-close" data-close aria-label="关闭">×</button><h2 id="detailTitle">${esc(p.name)}</h2><p>${esc(p.selling||'')}</p><div class="audit-line">${auditBadge(p,true)}<span>${(p.fieldExemptions||[]).length?`${(p.fieldExemptions||[]).length} 项按豁免处理，其余字段可点「来源」核对`:'已核字段可点「来源」逐条核对'}</span></div>${nav}${retryBlock}<div class="price-pair"><div class="price-card official"><span class="price-tag">${priceTagText(p)}</span><strong class="price-number${hasDisplayablePrice(p)?'':' is-empty'}">${priceNumberText(p)}</strong><span class="price-sub">${hasDisplayablePrice(p)?esc(p.priceText||'官方起售价，不代表当前成交价'):'厂商未公布起售价，本站不以第三方报价替代'}</span>${field(p,'price')==='待核验'?'':`<span class="price-sub ${priceLabelTone(field(p,'price'))}">价格核验：${field(p,'price')}</span>${subsidyLine(p)}`}${p.priceSource?`<a class="quote-link" href="${esc(safeUrl(p.priceSource))}" target="_blank" rel="noopener">价格来源：${priceSourceKind(p.priceSource)} ↗</a>`:''}</div>${channel}</div><div class="detail-actions"><button class="button button-light button-small" type="button" data-dfav="${esc(p.id)}" aria-pressed="${state.favs.has(p.id)}">${state.favs.has(p.id)?'♥ 已收藏':'♡ 收藏'}</button><button class="button button-light button-small" type="button" data-dcmpr="${esc(p.id)}">${state.compare.includes(p.id)?'已加入对比':'加入对比'}</button></div><div class="detail-share"><button class="text-button" type="button" data-copy-link>复制链接</button><button class="text-button" type="button" data-print>打印参数卡</button><span>链接含当前机型，打开直达详情</span></div>${auditNote}${buildGapNoteHtml(p)}${peerBlockHtml(p)}<div class="detail-grid">${keys.map(k=>{const a=auditEntry(p,k);const st=field(p,k);return `<div class="detail-row"><span>${labels[k]}</span><b>${esc(a?.valueAtAudit??(k==='launchDate'?(p.launchDateDisplay||p.launchMonth||'待核验'):(realText(p[k])||missingNote(p,k)||'待核验')))}</b><div class="detail-meta">${st==='待核验'?'':`<small class="${st==='已核验'?'verified':'secondary'}" title="${esc(a?.evidenceText||'')}">${st}</small>`}${a?.sourceUrl?`<a href="${esc(safeUrl(a.sourceUrl))}" target="_blank" rel="noopener" title="${esc(a?.evidenceText||'')}">来源 ↗</a>`:''}</div></div>`}).join('')}</div>${specBlock}${(()=>{const alts=alternativesFor(p);return alts.length?`<div class="alt-block"><h3>同价位还可以看</h3><div class="alt-grid">${alts.map(a=>`<button type="button" class="alt-card" data-detail="${esc(a.id)}"><strong>${esc(a.name)}</strong><small>${esc(money(a.priceCN))} · ${esc(realText(a.chip)||a.brand)}</small></button>`).join('')}</div></div>`:'';})()}${(()=>{
  const names=p.auditVerifiedNames||[];const n=names.length;
  /* 用真实门槛判定，不能只看 9/9：字段齐了但没签核的机型不该宣称可参与排名 */
  if(pass(p)){
