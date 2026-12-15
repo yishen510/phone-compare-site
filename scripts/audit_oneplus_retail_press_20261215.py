@@ -51,6 +51,11 @@ ACE6U_ZOL2 = "https://auto.zol.com.cn/1172/11728676.html"
 ACE6_SPEC = "https://www.oneplus.com/cn/ace-6/specs"
 ACE6_SMZDM = "https://m.smzdm.com/p/164766848/"
 ACE6_ITHOME = "https://www.ithome.com/html/it/1025808.htm"
+TURBO6_SPEC = "https://www.oneplus.com/cn/turbo-6/specs"
+TURBO6_SINA = "https://www.sina.cn/news/detail/5252910930727835.html"
+TURBO6_SMZDM = "https://www.smzdm.com/p/167177574"
+TURBO6_BBS = "https://bbs.oneplus.com/thread/2033866714243923972"
+PRESS = "cross_checked_press_reports"
 
 CASES = [
     dict(
@@ -169,6 +174,39 @@ CASES = [
         weight="约 213g",
         os="ColorOS 16（基于 Android）",
     ),
+    dict(
+        id="oneplus-turbo6", name="一加 Turbo 6", slug="turbo-6", spec=TURBO6_SPEC,
+        price=2099, entry="12GB+256GB",
+        priceStatus=PRESS, priceNote="官方发布海报 + 京东页面价 + 一加社区发布帖三处一致（首销优惠价）",
+        priceText="首销优惠价（12GB+256GB），原价 2299 元、国补到手 1784.15 元起；非当前售价。一加官网不列价，按官方发布海报 + 京东页面价一致标注",
+        priceSource=TURBO6_SINA, sourceUrls=[TURBO6_SINA, TURBO6_SMZDM, TURBO6_BBS],
+        priceSourceName="一加手机官方微博发布海报（新浪转载） / 京东页面价 / 一加社区发布帖",
+        evidence=(
+            "一加手机官方微博 2026-01-08 发布海报（新浪新闻转载）：一加 Turbo 6 首销优惠价 2099 元起，"
+            "12GB+256GB 2099 元（国补到手 1784.15 元）、16GB+256GB 2399 元、12GB+512GB 2599 元、16GB+512GB 2899 元；"
+            "什么值得买爆料页记录京东同档近期活动售价 2099 元（12GB+256GB 独行黑）；"
+            "一加社区发布帖同列 12GB+256GB 首销 2099 元（原价 2299 元、国补 1784.15 元）。三处一致，均为 2,099。"
+        ),
+        tierNote=(
+            "本条价格证据为一加官微发布海报 + 京东页面价 + 一加社区发布帖一致（首销优惠价 2099 元），"
+            "记 cross_checked_press_reports；该机上架日久，电商常卖价已随活动波动，不按单店当前常卖价对齐"
+        ),
+        note_extra=[
+            "一加 Turbo 6 于 2026-01-08 发布；12GB+256GB 首销优惠价 2099 元（原价 2299 元、国补到手 1784.15 元），取首销价，国补价不作首发价",
+        ],
+        date_value="官方未列（媒体口径：2026年1月8日发布）",
+        date_evidence="一加中国官网规格参数页不含上市/开售日期字段；一加手机官方微博 2026-01-08 发布海报（新浪转载）与一加社区发布帖写明 2026-01-08 发布。",
+        launchMonth="2026-01",
+        launchDateDisplay="2026年1月8日发布（媒体口径，官网未列日期）",
+        exempt_reason="一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于官方微博与社区发布帖；厂商规格页无官方日期，按可豁免字段处理。",
+        display="6.78 英寸 直面屏 · FHD+ 2772×1272 · 165Hz",
+        chip="高通第四代骁龙®8s移动平台，出厂写入风驰游戏内核",
+        camera="5000 万像素广角（f/1.88，26mm，OIS）+ 200 万像素黑白（f/2.4，22mm）；前置 1600 万像素（f/2.4）",
+        battery="9000mAh（典型值）",
+        charging="80W 有线超级闪充（27W 有线反向充电）",
+        weight="约 217g",
+        os="ColorOS 16（基于 Android）",
+    ),
 ]
 
 
@@ -281,9 +319,9 @@ def main() -> int:
              "status": "unverified_missing_or_insufficient_official_evidence", "sourceUrl": c["spec"],
              "evidenceText": c["date_evidence"], "note": "官方规格页未公布，按可豁免字段处理"},
             {"field": "官方首发起售价", "value": f"¥{c['price']:,}（{c['entry']}）",
-             "valueAtAudit": f"¥{c['price']:,}（{c['entry']}）", "status": RETAIL,
+             "valueAtAudit": f"¥{c['price']:,}（{c['entry']}）", "status": c.get("priceStatus", RETAIL),
              "sourceUrl": c["priceSource"], "sourceUrls": c["sourceUrls"],
-             "evidenceText": c["evidence"], "note": "放宽档：电商官方店 + 一家资讯源"},
+             "evidenceText": c["evidence"], "note": c.get("priceNote", "放宽档：电商官方店 + 一家资讯源")},
         ]
 
         p["fieldExemptions"] = [{
@@ -293,7 +331,7 @@ def main() -> int:
 
         notes = [n for n in (p.get("auditNotes") or []) if not str(n).startswith(TODAY)]
         notes.append(f"{TODAY} 硬件七项逐项对照一加中国官网规格页（内嵌 parameterList 按 propertycode 取值）复核")
-        notes.append(f"{TODAY} 本条走放宽档：电商官方旗舰店 + 单一资讯源，弱于两家媒体一致；已在 evidenceText 写明店铺与资讯源名")
+        notes.append(f"{TODAY} " + c.get("tierNote", "本条走放宽档：电商官方旗舰店 + 单一资讯源，弱于两家媒体一致；已在 evidenceText 写明店铺与资讯源名"))
         notes.extend(f"{TODAY} {x}" for x in c["note_extra"])
         notes.append(f"{TODAY} 上市日期官网规格页不列，登记豁免；展示字段里的日期写明「媒体口径」")
         p["auditNotes"] = notes
