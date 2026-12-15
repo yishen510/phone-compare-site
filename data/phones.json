@@ -215414,8 +215414,8 @@
     "weight": "约 209g（含电池）",
     "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB",
     "os": "",
-    "priceCN": null,
-    "priceText": "官方仅公布国补后售价 1699.15 元起（8GB+256GB），未公布未补贴标价",
+    "priceCN": 1999,
+    "priceText": "首发价（8GB+256GB），非当前售价；官网只公布国补后价，按电商官方旗舰店 + 资讯源同价标注（放宽档）",
     "selling": "",
     "bestFor": [],
     "source": "https://www.honor.com/cn/phones/honor-power/spec/",
@@ -215423,7 +215423,7 @@
     "verified": true,
     "launchMonth": "2025-04",
     "launchDateDisplay": "2025年4月15日发布，4月18日开售",
-    "priceType": "price_pending",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -215433,19 +215433,21 @@
       "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "九字段中的硬件七项来自官网规格页，价格与日期来自官网新闻稿；两处价格口径见 auditNotes。",
+    "dataNote": "硬件七项取自荣耀官网规格页（逐条 token 校验）；官网只公布国补后价或未列价格，起售价按「电商官方旗舰店页面价 + 一家资讯源同价」标注，属放宽档，证据强度低于两家媒体一致",
     "announcementSource": "https://www.honor.com/cn/news/honor-power-launch/",
-    "priceSource": "https://www.honor.com/cn/news/honor-power-launch/",
-    "priceSourceName": "荣耀官网新闻稿",
+    "priceSource": "https://club.honor.com/cn/thread-29357611-1-1.html",
+    "priceSourceName": "荣耀俱乐部（官方合作团队帖） / 京东荣耀京东自营旗舰店（放宽档）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
-      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿"
+      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿",
+      "2026-12-15 本条走放宽档：电商官方旗舰店 + 单一资讯源，弱于两家媒体一致；已在 evidenceText 写明店铺与资讯源名",
+      "2026-12-15 荣耀官网发布稿只写国补后售价（8GB+256GB 1699.15 元），未写未补贴标价；建议零售价 1999 元见荣耀俱乐部官方合作团队账号帖，与京东自营旗舰店页面价 1999 一致"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
+    "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
@@ -215522,17 +215524,21 @@
       },
       {
         "field": "官方首发起售价",
-        "value": "官方仅公布国补后售价 1699.15 元起（8GB+256GB），未公布未补贴标价",
-        "valueAtAudit": "官方仅公布国补后售价 1699.15 元起（8GB+256GB），未公布未补贴标价",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://www.honor.com/cn/news/honor-power-launch/",
-        "evidenceText": "提供“8GB +256GB、12GB+256GB、12GB+512GB”3个容量版本，国补后售价分别为1699.15元、1869.15元、2124.15元。",
-        "note": "已核"
+        "value": "¥1,999（8GB+256GB）",
+        "valueAtAudit": "¥1,999（8GB+256GB）",
+        "status": "cross_checked_retail_and_press",
+        "sourceUrl": "https://club.honor.com/cn/thread-29357611-1-1.html",
+        "sourceUrls": [
+          "https://club.honor.com/cn/thread-29357611-1-1.html",
+          "https://www.smzdm.com/p/151377294/"
+        ],
+        "evidenceText": "荣耀俱乐部「我的荣耀官方合作团队」账号 2025-04-15 帖：荣耀Power 8GB+256GB 建议零售价 1999 元、国补到手价 1699.15 元（12GB+256GB 2199 元、12GB+512GB 2499 元）；京东「荣耀京东自营旗舰店」8GB+256GB 页面价 ¥1999（什么值得买爆料页记录「页面价 ¥1999」）；两处逐位一致，均为 1,999。",
+        "note": "放宽档：电商官方店 + 一家资讯源"
       }
     ],
     "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false,
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
     "specs": [
       {
         "group": "官方规格（已核验字段）",
@@ -215603,7 +215609,11 @@
     "specSource": "https://www.honor.com/cn/phones/honor-power/spec/",
     "specSourceName": "荣耀官网产品规格页",
     "specFieldCount": 15,
-    "specCollectedAt": "2026-12-13"
+    "specCollectedAt": "2026-12-13",
+    "subsidyPrice": 1699.15,
+    "subsidyPriceSource": "https://www.honor.com/cn/news/honor-power-launch/",
+    "subsidyPriceKind": "official",
+    "subsidyPriceNote": "荣耀官网发布稿口径：荣耀Power 8GB+256GB 国补后售价 1699.15 元起"
   },
   {
     "id": "honor-600-pro",
@@ -215620,8 +215630,8 @@
     "weight": "约 202g（含电池）",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
     "os": "",
-    "priceCN": null,
-    "priceText": "官方仅公布国补后售价 3399 元起（12GB+256GB），未公布未补贴标价",
+    "priceCN": 3899,
+    "priceText": "首发价（12GB+256GB），非当前售价；官网只公布国补后价，按电商官方旗舰店 + 资讯源同价标注（放宽档）",
     "selling": "",
     "bestFor": [],
     "source": "https://www.honor.com/cn/phones/honor-600-pro/spec/",
@@ -215629,7 +215639,7 @@
     "verified": true,
     "launchMonth": "2026-05",
     "launchDateDisplay": "2026年5月25日发布，5月29日开售",
-    "priceType": "price_pending",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -215639,19 +215649,21 @@
       "16GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "九字段中的硬件七项来自官网规格页，价格与日期来自官网新闻稿；两处价格口径见 auditNotes。",
+    "dataNote": "硬件七项取自荣耀官网规格页（逐条 token 校验）；官网只公布国补后价或未列价格，起售价按「电商官方旗舰店页面价 + 一家资讯源同价」标注，属放宽档，证据强度低于两家媒体一致",
     "announcementSource": "https://www.honor.com/cn/news/honor-600-launch/",
-    "priceSource": "https://www.honor.com/cn/news/honor-600-launch/",
-    "priceSourceName": "荣耀官网新闻稿",
+    "priceSource": "https://www.ifnews.com/article/2026/05/26/836641.html",
+    "priceSourceName": "国际金融报 / 京东荣耀京东自营旗舰店（放宽档）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
-      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿"
+      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿",
+      "2026-12-15 本条走放宽档：电商官方旗舰店 + 单一资讯源，弱于两家媒体一致；已在 evidenceText 写明店铺与资讯源名",
+      "2026-12-15 荣耀官网发布稿只写国补后售价 3399 元起（12GB+256GB），未写未补贴标价；售价 3899 元起见国际金融报报道、荣耀俱乐部发布回顾帖与中关村在线逐档价目，与京东自营旗舰店面价 3899 一致"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
+    "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
@@ -215728,17 +215740,22 @@
       },
       {
         "field": "官方首发起售价",
-        "value": "官方仅公布国补后售价 3399 元起（12GB+256GB），未公布未补贴标价",
-        "valueAtAudit": "官方仅公布国补后售价 3399 元起（12GB+256GB），未公布未补贴标价",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://www.honor.com/cn/news/honor-600-launch/",
-        "evidenceText": "荣耀600 Pro带来12GB+256GB、12GB+512GB和16GB+512GB版本，国补后售价3399元起",
-        "note": "已核"
+        "value": "¥3,899（12GB+256GB）",
+        "valueAtAudit": "¥3,899（12GB+256GB）",
+        "status": "cross_checked_retail_and_press",
+        "sourceUrl": "https://www.ifnews.com/article/2026/05/26/836641.html",
+        "sourceUrls": [
+          "https://www.ifnews.com/article/2026/05/26/836641.html",
+          "https://www.smzdm.com/p/187552684/",
+          "https://www.guideofshopping.com/deal/TF01lVLUgh4l2KYFMBjpaQ"
+        ],
+        "evidenceText": "国际金融报 2026-05-26 报道：荣耀600 Pro 售价 3899 元起、国补到手价 3399 元起；京东「荣耀京东自营旗舰店」12GB+256GB 面价 ¥3,899（粉象好价记录该店 12+256 面价 3,899 元，什么值得买爆料页显示京东售价 3899 元）；中关村在线逐档价目同样标 12GB+256GB 3899 元；三处逐位一致，均为 3,899。",
+        "note": "放宽档：电商官方店 + 一家资讯源"
       }
     ],
     "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false,
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
     "specs": [
       {
         "group": "官方规格（已核验字段）",
@@ -215809,7 +215826,11 @@
     "specSource": "https://www.honor.com/cn/phones/honor-600-pro/spec/",
     "specSourceName": "荣耀官网产品规格页",
     "specFieldCount": 15,
-    "specCollectedAt": "2026-12-13"
+    "specCollectedAt": "2026-12-13",
+    "subsidyPrice": 3399,
+    "subsidyPriceSource": "https://www.honor.com/cn/news/honor-600-launch/",
+    "subsidyPriceKind": "official",
+    "subsidyPriceNote": "荣耀官网发布稿口径：荣耀600 Pro 12GB+256GB 起国补后售价 3399 元起"
   },
   {
     "id": "honor-x60-gt",
@@ -215826,8 +215847,8 @@
     "weight": "约 193g（含电池）",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
     "os": "",
-    "priceCN": null,
-    "priceText": "官方未公布（官网无发布稿，亦无定价页）",
+    "priceCN": 1799,
+    "priceText": "首发价（12GB+256GB），非当前售价；官网未列价格，按电商官方旗舰店 + 资讯源同价标注（放宽档）",
     "selling": "",
     "bestFor": [],
     "source": "https://www.honor.com/cn/phones/honor-x60-gt/spec/",
@@ -215835,7 +215856,7 @@
     "verified": true,
     "launchMonth": null,
     "launchDateDisplay": "厂商未公布",
-    "priceType": "price_unavailable",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -215845,19 +215866,22 @@
       "16GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "九字段中的硬件七项来自官网规格页，价格与日期来自官网新闻稿；两处价格口径见 auditNotes。",
+    "dataNote": "硬件七项取自荣耀官网规格页（逐条 token 校验）；官网只公布国补后价或未列价格，起售价按「电商官方旗舰店页面价 + 一家资讯源同价」标注，属放宽档，证据强度低于两家媒体一致",
     "announcementSource": null,
-    "priceSource": null,
-    "priceSourceName": "厂商未公布",
+    "priceSource": "https://club.honor.com/thread-29373072-1-1.html",
+    "priceSourceName": "荣耀俱乐部（版主帖 / 发售帖） / 京东荣耀京东自营旗舰店（放宽档）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
-      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿"
+      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿",
+      "2026-12-15 本条走放宽档：电商官方旗舰店 + 单一资讯源，弱于两家媒体一致；已在 evidenceText 写明店铺与资讯源名",
+      "2026-12-15 荣耀官网无 X60 GT 发布稿、规格页不列价格与上市日期；价格取荣耀俱乐部版主帖 1799 元起（12GB+256GB 1799 元）与京东自营旗舰店页面价一致",
+      "2026-12-15 正式发布/开售日期按可豁免字段登记：荣耀官网未发布 X60 GT 上市稿，规格页也不列发布/开售日期，故按可豁免字段处理"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
+    "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
@@ -215934,17 +215958,29 @@
       },
       {
         "field": "官方首发起售价",
-        "value": "厂商未公布",
-        "valueAtAudit": "厂商未公布",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://www.honor.com/cn/phones/honor-x60-gt/spec/",
-        "evidenceText": "官网无发布稿，价格与日期均无官方原文",
-        "note": "已核"
+        "value": "¥1,799（12GB+256GB）",
+        "valueAtAudit": "¥1,799（12GB+256GB）",
+        "status": "cross_checked_retail_and_press",
+        "sourceUrl": "https://club.honor.com/thread-29373072-1-1.html",
+        "sourceUrls": [
+          "https://club.honor.com/thread-29373072-1-1.html",
+          "https://club.honor.com/thread-29372843-1-1.html",
+          "https://b.guangdiu.com/detail.php?id=29158341"
+        ],
+        "evidenceText": "荣耀俱乐部 2025-04-22 帖《荣耀发布 X60 GT 手机，1799 元起》：12GB+256GB 1799 元、12GB+512GB 1999 元、16GB+512GB 2399 元；同站《荣耀X60 GT正式发售》帖写「上线官方商城，售价1799元起」；京东「荣耀京东自营旗舰店」12GB+256GB 页面价 1799 元（逛丢收录「京东现售价1799元」）；逐位一致，均为 1,799。",
+        "note": "放宽档：电商官方店 + 一家资讯源"
       }
     ],
-    "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false,
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "荣耀官网未发布 X60 GT 上市稿，规格页也不列发布/开售日期，故按可豁免字段处理",
+        "decidedAt": "2026-12-15",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
     "specs": [
       {
         "group": "官方规格（已核验字段）",
@@ -216240,8 +216276,8 @@
     "weight": "约 216g（含电池）",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
     "os": "",
-    "priceCN": null,
-    "priceText": "官方未公布（官网无发布稿，亦无定价页）",
+    "priceCN": 2699,
+    "priceText": "首销优惠价（12GB+256GB，建议零售价 3299 元起），非当前售价；按电商官方旗舰店 + 资讯源同价标注（放宽档）",
     "selling": "",
     "bestFor": [],
     "source": "https://www.honor.com/cn/phones/honor-win-turbo/spec/",
@@ -216249,7 +216285,7 @@
     "verified": true,
     "launchMonth": null,
     "launchDateDisplay": "厂商未公布",
-    "priceType": "price_unavailable",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -216259,19 +216295,22 @@
       "16GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "九字段中的硬件七项来自官网规格页，价格与日期来自官网新闻稿；两处价格口径见 auditNotes。",
+    "dataNote": "硬件七项取自荣耀官网规格页（逐条 token 校验）；官网只公布国补后价或未列价格，起售价按「电商官方旗舰店页面价 + 一家资讯源同价」标注，属放宽档，证据强度低于两家媒体一致",
     "announcementSource": null,
-    "priceSource": null,
-    "priceSourceName": "厂商未公布",
+    "priceSource": "https://www.ithome.com/0/957/166.htm",
+    "priceSourceName": "IT之家 / 京东荣耀京东自营旗舰店（放宽档）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
-      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿"
+      "2026-12-13 由《遗漏机型检查》清单入库；硬件来自官网规格页，价格与日期来自官网新闻稿",
+      "2026-12-15 本条走放宽档：电商官方旗舰店 + 单一资讯源，弱于两家媒体一致；已在 evidenceText 写明店铺与资讯源名",
+      "2026-12-15 荣耀 WIN Turbo 建议零售价 3299 元起、首销优惠价 2699 元起（IT之家发布会报道，与京东页面原价 3299 / 售价 2699 一致）；本站「官方首发起售价」取首销实际售价 2699 元，未取建议零售价 3299 元；国补后到手价 2294.15 元起仅见媒体，未单独入库",
+      "2026-12-15 正式发布/开售日期按可豁免字段登记：荣耀官网未发布 WIN Turbo 上市稿，规格页也不列发布/开售日期，故按可豁免字段处理"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
+    "priceAuditStatus": "verified",
     "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
@@ -216348,17 +216387,28 @@
       },
       {
         "field": "官方首发起售价",
-        "value": "厂商未公布",
-        "valueAtAudit": "厂商未公布",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://www.honor.com/cn/phones/honor-win-turbo/spec/",
-        "evidenceText": "官网无发布稿，价格与日期均无官方原文",
-        "note": "已核"
+        "value": "¥2,699（12GB+256GB）",
+        "valueAtAudit": "¥2,699（12GB+256GB）",
+        "status": "cross_checked_retail_and_press",
+        "sourceUrl": "https://www.ithome.com/0/957/166.htm",
+        "sourceUrls": [
+          "https://www.ithome.com/0/957/166.htm",
+          "https://www.smzdm.com/p/181398876/"
+        ],
+        "evidenceText": "IT之家 2026-05-29 报道：荣耀 WIN Turbo 建议零售价 3299 元起、首发优惠价 2699 元起；12GB+256GB 建议零售价 3299 元、首发价 2699 元（12+512 2999 元、16+512 3599 元）；京东「荣耀京东自营旗舰店」12GB+256GB 页面价 2699 元（什么值得买爆料页：京东活动售价 2699 元、原价 3299 元）；逐位一致，均为 2,699。",
+        "note": "放宽档：电商官方店 + 一家资讯源"
       }
     ],
-    "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false,
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "荣耀官网未发布 WIN Turbo 上市稿，规格页也不列发布/开售日期，故按可豁免字段处理",
+        "decidedAt": "2026-12-15",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
     "specs": [
       {
         "group": "官方规格（已核验字段）",
