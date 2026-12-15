@@ -45,6 +45,13 @@ OP15T_SPEC = "https://www.oneplus.com/cn/15t/specs"
 OP15T_SINA = "https://www.sina.cn/news/detail/5280086859186916.html"
 OP15T_WEIBO = "https://m.weibo.cn/detail/5280086859186916"
 
+ACE6U_SPEC = "https://www.oneplus.com/cn/ace-6-ultra/specs"
+ACE6U_ZOL = "https://m.zol.com.cn/article/11728676.html"
+ACE6U_ZOL2 = "https://auto.zol.com.cn/1172/11728676.html"
+ACE6_SPEC = "https://www.oneplus.com/cn/ace-6/specs"
+ACE6_SMZDM = "https://m.smzdm.com/p/164766848/"
+ACE6_ITHOME = "https://www.ithome.com/html/it/1025808.htm"
+
 CASES = [
     dict(
         id="oneplus-16", name="一加 16", slug="16", spec=OP16_SPEC,
@@ -104,6 +111,62 @@ CASES = [
         battery="7500mAh（典型值）",
         charging="100W 有线超级闪充 / 50W 无线闪充（10W 有线反向充电）",
         weight="约 194g",
+        os="ColorOS 16（基于 Android）",
+    ),
+    dict(
+        id="oneplus-ace6-ultra", name="一加 Ace 6 至尊版", slug="ace-6-ultra", spec=ACE6U_SPEC,
+        price=3499, entry="12GB+256GB",
+        priceText="首销价（12GB+256GB），国补后 2999 元起；非当前售价。一加官网不列价，按电商官方旗舰店 + 资讯源同价标注（放宽档）",
+        priceSource=ACE6U_ZOL, sourceUrls=[ACE6U_ZOL, ACE6U_ZOL2],
+        priceSourceName="中关村在线发布报道 / 天猫一加官方旗舰店（放宽档）",
+        evidence=(
+            "中关村在线 2026-04-28 发布报道：一加 Ace 6 至尊版 12GB+256GB 首销价 3499 元（国补后 2999 元）、"
+            "16GB+256GB 3799 元、12GB+512GB 4099 元、16GB+512GB 4399 元、16GB+1TB 5099 元；"
+            "天猫「一加官方旗舰店」12GB+256GB 常卖价 ¥3499；两处逐位一致，均为 3,499。"
+        ),
+        note_extra=[
+            "一加 Ace 6 至尊版 2026-04-28 发布；12GB+256GB 首销价 3499 元（国补后 2999 元），国补后价不作首发价",
+            "商城搜索结果只给 s.click.taobao.com / union-click.jd.com 推广跳转链，无干净商品页 URL；"
+            "sourceUrls 用中关村在线报道及其镜像，天猫一加官方旗舰店常卖价 3499 写在证据文字里",
+        ],
+        date_value="官方未列（媒体口径：2026年4月28日发布）",
+        date_evidence="一加中国官网规格参数页不含上市/开售日期字段；中关村在线发布报道写明 2026-04-28 发布。",
+        launchMonth="2026-04",
+        launchDateDisplay="2026年4月28日发布（媒体口径，官网未列日期）",
+        exempt_reason="一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于媒体报道；厂商规格页无官方日期，按可豁免字段处理。",
+        display="6.78 英寸 直面屏 · FHD+ 2772×1272 · 165Hz",
+        chip="MediaTek 天玑9500",
+        camera="5000 万像素广角（f/1.8，23mm，OIS）+ 800 万像素超广角（f/2.2，16mm，112°）；前置 1600 万像素（f/2.4）",
+        battery="8600mAh（双电芯等效，典型值）",
+        charging="120W 有线超级闪充",
+        weight="约 217g（王牌觉醒）/ 约 219g（金属风暴）",
+        os="Android（安卓）系统（规格页未标 ColorOS 版本）",
+    ),
+    dict(
+        id="oneplus-ace6", name="一加 Ace 6", slug="ace-6", spec=ACE6_SPEC,
+        price=2599, entry="12GB+256GB",
+        priceText="首发价（12GB+256GB），非当前售价；一加官网不列价，按电商官方旗舰店 + 资讯源同价标注（放宽档）",
+        priceSource=ACE6_SMZDM, sourceUrls=[ACE6_SMZDM, ACE6_ITHOME],
+        priceSourceName="什么值得买（京东一加手机京东自营旗舰店页面价） / IT之家（定价 2599 元）",
+        evidence=(
+            "什么值得买爆料页：店铺 京东「一加手机京东自营旗舰店」，一加 Ace 6 12GB+256GB 竞黑 页面价 ¥2599"
+            "（叠券/国补后 2070.61 元、2198.11 元为补贴或券后价，不作首发价）；"
+            "IT之家：一加 Ace 6 12GB+256GB 定价 2599 元；两处逐位一致，均为 2,599。"
+        ),
+        note_extra=[
+            "一加 Ace 6 于 2025-10-27 发布、10-30 10:00 开售；12GB+256GB 定价 2599 元（中关村在线发布报道同）",
+        ],
+        date_value="官方未列（媒体口径：2025年10月27日发布，10月30日10:00开售）",
+        date_evidence="一加中国官网规格参数页不含上市/开售日期字段；中关村在线发布报道写明 2025-10-27 发布、10-30 开售。",
+        launchMonth="2025-10",
+        launchDateDisplay="2025年10月27日发布，10月30日10:00开售（媒体口径，官网未列日期）",
+        exempt_reason="一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于媒体报道；厂商规格页无官方日期，按可豁免字段处理。",
+        display="6.83 英寸 直面屏 · FHD+ 2800×1272 · 165Hz",
+        chip="高通骁龙®8至尊版移动平台",
+        camera="5000 万像素广角（f/1.8，24mm，OIS）+ 800 万像素超广角（f/2.2，16mm，112°）；前置 1600 万像素（f/2.4）",
+        battery="7800mAh（双电芯等效，典型值）",
+        charging="120W 有线超级闪充",
+        weight="约 213g",
         os="ColorOS 16（基于 Android）",
     ),
 ]
@@ -239,7 +302,7 @@ def main() -> int:
 
     DB.write_text(json.dumps(data, ensure_ascii=False, indent=2).replace("\n", "\r\n"),
                   encoding="utf-8", newline="")
-    print("[完成] 2 台一加已按放宽档改写")
+    print(f"[完成] {len(CASES)} 台一加已按放宽档改写")
     return 0
 
 
