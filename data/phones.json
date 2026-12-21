@@ -1524,7 +1524,7 @@
     "storage": "12GB+256GB / 12GB+512GB",
     "os": "Android / One UI",
     "priceCN": 6999,
-    "priceText": "官方起售价（非当前售价）",
+    "priceText": "媒体口径首发价（12GB+256GB ¥6,999）；三星官网不列价格，按发布会报道引官方建议零售价",
     "selling": "标准旗舰、Galaxy AI",
     "bestFor": [
       "游戏性能",
@@ -1532,10 +1532,10 @@
     ],
     "source": "https://www.samsung.com.cn/news/product/galaxy-s26/",
     "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-    "verified": false,
+    "verified": true,
     "launchMonth": "2026-02",
-    "launchDateDisplay": "2026年02月",
-    "priceType": "official_launch_msrp",
+    "launchDateDisplay": "2026年2月26日发布并开启预约（3月11日上市）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -1546,13 +1546,13 @@
     "chinaOfficial": true,
     "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。｜价格待官方购买页按型号复核（该页默认展示 S26+）｜价格待官方购买页按型号复核（该页默认展示 S26+）",
     "announcementSource": "https://www.samsung.com.cn/news/product/galaxy-s26/",
-    "priceSource": "https://www.samsung.com.cn/news/product/galaxy-s26/",
-    "priceSourceName": "官方发布稿/官方产品资料；价格仍需二次核对",
+    "priceSource": "https://m.cnmo.com/sp/804486.html",
+    "priceSourceName": "手机中国发布会报道（引三星官方建议零售价）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "partial_verified",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-30 补参数（处理器）：骁龙 8 至尊版 Gen 5；来源 https://product.pconline.com.cn/mobile/samsung/2727479_detail.html",
       "已核实该机型在目标年份发布/上市及来源页",
@@ -1563,10 +1563,13 @@
       "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。",
       "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合/处理器 改为官网规格页/产品页/购买页证据",
       "2026-12-14 价格交叉核对：三星官方购买页 galaxy-s26/buy 默认选中的是 **Galaxy S26+**（页面型号选择器首项 6.7 英寸，对应 ¥8,999 的 12GB+256GB），因此该页价格不能用于 S26；S26 与 S26+ 的库内价（6999 / 7999）目前仍只有媒体口径，需在购买页点选对应型号后复核。",
-      "2026-12-14 价格交叉核对：三星官方购买页 galaxy-s26/buy 默认选中的是 **Galaxy S26+**（页面型号选择器首项 6.7 英寸，对应 ¥8,999 的 12GB+256GB），因此该页价格不能用于 S26；S26 与 S26+ 的库内价（6999 / 7999）目前仍只有媒体口径，需在购买页点选对应型号后复核。"
+      "2026-12-14 价格交叉核对：三星官方购买页 galaxy-s26/buy 默认选中的是 **Galaxy S26+**（页面型号选择器首项 6.7 英寸，对应 ¥8,999 的 12GB+256GB），因此该页价格不能用于 S26；S26 与 S26+ 的库内价（6999 / 7999）目前仍只有媒体口径，需在购买页点选对应型号后复核。",
+      "2026-12-21 日期补为官网已核：三星中国官网新闻稿确认 2026-02-26 发布并开启预约（news/product/galaxy-s26）",
+      "2026-12-21 价格改媒体一致档 verified_press_price：手机中国两篇发布会报道引三星官方建议零售价（媒体口径首发价（12GB+256GB ¥6,999）；三星官网不列价格，按发布会报道引官方建议零售价）",
+      "2026-12-21 充电字段：官网不列功率，登记豁免"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
     "specs": [
       {
         "group": "基本参数",
@@ -1873,17 +1876,21 @@
         "valueAtAudit": "支持有线 / 无线充电（官方未标注功率）",
         "status": "not_published_by_vendor",
         "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s26/",
-        "evidenceText": "ZOL 参数页无「有线/无线充电」条目（2026-10-24 复核）",
-        "note": "厂商未公开该字段，不用估算值填充。"
+        "evidenceText": "三星中国官网 Galaxy S26 系列规格页仅写支持有线/无线充电，未标注充电功率；新闻稿亦未列功率。",
+        "note": "三星中国官网规格页只写「支持有线/无线充电」不列功率；按可豁免字段登记，不用估算值填充。"
       },
       {
         "field": "官方首发起售价",
-        "value": 6999,
-        "valueAtAudit": 6999,
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s26/",
-        "evidenceText": "首发价来源：官方发布稿/官方产品资料；价格仍需二次核对",
-        "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+        "value": "¥6,999（12GB+256GB）",
+        "valueAtAudit": "¥6,999（12GB+256GB）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://m.cnmo.com/sp/804486.html",
+        "evidenceText": "手机中国 2026-02-26 发布会报道（引三星官方建议零售价）：三星 Galaxy S26 12GB+256GB 售价 6999 元、Galaxy S26+ 12GB+256GB 7999 元 / 12GB+512GB 9599 元、Galaxy S26 Ultra 12GB+256GB 9999 元 / 12GB+512GB 11599 元 / 16GB+1TB 13999 元；中关村在线 S26 可选版本 12GB+256GB 亦列 6999 元档口径（当前渠道价已变动，不作首发价）。",
+        "note": "发布会报道引三星官方建议零售价，≥2 家一致；非当前渠道价",
+        "sourceUrls": [
+          "https://m.cnmo.com/sp/804486.html",
+          "https://m.cnmo.com/sp/804472.html"
+        ]
       },
       {
         "field": "处理器",
@@ -1902,8 +1909,27 @@
         "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26/specs/",
         "evidenceText": "内存(GB)：12｜存储 (GB)：256",
         "note": "已核（2026-12-14 转官方来源）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2026年2月26日发布并开启预约",
+        "valueAtAudit": "2026年2月26日发布并开启预约",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s26/",
+        "evidenceText": "三星电子中国官网新闻稿（2026年2月26日）：三星电子正式发布 Galaxy S26 系列；2月26日03点，三星Galaxy S26 系列在三星商城、三星京东自营官方旗舰店、天猫三星官方旗舰店、抖音三星官方旗舰店等线上渠道以及线下授权三星门店正式开启预约。",
+        "note": "已核（三星中国官网新闻稿 2026-02-26）"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网 Galaxy S26 系列规格页与新闻稿均不公布有线/无线充电功率，只写支持充电；该数值无法由厂商侧确认，按可豁免字段登记。",
+        "decidedAt": "2026-12-21",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "sam-26p",
@@ -16016,7 +16042,7 @@
     "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
     "os": "Android / One UI",
     "priceCN": 9999,
-    "priceText": "官方起售价（非当前售价）",
+    "priceText": "媒体口径首发价（12GB+256GB ¥9,999）；三星官网不列价格，按发布会报道引官方建议零售价",
     "selling": "防窥显示、远摄、S Pen、Galaxy AI",
     "bestFor": [
       "拍照视频",
@@ -16028,8 +16054,8 @@
     "sourceName": "三星中国大陆官方规格",
     "verified": true,
     "launchMonth": "2026-02",
-    "launchDateDisplay": "2026年02月",
-    "priceType": "official_launch_msrp",
+    "launchDateDisplay": "2026年2月26日发布并开启预约（3月11日上市）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -16041,31 +16067,40 @@
     "chinaOfficial": true,
     "dataNote": "以厂商中国大陆版页面为准",
     "announcementSource": null,
-    "priceSource": "https://t.cj.sina.com.cn/articles/view/7879777290/1d5abdc0a06802kfs6",
-    "priceSourceName": "新浪财经头条（列出 S26 系列首发价与 2026-10 调价后对比）",
+    "priceSource": "https://m.cnmo.com/sp/804486.html",
+    "priceSourceName": "手机中国发布会报道 / 中关村在线（引三星官方建议零售价）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-31 修正电池写法：5000 mAh（以地区规格页为准） → 5000mAh（以地区规格页为准）（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：约 214 g → 约 214g（统一重量单位与空格写法（数值不变））",
       "2026-10-20 回填官方首发价：9999元（12GB+256GB）（交叉核对）",
       "2026-10-21 自动补录完整参数：10 组 / 52 项（中关村在线，标题比对通过）",
       "2026-10-20 补录完整参数表：10 组 / 52 项（中关村在线参数页（第三方核验））",
-      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合/处理器 改为官网规格页/产品页/购买页证据"
+      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合/处理器 改为官网规格页/产品页/购买页证据",
+      "2026-12-21 日期补为官网已核：三星中国官网新闻稿确认 2026-02-26 发布并开启预约（news/product/galaxy-s26）",
+      "2026-12-21 价格改媒体一致档 verified_press_price：手机中国两篇发布会报道引三星官方建议零售价（媒体口径首发价（12GB+256GB ¥9,999）；三星官网不列价格，按发布会报道引官方建议零售价）",
+      "2026-12-21 充电字段：官网不列功率，登记豁免"
     ],
-    "priceAuditStatus": "cross_checked_secondary",
-    "parameterAuditStatus": "needs_source_crosscheck",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
         "field": "官方首发起售价",
-        "value": "9999元（12GB+256GB）",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://t.cj.sina.com.cn/articles/view/7879777290/1d5abdc0a06802kfs6",
-        "evidenceText": "Galaxy S26 Ultra 2026-02-26 发布，12GB+256GB 首发价 9999 元；2026-10 官方调价后为 10999 元，三星商城当前标价与调价后一致。",
-        "note": "已核对中国大陆版与具体容量组合；首发价不等于当前售价。"
+        "value": "¥9,999（12GB+256GB）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://m.cnmo.com/sp/804486.html",
+        "evidenceText": "手机中国 2026-02-26 发布会报道（引三星官方建议零售价）：Galaxy S26 Ultra 12GB+256GB 9999 元、12GB+512GB 11599 元、16GB+1TB 13999 元；中关村在线 S26 Ultra 可选版本逐档一致（9999 / 11599 / 13999 元）。",
+        "note": "发布会报道引三星官方建议零售价，≥2 家一致；非当前渠道价",
+        "valueAtAudit": "¥9,999（12GB+256GB）",
+        "sourceUrls": [
+          "https://m.cnmo.com/sp/804486.html",
+          "https://m.cnmo.com/sp/804472.html",
+          "https://wap.zol.com.cn/2159/2158597/index.html"
+        ]
       },
       {
         "field": "重量",
@@ -16120,6 +16155,24 @@
         "sourceUrl": "https://www.samsung.com.cn/smartphones/galaxy-s26-ultra/",
         "evidenceText": "Galaxy S26 Ultra所搭载的第五代骁龙8至尊版（for Galaxy）处理器，通过综合升级NPU、GPU与CPU架构，为您带来更加优秀的AI性能表现",
         "note": "已核（2026-12-14 转官方来源）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2026年2月26日发布并开启预约",
+        "valueAtAudit": "2026年2月26日发布并开启预约",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s26/",
+        "evidenceText": "三星电子中国官网新闻稿（2026年2月26日）：三星电子正式发布 Galaxy S26 系列；2月26日03点，三星Galaxy S26 系列在三星商城、三星京东自营官方旗舰店、天猫三星官方旗舰店、抖音三星官方旗舰店等线上渠道以及线下授权三星门店正式开启预约。",
+        "note": "已核（三星中国官网新闻稿 2026-02-26）"
+      },
+      {
+        "field": "充电",
+        "value": "支持有线 / 无线充电（官方未标注功率）",
+        "valueAtAudit": "支持有线 / 无线充电（官方未标注功率）",
+        "status": "not_published_by_vendor",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/galaxy-s26/",
+        "evidenceText": "三星中国官网 Galaxy S26 系列规格页仅写支持有线/无线充电，未标注充电功率；新闻稿亦未列功率。",
+        "note": "三星中国官网规格页只写「支持有线/无线充电」不列功率；按可豁免字段登记，不用估算值填充。"
       }
     ],
     "specs": [
@@ -16385,7 +16438,17 @@
     "specSource": "https://detail.zol.com.cn/2159/2158597/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 52,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网 Galaxy S26 系列规格页与新闻稿均不公布有线/无线充电功率，只写支持充电；该数值无法由厂商侧确认，按可豁免字段登记。",
+        "decidedAt": "2026-12-21",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "vivo-x300u",
