@@ -220269,5 +220269,672 @@
         "decidedBy": "审计"
       }
     ]
+  },
+  {
+    "id": "xia-18",
+    "brand": "Xiaomi",
+    "name": "小米 18",
+    "year": 2026,
+    "type": "全能旗舰",
+    "market": "中国大陆正式销售",
+    "display": "6.4 英寸 AMOLED 直屏 · 2436×1120 · 最高 120Hz",
+    "chip": "第六代骁龙8至尊版（台积电 2nm）",
+    "camera": "徕卡 2 亿像素高动态主摄（光影猎人 960，1/1.28\"，f/1.67，OIS）+ 徕卡 2 亿像素超大底潜望长焦（1/1.56\"，f/2.6，3.2 倍光学变焦，OIS）+ 5000 万像素徕卡超广角（f/2.4，102°）；前置 5000 万像素超感光（f/2.2，AF）",
+    "battery": "7250mAh（典型值） / 7080mAh（额定）",
+    "charging": "100W 有线 / 50W 无线，27W 有线反充",
+    "weight": "200g（黑色/白色） / 205g（碎冰紫）",
+    "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+    "os": "Xiaomi HyperOS 4",
+    "priceCN": 5499,
+    "priceText": "官方建议零售价（12GB+256GB）；更高容量首销期优惠 200 元（12GB+512GB 5999→5799、16GB+512GB 6499→6299），16GB+1TB 7499",
+    "selling": "6.4 英寸小屏 + 双 2 亿像素徕卡影像（含潜望长焦）+ 7250mAh",
+    "bestFor": [
+      "拍照视频",
+      "日常全能",
+      "续航"
+    ],
+    "source": "https://www.mi.com/prod/xiaomi-18/specs",
+    "sourceName": "小米官网 Xiaomi 18 参数页",
+    "verified": true,
+    "launchMonth": "2026-12",
+    "launchDateDisplay": "2026年12月10日发布并开售（媒体口径，官网未列日期）",
+    "priceType": "official_launch_msrp",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [
+      "12GB+256GB",
+      "12GB+512GB",
+      "16GB+512GB",
+      "16GB+1TB"
+    ],
+    "chinaOfficial": true,
+    "dataNote": "七项硬件与容量取自小米官网参数页（渲染后逐项核对）；价格取小米商城官方商品页（¥5499 起，与发布口径一致）；官网不列发布/开售日期，日期按可豁免字段登记并注明媒体口径。",
+    "announcementSource": "https://www.mi.com/prod/xiaomi-18/specs",
+    "priceSource": "https://www.mi.com/shop/buy/detail?product_id=25971",
+    "priceSourceName": "小米商城官方商品页",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified",
+    "auditNotes": [
+      "2026-12-21 由《12 月新机巡检》补录；硬件七项+容量逐项对照小米官网参数页 /prod/xiaomi-18/specs（渲染读取原文）",
+      "2026-12-21 价格取小米商城官方商品页 product_id=25971：12GB+256GB ¥5499、12GB+512GB ¥5799/建议价 ¥5999、16GB+512GB ¥6299/建议价 ¥6499、16GB+1024GB ¥7499；取起售价 5499",
+      "2026-12-21 小米官网参数页与商城页不列发布/开售日期，登记豁免；展示日期写明媒体口径（2026-12-10 发布并开售）"
+    ],
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.mi.com/prod/xiaomi-18/specs",
+    "specSourceName": "小米官网参数页",
+    "specFieldCount": 26,
+    "specCollectedAt": "2026-12-21",
+    "specs": [
+      {
+        "group": "屏幕显示",
+        "items": [
+          [
+            "屏幕尺寸",
+            "6.4 英寸"
+          ],
+          [
+            "屏幕类型",
+            "AMOLED 超级像素低功耗超级阳光屏"
+          ],
+          [
+            "分辨率",
+            "2436×1120"
+          ],
+          [
+            "显示帧率",
+            "最高 120Hz"
+          ],
+          [
+            "触控采样率",
+            "最高 300Hz"
+          ],
+          [
+            "多场景峰值亮度",
+            "4000nits"
+          ],
+          [
+            "显示认证",
+            "HDR10+ / HDR Vivid / Dolby Vision；全亮度DC调光"
+          ]
+        ]
+      },
+      {
+        "group": "移动平台",
+        "items": [
+          [
+            "处理器",
+            "第六代骁龙8至尊版"
+          ],
+          [
+            "SoC 工艺",
+            "台积电 2nm 制程"
+          ],
+          [
+            "CPU",
+            "高通第四代 Oryon 架构，最高主频 5GHz"
+          ],
+          [
+            "GPU",
+            "Adreno GPU"
+          ],
+          [
+            "AI",
+            "高通 AI 引擎"
+          ]
+        ]
+      },
+      {
+        "group": "内存容量",
+        "items": [
+          [
+            "运行内存",
+            "12GB / 16GB LPDDR5X"
+          ],
+          [
+            "机身存储",
+            "256GB / 512GB / 1TB UFS 4.1"
+          ],
+          [
+            "最高可选",
+            "16GB+1TB"
+          ]
+        ]
+      },
+      {
+        "group": "外观尺寸",
+        "items": [
+          [
+            "长度",
+            "151.8mm"
+          ],
+          [
+            "宽度",
+            "72mm"
+          ],
+          [
+            "厚度",
+            "8.41mm（黑色/白色）/ 8.53mm（碎冰紫）"
+          ],
+          [
+            "重量",
+            "200g（黑色/白色）/ 205g（碎冰紫）"
+          ]
+        ]
+      },
+      {
+        "group": "影像系统",
+        "items": [
+          [
+            "后置主摄",
+            "徕卡 2 亿高动态主摄：200MP，光影猎人 960，1/1.28\"，f/1.67，23mm，OIS，QPD 对焦"
+          ],
+          [
+            "后置潜望长焦",
+            "徕卡 2 亿超大底潜望长焦：200MP，1/1.56\"，f/2.6，3.2 倍光学变焦，30cm 最近对焦，OIS"
+          ],
+          [
+            "后置超广角",
+            "5000 万徕卡超广角：f/2.4，102°"
+          ],
+          [
+            "前置",
+            "5000 万超感光前置：f/2.2，90°，AF 自动对焦"
+          ],
+          [
+            "后置视频",
+            "8K 30fps；4K 30/60/120fps；1080P 30/60fps"
+          ],
+          [
+            "前置视频",
+            "4K 30/60fps；1080P 30/60fps"
+          ]
+        ]
+      },
+      {
+        "group": "续航与充电",
+        "items": [
+          [
+            "电池",
+            "7250mAh(typ) / 7080mAh(min)，单电芯硅碳电池"
+          ],
+          [
+            "有线充电",
+            "100W 小米澎湃有线秒充，支持 100W PPS 通用快充协议"
+          ],
+          [
+            "无线充电",
+            "50W 小米澎湃无线秒充"
+          ],
+          [
+            "反向充电",
+            "27W 有线反充，支持无线反充"
+          ]
+        ]
+      },
+      {
+        "group": "其他",
+        "items": [
+          [
+            "操作系统",
+            "Xiaomi HyperOS 4"
+          ],
+          [
+            "指纹解锁",
+            "3D 超声波指纹"
+          ],
+          [
+            "防护",
+            "IP68（GB/T 4208-2017）"
+          ],
+          [
+            "数据传输",
+            "USB 3.2 Gen1，最高 5Gbps"
+          ],
+          [
+            "无线连接",
+            "Wi-Fi 7；Bluetooth 6.0；NFC"
+          ],
+          [
+            "扬声器",
+            "立体声双扬声器，杜比全景声"
+          ],
+          [
+            "导航定位",
+            "北斗 B1I+B1C+B2a；GPS L1+L5；Galileo；GLONASS；QZSS；NavIC"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "6.4 英寸 AMOLED 直屏 · 2436×1120 · 最高 120Hz",
+        "valueAtAudit": "6.4 英寸 AMOLED 直屏 · 2436×1120 · 最高 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-18/specs",
+        "evidenceText": "参数页「屏幕显示」：6.4 英寸搭载超级像素低功耗超级阳光屏；类型 AMOLED；分辨率 2436×1120；显示帧率 最高 120Hz；触控采样率 最高 300Hz；多场景峰值亮度 4000nits。",
+        "note": "已核（小米官网参数页原文）"
+      },
+      {
+        "field": "处理器",
+        "value": "第六代骁龙8至尊版（台积电 2nm）",
+        "valueAtAudit": "第六代骁龙8至尊版（台积电 2nm）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-18/specs",
+        "evidenceText": "参数页「移动平台」：第六代骁龙8至尊版；SoC 工艺 台积电 2nm 制程；CPU 高通第四代 Oryon 架构，最高主频 5GHz；GPU Adreno。",
+        "note": "已核（小米官网参数页原文）"
+      },
+      {
+        "field": "影像",
+        "value": "徕卡 2 亿像素高动态主摄（光影猎人 960，1/1.28\"，f/1.67，OIS）+ 徕卡 2 亿像素超大底潜望长焦（1/1.56\"，f/2.6，3.2 倍光学变焦，OIS）+ 5000 万像素徕卡超广角（f/2.4，102°）；前置 5000 万像素超感光（f/2.2，AF）",
+        "valueAtAudit": "徕卡 2 亿像素高动态主摄（光影猎人 960，1/1.28\"，f/1.67，OIS）+ 徕卡 2 亿像素超大底潜望长焦（1/1.56\"，f/2.6，3.2 倍光学变焦，OIS）+ 5000 万像素徕卡超广角（f/2.4，102°）；前置 5000 万像素超感光（f/2.2，AF）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-18/specs",
+        "evidenceText": "参数页「影像系统」：徕卡2亿高动态主摄 200MP｜光影猎人960 1/1.28\"｜ƒ/1.67｜OIS；徕卡2亿超大底潜望长焦 200MP｜1/1.56\"｜ƒ/2.6｜3.2倍光学变焦｜OIS；5000万徕卡超广角 ƒ/2.4｜102°；5000万超感光前置 ƒ/2.2｜90°｜AF。",
+        "note": "已核（小米官网参数页原文）"
+      },
+      {
+        "field": "电池",
+        "value": "7250mAh（典型值） / 7080mAh（额定）",
+        "valueAtAudit": "7250mAh（典型值） / 7080mAh（额定）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-18/specs",
+        "evidenceText": "参数页「续航与充电」：7250mAh(typ) / 7080mAh(min)，内置单电芯高能量密度硅碳电池。",
+        "note": "已核（小米官网参数页原文）"
+      },
+      {
+        "field": "充电",
+        "value": "100W 有线 / 50W 无线，27W 有线反充",
+        "valueAtAudit": "100W 有线 / 50W 无线，27W 有线反充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-18/specs",
+        "evidenceText": "参数页「续航与充电」：100W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充；27W 有线反充，支持无线反充。",
+        "note": "已核（小米官网参数页原文）"
+      },
+      {
+        "field": "重量",
+        "value": "200g（黑色/白色） / 205g（碎冰紫）",
+        "valueAtAudit": "200g（黑色/白色） / 205g（碎冰紫）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-18/specs",
+        "evidenceText": "参数页「外观尺寸」：重量 200g（黑色/白色） 205g（碎冰紫）；长度 151.8mm、宽度 72mm、厚度 8.41mm（黑色/白色）8.53mm（碎冰紫）。",
+        "note": "已核（小米官网参数页原文）"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-18/specs",
+        "evidenceText": "参数页「内存容量」：运行内存 12GB / 16GB LPDDR5X；机身存储 256GB / 512GB / 1TB UFS 4.1；16GB+1TB 最高可选。",
+        "note": "已核（小米官网参数页原文）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "官方未列（媒体口径：2026年12月10日发布并开售）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-18/specs",
+        "evidenceText": "小米官网参数页与小米商城商品页均不列发布/开售日期；新华网、澎湃新闻等报道 2026-12-10 晚发布并即时开售。按可豁免字段登记。",
+        "note": "官网未列日期，按可豁免字段处理"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥5,499（12GB+256GB）",
+        "valueAtAudit": "¥5,499（12GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/shop/buy/detail?product_id=25971",
+        "evidenceText": "小米商城官方商品页（product_id=25971）在售 SKU：12GB+256GB ¥5499、12GB+512GB ¥5799（建议零售价 ¥5999）、16GB+512GB ¥6299（建议零售价 ¥6499）、16GB+1024GB ¥7499；起售价 ¥5499 与新品发布口径一致。更高容量档页面价为「首销优惠价（减 200 元）」，划线价才是建议零售价。",
+        "note": "小米商城官方商品页在售价，起售价与发布口径一致"
+      }
+    ],
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "小米官网参数页与小米商城商品页均不列发布或开售日期字段，官网侧没有可引用的日期原文；按可豁免字段登记，展示时标明媒体口径。",
+        "decidedAt": "2026-12-21",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
+  },
+  {
+    "id": "maimang-50",
+    "brand": "Maimang",
+    "name": "麦芒 50",
+    "year": 2026,
+    "type": "长续航中端",
+    "market": "中国大陆正式销售",
+    "display": "6.84 英寸 OLED 直屏 · 2756×1272 · 最高 120Hz",
+    "chip": "麒麟 8020",
+    "camera": "后置 5000 万像素 RYYB 超感知摄像头（F1.8 光圈，自动对焦，AIS 防抖，10 倍数码变焦）；前置 800 万像素（F2.0 光圈）",
+    "battery": "8800mAh（典型值） / 8560mAh（额定）",
+    "charging": "40W 有线超级快充 Turbo（不支持无线充电）",
+    "weight": "约 228g",
+    "storage": "8GB+256GB / 8GB+512GB",
+    "os": "HarmonyOS 7.0",
+    "priceCN": 2599,
+    "priceText": "官方建议零售价（8GB+256GB，华为商城 ¥2599）；8GB+512GB ¥3099（国补参考价 ¥2209.15 / ¥2634.15，非到手价口径）",
+    "selling": "8800mAh 巨鲸电池 + 麒麟 8020 + 双向北斗卫星消息，HUAWEI 标回归",
+    "bestFor": [
+      "续航",
+      "日常全能",
+      "通信"
+    ],
+    "source": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+    "sourceName": "华为商城麦芒 50 商品页（规格参数）",
+    "verified": true,
+    "launchMonth": "2026-12",
+    "launchDateDisplay": "2026年12月18日 10:08 开售（华为商城参数页上市时间 2026年12月）",
+    "priceType": "official_launch_msrp",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [
+      "8GB+256GB",
+      "8GB+512GB"
+    ],
+    "chinaOfficial": true,
+    "dataNote": "参数取自华为商城麦芒 50 官方商品页「规格参数」（型号 YEW-AL90，品牌 华为，生产者 华为终端有限公司）；价格取华为商城在售价（256GB ¥2599 / 512GB ¥3099）。华为商城规格页只列机身内存 ROM，不列运行内存，8GB RAM 来自品牌方中国电信天翼终端发布信息，已在容量组合证据里注明。",
+    "announcementSource": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+    "priceSource": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+    "priceSourceName": "华为商城麦芒 50 商品页",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "8GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified",
+    "auditNotes": [
+      "2026-12-21 由《12 月新机巡检》补录；华为商城麦芒 50 商品页（prdId=10086332748951）规格参数逐项核对",
+      "2026-12-21 华为商城同页切换 256GB/512GB 版本：¥2599 / ¥3099，与电信天翼终端建议零售价一致",
+      "2026-12-21 华为商城规格页仅列机身内存 ROM（256GB/512GB），未列运行内存；8GB RAM 由中国电信天翼终端发布信息给出，已在容量组合证据与 dataNote 注明",
+      "2026-12-21 上市时间官网参数页记为 2026年12月；具体开售 2026-12-18 10:08 按媒体口径写入展示字段"
+    ],
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+    "specSourceName": "华为商城麦芒 50 商品页（规格参数）",
+    "specFieldCount": 30,
+    "specCollectedAt": "2026-12-21",
+    "specs": [
+      {
+        "group": "主要参数",
+        "items": [
+          [
+            "CPU 型号",
+            "麒麟 8020"
+          ],
+          [
+            "操作系统",
+            "HarmonyOS 7.0"
+          ],
+          [
+            "屏幕尺寸",
+            "6.84 英寸"
+          ],
+          [
+            "屏幕类型",
+            "OLED，最高支持 120 Hz 刷新率"
+          ],
+          [
+            "分辨率",
+            "FHD+ 2756 × 1272 像素"
+          ],
+          [
+            "电池容量",
+            "8800 mAh（典型值）；额定容量 8560 mAh"
+          ],
+          [
+            "后置摄像头",
+            "5000 万像素 RYYB 超感知摄像头（F1.8 光圈），自动对焦"
+          ],
+          [
+            "前置摄像头",
+            "800 万像素（F2.0 光圈）"
+          ],
+          [
+            "充电",
+            "有线 40W 超级快充 Turbo（10V/4A）；无线充电不支持"
+          ],
+          [
+            "机身重量",
+            "约 228 克（含电池）"
+          ]
+        ]
+      },
+      {
+        "group": "主体",
+        "items": [
+          [
+            "品牌",
+            "华为"
+          ],
+          [
+            "系列",
+            "运营商定制系列"
+          ],
+          [
+            "型号",
+            "YEW-AL90"
+          ],
+          [
+            "传播名",
+            "麦芒 50"
+          ],
+          [
+            "上市时间",
+            "2026年12月"
+          ],
+          [
+            "操作系统",
+            "HarmonyOS 7.0"
+          ],
+          [
+            "双卡",
+            "双卡双待双通"
+          ]
+        ]
+      },
+      {
+        "group": "屏幕",
+        "items": [
+          [
+            "屏幕色彩",
+            "10.7 亿色，P3 广色域"
+          ],
+          [
+            "屏幕像素密度",
+            "444 PPI"
+          ],
+          [
+            "触摸屏",
+            "多点触控，最多支持 10 点触控"
+          ],
+          [
+            "玻璃材质",
+            "铝硅玻璃"
+          ]
+        ]
+      },
+      {
+        "group": "影像",
+        "items": [
+          [
+            "后置视频拍摄",
+            "最大可支持 4K（3840×2160）视频录制，AIS 防抖"
+          ],
+          [
+            "前置视频拍摄",
+            "最大可支持 4K（3840×2160）视频录制，AIS 防抖"
+          ],
+          [
+            "变焦模式",
+            "后置支持 10 倍数字变焦；前置不支持"
+          ],
+          [
+            "照片分辨率",
+            "后置最大 8192×6144；前置最大 3264×2448"
+          ]
+        ]
+      },
+      {
+        "group": "续航与充电",
+        "items": [
+          [
+            "电池类型",
+            "不可拆卸式电池"
+          ],
+          [
+            "充电器",
+            "40 W（最大支持 10V/4A 超级快充）"
+          ],
+          [
+            "理论充电时间",
+            "约 1.3 小时"
+          ],
+          [
+            "无线充电",
+            "不支持"
+          ]
+        ]
+      },
+      {
+        "group": "连接与防护",
+        "items": [
+          [
+            "WLAN",
+            "IEEE 802.11 a/b/g/n/ac/ax/be，2×2 MIMO，Wi-Fi 7"
+          ],
+          [
+            "蓝牙",
+            "Bluetooth 6.0，支持 LDAC / L2HC"
+          ],
+          [
+            "星闪",
+            "支持，星闪 E2.0"
+          ],
+          [
+            "定位",
+            "GPS（L1+L5）/ AGPS / GLONASS / 北斗（B1I+B1C+B2a）/ GALILEO / QZSS / NavIC"
+          ],
+          [
+            "防护",
+            "IP65"
+          ],
+          [
+            "机身尺寸",
+            "163.3mm × 78mm × 7.98mm"
+          ],
+          [
+            "接口",
+            "USB Type-C，USB 2.0"
+          ],
+          [
+            "扬声器",
+            "立体声扬声器"
+          ],
+          [
+            "指纹",
+            "侧边指纹"
+          ],
+          [
+            "NFC / 红外",
+            "支持 / 支持"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "6.84 英寸 OLED 直屏 · 2756×1272 · 最高 120Hz",
+        "valueAtAudit": "6.84 英寸 OLED 直屏 · 2756×1272 · 最高 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城规格参数：屏幕尺寸 6.84 英寸；屏幕类型 OLED，最高支持 120 Hz 刷新率；分辨率 2756×1272；屏幕色彩 10.7 亿色 P3 广色域；PPI 444；玻璃材质 铝硅玻璃。",
+        "note": "已核（华为商城规格参数/商品页原文）"
+      },
+      {
+        "field": "处理器",
+        "value": "麒麟 8020",
+        "valueAtAudit": "麒麟 8020",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城规格参数：CPU 型号 麒麟 8020；操作系统 HarmonyOS 7.0。",
+        "note": "已核（华为商城规格参数/商品页原文）"
+      },
+      {
+        "field": "影像",
+        "value": "后置 5000 万像素 RYYB 超感知摄像头（F1.8 光圈，自动对焦，AIS 防抖，10 倍数码变焦）；前置 800 万像素（F2.0 光圈）",
+        "valueAtAudit": "后置 5000 万像素 RYYB 超感知摄像头（F1.8 光圈，自动对焦，AIS 防抖，10 倍数码变焦）；前置 800 万像素（F2.0 光圈）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城规格参数：后置摄像头 5000 万像素 RYYB 超感知摄像头（F1.8 光圈），自动对焦；前置摄像头 800 万像素（F2.0 光圈）；后置/前置均支持 4K 视频录制、AIS 防抖；后置支持 10 倍数码变焦。",
+        "note": "已核（华为商城规格参数/商品页原文）"
+      },
+      {
+        "field": "电池",
+        "value": "8800mAh（典型值） / 8560mAh（额定）",
+        "valueAtAudit": "8800mAh（典型值） / 8560mAh（额定）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城规格参数：电池容量 8800 mAh（典型值），电池额定容量 8560 mAh。",
+        "note": "已核（华为商城规格参数/商品页原文）"
+      },
+      {
+        "field": "充电",
+        "value": "40W 有线超级快充 Turbo（不支持无线充电）",
+        "valueAtAudit": "40W 有线超级快充 Turbo（不支持无线充电）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城规格参数：有线充电 支持最大超级快充 40 W Turbo（10V/4A）；无线充电 不支持；理论充电时间 约 1.3 小时。",
+        "note": "已核（华为商城规格参数/商品页原文）"
+      },
+      {
+        "field": "重量",
+        "value": "约 228g",
+        "valueAtAudit": "约 228g",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城规格参数：机身重量 约 228 克（含电池）；机身尺寸 163.3mm × 78mm × 7.98mm。",
+        "note": "已核（华为商城规格参数/商品页原文）"
+      },
+      {
+        "field": "容量组合",
+        "value": "8GB+256GB / 8GB+512GB",
+        "valueAtAudit": "8GB+256GB / 8GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城规格参数：机身内存（ROM）256GB / 512GB 两个版本；运行内存 8GB 见中国电信天翼终端发布信息（建议零售价 8GB+256GB ¥2599、8GB+512GB ¥3099）。",
+        "note": "已核（华为商城规格参数/商品页原文）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2026年12月（华为商城参数页上市时间）",
+        "valueAtAudit": "2026年12月（华为商城参数页上市时间）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城规格参数：上市时间 2026年12月；品牌方中国电信天翼终端 2026-12-03 发布，2026-12-18 10:08 开售。",
+        "note": "已核（华为商城规格参数/商品页原文）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥2,599（8GB+256GB）",
+        "valueAtAudit": "¥2,599（8GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.vmall.com/product/comdetail/index.html?prdId=10086332748951&sbomCode=2601010661905",
+        "evidenceText": "华为商城官方商品页：麦芒 50 256GB（雪域白等）¥2599、512GB ¥3099；与中国电信天翼终端发布信息「建议零售价 8GB+256GB ¥2599、8GB+512GB ¥3099」一致。",
+        "note": "华为商城官方商品页在售价（256GB ¥2599 / 512GB ¥3099）"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   }
 ]
