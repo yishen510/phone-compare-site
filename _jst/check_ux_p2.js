@@ -543,7 +543,7 @@ function makeDom(opts = {}) {
     ok(withSub.length >= 3, '存在带国补后价的记录',
       withSub.map(p => `${p.name} ¥${p.subsidyPrice}`).join(' | '));
 
-    const hp = P.find(x => x.id === 'honor-600-super');
+    const hp = P.find(x => x.id === 'oppo-k15-pro');
     ok(!window.PhoneEligibility.modelPassed(hp), '国补后价不影响准入（仍为待审）');
 
     const input = doc.getElementById('searchInput');
@@ -569,7 +569,7 @@ function makeDom(opts = {}) {
     const names = cards.map(c => c.querySelector('h3').textContent.trim());
     const texts = cards.map(c => c.querySelector('.card-price strong').textContent.trim());
     const firstUnknown = texts.indexOf('未公布');
-    const subIdx = names.indexOf('荣耀 600 超级版');
+    const subIdx = names.indexOf('OPPO K15 Pro+');
     ok(subIdx > -1 && firstUnknown > -1 && subIdx >= firstUnknown,
       '国补后价不参与价格排序（落在未公布段）', `国补机位次 ${subIdx} / 首个未公布 ${firstUnknown}`);
     dom.window.close();
