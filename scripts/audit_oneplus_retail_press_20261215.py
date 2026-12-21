@@ -55,6 +55,14 @@ TURBO6_SPEC = "https://www.oneplus.com/cn/turbo-6/specs"
 TURBO6_SINA = "https://www.sina.cn/news/detail/5252910930727835.html"
 TURBO6_SMZDM = "https://www.smzdm.com/p/167177574"
 TURBO6_BBS = "https://bbs.oneplus.com/thread/2033866714243923972"
+
+ACE6T_ITHOME = "https://digi.ithome.com/archiver/0/902/255.htm"
+ACE6T_SMZDM = "https://post.smzdm.com/p/a264zxop/"
+TURBO6V_ITHOME = "https://www.ithome.com/0/911/659.htm"
+TURBO6X_SINA = "https://www.sina.cn/news/detail/5308280760173510.html"
+TURBO6X_ITHOME = "https://www.ithome.com/0/962/448.htm"
+TURBO6X_ZOL = "https://m.zol.com.cn/article/11964716.html"
+TURBO6X_ZOL2 = "https://mobile.zol.com.cn/1196/11964625.html"
 PRESS = "cross_checked_press_reports"
 
 CASES = [
@@ -205,6 +213,137 @@ CASES = [
         battery="9000mAh（典型值）",
         charging="80W 有线超级闪充（27W 有线反向充电）",
         weight="约 217g",
+        os="ColorOS 16（基于 Android）",
+    ),    
+    dict(
+        id="oneplus-ace6t", name="一加 Ace 6T", slug="ace-6t", spec="https://www.oneplus.com/cn/ace-6t/specs",
+        price=2399, entry="12GB+256GB",
+        priceStatus=PRESS, priceNote="IT之家发布稿 + 什么值得买社区两处一致（首销价 2399 元）",
+        priceText="首销价（12GB+256GB），非当前售价；2026-03 调价后官方指导价 2,799 元。一加官网不列价，按发布会价格表标注",
+        priceSource=ACE6T_ITHOME, sourceUrls=[ACE6T_ITHOME, ACE6T_SMZDM],
+        priceSourceName="IT之家发布稿 / 什么值得买社区文章（首销价一致）",
+        evidence=(
+            "IT之家 2025-12-03：一加 Ace 6T 发布 2399 元起；12GB+256GB 首销价 2399 元、16+256 2699 元、"
+            "12+512 2899 元、16+512 3199 元、16+1TB 3699 元。什么值得买社区文章：12+256 首销到手价 2399 元，"
+            "并写明 2026-03 调价后官方指导价 2799 元起。两处逐位一致，均为 2,399。"
+        ),
+        tierNote=(
+            "本条取首发首销价格表：IT之家发布稿与什么值得买社区文一致（12+256 首销 2399 元；社区文同时写明 "
+            "2026-03 调价后官方指导价 2799 元）；与当前店价已脱节，故记 cross_checked_press_reports 而非电商店价档"
+        ),
+        note_extra=[
+            "一加 Ace 6T 于 2025-12-03 发布、12-05 开售；12GB+256GB 首销价 2399 元（2026-03 调价后官方指导价 2799 元），本站取首销价",
+        ],
+        date_value="官方未列（媒体口径：2025年12月3日发布，12月5日开售）",
+        date_evidence="一加中国官网规格参数页不含上市/开售日期字段；IT之家发布稿与中关村在线参数页写明 2025-12-03 发布、12-05 开售。",
+        launchMonth="2025-12",
+        launchDateDisplay="2025年12月3日发布，12月5日开售（媒体口径，官网未列日期）",
+        exempt_reason="一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于媒体报道；厂商规格页无官方日期，按可豁免字段处理。",
+        display="6.83 英寸 直面屏 · FHD+ 2800×1272 · 165Hz",
+        chip="第五代骁龙®8移动平台",
+        camera="广角（主摄）5000 万像素（f/1.8，24mm，OIS）+ 超广角 800 万像素（f/2.2，16mm，112°）；前置 1600 万像素（f/2.4）",
+        battery="8300mAh（典型值）",
+        charging="100W 有线超级闪充",
+        weight="约 217g（掠影绿）/ 约 211g（电光紫）/ 约 216g（闪速黑）",
+        os="ColorOS 16（基于 Android）",
+    ),
+    dict(
+        id="oneplus-turbo6v", name="一加 Turbo 6V", slug="turbo-6v", spec="https://www.oneplus.com/cn/turbo-6v/specs",
+        price=1699, entry="8GB+256GB",
+        priceStatus=PRESS, priceNote="官方发布海报 + IT之家发布稿价格表两处一致（首销优惠价 1699 元）",
+        priceText="首销优惠价（8GB+256GB，零售 1,899 元），国补到手价 1,444.15 元起；非当前售价。一加官网不列价，按官方发布海报 + 发布稿一致标注",
+        priceSource=TURBO6V_ITHOME, sourceUrls=[TURBO6V_ITHOME, TURBO6_SINA],
+        priceSourceName="IT之家发布稿 / 一加手机官方微博发布海报（新浪转载）",
+        evidence=(
+            "IT之家 2026-01-08：一加 Turbo 6V 8GB+256GB 零售价 1899 元、首发价 1699 元、国补价 1444.15 元；"
+            "12GB+256GB 零售 2099 / 首发 1899；12GB+512GB 零售 2399 / 首发 2199。"
+            "一加手机官方微博同日发布海报（新浪转载）：Turbo 6V 首销优惠价 1699 元起，国补到手 1444.15 元起。"
+            "两处逐位一致，均为 1,699。"
+        ),
+        tierNote=(
+            "本条价格证据为一加官微发布海报 + IT之家发布稿价格表一致（8+256 首销优惠价 1699 元、零售 1899 元），"
+            "记 cross_checked_press_reports；上架日久店价已波动，不按单店当前常卖价对齐"
+        ),
+        note_extra=[
+            "一加 Turbo 6V 于 2026-01-08 发布；8GB+256GB 首销优惠价 1699 元（零售 1899 元、国补 1444.15 元），取首销价",
+        ],
+        date_value="官方未列（媒体口径：2026年1月8日发布）",
+        date_evidence="一加中国官网规格参数页不含上市/开售日期字段；IT之家发布稿与一加官微发布海报（新浪转载）写明 2026-01-08 发布。",
+        launchMonth="2026-01",
+        launchDateDisplay="2026年1月8日发布（媒体口径，官网未列日期）",
+        exempt_reason="一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于官方微博与媒体报道；厂商规格页无官方日期，按可豁免字段处理。",
+        display="6.78 英寸 直面屏 · FHD+ 2772×1272 · 144Hz",
+        chip="第四代骁龙®7s移动平台",
+        camera="5000 万像素广角（f/1.8，27mm，OIS）+ 200 万像素黑白（f/2.4，22mm）；前置 1600 万像素（f/2.4）",
+        battery="9000mAh（典型值）",
+        charging="80W 有线超级闪充（27W 有线反向充电）",
+        weight="约 215g",
+        os="ColorOS 16（基于 Android）",
+    ),
+    dict(
+        id="oneplus-turbo6x", name="一加 Turbo 6X", slug="turbo-6x", spec="https://www.oneplus.com/cn/turbo-6x/specs",
+        price=1499, entry="8GB+128GB",
+        priceStatus=PRESS, priceNote="官方发布海报 + IT之家发布稿价格表两处一致（首销优惠价 1499 元）",
+        priceText="首销优惠价（8GB+128GB），国补到手价 1,274.15 元起；非当前售价。一加官网不列价，按官方发布海报 + 发布稿一致标注",
+        priceSource=TURBO6X_ITHOME, sourceUrls=[TURBO6X_ITHOME, TURBO6X_SINA],
+        priceSourceName="IT之家发布稿 / 一加手机官方微博发布海报（新浪转载）",
+        evidence=(
+            "IT之家 2026-06-10：一加 Turbo 6X 8GB+128GB 首销优惠价 1499 元（国补 1274.15 元）、"
+            "8GB+256GB 1699 元（国补 1444.15 元）、12GB+256GB 1999 元（国补 1699.15 元）。"
+            "一加手机官方微博同日发布海报（新浪转载）：Turbo 6X 首销限时优惠价 1499 元起、国补参考到手价 1274.15 元起。"
+            "两处逐位一致，均为 1,499。"
+        ),
+        tierNote=(
+            "本条价格证据为一加官微发布海报 + IT之家发布稿价格表一致（8+128 首销优惠价 1499 元），"
+            "记 cross_checked_press_reports；上架日久店价已波动，不按单店当前常卖价对齐"
+        ),
+        note_extra=[
+            "一加 Turbo 6X 于 2026-06-10 发布、06-15 首销；8GB+128GB 首销优惠价 1499 元（国补 1274.15 元），取首销价",
+        ],
+        date_value="官方未列（媒体口径：2026年6月10日发布，6月15日首销）",
+        date_evidence="一加中国官网规格参数页不含上市/开售日期字段；IT之家发布稿与一加官微发布海报（新浪转载）写明 2026-06-10 发布、06-15 首销。",
+        launchMonth="2026-06",
+        launchDateDisplay="2026年6月10日发布，6月15日首销（媒体口径，官网未列日期）",
+        exempt_reason="一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于官方微博与媒体报道；厂商规格页无官方日期，按可豁免字段处理。",
+        display="6.72 英寸 直面屏 · FHD+ 2400×1080 · 144Hz",
+        chip="MediaTek 天玑 7360 SUPER",
+        camera="5000 万像素广角（f/1.8，27mm）+ 200 万像素黑白（f/2.4，22mm）；前置 800 万像素（f/2.0，25mm）",
+        battery="7000mAh（典型值）",
+        charging="45W 有线超级闪充",
+        weight="约 208g",
+        os="ColorOS 16（基于 Android）",
+    ),
+    dict(
+        id="oneplus-turbo6x-pro", name="一加 Turbo 6X Pro", slug="turbo-6x-pro", spec="https://www.oneplus.com/cn/turbo-6x-pro/specs",
+        price=1699, entry="8GB+128GB",
+        priceStatus=PRESS, priceNote="官方发布海报 + 中关村在线发布价格表两处一致（首销优惠价 1699 元）",
+        priceText="首销优惠价（8GB+128GB），国补到手价 1,444.15 元起；非当前售价。一加官网不列价，按官方发布海报 + 价格表一致标注",
+        priceSource=TURBO6X_ZOL, sourceUrls=[TURBO6X_ZOL, TURBO6X_SINA, TURBO6X_ZOL2],
+        priceSourceName="中关村在线发布价格表 / 一加手机官方微博发布海报（新浪转载）",
+        evidence=(
+            "中关村在线 2026-06-10：一加 Turbo 6X Pro 8GB+128GB 首销优惠价 1699 元（国补 1444.15 元）、"
+            "8GB+256GB 1899 元（国补 1614.15 元）、12GB+256GB 2199 元（国补 1869.15 元）。"
+            "一加手机官方微博同日发布海报（新浪转载）：Turbo 6X Pro 首销限时优惠价 1699 元起、国补参考到手价 1444.15 元起。"
+            "两处逐位一致，均为 1,699。"
+        ),
+        tierNote=(
+            "本条价格证据为一加官微发布海报 + 中关村在线发布稿价格表一致（8+128 首销优惠价 1699 元），"
+            "记 cross_checked_press_reports；上架日久店价已波动，不按单店当前常卖价对齐"
+        ),
+        note_extra=[
+            "一加 Turbo 6X Pro 于 2026-06-10 发布、06-15 首销；8GB+128GB 首销优惠价 1699 元（国补 1444.15 元），取首销价",
+        ],
+        date_value="官方未列（媒体口径：2026年6月10日发布，6月15日首销）",
+        date_evidence="一加中国官网规格参数页不含上市/开售日期字段；中关村在线发布稿与一加官微发布海报（新浪转载）写明 2026-06-10 发布、06-15 首销。",
+        launchMonth="2026-06",
+        launchDateDisplay="2026年6月10日发布，6月15日首销（媒体口径，官网未列日期）",
+        exempt_reason="一加中国官网规格页只列参数、不列上市与开售日期，可引用的日期只存在于官方微博与媒体报道；厂商规格页无官方日期，按可豁免字段处理。",
+        display="6.78 英寸 直面屏 · 1.5K 2772×1272 · 144Hz",
+        chip="MediaTek 天玑 7400 SUPER",
+        camera="5000 万像素广角（f/1.8，27mm，OIS）+ 800 万像素超广角（f/2.2，16mm，112°）；前置 1600 万像素（f/2.4）",
+        battery="8000mAh（典型值）",
+        charging="80W 有线超级闪充",
+        weight="约 213g",
         os="ColorOS 16（基于 Android）",
     ),
 ]
