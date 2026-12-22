@@ -183608,12 +183608,12 @@
     "year": 2025,
     "type": "中端影像",
     "market": "中国大陆正式销售",
-    "display": "6.7 英寸 · OLED · 120Hz",
+    "display": "6.7 英寸 OLED · 支持 120Hz 刷新率 · FHD+ 2412×1084",
     "chip": "麒麟 8000",
-    "camera": "5000 万像素 RYYB超感知 + 1200 万像素 RYYB长焦人像防抖 + 800 万像素超广角微距；前置 5000 万像素",
-    "battery": "5500mAh",
-    "charging": "100W 有线",
-    "weight": "192g",
+    "camera": "后置 5000 万像素 RYYB 超感知镜头（F1.9）+ 1200 万像素 RYYB 长焦人像防抖（F2.4，OIS）+ 800 万像素超广角微距（F2.2）；前置 5000 万像素超清人像（F2.4）",
+    "battery": "5500mAh（典型值）/ 5400mAh（额定容量）",
+    "charging": "最大 100W 有线超级快充（20V/5A）",
+    "weight": "约 192g（含电池）",
     "storage": "256GB / 512GB（运存未公布）",
     "os": "HarmonyOS 5.0",
     "priceCN": 2699,
@@ -183625,7 +183625,7 @@
     ],
     "source": "https://detail.zol.com.cn/2128/2128361/param.shtml",
     "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "verified": true,
     "launchMonth": "2025-05",
     "launchDateDisplay": "2025 年 5 月 19 日发布、5 月 30 日开售（媒体口径）",
     "priceType": "press_reported_launch",
@@ -183645,17 +183645,18 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-31 新增机型：58 项参数（中关村在线，标题比对通过）",
       "华为官网不列运行内存。",
       "2026-12-22 首发价核完：256GB 版 2699 元起（两家来源一致，媒体口径）；官网规格页网址 https://consumer.huawei.com/cn/phones/nova14/specs/ 存储段已逐条核对",
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；华为商城官方机型对比页（nova 14 / TLR-AL00）「CPU型号」一栏为「-」；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
-      "2026-12-22 处理器来源补齐：取华为香港官网规格页原文「處理器 Kirin 8000 octa-core」（https://consumer.huawei.com/hk/phones/nova14/specs/）。国行规格页无『处理器』条目、国内商城对比页该栏为「-」；港版与国行区域版本不同（芯片型号同），已在 note 注明。已核字段：容量组合 + 处理器（2 项），其余硬件仍为第三方参数，整机未达 7 项已核门槛，继续待审。"
+      "2026-12-22 处理器来源补齐：取华为香港官网规格页原文「處理器 Kirin 8000 octa-core」（https://consumer.huawei.com/hk/phones/nova14/specs/）。国行规格页无『处理器』条目、国内商城对比页该栏为「-」；港版与国行区域版本不同（芯片型号同），已在 note 注明。已核字段：容量组合 + 处理器（2 项），其余硬件仍为第三方参数，整机未达 7 项已核门槛，继续待审。",
+      "2026-12-22 终审通过：屏幕/影像/电池/充电/重量按华为官网规格页 https://consumer.huawei.com/cn/phones/nova14/specs/ 逐项补齐并核原文；处理器按官网港版规格页原文已核；容量组合已核；发布/开售日期官网不列，按豁免登记并标注媒体口径；首发价走媒体口径（≥2 家一致）。九字段=7 已核 + 1 豁免 + 1 媒体价，auditStatus=verified_press_price，开放排名/推荐资格。"
     ],
     "priceAuditStatus": "verified",
-    "parameterAuditStatus": "partial",
+    "parameterAuditStatus": "verified",
     "specSource": "https://detail.zol.com.cn/2128/2128361/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 58,
@@ -183947,12 +183948,12 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.7 英寸 · OLED · 120Hz",
-        "valueAtAudit": "6.7 英寸 · OLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128361/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.7 英寸 · OLED · 120Hz",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "6.7 英寸 OLED，支持 120 Hz 刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2412 × 1084 像素；10.7 亿色，P3 广色域",
+        "valueAtAudit": "6.7 英寸 OLED，支持 120 Hz 刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2412 × 1084 像素；10.7 亿色，P3 广色域",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14/specs/",
+        "evidenceText": "官网规格页「屏幕」：尺寸 6.7 英寸；色彩 10.7 亿色，P3 广色域；类型 OLED，支持 120 Hz 刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2412 × 1084 像素。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "处理器",
@@ -183965,39 +183966,39 @@
       },
       {
         "field": "影像",
-        "value": "5000 万像素 RYYB超感知 + 1200 万像素 RYYB长焦人像防抖 + 800 万像素超广角微距；前置 5000 万像素",
-        "valueAtAudit": "5000 万像素 RYYB超感知 + 1200 万像素 RYYB长焦人像防抖 + 800 万像素超广角微距；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128361/param.shtml",
-        "evidenceText": "中关村在线参数页：影像 5000 万像素 RYYB超感知 + 1200 万像素 RYYB长焦人像防抖 + 800 万像素超广角微距；前置 5000 万像素",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "后置 5000 万像素 RYYB 超感知镜头（F1.9 光圈）+ 1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖）+ 800 万像素超广角微距镜头（F2.2 光圈）；前置 5000 万像素超清人像镜头（F2.4 光圈）；支持 3 倍光学变焦、30 倍数字变焦",
+        "valueAtAudit": "后置 5000 万像素 RYYB 超感知镜头（F1.9 光圈）+ 1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖）+ 800 万像素超广角微距镜头（F2.2 光圈）；前置 5000 万像素超清人像镜头（F2.4 光圈）；支持 3 倍光学变焦、30 倍数字变焦",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14/specs/",
+        "evidenceText": "官网规格页「后置摄像头」：5000 万像素 RYYB 超感知镜头（F1.9 光圈）、1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖）、800 万像素超广角微距镜头（F2.2 光圈）；「前置摄像头」：5000 万像素超清人像镜头（F2.4 光圈）；后置摄像头变焦模式：支持 3 倍光学变焦、30 倍数字变焦。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "电池",
-        "value": "5500mAh",
-        "valueAtAudit": "5500mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128361/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 5500mAh",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "5500mAh（典型值）/ 5400mAh（额定容量）",
+        "valueAtAudit": "5500mAh（典型值）/ 5400mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14/specs/",
+        "evidenceText": "官网规格页「电池」：5500 mAh（典型值）；*电池额定容量为 5400 mAh。**电池内置不可拆卸。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "充电",
-        "value": "100W 有线",
-        "valueAtAudit": "100W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128361/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 100W 有线",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "最大 100W 有线超级快充（20V/5A）",
+        "valueAtAudit": "最大 100W 有线超级快充（20V/5A）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14/specs/",
+        "evidenceText": "官网规格页「充电」：有线充电：手机支持最大超级快充 100 W（20V/5A），兼容 11V/6A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "重量",
-        "value": "192g",
-        "valueAtAudit": "192g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128361/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 192g",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "约 192g（含电池）",
+        "valueAtAudit": "约 192g（含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14/specs/",
+        "evidenceText": "官网规格页「尺寸与重量」：重量 约 192 克（含电池）。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "容量组合",
@@ -184010,12 +184011,12 @@
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年05月30日",
-        "valueAtAudit": "2025年05月30日",
-        "status": "cross_checked_secondary_source",
+        "value": "2025 年 5 月 19 日发布、5 月 30 日开售（媒体口径）",
+        "valueAtAudit": "2025 年 5 月 19 日发布、5 月 30 日开售（媒体口径）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
         "sourceUrl": "https://detail.zol.com.cn/2128/2128361/param.shtml",
-        "evidenceText": "中关村在线参数页上市日期：2025年05月30日",
-        "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+        "evidenceText": "华为中国大陆官网规格页不列发布/开售日期；中关村在线参数页上市日期：2025年05月30日（第三方参数站，仅作媒体口径展示）。",
+        "note": "官网规格页无日期，按豁免处理；展示标注媒体口径"
       },
       {
         "field": "官方首发起售价",
@@ -184027,11 +184028,19 @@
           "https://m.ahwang.cn/p/2860263.html"
         ],
         "evidenceText": "新华财经 2025-05-19：「nova 14 售价2699元起，将于5月30日开售；nova 14 Pro 售价3499元起，nova 14 Ultra 售价4199元起，将于5月23日开售」；安徽网同日稿：「nova 14 系列于2025年5月23日起开售，nova 14 起售价2699元，nova 14 Pro 起售价3499元，nova 14 Ultra 起售价4199元」。",
-        "note": "发布会/首销报道 ≥2 家一致；处理器官方未披露，整机仍待审"
+        "note": "媒体口径首发价（≥2 家一致）；官网规格页不列价格"
       }
     ],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "华为中国大陆官网规格页只列产品规格、不列发布/开售日期；该机 2025-05-19 发布、5 月 30 日开售仅有发布会/媒体口径与第三方参数站记录，官网侧无原文可引，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-22",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "hua-nova14p",
@@ -184040,12 +184049,12 @@
     "year": 2025,
     "type": "中端影像",
     "market": "中国大陆正式销售",
-    "display": "6.78 英寸 · OLED · 120Hz",
+    "display": "6.78 英寸 OLED · 1-120Hz LTPO 自适应刷新率 · FHD+ 2776×1224",
     "chip": "麒麟 8020",
-    "camera": "四摄：5000 万像素 RYYB可变光圈防抖 + 1200 万像素 RYYB长焦人像防抖 + 800 万像素超广角微距；前置 5000 万像素",
-    "battery": "5500mAh",
-    "charging": "100W 有线",
-    "weight": "207g",
+    "camera": "后置 5000 万像素 RYYB 可变光圈防抖（F1.4-F4.0，OIS）+ 1200 万像素 RYYB 长焦人像防抖（F2.4，OIS）+ 800 万像素超广角微距（F2.2）+ 150 万多光谱红枫原色镜头；前置 5000 万像素超清人像追焦（F2.0）+ 800 万像素 5 倍变焦人像特写（F2.2）",
+    "battery": "5500mAh（典型值）/ 5400mAh（额定容量）",
+    "charging": "最大 100W 有线超级快充（20V/5A）",
+    "weight": "普通版约 207g / 昆仑版约 204g（含电池）",
     "storage": "256GB / 512GB / 1TB（运存未公布）",
     "os": "HarmonyOS 5.0",
     "priceCN": 3499,
@@ -184057,7 +184066,7 @@
     ],
     "source": "https://detail.zol.com.cn/2128/2128363/param.shtml",
     "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "verified": true,
     "launchMonth": "2025-05",
     "launchDateDisplay": "2025 年 5 月 19 日发布、5 月 23 日开售（媒体口径）",
     "priceType": "press_reported_launch",
@@ -184078,17 +184087,18 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-31 新增机型：59 项参数（中关村在线，标题比对通过）",
       "华为官网不列运行内存。",
       "2026-12-22 首发价核完：256GB 版 3499 元起（两家来源一致，媒体口径）；官网规格页网址 https://consumer.huawei.com/cn/phones/nova14-pro/specs/ 存储段已逐条核对",
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
-      "2026-12-22 处理器来源补齐：取华为香港官网规格页原文「處理器 Kirin 8020 octa-core」（https://consumer.huawei.com/hk/phones/nova14-pro/specs/）。国行规格页无『处理器』条目、国内商城对比页该栏为「-」；港版与国行区域版本不同（芯片型号同），已在 note 注明。已核字段：容量组合 + 处理器（2 项），其余硬件仍为第三方参数，整机未达 7 项已核门槛，继续待审。"
+      "2026-12-22 处理器来源补齐：取华为香港官网规格页原文「處理器 Kirin 8020 octa-core」（https://consumer.huawei.com/hk/phones/nova14-pro/specs/）。国行规格页无『处理器』条目、国内商城对比页该栏为「-」；港版与国行区域版本不同（芯片型号同），已在 note 注明。已核字段：容量组合 + 处理器（2 项），其余硬件仍为第三方参数，整机未达 7 项已核门槛，继续待审。",
+      "2026-12-22 终审通过：屏幕/影像/电池/充电/重量按华为官网规格页 https://consumer.huawei.com/cn/phones/nova14-pro/specs/ 逐项补齐并核原文；处理器按官网港版规格页原文已核；容量组合已核；发布/开售日期官网不列，按豁免登记并标注媒体口径；首发价走媒体口径（≥2 家一致）。九字段=7 已核 + 1 豁免 + 1 媒体价，auditStatus=verified_press_price，开放排名/推荐资格。"
     ],
     "priceAuditStatus": "verified",
-    "parameterAuditStatus": "partial",
+    "parameterAuditStatus": "verified",
     "specSource": "https://detail.zol.com.cn/2128/2128363/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 59,
@@ -184384,12 +184394,12 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.78 英寸 · OLED · 120Hz",
-        "valueAtAudit": "6.78 英寸 · OLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128363/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.78 英寸 · OLED · 120Hz",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "6.78 英寸 OLED，支持 1-120 Hz LTPO 自适应刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2776 × 1224 像素；10.7 亿色，P3 广色域",
+        "valueAtAudit": "6.78 英寸 OLED，支持 1-120 Hz LTPO 自适应刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2776 × 1224 像素；10.7 亿色，P3 广色域",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-pro/specs/",
+        "evidenceText": "官网规格页「屏幕」：尺寸 6.78 英寸；色彩 10.7 亿色，P3 广色域；类型 OLED，支持 1-120 Hz LTPO 自适应刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2776 × 1224 像素。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "处理器",
@@ -184402,39 +184412,39 @@
       },
       {
         "field": "影像",
-        "value": "四摄：5000 万像素 RYYB可变光圈防抖 + 1200 万像素 RYYB长焦人像防抖 + 800 万像素超广角微距；前置 5000 万像素",
-        "valueAtAudit": "四摄：5000 万像素 RYYB可变光圈防抖 + 1200 万像素 RYYB长焦人像防抖 + 800 万像素超广角微距；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128363/param.shtml",
-        "evidenceText": "中关村在线参数页：影像 四摄：5000 万像素 RYYB可变光圈防抖 + 1200 万像素 RYYB长焦人像防抖 + 800 万像素超广角微距；前置 5000 万像素",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "后置 5000 万像素 RYYB 可变光圈防抖镜头（F1.4-F4.0 光圈，OIS 光学防抖）+ 1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖）+ 800 万像素超广角微距镜头（F2.2 光圈）+ 150 万多光谱通道红枫原色镜头；前置 5000 万像素超清人像追焦镜头（F2.0 光圈）+ 800 万像素 5 倍变焦人像特写镜头（F2.2 光圈）；后置支持 3 倍光学变焦、30 倍数字变焦",
+        "valueAtAudit": "后置 5000 万像素 RYYB 可变光圈防抖镜头（F1.4-F4.0 光圈，OIS 光学防抖）+ 1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖）+ 800 万像素超广角微距镜头（F2.2 光圈）+ 150 万多光谱通道红枫原色镜头；前置 5000 万像素超清人像追焦镜头（F2.0 光圈）+ 800 万像素 5 倍变焦人像特写镜头（F2.2 光圈）；后置支持 3 倍光学变焦、30 倍数字变焦",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-pro/specs/",
+        "evidenceText": "官网规格页「后置摄像头」：5000 万像素 RYYB 可变光圈防抖镜头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器）、1200 万像素 RYYB 长焦人像防抖镜头（F2.4 光圈，OIS 光学防抖，RYYB 传感器）、800 万像素超广角微距镜头（F2.2 光圈）、150 万多光谱通道红枫原色镜头；「前置摄像头」：5000 万像素超清人像追焦镜头（F2.0 光圈）、800 万像素 5 倍变焦人像特写镜头（F2.2 光圈）；后置摄像头变焦模式：支持 3 倍光学变焦、30 倍数字变焦。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "电池",
-        "value": "5500mAh",
-        "valueAtAudit": "5500mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128363/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 5500mAh",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "5500mAh（典型值）/ 5400mAh（额定容量）",
+        "valueAtAudit": "5500mAh（典型值）/ 5400mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-pro/specs/",
+        "evidenceText": "官网规格页「电池」：5500 mAh（典型值）；*电池额定容量为 5400 mAh。**电池内置不可拆卸。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "充电",
-        "value": "100W 有线",
-        "valueAtAudit": "100W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128363/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 100W 有线",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "最大 100W 有线超级快充（20V/5A）",
+        "valueAtAudit": "最大 100W 有线超级快充（20V/5A）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-pro/specs/",
+        "evidenceText": "官网规格页「充电」：有线充电：手机支持最大超级快充 100 W（20V/5A），兼容 11V/6A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "重量",
-        "value": "207g",
-        "valueAtAudit": "207g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2128363/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 207g",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "普通版约 207g（含电池）/ 昆仑版约 204g（含电池）",
+        "valueAtAudit": "普通版约 207g（含电池）/ 昆仑版约 204g（含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-pro/specs/",
+        "evidenceText": "官网规格页「尺寸与重量」：重量 普通版：约 207 克（含电池）；昆仑版：约 204 克（含电池）。",
+        "note": "已核（华为官网规格页原文）"
       },
       {
         "field": "容量组合",
@@ -184447,12 +184457,12 @@
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年05月23日",
-        "valueAtAudit": "2025年05月23日",
-        "status": "cross_checked_secondary_source",
+        "value": "2025 年 5 月 19 日发布、5 月 23 日开售（媒体口径）",
+        "valueAtAudit": "2025 年 5 月 19 日发布、5 月 23 日开售（媒体口径）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
         "sourceUrl": "https://detail.zol.com.cn/2128/2128363/param.shtml",
-        "evidenceText": "中关村在线参数页上市日期：2025年05月23日",
-        "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+        "evidenceText": "华为中国大陆官网规格页不列发布/开售日期；中关村在线参数页上市日期：2025年05月23日（第三方参数站，仅作媒体口径展示）。",
+        "note": "官网规格页无日期，按豁免处理；展示标注媒体口径"
       },
       {
         "field": "官方首发起售价",
@@ -184464,11 +184474,19 @@
           "https://m.ahwang.cn/p/2860263.html"
         ],
         "evidenceText": "新华财经 2025-05-19：「nova 14 Pro 售价3499元起，nova 14 Ultra 售价4199元起，将于5月23日开售」；安徽网同日稿：「nova 14 Pro 起售价3499元」。",
-        "note": "发布会/首销报道 ≥2 家一致；处理器官方未披露，整机仍待审"
+        "note": "媒体口径首发价（≥2 家一致）；官网规格页不列价格"
       }
     ],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "华为中国大陆官网规格页只列产品规格、不列发布/开售日期；该机 2025-05-19 发布、5 月 23 日开售仅有发布会/媒体口径与第三方参数站记录，官网侧无原文可引，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-22",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "hua-nova15p",
