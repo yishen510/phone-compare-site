@@ -543,14 +543,20 @@ function makeDom(opts = {}) {
     ok(withSub.length >= 3, '存在带国补后价的记录',
       withSub.map(p => `${p.name} ¥${p.subsidyPrice}`).join(' | '));
 
-    const hp = P.find(x => x.id === 'oppo-k15-pro');
+    /* 夹具：原先固定用 oppo-k15-pro，它本轮已过审（有媒体价）后不再适用。
+       改成动态取一台仍待审、且没有可展示价格的机型，临时挂上 subsidyPrice 做展示/排序夹具。 */
+    const hp = P.find(x => !window.PhoneEligibility.modelPassed(x)
+      && !x.subsidyPrice && (x.priceCN == null || x.priceCN === ''));
+    ok(!!hp, '存在可挂国补价夹具的待审机型', hp ? hp.name : '无');
+    if (hp) hp.subsidyPrice = 2999;
     ok(!window.PhoneEligibility.modelPassed(hp), '国补后价不影响准入（仍为待审）');
 
     const input = doc.getElementById('searchInput');
-    input.value = 'K15 Pro+';
+    input.value = hp.name;
     input.dispatchEvent(new window.Event('input', { bubbles: true }));
     await sleep(320);
-    const card = doc.querySelector('#phoneGrid .phone-card');
+    const card = [...doc.querySelectorAll('#phoneGrid .phone-card')]
+      .find(c => c.querySelector('h3') && c.querySelector('h3').textContent.trim() === hp.name);
     const subLine = card && card.querySelector('.subsidy-line');
     ok(subLine && /国补后\s*¥2,?999/.test(subLine.textContent.replace(/\s+/g, '')), '有国补价就显示「国补后 ¥X」', subLine ? subLine.textContent.trim() : '无');
     const priceStrong = card && card.querySelector('.card-price strong');
@@ -569,7 +575,7 @@ function makeDom(opts = {}) {
     const names = cards.map(c => c.querySelector('h3').textContent.trim());
     const texts = cards.map(c => c.querySelector('.card-price strong').textContent.trim());
     const firstUnknown = texts.indexOf('未公布');
-    const subIdx = names.indexOf('OPPO K15 Pro+');
+    const subIdx = names.indexOf(hp.name);
     ok(subIdx > -1 && firstUnknown > -1 && subIdx >= firstUnknown,
       '国补后价不参与价格排序（落在未公布段）', `国补机位次 ${subIdx} / 首个未公布 ${firstUnknown}`);
     dom.window.close();
