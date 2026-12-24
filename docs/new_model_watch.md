@@ -4,8 +4,10 @@
 配置：`config/new_model_watch.json`
 
 ## 它做什么
-1. 按配置抓取各来源的机型列表；
-2. 与 `data/phones.json` 现有记录做归一化比对（去品牌前缀/空格/括号容量，`+`→`plus`）；
+1. 按配置抓取各来源的机型列表（ZOL 品牌年款页会自动翻页，识别 `class="small-page-next"` 链接）；
+2. 与 `data/phones.json` 现有记录做归一化比对（键为「品牌组|型号核心」：保留品牌组防止跨品牌同型号误判，
+   去掉容量/括号/空白/标点，`+`→`plus`，合并 红米/REDMI、努比亚红魔/红魔 等别名写法；
+   括号里的版本名（典藏版/卫星通信版/摄影师套装/限定版…）保留为型号一部分，只丢弃容量与网络描述词）；
 3. 只把库里不存在的候选写入数据库：生成 `pending` 记录（`auditStatus=needs_parameter_price_audit`、
    `priceType=price_pending`、9 个字段 `fieldAudit` 全为未核验占位、不参与排名/推荐），
    同时写 `data/detail/<id>.json`；
@@ -43,10 +45,14 @@ python scripts/new_model_watch.py --force     # 忽略周期判断强制检查
 ## 失败与排查
 - 抓取失败（超时/HTTP 4xx/5xx）：该来源记为 `failed`，其他来源继续；错误写入 errors 日志（带 URL 与 traceback）；
 - 解析失败（页面结构变化/无年度筛选入口/JSON 或 XML 解析异常）：记为 `parse` 错误并保留上下文；
-- 写入失败（读库/详情写入/主库原子写入）：原子替换保证旧库不损坏；详情先写失败会回滚已建详情文件；
-  错误带 `write` 阶段与路径；脚本退出码非 0；
-- 锁文件 `data/.new_model_watch.lock` 防止并发运行；异常退出后 next run 可重新获取（若残留锁提示，删除即可）。
-- 日志不回滚：每次运行 append，`runId` 可把 log / errors / report 串起来查。
+- 写入失败（读库/详情写入/主库原子写入/状态或报告写入）：原子替换保证旧库不损坏；详情先写失败会回滚已建详情文件；
+  错误带 `write` 阶段与路径；脚本退出码为 2；
+- 锁文件 `data/.new_model_watch.lock` 防止并发运行；持有进程已退出或锁超过 `schedule.lockStaleHours`（默认 2 小时）
+  会自动判定为失效锁并回收，不会因一次崩溃永久挡住后续运行；回收动作为 `WARN` 事件写入日志；
+- 退出码：`0` 全部成功；`1` 部分来源失败或有候选级错误（`--due` 不会把这种运行记为「上次成功」，下次触发会重试）；
+  `2` 配置错误 / 致命异常 / 写库失败；`3` 已有另一个监测任务在运行（锁被活跃进程持有）；
+- 日志不回滚：每次运行 append，`runId` 可把 log / errors / report 串起来查；
+- 回归测试：`python tests/test_new_model_watch.py`（覆盖归一化键、版本名、翻页、幂等、锁回收、缺 schedule、写入失败保留 traceback 等）。
 
 ## 定期执行
 - `schedule.intervalHours` 与 `--due` 负责脚本侧防重复触发；

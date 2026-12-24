@@ -1,127 +1,218 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-24T23:48:59+08:00",
-  "lastSuccessAt": "2026-12-24T23:48:59+08:00",
+  "lastRunAt": "2026-12-25T00:03:55+08:00",
+  "lastSuccessAt": "2026-12-25T00:03:55+08:00",
   "lastStatus": "ok",
   "discovered": {
-    "k90至尊版": {
+    "redmi|k90至尊版": {
       "recordId": "auto-redmi-2170296",
       "name": "REDMI K90 至尊版",
       "sourceId": "zol-redmi",
       "pid": "2170296",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "note18promax": {
+    "redmi|note18promax": {
       "recordId": "auto-redmi-2186214",
       "name": "REDMI Note 18 Pro Max",
       "sourceId": "zol-redmi",
       "pid": "2186214",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "note18pro": {
+    "redmi|note18pro": {
       "recordId": "auto-redmi-2186213",
       "name": "REDMI Note 18 Pro",
       "sourceId": "zol-redmi",
       "pid": "2186213",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "mate90promax典藏版": {
+    "huawei|mate90promax典藏版": {
       "recordId": "auto-huawei-2179099",
       "name": "HUAWEI Mate 90 Pro Max 典藏版",
       "sourceId": "zol-huawei",
       "pid": "2179099",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "nova16pro": {
+    "huawei|nova16pro": {
       "recordId": "auto-huawei-2167429",
       "name": "HUAWEI nova 16 Pro",
       "sourceId": "zol-huawei",
       "pid": "2167429",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "nova16ultra": {
+    "huawei|nova16ultra": {
       "recordId": "auto-huawei-2167870",
       "name": "HUAWEI nova 16 Ultra",
       "sourceId": "zol-huawei",
       "pid": "2167870",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "mate80promax风驰版": {
+    "huawei|mate80promax风驰版": {
       "recordId": "auto-huawei-2161458",
       "name": "HUAWEI Mate 80 Pro Max 风驰版",
       "sourceId": "zol-huawei",
       "pid": "2161458",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "pura90plus": {
+    "huawei|pura90plus": {
       "recordId": "auto-huawei-2181465",
       "name": "HUAWEI Pura 90 Plus",
       "sourceId": "zol-huawei",
       "pid": "2181465",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "x70promax": {
+    "honor|x70promax": {
       "recordId": "auto-honor-2183003",
       "name": "荣耀 X70 Pro Max",
       "sourceId": "zol-honor",
       "pid": "2183003",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "findx10e": {
+    "oppo|findx10e": {
       "recordId": "auto-oppo-2178470",
       "name": "OPPO Find X10 E",
       "sourceId": "zol-oppo",
       "pid": "2178470",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "k15pro": {
+    "oppo|k15pro": {
       "recordId": "auto-oppo-2161710",
       "name": "OPPO K15 Pro",
       "sourceId": "zol-oppo",
       "pid": "2161710",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "reno16pro": {
+    "oppo|reno16pro": {
       "recordId": "auto-oppo-2166009",
       "name": "OPPO Reno16 Pro",
       "sourceId": "zol-oppo",
       "pid": "2166009",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "s50t": {
+    "vivo|s50t": {
       "recordId": "auto-vivo-2167621",
       "name": "vivo S50t",
       "sourceId": "zol-vivo",
       "pid": "2167621",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "z11turbo": {
+    "iqoo|z11turbo": {
       "recordId": "auto-iqoo-2153748",
       "name": "iQOO Z11 Turbo",
       "sourceId": "zol-iqoo",
       "pid": "2153748",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "11spro": {
+    "nubia|11spro": {
       "recordId": "auto-nubia-2165516",
       "name": "努比亚红魔 11S Pro",
       "sourceId": "zol-nubia",
       "pid": "2165516",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
     },
-    "razr70ultra": {
+    "motorola|razr70ultra": {
       "recordId": "auto-motorola-2166778",
       "name": "Moto razr 70 Ultra",
       "sourceId": "zol-motorola",
       "pid": "2166778",
       "firstSeenAt": "2026-12-24T23:48:26+08:00"
+    },
+    "xiaomi|18pro特别版": {
+      "recordId": "auto-xiaomi-2178750",
+      "name": "小米 18 Pro 特别版",
+      "sourceId": "zol-xiaomi",
+      "pid": "2178750",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "xiaomi|18fold陶瓷特别版": {
+      "recordId": "auto-xiaomi-2177243",
+      "name": "小米 18 Fold 陶瓷特别版",
+      "sourceId": "zol-xiaomi",
+      "pid": "2177243",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "huawei|matex8典藏版": {
+      "recordId": "auto-huawei-2183596",
+      "name": "HUAWEI Mate X8 典藏版",
+      "sourceId": "zol-huawei",
+      "pid": "2183596",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "huawei|nova16pro泡泡玛特hirono小野联名款": {
+      "recordId": "auto-huawei-2179281",
+      "name": "HUAWEI nova 16 Pro 泡泡玛特 Hirono 小野联名款",
+      "sourceId": "zol-huawei",
+      "pid": "2179281",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "huawei|matext2非凡大师手写笔套装灵盾防窥屏": {
+      "recordId": "auto-huawei-2177208",
+      "name": "HUAWEI Mate XT 2 非凡大师 手写笔套装 灵盾防窥屏",
+      "sourceId": "zol-huawei",
+      "pid": "2177208",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "huawei|matext2非凡大师灵盾防窥屏": {
+      "recordId": "auto-huawei-2177207",
+      "name": "HUAWEI Mate XT 2 非凡大师 灵盾防窥屏",
+      "sourceId": "zol-huawei",
+      "pid": "2177207",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "oppo|findx9ultra卫星通信版": {
+      "recordId": "auto-oppo-2164065",
+      "name": "OPPO Find X9 Ultra 卫星通信版",
+      "sourceId": "zol-oppo",
+      "pid": "2164065",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "oppo|findn6卫星版": {
+      "recordId": "auto-oppo-2160878",
+      "name": "OPPO Find N6 卫星版",
+      "sourceId": "zol-oppo",
+      "pid": "2160878",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "oppo|findx9ultra卫星通信版哈苏大师套装": {
+      "recordId": "auto-oppo-2164066",
+      "name": "OPPO Find X9 Ultra 卫星通信版 哈苏大师套装",
+      "sourceId": "zol-oppo",
+      "pid": "2164066",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "vivo|x500promax卫星通信版": {
+      "recordId": "auto-vivo-2178568",
+      "name": "vivo X500 Pro Max 卫星通信版",
+      "sourceId": "zol-vivo",
+      "pid": "2178568",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "vivo|x300ultra摄影师套装": {
+      "recordId": "auto-vivo-2161771",
+      "name": "vivo X300 Ultra 摄影师套装",
+      "sourceId": "zol-vivo",
+      "pid": "2161771",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "vivo|x300s摄影师套装": {
+      "recordId": "auto-vivo-2161777",
+      "name": "vivo X300s 摄影师套装",
+      "sourceId": "zol-vivo",
+      "pid": "2161777",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "motorola|razrfold2026fifa世界杯鎏金限定版": {
+      "recordId": "auto-motorola-2166714",
+      "name": "Moto Razr Fold 2026FIFA 世界杯鎏金限定版",
+      "sourceId": "zol-motorola",
+      "pid": "2166714",
+      "firstSeenAt": "2026-12-25T00:03:55+08:00"
     }
   },
   "lastSummary": {
-    "runId": "20261224-234840-04bf",
-    "added": 0,
-    "written": 0,
-    "candidates": 0,
+    "runId": "20261225-000333-0101",
+    "added": 13,
+    "written": 13,
+    "candidates": 13,
     "errors": 0,
     "sources": 14
   }

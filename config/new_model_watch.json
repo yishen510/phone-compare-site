@@ -6,7 +6,8 @@
     "intervalHours": 24,
     "cron": "0 9 * * *",
     "timezone": "Asia/Shanghai",
-    "note": "intervalHours 供 --due 做到期判断；WorkBuddy 自动化任务每日 09:00 触发一次"
+    "note": "intervalHours 供 --due 做到期判断；lockStaleHours 为残留锁文件失效阈值（持有进程已退出时立即回收）；WorkBuddy 自动化任务每日 09:00 触发一次",
+    "lockStaleHours": 2
   },
   "paths": {
     "database": "data/phones.json",
@@ -29,11 +30,14 @@
       "type": "zol_brand_year",
       "brand": "Xiaomi",
       "brandId": "34645",
-      "brandAliases": ["小米", "Xiaomi"],
+      "brandAliases": [
+        "小米",
+        "Xiaomi"
+      ],
       "namePrefix": "小米",
       "idPrefix": "auto-xiaomi",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-redmi",
@@ -41,11 +45,15 @@
       "type": "zol_brand_year",
       "brand": "Xiaomi",
       "brandId": "55731",
-      "brandAliases": ["红米", "Redmi", "REDMI"],
+      "brandAliases": [
+        "红米",
+        "Redmi",
+        "REDMI"
+      ],
       "namePrefix": "REDMI",
       "idPrefix": "auto-redmi",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-huawei",
@@ -53,11 +61,15 @@
       "type": "zol_brand_year",
       "brand": "Huawei",
       "brandId": "613",
-      "brandAliases": ["华为", "HUAWEI", "Huawei"],
+      "brandAliases": [
+        "华为",
+        "HUAWEI",
+        "Huawei"
+      ],
       "namePrefix": "HUAWEI",
       "idPrefix": "auto-huawei",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-honor",
@@ -65,11 +77,15 @@
       "type": "zol_brand_year",
       "brand": "Honor",
       "brandId": "50840",
-      "brandAliases": ["荣耀", "HONOR", "Honor"],
+      "brandAliases": [
+        "荣耀",
+        "HONOR",
+        "Honor"
+      ],
       "namePrefix": "荣耀",
       "idPrefix": "auto-honor",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-oppo",
@@ -77,11 +93,14 @@
       "type": "zol_brand_year",
       "brand": "OPPO",
       "brandId": "1673",
-      "brandAliases": ["OPPO", "oppo"],
+      "brandAliases": [
+        "OPPO",
+        "oppo"
+      ],
       "namePrefix": "OPPO",
       "idPrefix": "auto-oppo",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-vivo",
@@ -89,11 +108,14 @@
       "type": "zol_brand_year",
       "brand": "vivo",
       "brandId": "1795",
-      "brandAliases": ["vivo", "VIVO"],
+      "brandAliases": [
+        "vivo",
+        "VIVO"
+      ],
       "namePrefix": "vivo",
       "idPrefix": "auto-vivo",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-iqoo",
@@ -101,11 +123,14 @@
       "type": "zol_brand_year",
       "brand": "iQOO",
       "brandId": "55075",
-      "brandAliases": ["iQOO", "IQOO"],
+      "brandAliases": [
+        "iQOO",
+        "IQOO"
+      ],
       "namePrefix": "iQOO",
       "idPrefix": "auto-iqoo",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-oneplus",
@@ -113,11 +138,14 @@
       "type": "zol_brand_year",
       "brand": "OnePlus",
       "brandId": "35579",
-      "brandAliases": ["一加", "OnePlus"],
+      "brandAliases": [
+        "一加",
+        "OnePlus"
+      ],
       "namePrefix": "一加",
       "idPrefix": "auto-oneplus",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-realme",
@@ -125,11 +153,15 @@
       "type": "zol_brand_year",
       "brand": "realme",
       "brandId": "55535",
-      "brandAliases": ["真我", "realme", "Realme"],
+      "brandAliases": [
+        "真我",
+        "realme",
+        "Realme"
+      ],
       "namePrefix": "真我",
       "idPrefix": "auto-realme",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-samsung",
@@ -137,11 +169,15 @@
       "type": "zol_brand_year",
       "brand": "Samsung",
       "brandId": "98",
-      "brandAliases": ["三星", "Samsung", "SAMSUNG"],
+      "brandAliases": [
+        "三星",
+        "Samsung",
+        "SAMSUNG"
+      ],
       "namePrefix": "三星",
       "idPrefix": "auto-samsung",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-nubia",
@@ -149,11 +185,15 @@
       "type": "zol_brand_year",
       "brand": "nubia",
       "brandId": "35005",
-      "brandAliases": ["努比亚", "nubia", "Nubia"],
+      "brandAliases": [
+        "努比亚",
+        "nubia",
+        "Nubia"
+      ],
       "namePrefix": "努比亚",
       "idPrefix": "auto-nubia",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-meizu",
@@ -161,11 +201,15 @@
       "type": "zol_brand_year",
       "brand": "MEIZU",
       "brandId": "1434",
-      "brandAliases": ["魅族", "MEIZU", "Meizu"],
+      "brandAliases": [
+        "魅族",
+        "MEIZU",
+        "Meizu"
+      ],
       "namePrefix": "魅族",
       "idPrefix": "auto-meizu",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-motorola",
@@ -173,11 +217,16 @@
       "type": "zol_brand_year",
       "brand": "Motorola",
       "brandId": "295",
-      "brandAliases": ["Moto", "moto", "摩托罗拉", "Motorola"],
+      "brandAliases": [
+        "Moto",
+        "moto",
+        "摩托罗拉",
+        "Motorola"
+      ],
       "namePrefix": "Moto",
       "idPrefix": "auto-motorola",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "zol-apple",
@@ -185,11 +234,14 @@
       "type": "zol_brand_year",
       "brand": "Apple",
       "brandId": "544",
-      "brandAliases": ["苹果", "Apple"],
+      "brandAliases": [
+        "苹果",
+        "Apple"
+      ],
       "namePrefix": "",
       "idPrefix": "auto-apple",
       "year": "current",
-      "maxPages": 2
+      "maxPages": 4
     },
     {
       "id": "ithome-rss",
@@ -200,7 +252,26 @@
       "titleInclude": "发布|开售|首销|上市|亮相",
       "titlePattern": "^(?P<name>[^：:，,。]{2,40}?)(?:系列)?(?:手机)?(?:正式)?(?:发布|开售|首销|上市|亮相)",
       "brand": "",
-      "brandAliases": ["小米", "红米", "REDMI", "华为", "HUAWEI", "荣耀", "OPPO", "vivo", "iQOO", "一加", "真我", "三星", "努比亚", "红魔", "魅族", "Moto", "Apple", "苹果"],
+      "brandAliases": [
+        "小米",
+        "红米",
+        "REDMI",
+        "华为",
+        "HUAWEI",
+        "荣耀",
+        "OPPO",
+        "vivo",
+        "iQOO",
+        "一加",
+        "真我",
+        "三星",
+        "努比亚",
+        "红魔",
+        "魅族",
+        "Moto",
+        "Apple",
+        "苹果"
+      ],
       "namePrefix": ""
     }
   ]

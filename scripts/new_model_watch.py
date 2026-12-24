@@ -32,6 +32,7 @@ import sys
 import time
 import traceback
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -46,17 +47,49 @@ REQUIRED_FIELDS = [
     "容量组合", "正式发布/开售日期", "官方首发起售价",
 ]
 
-# 归一化时用于去除品牌前缀的别名（与库里 brand 写法对应，长词优先）
-BRAND_ALIASES = [
-    "努比亚红魔", "努比亚", "nubia", "红魔", "redmagic",
-    "小米", "xiaomi", "redmi", "红米",
-    "华为", "huawei", "荣耀", "honor",
-    "oppo", "vivo", "iqoo", "一加", "oneplus",
-    "真我", "realme", "三星", "samsung",
-    "魅族", "meizu", "moto", "motorola",
-    "华硕", "asus", "中兴", "zte", "酷派", "coolpad",
-    "星芒", "苹果", "apple", "iphone",
+# 品牌分组：归一化键必须保留「品牌组」，否则 小米 18 Pro 与 iPhone 18 Pro、
+# iQOO 16 与 iPhone 16 这类跨品牌同型号会被误判为重复（实测确实漏报了 6 个型号）。
+BRAND_GROUPS: list[tuple[str, list[str]]] = [
+    ("nubia", ["努比亚红魔", "努比亚", "nubia", "红魔", "redmagic"]),
+    ("xiaomi", ["小米", "xiaomi"]),
+    ("redmi", ["红米", "redmi"]),
+    ("huawei", ["华为", "huawei"]),
+    ("honor", ["荣耀", "honor"]),
+    ("oneplus", ["一加", "oneplus"]),
+    ("oppo", ["oppo"]),
+    ("vivo", ["vivo"]),
+    ("iqoo", ["iqoo"]),
+    ("realme", ["真我", "realme"]),
+    ("samsung", ["三星", "samsung", "galaxy"]),
+    ("meizu", ["魅族", "meizu"]),
+    ("motorola", ["摩托罗拉", "motorola", "moto"]),
+    ("apple", ["苹果", "apple", "iphone"]),
+    ("asus", ["华硕", "asus"]),
+    ("zte", ["中兴", "zte"]),
+    ("coolpad", ["酷派", "coolpad"]),
+    ("wiko", ["wiko"]),
+    ("maimang", ["麦芒", "maimang"]),
+    ("nio", ["蔚来", "nio"]),
+    ("polestar", ["极星", "polestar"]),
+    ("xingmang", ["星芒"]),
 ]
+
+# 库里 brand 字段（规范品牌名）→ 分组名；仅当机型名本身看不出品牌时兜底使用
+BRAND_FIELD_MAP = {
+    "xiaomi": "xiaomi", "redmi": "redmi", "huawei": "huawei", "honor": "honor",
+    "oppo": "oppo", "vivo": "vivo", "iqoo": "iqoo", "oneplus": "oneplus",
+    "realme": "realme", "samsung": "samsung", "nubia": "nubia", "meizu": "meizu",
+    "motorola": "motorola", "apple": "apple", "asus": "asus", "zte": "zte",
+    "coolpad": "coolpad", "wiko": "wiko", "maimang": "maimang", "nio": "nio",
+    "polestar": "polestar",
+}
+
+# 括号里的容量段（如 12GB / 1TB / 16GB+512GB）不算版本名；下面这些是网络/销售描述词，也不算版本
+_CAPACITY_IN_TOKEN = re.compile(r"\d+(?:\.\d+)?\s*(?:GB|TB)", re.I)
+_GENERIC_VARIANT_TOKENS = {
+    "全网通", "5G版", "5g版", "5G", "4G", "双卡", "双卡双待", "公开版", "国行", "大陆版", "官方标配",
+}
+
 
 UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -188,19 +221,61 @@ def strip_tags(s: str) -> str:
     return H.unescape(re.sub(r"<[^>]+>", "", s or ""))
 
 
-def canonical_key(name: str) -> str:
-    """型号归一化键：去括号容量、去容量串、去品牌前缀、去空白和标点、+→plus。"""
+def _plain(s: str) -> str:
+    return re.sub(r"[^0-9a-z\u4e00-\u9fa5]", "", s or "")
+
+
+_BRAND_ALIAS_INDEX = sorted(
+    [(_plain(al), g) for g, als in BRAND_GROUPS for al in als],
+    key=lambda x: len(x[0]), reverse=True,
+)
+_BRAND_GROUP_ALIASES = {
+    g: sorted({_plain(al) for al in als}, key=len, reverse=True)
+    for g, als in BRAND_GROUPS
+}
+
+
+def _split_brand_prefix(plain: str) -> tuple[str, str]:
+    """从已去标点的小写串中识别品牌组并剥离其全部前导别名。"""
+    group = ""
+    for alias, g in _BRAND_ALIAS_INDEX:
+        if alias and plain.startswith(alias):
+            group = g
+            break
+    if not group:
+        return "", plain
+    changed = True
+    while changed:
+        changed = False
+        for alias in _BRAND_GROUP_ALIASES[group]:
+            if alias and plain.startswith(alias):
+                plain = plain[len(alias):]
+                changed = True
+                break
+    return group, plain
+
+
+def canonical_key(name: str, brand: str | None = None) -> str:
+    """型号归一化键：`品牌组|型号核心`。
+
+    - 保留品牌组：避免 小米 18 Pro / iPhone 18 Pro、iQOO 16 / iPhone 16 等跨品牌同型号被误判重复；
+    - 去括号内容、去容量串、去空白与标点、`+`→`plus`；
+    - 剥离品牌别名与库内命名差异（如 努比亚红魔 / 红魔、REDMI / Redmi、三星 Galaxy / Galaxy）。
+    """
     s = H.unescape(str(name or "")).lower().replace("＋", "+")
     s = re.sub(r"[（(].*?[)）]", " ", s)
     s = re.sub(r"\d+\s*(?:gb|tb)\s*[/+]\s*\d+\s*(?:gb|tb)", " ", s)
     s = re.sub(r"\d+\s*(?:gb|tb)", " ", s)
     s = s.replace("+", "plus")
-    s = re.sub(r"[^0-9a-z\u4e00-\u9fa5]", "", s)
-    for alias in BRAND_ALIASES:
-        al = re.sub(r"[^0-9a-z\u4e00-\u9fa5]", "", alias.lower())
-        while al and s.startswith(al):
-            s = s[len(al):]
-    return s
+    plain = _plain(s)
+    if not plain:
+        return ""
+    group, model = _split_brand_prefix(plain)
+    if not group and brand:
+        group = BRAND_FIELD_MAP.get(_plain(str(brand).lower()), "")
+    if not model:
+        return ""
+    return f"{group}|{model}" if group else model
 
 
 def has_digit(s: str) -> bool:
@@ -216,8 +291,44 @@ def pretty_name(s: str) -> str:
     return s
 
 
+def split_title_variants(title: str) -> tuple[str, list[str]]:
+    """拆出标题主名与括号里的版本名。
+
+    ZOL 列表标题形如 `HUAWEI Mate X8(16GB/512GB/典藏版)`：
+    - 容量段（12GB / 1TB / 16GB+512GB）与网络描述词（全网通 / 5G版）丢弃；
+    - 版本名（典藏版 / 卫星通信版 / 摄影师套装 / 限定版 …）保留为型号一部分，
+      避免把 典藏版 与标准版合并成同一条记录。
+    """
+    variants: list[str] = []
+
+    def _repl(m: re.Match) -> str:
+        inner = m.group(1)
+        for tok in re.split(r"[/／]", inner):
+            t = tok.strip()
+            if not t:
+                continue
+            rem = _CAPACITY_IN_TOKEN.sub("", t)
+            rem = re.sub(r"[+＋\s]+", "", rem)
+            if not rem or rem in _GENERIC_VARIANT_TOKENS:
+                continue
+            if rem not in variants:
+                variants.append(rem)
+        return " "
+
+    main = re.sub(r"[（(]([^（()）]*)[)）]", _repl, H.unescape(str(title or "")))
+    main = re.sub(r"\s+", " ", main).strip()
+    return main, variants
+
+
+# 标题尾部容量串：128GB / 12GB+256GB / 16GB/+512GB（含 / 与 + 混写，分隔符可能连续）
+_TRAILING_CAPACITY_RE = re.compile(
+    r"(?:[\s/+＋]*\d+(?:\.\d+)?\s*(?:GB|TB))+\s*$", re.I
+)
+
+
 def strip_brand_prefix(raw_name: str, aliases: list[str]) -> str:
-    name = re.split(r"[（(]", H.unescape(raw_name or "").strip())[0].strip()
+    main, _ = split_title_variants(raw_name)
+    name = main.strip()
     lower = name.lower()
     for alias in sorted(aliases, key=len, reverse=True):
         al = alias.lower()
@@ -226,16 +337,23 @@ def strip_brand_prefix(raw_name: str, aliases: list[str]) -> str:
     return name
 
 
-def format_display_name(raw_name: str, aliases: list[str], prefix: str) -> str:
-    rest = strip_brand_prefix(raw_name, aliases)
-    rest = re.sub(r"\s+\d+(?:\.\d+)?\s*(?:GB|TB)(?:\s*[+＋]\s*\d+(?:\.\d+)?\s*(?:GB|TB))?\s*$", "", rest, flags=re.I)
+def format_display_name(raw_title: str, aliases: list[str], prefix: str) -> str:
+    main, variants = split_title_variants(raw_title)
+    rest = strip_brand_prefix(main, aliases)
+    rest = _TRAILING_CAPACITY_RE.sub("", rest).strip()
     rest = pretty_name(rest)
     prefix = (prefix or "").strip()
-    if not prefix:
-        return rest
-    if prefix == "努比亚" and rest.startswith("红魔"):
-        return pretty_name(prefix + rest)
-    return pretty_name(prefix + " " + rest)
+    if not rest:
+        base = ""
+    elif not prefix:
+        base = rest
+    elif prefix == "努比亚" and rest.startswith("红魔"):
+        base = pretty_name(prefix + rest)
+    else:
+        base = pretty_name(prefix + " " + rest)
+    if variants:
+        base = re.sub(r"\s+", " ", (base + " " + " ".join(variants)).strip())
+    return base
 
 
 def parse_zol_list_items(html_text: str, source_id: str) -> list[dict]:
@@ -249,18 +367,43 @@ def parse_zol_list_items(html_text: str, source_id: str) -> list[dict]:
         pid, inner = m.group(1), m.group(2)
         before_span = re.split(r"<span\b", inner, maxsplit=1, flags=re.I)[0]
         title = re.sub(r"\s+", " ", strip_tags(before_span)).strip()
-        model_raw = re.split(r"[（(]", title)[0].strip()
-        # 兜底：去掉尾部容量串（有的标题无括号直接跟 128GB / 12GB+256GB）
-        model_raw = re.sub(
-            r"\s+\d+(?:\.\d+)?\s*(?:GB|TB)(?:\s*[+＋]\s*\d+(?:\.\d+)?\s*(?:GB|TB))?\s*$",
-            "", model_raw, flags=re.I,
-        ).strip()
+        main, variants = split_title_variants(title)
+        model_raw = _TRAILING_CAPACITY_RE.sub("", main).strip()
+        if variants:
+            model_raw = (model_raw + " " + " ".join(variants)).strip()
         if pid and model_raw:
             rows.append({"pid": pid, "rawTitle": title, "modelRaw": model_raw})
     if not rows:
         raise ParseError(source_id, "列表页未解析到任何机型条目（页面结构可能变化）",
                          {"hint": "检查 <h3><a href=/cell_phone/indexNNN.shtml> 结构"})
     return rows
+
+
+def find_next_page_url(page_html: str, current_url: str) -> str | None:
+    """查找列表页「下一页」链接。
+
+    ZOL 实际分页结构是 `<a href="/cell_phone_index/..._2_0_2.html" class="small-page-next">&nbsp;</a>`
+    （链接文本是 &nbsp; 而不是「下一页」）；末页则是 `<span class="small-page-next">`。
+    同时兼容文字型「下一页」链接，并用 urljoin 处理相对/绝对路径。
+    """
+    for m in re.finditer(r"<a\b[^>]*>", page_html, re.I):
+        tag = m.group(0)
+        if "small-page-next" not in tag:
+            continue
+        hm = re.search(r'href\s*=\s*["\']([^"\']+)["\']', tag, re.I)
+        if hm:
+            nxt = H.unescape(hm.group(1)).strip()
+            if nxt and not nxt.lower().startswith(("javascript:", "#")):
+                return urllib.parse.urljoin(current_url, nxt)
+    m = re.search(
+        r'<a\b[^>]*href\s*=\s*["\']([^"\']+)["\'][^>]*>\s*(?:下一页|下页|&gt;|>)\s*</a>',
+        page_html, re.I,
+    )
+    if m:
+        nxt = H.unescape(m.group(1)).strip()
+        if nxt and not nxt.lower().startswith(("javascript:", "#")):
+            return urllib.parse.urljoin(current_url, nxt)
+    return None
 
 
 def fetch_zol_brand_year(source: dict, year: int, download_dir: Path) -> list[dict]:
@@ -305,15 +448,10 @@ def fetch_zol_brand_year(source: dict, year: int, download_dir: Path) -> list[di
                 it["sourceId"] = sid
                 rows.append(it)
                 seen_pids.add(it["pid"])
-        # 下一页
-        nxt = re.search(r'<a[^>]+href="([^"]+)"[^>]*>\s*下一页\s*</a>', page_html)
-        if not nxt:
+        # 下一页（ZOL 用 class="small-page-next" 且链接文本为 &nbsp;，不能只按文字匹配）
+        next_url = find_next_page_url(page_html, page_url)
+        if not next_url:
             break
-        next_url = nxt.group(1)
-        if next_url.startswith("//"):
-            next_url = "https:" + next_url
-        elif next_url.startswith("/"):
-            next_url = "https://detail.zol.com.cn" + next_url
         page_url = next_url
     return rows
 
@@ -494,15 +632,87 @@ def is_due(state: dict, interval_hours: float, now: datetime | None = None) -> t
     return False, f"未到期：下次检查时间 {due_at.isoformat(timespec='seconds')}"
 
 
-def acquire_lock(lock_path: Path, run_id: str) -> bool:
-    lock_path.parent.mkdir(parents=True, exist_ok=True)
+def _pid_is_alive(pid: int) -> bool:
+    """判断进程是否仍在运行；查询失败时保守返回 False（交由锁年龄阈值兜底）。"""
     try:
-        fd = os.open(str(lock_path), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
-    except FileExistsError:
+        pid = int(pid)
+    except (TypeError, ValueError):
         return False
-    with os.fdopen(fd, "w", encoding="utf-8") as fh:
-        fh.write(json.dumps({"pid": os.getpid(), "runId": run_id, "startedAt": now_iso()}))
-    return True
+    if pid <= 0:
+        return False
+    try:
+        if os.name == "nt":
+            import ctypes
+            kernel32 = ctypes.windll.kernel32
+            handle = kernel32.OpenProcess(0x1000, False, pid)  # PROCESS_QUERY_LIMITED_INFORMATION
+            if not handle:
+                return False
+            try:
+                code = ctypes.c_ulong()
+                if not kernel32.GetExitCodeProcess(handle, ctypes.byref(code)):
+                    return False
+                return code.value == 259  # STILL_ACTIVE
+            finally:
+                kernel32.CloseHandle(handle)
+        os.kill(pid, 0)
+        return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def _read_lock_holder(lock_path: Path) -> dict:
+    try:
+        st = lock_path.stat()
+    except OSError:
+        return {}
+    holder: dict = {}
+    try:
+        obj = json.loads(lock_path.read_text(encoding="utf-8"))
+        if isinstance(obj, dict):
+            holder = obj
+    except Exception:  # noqa: BLE001
+        holder = {}
+    holder["_mtime"] = st.st_mtime
+    return holder
+
+
+def acquire_lock(lock_path: Path, run_id: str, stale_hours: float = 2.0) -> tuple[bool, str, bool]:
+    """获取独占锁；返回 (是否成功, 当前持有者描述, 是否清理过失效锁)。
+
+    失效锁判定：持有进程已不存在（崩溃/强杀/断电留下的残留），或锁文件超过 stale_hours 小时。
+    旧实现只看 O_EXCL 是否存在，一次异常退出就会永久挡住后续所有运行。
+    """
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    for attempt in range(2):
+        try:
+            fd = os.open(str(lock_path), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        except FileExistsError:
+            holder = _read_lock_holder(lock_path)
+            pid = holder.get("pid")
+            age_h = (time.time() - float(holder.get("_mtime", time.time()))) / 3600.0
+            alive = _pid_is_alive(pid) if pid is not None else False
+            if (not alive or age_h >= stale_hours) and attempt == 0:
+                try:
+                    lock_path.unlink()
+                except OSError:
+                    pass
+                continue
+            public = {k: v for k, v in holder.items() if not k.startswith("_")}
+            return False, json.dumps(public, ensure_ascii=False), False
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(json.dumps({"pid": os.getpid(), "runId": run_id, "startedAt": now_iso()}))
+        return True, "", attempt == 1
+    return False, "", False
+
+
+def release_lock(lock_path: Path, run_id: str) -> None:
+    """只释放属于自己的锁，避免误删别的进程刚创建的锁。"""
+    try:
+        holder = json.loads(lock_path.read_text(encoding="utf-8"))
+        if isinstance(holder, dict) and holder.get("runId") == run_id:
+            lock_path.unlink()
+    except Exception:  # noqa: BLE001
+        pass
 
 
 # ---------------------------------------------------------------- record build
@@ -621,6 +831,7 @@ def run(argv: list[str] | None = None) -> int:
 
     logger = WatchLogger(log_path, err_path, run_id)
     paths = cfg.get("paths") or {}
+    sched = cfg.get("schedule") or {}
     db_path = ROOT / paths.get("database", "data/phones.json")
     detail_dir = ROOT / paths.get("detailDir", "data/detail")
     state_path = ROOT / paths.get("stateFile", "data/new_model_watch_state.json")
@@ -636,20 +847,24 @@ def run(argv: list[str] | None = None) -> int:
         return 0
 
     if args.due and not args.force:
-        due, why = is_due(state, float(cfg["schedule"].get("intervalHours", 24)))
+        due, why = is_due(state, float(sched.get("intervalHours", 24)))
         logger.event("INFO", "schedule", why, due=due, status="due_check")
         if not due:
             print(f"[SKIP] {why}")
             return 0
         print(f"[DUE] {why}")
 
-    if not acquire_lock(lock_path, run_id):
-        try:
-            holder = lock_path.read_text(encoding="utf-8")[:200]
-        except Exception:  # noqa: BLE001
-            holder = ""
+    try:
+        stale_hours = float(sched.get("lockStaleHours", 2))
+    except (TypeError, ValueError):
+        stale_hours = 2.0
+    acquired, holder, removed_stale = acquire_lock(lock_path, run_id, stale_hours)
+    if removed_stale:
+        logger.event("WARN", "lock", "清理了失效锁文件（持有进程已退出或超时）",
+                     path=str(lock_path), staleHours=stale_hours)
+    if not acquired:
         logger.error("lock", f"已有另一个监测任务在运行（lock={lock_path}）：{holder}")
-        print(f"[SKIP] 已有任务运行中：{lock_path}")
+        print(f"[SKIP] 已有任务运行中：{lock_path} 持有者={holder}")
         return 3
 
     errors: list[dict] = []
@@ -680,7 +895,7 @@ def run(argv: list[str] | None = None) -> int:
         existing_ids = {r.get("id") for r in phones if isinstance(r, dict)}
         existing_keys: dict[str, dict] = {}
         for r in phones:
-            k = canonical_key(str(r.get("name") or ""))
+            k = canonical_key(str(r.get("name") or ""), r.get("brand"))
             if k:
                 existing_keys.setdefault(k, {"id": r.get("id"), "name": r.get("name")})
 
@@ -716,7 +931,7 @@ def run(argv: list[str] | None = None) -> int:
                 for row in rows:
                     try:
                         name = format_display_name(row["modelRaw"], aliases, prefix)
-                        key = canonical_key(name)
+                        key = canonical_key(name, src.get("brand"))
                         if not key or (require_digit and not has_digit(key)):
                             logger.event("WARN", "filter", "候选型号缺少数字或归一化键为空，跳过",
                                          sourceId=sid, raw=row.get("modelRaw"))
@@ -827,19 +1042,25 @@ def run(argv: list[str] | None = None) -> int:
         # 状态更新
         elapsed = round(time.time() - start_ts, 3)
         failed_sources = [s for s in source_stats if s["status"] == "failed"]
-        any_failed = bool(failed_sources) or bool([e for e in errors if e.get("phase") == "write"])
-        status = "failed" if failed_sources and len(failed_sources) == len([s for s in source_stats]) else (
-            "partial_success" if (failed_sources or errors) else "ok")
+        all_sources_failed = bool(failed_sources) and len(failed_sources) == len(source_stats)
+        if all_sources_failed:
+            status = "failed"
+        elif failed_sources or errors:
+            status = "partial_success"
+        else:
+            status = "ok"
         state_updated = False
         if not args.dry_run:
             try:
                 state["lastRunAt"] = now_iso()
-                state["lastStatus"] = status if not errors else ("partial_success" if status == "ok" else status)
-                if not failed_sources:
+                state["lastStatus"] = status
+                # 只有全部来源成功且无任何错误才算「成功」——否则下次 --due 会继续重试，
+                # 避免某个候选/来源偶发失败被当成 24h 内已成功而漏掉。
+                if status == "ok":
                     state["lastSuccessAt"] = now_iso()
                 for rec in new_records:
                     w = rec.get("_watch", {})
-                    k = canonical_key(rec["name"])
+                    k = canonical_key(rec["name"], rec.get("brand"))
                     state.setdefault("discovered", {})[k] = {
                         "recordId": rec["id"], "name": rec["name"],
                         "sourceId": w.get("sourceId"), "pid": w.get("pid"),
@@ -856,6 +1077,7 @@ def run(argv: list[str] | None = None) -> int:
                 errors.append({"phase": "write", "message": str(exc), "path": str(state_path)})
                 logger.error("write", exc, path=str(state_path))
 
+        final_status = "failed" if status == "failed" else ("partial_success" if errors else "ok")
         # 报告
         report = {
             "runId": run_id,
@@ -863,9 +1085,9 @@ def run(argv: list[str] | None = None) -> int:
             "finishedAt": now_iso(),
             "durationSec": elapsed,
             "dryRun": bool(args.dry_run),
-            "status": status if not errors else ("partial_success" if status == "ok" else status),
+            "status": final_status,
             "config": str(cfg_path),
-            "schedule": cfg.get("schedule"),
+            "schedule": sched,
             "totals": {
                 "sourcesEnabled": len([s for s in cfg["sources"] if s.get("enabled", True)]),
                 "sourcesOk": len([s for s in source_stats if s["status"] == "ok"]),
@@ -883,7 +1105,7 @@ def run(argv: list[str] | None = None) -> int:
                 "pid": c["pid"], "pageUrl": c["pageUrl"],
                 "launchMonth": c.get("launchMonth"),
                 "recordId": next((r["id"] for r in new_records
-                                  if canonical_key(r["name"]) == c["key"]), None),
+                                  if canonical_key(r["name"], r.get("brand")) == c["key"]), None),
             } for c in candidates],
             "duplicatesSample": skipped_duplicates[:30],
             "records": [public_record_preview(r, cfg) for r in new_records],
@@ -898,6 +1120,8 @@ def run(argv: list[str] | None = None) -> int:
         except Exception as exc:  # noqa: BLE001
             logger.error("write", exc, path=str(report_path))
             errors.append({"phase": "write", "message": f"报告写入失败：{exc}"})
+            if report.get("status") == "ok":
+                report["status"] = "partial_success"
 
         logger.event("INFO", "finish",
                      f"监测完成：新增候选 {len(candidates)}，入库 {written}（dryRun={args.dry_run}），错误 {len(errors)}",
@@ -910,7 +1134,10 @@ def run(argv: list[str] | None = None) -> int:
             print(f"  ... 另有 {len(report['newCandidates']) - 30} 条，见 {report_path}")
         if errors:
             print(f"  有 {len(errors)} 个错误；详见 {err_path} 与 {report_path}")
-        return 0 if not any(e.get("phase") == "write" for e in errors) and status != "failed" else 1
+        has_write_error = any(e.get("phase") == "write" for e in errors)
+        if has_write_error:
+            return 2
+        return 0 if report["status"] == "ok" else 1
     except Exception as exc:  # noqa: BLE001
         logger.error("fatal", exc, runId=run_id)
         try:
@@ -929,11 +1156,7 @@ def run(argv: list[str] | None = None) -> int:
         print(f"[FAIL] {exc}（详见 {err_path}）")
         return 2
     finally:
-        try:
-            if lock_path.exists():
-                lock_path.unlink()
-        except OSError:
-            pass
+        release_lock(lock_path, run_id)
 
 
 def clean_record_for_db(rec: dict) -> dict:
