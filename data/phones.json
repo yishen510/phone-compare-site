@@ -32075,12 +32075,12 @@
     "year": 2024,
     "launchMonth": "2024-11",
     "type": "顶级全能旗舰",
-    "display": "6.9 英寸 OLED · 1–120Hz LTPO",
+    "display": "6.9 英寸 OLED · 1–120Hz LTPO 自适应刷新率 · FHD+ 2832×1316",
     "chip": "麒麟 9020",
-    "camera": "5000 万超聚光主摄 + 4000 万超广角 + 4800 万微距长焦 + 红枫原色",
-    "battery": "5500mAh",
-    "charging": "100W 有线 / 80W 无线（20W 无线反向）",
-    "weight": "约 221g",
+    "camera": "后置 5000 万像素超聚光摄像头（F1.4-F4.0，OIS）+ 4000 万像素超广角（F2.2）+ 4800 万像素超聚光微距长焦（F2.1，OIS）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角（F2.4）+ 3D 深感摄像头",
+    "battery": "5500mAh（典型值）/ 5400mAh（额定容量）",
+    "charging": "最大 100W 有线超级快充（20V/5A）；80W 无线超级快充；18W 有线反向充电；20W 无线反向充电",
+    "weight": "约 221g（含电池）",
     "storage": "12GB+256GB / 12GB+512GB / 12GB+1TB",
     "storageOptions": [
       "12GB+256GB",
@@ -32396,17 +32396,18 @@
       "2026-12-22 首发价核完：12GB+256GB 6499 元、12GB+512GB 6999 元、12GB+1TB 7999 元（两家来源一致，媒体口径）；官网规格页网址 https://consumer.huawei.com/cn/phones/mate70-pro/specs/ 存储段已逐条核对",
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
-      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9020；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://m.ithome.com/html/815614.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。"
+      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9020；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://m.ithome.com/html/815614.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70-pro/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
     ],
     "fieldAudit": [
       {
         "field": "正式发布/开售日期",
-        "value": "2024年12月04日",
-        "valueAtAudit": "2024年12月04日",
-        "status": "cross_checked_secondary_source",
+        "value": "2024 年 11 月 26 日发布、12 月 4 日开售（媒体口径）",
+        "valueAtAudit": "2024 年 11 月 26 日发布、12 月 4 日开售（媒体口径）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
         "sourceUrl": "https://detail.zol.com.cn/2115/2114265/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2024年12月04日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "evidenceText": "华为中国大陆官网规格页不列发布/开售日期；中关村在线参数页上市日期：2024年12月04日（第三方参数站，仅作媒体口径展示）。",
+        "note": "官网规格页无日期，按豁免处理；展示标注媒体口径"
       },
       {
         "field": "官方首发起售价",
@@ -32418,32 +32419,34 @@
           "https://www.stcn.com/article/detail/1427767.html"
         ],
         "evidenceText": "华为官方资讯页：「HUAWEI Mate 70 Pro 12G+256G版6499元、12G+512G版6999元、12G+1T版7999元」；证券时报网 2024-11-26：「华为Mate 70 Pro售价6499元起」。",
-        "note": "发布会/首销报道 ≥2 家一致；处理器官方未披露，整机仍待审"
+        "note": "媒体口径首发价（≥2 家一致）；处理器官方不披露，整机仍待审"
       },
       {
         "field": "充电",
-        "value": "100W 有线 / 80W 无线（20W 无线反向）",
-        "valueAtAudit": "100W 有线 / 80W 无线（20W 无线反向）",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://product.pconline.com.cn/mobile/huawei/",
-        "evidenceText": "太平洋电脑网 HUAWEI Mate 70 Pro 参数页：100W + 80W 无线，20W 反向"
+        "value": "最大 100W 有线超级快充（20V/5A）；80W 无线超级快充；18W 有线反向充电；20W 无线反向充电",
+        "valueAtAudit": "最大 100W 有线超级快充（20V/5A）；80W 无线超级快充；18W 有线反向充电；20W 无线反向充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro/specs/",
+        "evidenceText": "官网规格页「充电」：有线充电：手机支持最大超级快充 100 W（20V/5A）……支持 18 W 有线反向充电；无线充电：支持 80 W 华为无线超级快充，支持 20 W 无线反向充电。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "电池",
-        "value": "5500mAh",
-        "valueAtAudit": "5500mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://product.pconline.com.cn/mobile/huawei/",
-        "evidenceText": "太平洋电脑网 HUAWEI Mate 70 Pro 参数页：5500mAh"
+        "value": "5500mAh（典型值）/ 5400mAh（额定容量）",
+        "valueAtAudit": "5500mAh（典型值）/ 5400mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro/specs/",
+        "evidenceText": "官网规格页「电池」：5500 mAh（典型值）；*电池额定容量为 5400 mAh。**电池内置不可拆卸。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "重量",
-        "value": "约 221g",
-        "valueAtAudit": "约 221g",
-        "status": "corrected",
-        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro/",
-        "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 221 g",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "value": "约 221g（含电池）",
+        "valueAtAudit": "约 221g（含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro/specs/",
+        "evidenceText": "官网规格页「尺寸与重量」：重量 约 221 g（含电池）。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "容量组合",
@@ -32466,12 +32469,38 @@
           "https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html",
           "https://m.ithome.com/html/815614.htm"
         ]
+      },
+      {
+        "field": "屏幕",
+        "value": "6.9 英寸 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2832 × 1316 像素；10.7 亿色，P3 广色域；第二代昆仑玻璃",
+        "valueAtAudit": "6.9 英寸 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2832 × 1316 像素；10.7 亿色，P3 广色域；第二代昆仑玻璃",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro/specs/",
+        "evidenceText": "官网规格页「屏幕」：尺寸 6.9 英寸；色彩 10.7 亿色，P3 广色域；类型 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2832 × 1316 像素；玻璃类型 第二代昆仑玻璃。",
+        "note": "已核（华为中国大陆官网规格页原文）"
+      },
+      {
+        "field": "影像",
+        "value": "后置 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖）+ 4000 万像素超广角摄像头（F2.2 光圈）+ 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角摄像头（F2.4 光圈）+ 3D 深感摄像头；支持 4 倍光学变焦、100 倍数字变焦",
+        "valueAtAudit": "后置 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖）+ 4000 万像素超广角摄像头（F2.2 光圈）+ 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角摄像头（F2.4 光圈）+ 3D 深感摄像头；支持 4 倍光学变焦、100 倍数字变焦",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro/specs/",
+        "evidenceText": "官网规格页「后置摄像头」：5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖）、4000 万像素超广角摄像头（F2.2 光圈）、4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖）、150 万多光谱通道红枫原色摄像头；后置摄像头变焦模式：支持 4 倍光学变焦、100 倍数字变焦；「前置摄像头」：1300 万像素超广角摄像头（F2.4 光圈）、3D 深感摄像头。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       }
     ],
     "priceAuditStatus": "verified",
     "eligibleForRanking": false,
     "eligibleForRecommendation": false,
-    "auditStatus": "needs_parameter_price_audit"
+    "auditStatus": "needs_parameter_price_audit",
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "华为中国大陆官网规格页只列规格、不列发布/开售日期；2024-11-26 发布、12 月 4 日开售仅有发布会/媒体口径与第三方参数站记录，官网侧无原文可引，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-24",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "realme-gt7-pro",
@@ -54307,11 +54336,11 @@
     "year": 2024,
     "type": "全能旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.7 英寸 OLED · 1–120Hz LTPO 自适应刷新率",
+    "display": "6.7 英寸 OLED · 1–120Hz LTPO 自适应刷新率 · FHD+ 2688×1216",
     "chip": "麒麟 9010",
-    "camera": "5000 万超光变主摄 + 4000 万超广角 + 1200 万潜望长焦 + 150 万多光谱红枫原色摄像头；5.5× 光学变焦",
-    "battery": "5300mAh",
-    "charging": "66W 有线 / 50W 无线",
+    "camera": "后置 5000 万像素超光变摄像头（F1.4-F4.0，OIS）+ 4000 万像素超广角（F2.2）+ 1200 万像素潜望长焦（F3.4，OIS）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角（F2.4）",
+    "battery": "5300mAh（典型值）/ 5200mAh（额定容量）",
+    "charging": "最大 66W 有线超级快充（11V/6A）；最大 50W 无线超级快充；支持无线反向充电",
     "weight": "约 203g（含电池）",
     "storage": "12GB+256GB / 12GB+512GB / 12GB+1TB",
     "os": "HarmonyOS 4.3",
@@ -54358,37 +54387,38 @@
       "2026-12-22 首发价核完：12GB+256GB 5499 元、12GB+512GB 5999 元、12GB+1TB 6999 元（两家来源一致，媒体口径）；官网规格页网址 https://consumer.huawei.com/cn/phones/mate70/specs/ 存储段已逐条核对",
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
-      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9010；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://baike.baidu.com/item/HUAWEI%20Mate%2070/64325200），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。"
+      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9010；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://baike.baidu.com/item/HUAWEI%20Mate%2070/64325200），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.7 英寸 OLED，1–120Hz LTPO 自适应刷新率，FHD+ 2688×1216",
+        "value": "6.7 英寸 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2688 × 1216 像素；10.7 亿色，P3 广色域；第二代昆仑玻璃",
+        "valueAtAudit": "6.7 英寸 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2688 × 1216 像素；10.7 亿色，P3 广色域；第二代昆仑玻璃",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70/specs/",
-        "evidenceText": "规格页「屏幕」列出尺寸 6.7 英寸、OLED 类型与 1-120 Hz LTPO 自适应刷新率及分辨率。",
-        "valueAtAudit": "6.7 英寸 OLED，1–120Hz LTPO 自适应刷新率，FHD+ 2688×1216",
-        "note": "已逐项对照中国大陆官方规格页；字段核实不等于整机准入通过。"
+        "evidenceText": "官网规格页「屏幕」：尺寸 6.7 英寸；色彩 10.7 亿色，P3 广色域；类型 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2688 × 1216 像素；玻璃类型 第二代昆仑玻璃。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "影像",
-        "value": "5000 万超光变主摄 + 4000 万超广角 + 1200 万潜望长焦 + 150 万多光谱红枫原色摄像头；5.5× 光学变焦",
+        "value": "后置 5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖）+ 4000 万像素超广角摄像头（F2.2 光圈）+ 1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角摄像头（F2.4 光圈）；支持 5.5 倍光学变焦、50 倍数字变焦",
+        "valueAtAudit": "后置 5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖）+ 4000 万像素超广角摄像头（F2.2 光圈）+ 1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角摄像头（F2.4 光圈）；支持 5.5 倍光学变焦、50 倍数字变焦",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70/specs/",
-        "evidenceText": "规格页「后置摄像头」逐项列出三颗镜头像素与 150 万多光谱通道红枫原色摄像头，并注明 5.5 倍光学变焦。",
-        "valueAtAudit": "5000 万超光变主摄 + 4000 万超广角 + 1200 万潜望长焦 + 150 万多光谱红枫原色摄像头；5.5× 光学变焦",
-        "note": "已逐项对照中国大陆官方规格页；字段核实不等于整机准入通过。"
+        "evidenceText": "官网规格页「后置摄像头」：5000 万像素超光变摄像头（F1.4-F4.0 光圈，OIS 光学防抖）、4000 万像素超广角摄像头（F2.2 光圈）、1200 万像素潜望式长焦摄像头（F3.4 光圈，OIS 光学防抖）、150 万多光谱通道红枫原色摄像头；后置摄像头变焦模式：支持 5.5 倍光学变焦、50 倍数字变焦；「前置摄像头」：1300 万像素超广角摄像头（F2.4 光圈）。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "充电",
-        "value": "最大 66W 有线超级快充；50W 无线超级快充",
+        "value": "最大 66W 有线超级快充（11V/6A）；最大 50W 无线超级快充；支持无线反向充电",
+        "valueAtAudit": "最大 66W 有线超级快充（11V/6A）；最大 50W 无线超级快充；支持无线反向充电",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70/specs/",
-        "evidenceText": "规格页「充电」写明最大 66W 有线、50W 无线，并支持无线反向充电。",
-        "valueAtAudit": "最大 66W 有线超级快充；50W 无线超级快充",
-        "note": "已逐项对照中国大陆官方规格页；字段核实不等于整机准入通过。"
+        "evidenceText": "官网规格页「充电」：有线充电：手机支持最大超级快充 11V/6A；无线充电：支持 50 W 华为无线超级快充，支持无线反向充电；*最大支持 66 W 华为有线超级快充。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "容量组合",
@@ -54401,12 +54431,12 @@
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年12月04日",
-        "valueAtAudit": "2024年12月04日",
-        "status": "cross_checked_secondary_source",
+        "value": "2024 年 11 月 26 日发布、12 月 4 日开售（媒体口径）",
+        "valueAtAudit": "2024 年 11 月 26 日发布、12 月 4 日开售（媒体口径）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
         "sourceUrl": "https://detail.zol.com.cn/1952/1951375/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2024年12月04日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "evidenceText": "华为中国大陆官网规格页不列发布/开售日期；中关村在线参数页上市日期：2024年12月04日（第三方参数站，仅作媒体口径展示）。",
+        "note": "官网规格页无日期，按豁免处理；展示标注媒体口径"
       },
       {
         "field": "官方首发起售价",
@@ -54418,25 +54448,25 @@
           "https://www.stcn.com/article/detail/1427767.html"
         ],
         "evidenceText": "华为官方资讯页《HUAWEI Mate 70系列重磅亮相，售价5499元起》：「HUAWEI Mate 70 12G+256G版5499元、12GB+512GB版5999元、12G+1T版6999元……Pro 12G+256G版6499元、12G+512G版6999元、12G+1T版7999元；Pro+ 16G+512G版8499元、16G+1T版9499元」；证券时报网 2024-11-26：「华为Mate 70价格5499元起，华为Mate 70 Pro售价6499元起，华为Mate 70 Pro+售价8499元起」。",
-        "note": "发布会/首销报道 ≥2 家一致；处理器官方未披露，整机仍待审"
+        "note": "媒体口径首发价（≥2 家一致）；处理器官方不披露，整机仍待审"
       },
       {
         "field": "重量",
         "value": "约 203g（含电池）",
         "valueAtAudit": "约 203g（含电池）",
-        "status": "corrected",
-        "sourceUrl": "https://consumer.huawei.com/cn/",
-        "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 203 g（含电池）",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70/specs/",
+        "evidenceText": "官网规格页「尺寸与重量」：重量 约 203 g（含电池）。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "电池",
-        "value": "5300mAh",
-        "valueAtAudit": "5300mAh",
-        "status": "corrected",
-        "sourceUrl": "https://consumer.huawei.com/cn/",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 5300 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "value": "5300mAh（典型值）/ 5200mAh（额定容量）",
+        "valueAtAudit": "5300mAh（典型值）/ 5200mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70/specs/",
+        "evidenceText": "官网规格页「电池」：5300 mAh（典型值）；*电池额定容量为 5200 mAh。**电池内置不可拆卸。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "处理器",
@@ -54765,7 +54795,15 @@
     "specFieldCount": 64,
     "specCollectedAt": "2026-10-20",
     "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRecommendation": false,
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "华为中国大陆官网规格页只列规格、不列发布/开售日期；2024-11-26 发布、12 月 4 日开售仅有发布会/媒体口径与第三方参数站记录，官网侧无原文可引，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-24",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "hua-mate70pp",
@@ -54774,11 +54812,11 @@
     "year": 2024,
     "type": "顶级全能旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.9 英寸 OLED · 1–120Hz LTPO 自适应刷新率",
+    "display": "6.9 英寸 OLED · 1–120Hz LTPO 自适应刷新率 · FHD+ 2832×1316",
     "chip": "麒麟 9020",
-    "camera": "5000 万超聚光主摄 + 4000 万超广角 + 4800 万超聚光微距长焦 + 150 万多光谱红枫原色摄像头；4× 光学变焦",
-    "battery": "5700mAh",
-    "charging": "100W 有线 / 80W 无线",
+    "camera": "后置 5000 万像素超聚光摄像头（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 4800 万像素超聚光微距长焦（F2.1，OIS，RYYB）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角（F2.4）+ 3D 深感摄像头",
+    "battery": "5700mAh（典型值）/ 5600mAh（额定容量）",
+    "charging": "最大 100W 有线超级快充（20V/5A）；80W 无线超级快充；18W 有线反向充电；20W 无线反向充电",
     "weight": "约 226g（含电池）",
     "storage": "16GB+512GB / 16GB+1TB",
     "os": "HarmonyOS 4.3",
@@ -54823,37 +54861,38 @@
       "2026-12-22 首发价核完：16GB+512GB 8499 元、16GB+1TB 9499 元（两家来源一致，媒体口径）；官网规格页网址 https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/ 存储段已逐条核对",
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
-      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9020；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://m.ithome.com/html/815614.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。"
+      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9020；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://m.ithome.com/html/815614.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.9 英寸 OLED，1–120Hz LTPO 自适应刷新率，FHD+ 2832×1316",
+        "value": "6.9 英寸 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2832 × 1316 像素；10.7 亿色，P3 广色域；第二代昆仑玻璃",
+        "valueAtAudit": "6.9 英寸 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2832 × 1316 像素；10.7 亿色，P3 广色域；第二代昆仑玻璃",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/",
-        "evidenceText": "规格页「屏幕」列出 6.9 英寸、OLED 类型、1-120 Hz LTPO 与分辨率 2832×1316。",
-        "valueAtAudit": "6.9 英寸 OLED，1–120Hz LTPO 自适应刷新率，FHD+ 2832×1316",
-        "note": "已逐项对照中国大陆官方规格页；字段核实不等于整机准入通过。"
+        "evidenceText": "官网规格页「屏幕」：尺寸 6.9 英寸；色彩 10.7 亿色，P3 广色域；类型 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2832 × 1316 像素；玻璃类型 第二代昆仑玻璃。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "影像",
-        "value": "5000 万超聚光主摄 + 4000 万超广角 + 4800 万超聚光微距长焦 + 150 万多光谱红枫原色摄像头；4× 光学变焦",
+        "value": "后置 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器）+ 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器）+ 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖，RYYB 传感器）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角摄像头（F2.4 光圈）+ 3D 深感摄像头；支持 4 倍光学变焦、100 倍数字变焦",
+        "valueAtAudit": "后置 5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器）+ 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器）+ 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖，RYYB 传感器）+ 150 万多光谱通道红枫原色摄像头；前置 1300 万像素超广角摄像头（F2.4 光圈）+ 3D 深感摄像头；支持 4 倍光学变焦、100 倍数字变焦",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/",
-        "evidenceText": "规格页「后置摄像头」逐项列出三颗镜头像素、RYYB 传感器与 150 万多光谱通道红枫原色摄像头，注明 4 倍光学变焦。",
-        "valueAtAudit": "5000 万超聚光主摄 + 4000 万超广角 + 4800 万超聚光微距长焦 + 150 万多光谱红枫原色摄像头；4× 光学变焦",
-        "note": "已逐项对照中国大陆官方规格页；字段核实不等于整机准入通过。"
+        "evidenceText": "官网规格页「后置摄像头」：5000 万像素超聚光摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器）、4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器）、4800万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖，RYYB 传感器）、150 万多光谱通道红枫原色摄像头；后置摄像头变焦模式：支持 4 倍光学变焦、100 倍数字变焦；「前置摄像头」：1300 万像素超广角摄像头（F2.4 光圈）、3D 深感摄像头。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "充电",
-        "value": "最大 100W 有线超级快充；80W 无线超级快充",
+        "value": "最大 100W 有线超级快充（20V/5A）；80W 无线超级快充；18W 有线反向充电；20W 无线反向充电",
+        "valueAtAudit": "最大 100W 有线超级快充（20V/5A）；80W 无线超级快充；18W 有线反向充电；20W 无线反向充电",
         "status": "verified_official_page_reviewed",
         "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/",
-        "evidenceText": "规格页「充电」写明最大 100W 有线、80W 无线与 20W 无线反向充电。",
-        "valueAtAudit": "最大 100W 有线超级快充；80W 无线超级快充",
-        "note": "已逐项对照中国大陆官方规格页；字段核实不等于整机准入通过。"
+        "evidenceText": "官网规格页「充电」：有线充电：手机支持最大超级快充 100 W（20V/5A）……支持 18 W 有线反向充电；无线充电：支持 80 W 华为无线超级快充，支持 20 W 无线反向充电。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "容量组合",
@@ -54866,12 +54905,12 @@
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年12月04日",
-        "valueAtAudit": "2024年12月04日",
-        "status": "cross_checked_secondary_source",
+        "value": "2024 年 11 月 26 日发布、12 月 4 日开售（媒体口径）",
+        "valueAtAudit": "2024 年 11 月 26 日发布、12 月 4 日开售（媒体口径）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
         "sourceUrl": "https://detail.zol.com.cn/2115/2114268/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2024年12月04日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "evidenceText": "华为中国大陆官网规格页不列发布/开售日期；中关村在线参数页上市日期：2024年12月04日（第三方参数站，仅作媒体口径展示）。",
+        "note": "官网规格页无日期，按豁免处理；展示标注媒体口径"
       },
       {
         "field": "官方首发起售价",
@@ -54883,25 +54922,25 @@
           "https://www.stcn.com/article/detail/1427767.html"
         ],
         "evidenceText": "华为官方资讯页：「HUAWEI Mate 70 Pro+ 16G+512G版8499元、16G+1T版9499元」；证券时报网 2024-11-26：「华为Mate 70 Pro+售价8499元起」。",
-        "note": "发布会/首销报道 ≥2 家一致；处理器官方未披露，整机仍待审"
+        "note": "媒体口径首发价（≥2 家一致）；处理器官方不披露，整机仍待审"
       },
       {
         "field": "重量",
         "value": "约 226g（含电池）",
         "valueAtAudit": "约 226g（含电池）",
-        "status": "corrected",
-        "sourceUrl": "https://consumer.huawei.com/cn/",
-        "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 226 g（含电池）",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/",
+        "evidenceText": "官网规格页「尺寸与重量」：重量 约 226 g（含电池）。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "电池",
-        "value": "5700mAh",
-        "valueAtAudit": "5700mAh",
-        "status": "corrected",
-        "sourceUrl": "https://consumer.huawei.com/cn/",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 5700 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "value": "5700mAh（典型值）/ 5600mAh（额定容量）",
+        "valueAtAudit": "5700mAh（典型值）/ 5600mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/",
+        "evidenceText": "官网规格页「电池」：5700 mAh（典型值）；*电池额定容量为 5600 mAh。**电池内置不可拆卸。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "处理器",
@@ -55194,7 +55233,15 @@
     "specFieldCount": 55,
     "specCollectedAt": "2026-10-21",
     "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRecommendation": false,
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "华为中国大陆官网规格页只列规格、不列发布/开售日期；2024-11-26 发布、12 月 4 日开售仅有发布会/媒体口径与第三方参数站记录，官网侧无原文可引，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-24",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "hua-matex6",
@@ -80675,12 +80722,12 @@
     "year": 2025,
     "type": "影像旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.81 英寸 · 120Hz",
+    "display": "6.81 英寸 OLED · 1–120Hz LTPO 三分区自适应 · FHD+ 2860×1272",
     "chip": "麒麟 8020",
-    "camera": "四摄：5000 万像素 RYYB可变光圈防抖 + 5000 万像素 RYYB大光圈潜望长焦 + 1300 万像素 RYYB超广角微距；前置 5000 万像素",
-    "battery": "5500mAh",
-    "charging": "100W 有线",
-    "weight": "204g",
+    "camera": "后置 5000 万像素 RYYB 可变光圈防抖（F1.4-F4.0，OIS）+ 5000 万像素 RYYB 大光圈潜望长焦（F2.2，OIS）+ 1300 万像素 RYYB 超广角微距（F2.2）+ 150 万多光谱红枫原色镜头；前置 5000 万像素超聚光人像（F2.0）+ 800 万像素 5 倍变焦人像特写（F2.2）",
+    "battery": "5500mAh（典型值）/ 5400mAh（额定容量）",
+    "charging": "最大 100W 有线超级快充（20V/5A）",
+    "weight": "约 204g（含电池）",
     "storage": "256GB / 512GB / 1TB（运存未公布）",
     "os": "HarmonyOS 5.0",
     "priceCN": 4199,
@@ -80724,55 +80771,56 @@
       "2026-12-22 首发价核完：256GB 版 4199 元起（两家来源一致，媒体口径）；官网规格页网址 https://consumer.huawei.com/cn/phones/nova14-ultra/specs/ 存储段已逐条核对",
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；华为商城官方机型对比页（nova 14 Ultra / MRT-AL10）「CPU型号」一栏为「-」；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
-      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 8020；https://news.pconline.com.cn/1927/19277993.html + https://baike.baidu.com/item/HUAWEI%20nova%2014/65682291），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。"
+      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 8020；https://news.pconline.com.cn/1927/19277993.html + https://baike.baidu.com/item/HUAWEI%20nova%2014/65682291），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/nova14-ultra/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial_secondary_source",
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.81 英寸 · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2129/2128093/param.shtml",
-        "evidenceText": "第三方参数页列出：6.81 英寸 · 120Hz。",
-        "valueAtAudit": "6.81 英寸 · 120Hz",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+        "value": "6.81 英寸 OLED，支持 1-120 Hz LTPO 三分区自适应局部刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2860 × 1272 像素；10.7 亿色，P3 广色域",
+        "valueAtAudit": "6.81 英寸 OLED，支持 1-120 Hz LTPO 三分区自适应局部刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2860 × 1272 像素；10.7 亿色，P3 广色域",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-ultra/specs/",
+        "evidenceText": "官网规格页「屏幕」：尺寸 6.81 英寸；色彩 10.7 亿色，P3 广色域；类型 OLED，支持 1-120 Hz LTPO 三分区自适应局部刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率；分辨率 FHD+ 2860 × 1272 像素。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "充电",
-        "value": "100W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2129/2128093/param.shtml",
-        "evidenceText": "第三方参数页列出：100W 有线。",
-        "valueAtAudit": "100W 有线",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+        "value": "最大 100W 有线超级快充（20V/5A）",
+        "valueAtAudit": "最大 100W 有线超级快充（20V/5A）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-ultra/specs/",
+        "evidenceText": "官网规格页「充电」：有线充电：手机支持最大超级快充 100 W（20V/5A），兼容 11V/6A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "重量",
-        "value": "204g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2129/2128093/param.shtml",
-        "evidenceText": "第三方参数页列出：204g。",
-        "valueAtAudit": "204g",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+        "value": "约 204g（含电池）",
+        "valueAtAudit": "约 204g（含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-ultra/specs/",
+        "evidenceText": "官网规格页「尺寸与重量」：重量 约 204 克（含电池）。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年05月23日",
-        "valueAtAudit": "2025年05月23日",
-        "status": "cross_checked_secondary_source",
+        "value": "2025 年 5 月 19 日发布、5 月 23 日开售（媒体口径）",
+        "valueAtAudit": "2025 年 5 月 19 日发布、5 月 23 日开售（媒体口径）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
         "sourceUrl": "https://detail.zol.com.cn/2129/2128093/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2025年05月23日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "evidenceText": "华为中国大陆官网规格页不列发布/开售日期；中关村在线参数页上市日期：2025年05月23日（第三方参数站，仅作媒体口径展示）。",
+        "note": "官网规格页无日期，按豁免处理；展示标注媒体口径"
       },
       {
         "field": "影像",
-        "value": "四摄：5000 万像素 RYYB可变光圈防抖 + 5000 万像素 RYYB大光圈潜望长焦 + 1300 万像素 RYYB超广角微距；前置 5000 万像素",
-        "valueAtAudit": "四摄：5000 万像素 RYYB可变光圈防抖 + 5000 万像素 RYYB大光圈潜望长焦 + 1300 万像素 RYYB超广角微距；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2129/2128093/param.shtml",
-        "evidenceText": "中关村在线参数页：摄像头名称/像素 → 四摄：5000万像素RYYB可变光圈防抖 + 5000万像素RYYB大光圈潜望长焦 + 1300万像素RYYB超广角微距；前置 5000万像素",
-        "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+        "value": "后置 5000 万像素 RYYB 可变光圈防抖镜头（F1.4-F4.0 光圈，OIS 光学防抖）+ 5000 万像素 RYYB 大光圈潜望长焦镜头（F2.2 光圈，OIS 光学防抖）+ 1300 万像素 RYYB 超广角微距镜头（F2.2 光圈）+ 150 万多光谱通道红枫原色镜头；前置 5000 万像素超聚光人像镜头（F2.0 光圈）+ 800 万像素 5 倍变焦人像特写镜头（F2.2 光圈）；后置支持 3.7 倍光学变焦、100 倍数字变焦",
+        "valueAtAudit": "后置 5000 万像素 RYYB 可变光圈防抖镜头（F1.4-F4.0 光圈，OIS 光学防抖）+ 5000 万像素 RYYB 大光圈潜望长焦镜头（F2.2 光圈，OIS 光学防抖）+ 1300 万像素 RYYB 超广角微距镜头（F2.2 光圈）+ 150 万多光谱通道红枫原色镜头；前置 5000 万像素超聚光人像镜头（F2.0 光圈）+ 800 万像素 5 倍变焦人像特写镜头（F2.2 光圈）；后置支持 3.7 倍光学变焦、100 倍数字变焦",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-ultra/specs/",
+        "evidenceText": "官网规格页「后置摄像头配置」：5000 万像素 RYYB 可变光圈防抖镜头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器）、5000 万像素 RYYB 大光圈潜望长焦镜头（F2.2 光圈，OIS 光学防抖，RYYB 传感器）、1300 万像素 RYYB 超广角微距镜头（F2.2 光圈，RYYB 传感器）、150 万多光谱通道红枫原色镜头；后置摄像头变焦模式：支持 3.7 倍光学变焦、100 倍数字变焦；「前置摄像头」：5000 万像素超聚光人像镜头（F2.0 光圈）、800 万像素 5 倍变焦人像特写镜头（F2.2 光圈）。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "处理器",
@@ -80797,7 +80845,7 @@
           "https://m.ahwang.cn/p/2860263.html"
         ],
         "evidenceText": "新华财经 2025-05-19：「nova 14 Ultra 售价4199元起，将于5月23日开售」；安徽网同日稿：「nova 14 Ultra 起售价4199元」。",
-        "note": "发布会/首销报道 ≥2 家一致；处理器官方未披露，整机仍待审"
+        "note": "媒体口径首发价（≥2 家一致）；处理器官方不披露，整机仍待审"
       },
       {
         "field": "操作系统",
@@ -80810,12 +80858,12 @@
       },
       {
         "field": "电池",
-        "value": "5500mAh",
-        "valueAtAudit": "5500mAh",
-        "status": "corrected",
-        "sourceUrl": "https://detail.zol.com.cn/2129/2128093/param.shtml",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 5500 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "value": "5500mAh（典型值）/ 5400mAh（额定容量）",
+        "valueAtAudit": "5500mAh（典型值）/ 5400mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova14-ultra/specs/",
+        "evidenceText": "官网规格页「电池」：5500 mAh（典型值）；*电池额定容量为 5400 mAh。**电池内置不可拆卸。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "容量组合",
@@ -81144,7 +81192,15 @@
     "specFieldCount": 65,
     "specCollectedAt": "2026-10-20",
     "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRecommendation": false,
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "华为中国大陆官网规格页只列规格、不列发布/开售日期；2025-05-19 发布、5 月 23 日开售仅有发布会/媒体口径与第三方参数站记录，官网侧无原文可引，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-24",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "vivo-z13931392791",
@@ -153039,12 +153095,12 @@
     "year": 2025,
     "type": "中端续航",
     "market": "中国大陆正式销售",
-    "display": "6.78 英寸 · AMOLED",
+    "display": "6.78 英寸 AMOLED · 120Hz · FHD+ 2700×1224",
     "chip": "麒麟 8000A",
-    "camera": "5000 万像素主摄 + 200 万像素景深；前置 800 万像素",
-    "battery": "6100mAh",
-    "charging": "40W 有线",
-    "weight": "193g",
+    "camera": "后置 5000 万像素超感知摄像头（F1.9）+ 200 万像素景深（F2.4）；前置 800 万像素（F2.0）",
+    "battery": "6100mAh（典型值）/ 6000mAh（额定容量）",
+    "charging": "最大 40W 有线超级快充 Turbo（10V/4A）",
+    "weight": "湖光青、曜金黑、雪域白约 189g；云杉黛、曜石黑约 193g（含电池）",
     "storage": "128GB / 256GB / 512GB（运存未公布）",
     "os": "HarmonyOS 4.2",
     "priceCN": 1799,
@@ -153086,7 +153142,8 @@
       "2026-12-22 首发价核完：128GB 1799 元、256GB 1999 元、512GB 2299 元（两家来源一致，媒体口径）；官网规格页网址 https://consumer.huawei.com/cn/phones/changxiang-70x/specs/ 存储段已逐条核对",
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
-      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 8000A；https://ku.ithome.com/shareproduct/46199 + https://www.ithome.com/0/822/89.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。"
+      "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 8000A；https://ku.ithome.com/shareproduct/46199 + https://www.ithome.com/0/822/89.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/changxiang-70x/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
@@ -153357,57 +153414,57 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.78 英寸 · AMOLED",
-        "valueAtAudit": "6.78 英寸 · AMOLED",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2118/2117830/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 6.78 英寸 · AMOLED",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.78 英寸 AMOLED，最高支持 120 Hz 刷新率，300 Hz 触控采样率；分辨率 FHD+ 2700 × 1224 像素",
+        "valueAtAudit": "6.78 英寸 AMOLED，最高支持 120 Hz 刷新率，300 Hz 触控采样率；分辨率 FHD+ 2700 × 1224 像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-70x/specs/",
+        "evidenceText": "官网规格页「屏幕」：尺寸 6.78 英寸；类型 AMOLED，最高支持 120 Hz 刷新率，300 Hz 触控采样率；分辨率 FHD+ 2700 × 1224 像素。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素主摄 + 200 万像素景深；前置 800 万像素",
-        "valueAtAudit": "5000 万像素主摄 + 200 万像素景深；前置 800 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2118/2117830/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 200 万像素景深；前置 800 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素超感知摄像头（F1.9 光圈）+ 200 万像素景深摄像头（F2.4 光圈）；前置 800 万像素（F2.0 光圈）",
+        "valueAtAudit": "后置 5000 万像素超感知摄像头（F1.9 光圈）+ 200 万像素景深摄像头（F2.4 光圈）；前置 800 万像素（F2.0 光圈）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-70x/specs/",
+        "evidenceText": "官网规格页「后置摄像头」：5000 万像素超感知摄像头（F1.9 光圈）、200 万像素景深摄像头（F2.4 光圈）；「前置摄像头」：800 万像素（F2.0 光圈）。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "电池",
-        "value": "6100mAh",
-        "valueAtAudit": "6100mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2118/2117830/param.shtml",
-        "evidenceText": "参数表/官方页：电池 6100mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6100mAh（典型值）/ 6000mAh（额定容量）",
+        "valueAtAudit": "6100mAh（典型值）/ 6000mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-70x/specs/",
+        "evidenceText": "官网规格页「电池」：6100 mAh（典型值）；*电池额定容量为 6000 mAh。**电池内置不可拆卸。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "充电",
-        "value": "40W 有线",
-        "valueAtAudit": "40W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2118/2117830/param.shtml",
-        "evidenceText": "参数表/官方页：充电 40W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "最大 40W 有线超级快充 Turbo（10V/4A）",
+        "valueAtAudit": "最大 40W 有线超级快充 Turbo（10V/4A）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-70x/specs/",
+        "evidenceText": "官网规格页「充电」：有线充电 支持最大超级快充 40 W Turbo（10V/4A），兼容 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "重量",
-        "value": "193g",
-        "valueAtAudit": "193g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2118/2117830/param.shtml",
-        "evidenceText": "参数表/官方页：重量 193g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "湖光青、曜金黑、雪域白约 189g（含电池）；云杉黛、曜石黑约 193g（含电池）",
+        "valueAtAudit": "湖光青、曜金黑、雪域白约 189g（含电池）；云杉黛、曜石黑约 193g（含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/changxiang-70x/specs/",
+        "evidenceText": "官网规格页「尺寸与重量」：重量 湖光青、曜金黑、雪域白：约 189 g（含电池）；云杉黛、曜石黑：约 193 g（含电池）。",
+        "note": "已核（华为中国大陆官网规格页原文）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年01月03日",
-        "valueAtAudit": "2025年01月03日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2118/2117830/param.shtml",
-        "evidenceText": "发布会/官网信息：2025年01月03日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2025 年 1 月 3 日发布、1 月 10 日开售（媒体口径）",
+        "valueAtAudit": "2025 年 1 月 3 日发布、1 月 10 日开售（媒体口径）",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.ithome.com/0/822/89.htm",
+        "evidenceText": "华为中国大陆官网规格页不列发布/开售日期；IT之家 2025-01-03 发布稿：华为畅享 70X 今日正式发布，今日 16:08 开启预售，1 月 10 日 10:08 正式开售（媒体口径）。",
+        "note": "官网规格页无日期，按豁免处理；展示标注媒体口径"
       },
       {
         "field": "处理器",
@@ -153441,11 +153498,19 @@
           "https://jnzstatic.cs.com.cn/zzb/htmlInfo/90ac95ab63c2c647cb69e3f6eac24af6.html"
         ],
         "evidenceText": "上证报中国证券网 2025-01-03：「华为畅享70X 售价：8GB+128GB 1799元，8GB+256GB 1999元，8GB+512GB 2299元……1月10日10:08正式开售」；中证网 2025-01-03：「畅享 70X 128GB版本售价1799元、256GB版本售价1999元、512GB版本售价2299元」。",
-        "note": "发布会/首销报道 ≥2 家一致；处理器官方未披露，整机仍待审"
+        "note": "媒体口径首发价（≥2 家一致）；处理器官方不披露，整机仍待审"
       }
     ],
     "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRecommendation": false,
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "华为中国大陆官网规格页只列规格、不列发布/开售日期；2025-01-03 发布、1 月 10 日开售仅有发布会/媒体口径与第三方参数站记录，官网侧无原文可引，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-24",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "honor-play9t-pro",
