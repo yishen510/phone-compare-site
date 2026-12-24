@@ -209601,56 +209601,143 @@
     "brand": "Huawei",
     "name": "HUAWEI nova 16 Ultra",
     "year": 2026,
-    "type": "待分类",
+    "type": "中高端全能",
     "market": "中国大陆正式销售",
-    "display": "待复核（自动发现，尚未人工核验）",
-    "chip": "待复核（自动发现，尚未人工核验）",
-    "camera": "待复核（自动发现，尚未人工核验）",
-    "battery": "待复核（自动发现，尚未人工核验）",
-    "charging": "待复核（自动发现，尚未人工核验）",
-    "weight": "待复核（自动发现，尚未人工核验）",
-    "storage": "待复核（自动发现，尚未人工核验）",
-    "os": "待复核（自动发现，尚未人工核验）",
-    "priceCN": null,
-    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
-    "selling": "自动发现的新机型，待人工核验参数与价格",
-    "bestFor": [],
-    "source": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
-    "verified": false,
+    "display": "6.84 英寸 OLED · 2856 × 1320 · 1-120Hz LTPO",
+    "chip": "麒麟9010S",
+    "camera": "后置 2 亿像素 RYYB 超高清大底防抖（F1.8，OIS）+ 5000 万像素 RYYB 大光圈潜望长焦（F2.2，OIS）+ 5000 万像素 RYYB 超广角微距（F2.2）+ 红枫原色镜头；前置 5000 万像素超聚光人像（F2.0）",
+    "battery": "7000mAh（典型容量）/ 6800mAh（额定容量）",
+    "charging": "100W 有线超级快充 / 50W 无线超级快充",
+    "weight": "约 220g（含电池）",
+    "storage": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+    "os": "HarmonyOS 6.1",
+    "priceCN": 4699,
+    "priceText": "官方首发起售价（12GB+256GB），非当前售价",
+    "selling": "nova 16 Ultra（麒麟9010S + 2 亿像素主摄 + 7000mAh）",
+    "bestFor": [
+      "拍照视频",
+      "日常全能"
+    ],
+    "source": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+    "sourceName": "华为中国官网规格页 + 华为商城商品页（容量组合）",
+    "verified": true,
     "launchMonth": "2026-06",
-    "launchDateDisplay": "2026年06月01日（中关村在线参数页；自动发现待核）",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2026年6月1日（官网发布会页 releaseDate）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "12GB+256GB",
+      "12GB+512GB",
+      "12GB+1TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
-    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-    "priceSource": "",
-    "priceSourceName": "待核价（自动发现）",
+    "dataNote": "九字段均来自厂商自有域名：屏幕/处理器/影像/电池/充电/重量取自 consumer.huawei.com 规格页；日期与价格取自 consumer.huawei.com 发布会页；容量组合取自 vmall.com 同型商品页「版本」列表（官网规格页只列 ROM 不列 RAM）。",
+    "announcementSource": "https://consumer.huawei.com/cn/press/events/2026/nova-16-series-and-all-scenario-new-product-launch-event/",
+    "priceSource": "https://consumer.huawei.com/cn/press/events/2026/nova-16-series-and-all-scenario-new-product-launch-event/",
+    "priceSourceName": "华为官网发布会页面（产品卡标价）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "",
-    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified",
     "auditNotes": [
-      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2167870），仅登记机型身份；参数/价格/日期待人工核验"
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2167870），仅登记机型身份；参数/价格/日期待人工核验",
+      "2026-12-25 自动发现转人工终审：屏幕/处理器/影像/电池/充电/重量六项对照华为官网 nova 16 Ultra 规格页；容量组合取华为商城同型商品页「版本」列表（官网规格页只列 ROM 不列 RAM）；价格取官网发布会页产品卡 price=4699（12GB+256GB 起）",
+      "2026-12-25 华为商城当前显示 ¥5199 为活动/现售价，与首发 ¥4699 不同，价格未采信商城口径",
+      "2026-12-25 九字段全部按官方原文核验（verified_official_page_reviewed），整机终审通过：auditStatus=verified，开放排名与推荐资格。"
     ],
-    "priceAuditStatus": "pending",
-    "parameterAuditStatus": "pending",
-    "specSource": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
-    "specFieldCount": 0,
-    "specCollectedAt": "2026-12-24",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+    "specSourceName": "华为官网规格页（字段审计证据整理）",
+    "specFieldCount": 14,
+    "specCollectedAt": "2026-12-25",
     "specs": [
       {
-        "group": "自动发现",
+        "group": "基本参数",
         "items": [
           [
-            "状态",
-            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            "产品名称",
+            "HUAWEI nova 16 Ultra"
+          ],
+          [
+            "操作系统",
+            "HarmonyOS 6.1"
+          ],
+          [
+            "首发参考价",
+            "¥4,699（12GB+256GB）"
+          ],
+          [
+            "发布/开售",
+            "2026年6月1日（官网发布会页 releaseDate）"
+          ]
+        ]
+      },
+      {
+        "group": "屏幕",
+        "items": [
+          [
+            "屏幕",
+            "6.84 英寸 OLED · 2856 × 1320 · 1-120Hz LTPO"
+          ],
+          [
+            "屏幕玻璃",
+            "昆仑玻璃"
+          ]
+        ]
+      },
+      {
+        "group": "性能与存储",
+        "items": [
+          [
+            "处理器",
+            "麒麟9010S"
+          ],
+          [
+            "容量组合",
+            "12GB+256GB / 12GB+512GB / 12GB+1TB"
+          ]
+        ]
+      },
+      {
+        "group": "影像",
+        "items": [
+          [
+            "后置摄像头",
+            "2 亿像素 RYYB 超高清大底防抖（F1.8，OIS）+ 5000 万像素 RYYB 大光圈潜望长焦（F2.2，OIS）+ 5000 万像素 RYYB 超广角微距（F2.2）+ 红枫原色镜头"
+          ],
+          [
+            "前置摄像头",
+            "5000 万像素超聚光人像（F2.0）"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
+          [
+            "电池",
+            "7000mAh（典型容量）/ 6800mAh（额定容量）"
+          ],
+          [
+            "充电",
+            "100W 有线超级快充 / 50W 无线超级快充"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "机身尺寸",
+            "163 × 78 × 7.1 mm"
+          ],
+          [
+            "重量",
+            "约 220g（含电池）"
           ]
         ]
       }
@@ -209658,89 +209745,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "6.84 英寸 OLED · 2856 × 1320 · 1-120Hz LTPO",
+        "valueAtAudit": "6.84 英寸 OLED · 2856 × 1320 · 1-120Hz LTPO",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+        "evidenceText": "尺寸 6.84 英寸 *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 6.84 英寸（实际可视区域略小）。 色彩 10.7 亿色，P3 广色域 类型 OLED，支持 1-120 Hz LTPO 自适应刷新率，2160 Hz 高频 PWM 调光，300 Hz 触控采样率 分辨率 FHD+ 2856 × 1320 像素 *该分辨率对应标准矩形，实际屏幕有效像素略少。 玻璃类型 昆仑玻璃 处理器 CPU 麒麟9010S 操作系统 HarmonyOS 6.1 存储 机身内存 256 GB ",
+        "note": "已核"
       },
       {
         "field": "处理器",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "麒麟9010S",
+        "valueAtAudit": "麒麟9010S",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+        "evidenceText": "处理器 CPU 麒麟9010S 操作系统 HarmonyOS 6.1 存储 机身内存 256 GB / 512 GB /",
+        "note": "已核"
       },
       {
         "field": "影像",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "后置 2 亿像素 RYYB 超高清大底防抖（F1.8，OIS）+ 5000 万像素 RYYB 大光圈潜望长焦（F2.2，OIS）+ 5000 万像素 RYYB 超广角微距（F2.2）+ 红枫原色镜头；前置 5000 万像素超聚光人像（F2.0）",
+        "valueAtAudit": "后置 2 亿像素 RYYB 超高清大底防抖（F1.8，OIS）+ 5000 万像素 RYYB 大光圈潜望长焦（F2.2，OIS）+ 5000 万像素 RYYB 超广角微距（F2.2）+ 红枫原色镜头；前置 5000 万像素超聚光人像（F2.0）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+        "evidenceText": "后置摄像头配置 2 亿像素 RYYB 超高清大底防抖镜头（F1.8 光圈，OIS 光学防抖） 5000 万像素 RYYB 大光圈潜望长焦镜头（F2.2 光圈，OIS 光学防抖） 5000 万像素 RYYB 超广角微距镜头（F2.2 光圈） 红枫原色镜头 *不同拍照模式的照片像素可能有差异，请以实际为准。 后置摄像头变焦模式 支持 3.7 倍光学变焦（3.7 倍变焦为近似值，镜头焦段分别为 23 mm，13 mm，88 mm） 支持 100 倍数字变焦 *不同模式下可能有差异，……前置摄像头像素 5000 万像素超聚光人像镜头（F2.0 光圈） 红枫原色镜头 *不同拍照模式的照片像素可能有差异，请以实际为准。 前置摄像",
+        "note": "已核"
       },
       {
         "field": "电池",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "7000mAh（典型容量）/ 6800mAh（额定容量）",
+        "valueAtAudit": "7000mAh（典型容量）/ 6800mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+        "evidenceText": "典型容量：7000 mAh 额定容量：6800 mAh *电池内置不可拆卸。 充电 有线充电 支持最大超级快充 100 W（20V/5A），",
+        "note": "已核"
       },
       {
         "field": "充电",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "100W 有线超级快充 / 50W 无线超级快充",
+        "valueAtAudit": "100W 有线超级快充 / 50W 无线超级快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+        "evidenceText": "充电 有线充电 支持最大超级快充 100 W（20V/5A），兼容 11V/6A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充。 无线充电 支持 50 W 华为无线超级快充，支持 7.5 W 无线反向充电。 *最大支持 100 W 华为有线超级快充，需搭配 100 W 华为超级快充充电套装使用。实际充电功率会随不同场景智能变化，请以实际使用情况为准。 **最大支持 50 W 华为无线超级快充，需单独购买华为超级快充立式无线充电",
+        "note": "已核"
       },
       {
         "field": "重量",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "约 220g（含电池）",
+        "valueAtAudit": "约 220g（含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/nova16-ultra/specs/",
+        "evidenceText": "重量 约 220 g（含电池） *实际尺寸依配置、制造工艺、测量方法的不同可能有所差异。 *实际机身",
+        "note": "已核"
       },
       {
         "field": "容量组合",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.vmall.com/product/comdetail/index.html?prdId=10086524794571",
+        "evidenceText": "版本 12GB+256GB 12GB+512GB 12GB+1TB 赠品（1） nova 16系列限定星耀礼盒 ×1 默 ｜官网规格页「存储」只列机身内存 ROM，RAM 取自华为商城同型商品页「版本」列表",
+        "note": "已核（RAM 来自厂商商城页，ROM 容量档与官网规格页一致）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "2026年6月1日（官网发布会页 releaseDate）",
+        "valueAtAudit": "2026.06.01",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/press/events/2026/nova-16-series-and-all-scenario-new-product-launch-event/",
+        "evidenceText": "\"releaseDate\":\"2026.06.01\",\"additionalLi",
+        "note": "已核（官网发布会页 releaseDate）"
       },
       {
         "field": "官方首发起售价",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "¥4,699（12GB+256GB）",
+        "valueAtAudit": "¥4,699",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/press/events/2026/nova-16-series-and-all-scenario-new-product-launch-event/",
+        "evidenceText": "\"productTitle\":\"HUAWEI nova 16 Ultra\",\"enableFullImage\":\"false\",\"productLink\":\"/cn/phones/nova16-ultra\",\"productData\":{\"marketingName\":\"HUAWEI nova 16 Ultra\",\"productId\":\"SPCG80004473\",\"price\":\"4699\",\"onePriceDisplay\":false,\"enableEc\":true, ｜官网产品卡标价，按最小容量组合 12GB+256GB 记档",
+        "note": "已核（价格来自厂商官网发布会页；档位按最小容量组合口径）"
       }
     ],
     "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "auto-huawei-2161458",
@@ -209893,56 +209980,143 @@
     "brand": "Huawei",
     "name": "HUAWEI Pura 90 Plus",
     "year": 2026,
-    "type": "待分类",
+    "type": "影像旗舰",
     "market": "中国大陆正式销售",
-    "display": "待复核（自动发现，尚未人工核验）",
-    "chip": "待复核（自动发现，尚未人工核验）",
-    "camera": "待复核（自动发现，尚未人工核验）",
-    "battery": "待复核（自动发现，尚未人工核验）",
-    "charging": "待复核（自动发现，尚未人工核验）",
-    "weight": "待复核（自动发现，尚未人工核验）",
-    "storage": "待复核（自动发现，尚未人工核验）",
-    "os": "待复核（自动发现，尚未人工核验）",
-    "priceCN": null,
-    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
-    "selling": "自动发现的新机型，待人工核验参数与价格",
-    "bestFor": [],
-    "source": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
-    "verified": false,
+    "display": "6.78 英寸 OLED · 2848 × 1276 · 1-120Hz LTPO",
+    "chip": "麒麟9025",
+    "camera": "后置 5000 万像素一英寸超大底（F1.6-F4.0，OIS）+ 4800 万像素超聚光微距长焦（F2.1，OIS）+ 4000 万像素超广角（F2.2）+ 150 万多光谱红枫原色镜头；前置 1300 万像素超广角（F2.0，自动对焦）",
+    "battery": "5700mAh（典型值）/ 5580mAh（额定容量）",
+    "charging": "100W 有线超级快充 / 80W 无线超级快充",
+    "weight": "约 220g（含电池）",
+    "storage": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+    "os": "HarmonyOS 7.0",
+    "priceCN": 5499,
+    "priceText": "官方首发起售价（12GB+256GB），非当前售价",
+    "selling": "Pura 90 Plus（麒麟9025 + 一英寸超大底主摄 + 5700mAh）",
+    "bestFor": [
+      "拍照视频",
+      "日常全能",
+      "续航"
+    ],
+    "source": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+    "sourceName": "华为中国官网规格页 + 华为商城商品页（容量组合）",
+    "verified": true,
     "launchMonth": "2026-10",
-    "launchDateDisplay": "2026年10月28日（中关村在线参数页；自动发现待核）",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2026年10月28日（官网发布会页 releaseDate）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "12GB+256GB",
+      "12GB+512GB",
+      "12GB+1TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
-    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-    "priceSource": "",
-    "priceSourceName": "待核价（自动发现）",
+    "dataNote": "九字段均来自厂商自有域名：屏幕/处理器/影像/电池/充电/重量取自 consumer.huawei.com 规格页；日期与价格取自 consumer.huawei.com 发布会页；容量组合取自 vmall.com 同型商品页「版本」列表（官网规格页只列 ROM 不列 RAM）。",
+    "announcementSource": "https://consumer.huawei.com/cn/press/events/2026/huawei-double-eleven-renewal-season-and-all-scenario-new-product-launch-event/",
+    "priceSource": "https://consumer.huawei.com/cn/press/events/2026/huawei-double-eleven-renewal-season-and-all-scenario-new-product-launch-event/",
+    "priceSourceName": "华为官网发布会页面（产品卡标价）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "",
-    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified",
     "auditNotes": [
-      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2181465），仅登记机型身份；参数/价格/日期待人工核验"
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2181465），仅登记机型身份；参数/价格/日期待人工核验",
+      "2026-12-25 自动发现转人工终审：屏幕/处理器/影像/电池/充电/重量六项对照华为官网 Pura 90 Plus 规格页；容量组合取华为商城同型商品页「版本」列表；价格取官网 2026-10-28 发布会页产品卡 price=5499（12GB+256GB 起）",
+      "2026-12-25 九字段全部按官方原文核验（verified_official_page_reviewed），整机终审通过：auditStatus=verified，开放排名与推荐资格。"
     ],
-    "priceAuditStatus": "pending",
-    "parameterAuditStatus": "pending",
-    "specSource": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
-    "specFieldCount": 0,
-    "specCollectedAt": "2026-12-24",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+    "specSourceName": "华为官网规格页（字段审计证据整理）",
+    "specFieldCount": 14,
+    "specCollectedAt": "2026-12-25",
     "specs": [
       {
-        "group": "自动发现",
+        "group": "基本参数",
         "items": [
           [
-            "状态",
-            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            "产品名称",
+            "HUAWEI Pura 90 Plus"
+          ],
+          [
+            "操作系统",
+            "HarmonyOS 7.0"
+          ],
+          [
+            "首发参考价",
+            "¥5,499（12GB+256GB）"
+          ],
+          [
+            "发布/开售",
+            "2026年10月28日（官网发布会页 releaseDate）"
+          ]
+        ]
+      },
+      {
+        "group": "屏幕",
+        "items": [
+          [
+            "屏幕",
+            "6.78 英寸 OLED · 2848 × 1276 · 1-120Hz LTPO"
+          ],
+          [
+            "屏幕玻璃",
+            "第二代昆仑玻璃"
+          ]
+        ]
+      },
+      {
+        "group": "性能与存储",
+        "items": [
+          [
+            "处理器",
+            "麒麟9025"
+          ],
+          [
+            "容量组合",
+            "12GB+256GB / 12GB+512GB / 12GB+1TB"
+          ]
+        ]
+      },
+      {
+        "group": "影像",
+        "items": [
+          [
+            "后置摄像头",
+            "5000 万像素一英寸超大底（F1.6-F4.0，OIS）+ 4800 万像素超聚光微距长焦（F2.1，OIS）+ 4000 万像素超广角（F2.2）+ 150 万多光谱红枫原色镜头"
+          ],
+          [
+            "前置摄像头",
+            "1300 万像素超广角（F2.0，自动对焦）"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
+          [
+            "电池",
+            "5700mAh（典型值）/ 5580mAh（额定容量）"
+          ],
+          [
+            "充电",
+            "100W 有线超级快充 / 80W 无线超级快充"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "机身尺寸",
+            "163 × 76.1 × 8.3 mm"
+          ],
+          [
+            "重量",
+            "约 220g（含电池）"
           ]
         ]
       }
@@ -209950,89 +210124,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "6.78 英寸 OLED · 2848 × 1276 · 1-120Hz LTPO",
+        "valueAtAudit": "6.78 英寸 OLED · 2848 × 1276 · 1-120Hz LTPO",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+        "evidenceText": "尺寸 6.8 英寸 *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 6.78 英寸（实际可视区域略小） 色彩 10.7 亿色，P3 广色域 类型 OLED, 支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率 分辨率 FHD+ 2848 × 1276 像素 *该分辨率对应标准矩形，实际屏幕有效像素略少。 PPI 460 玻璃类型 第二代昆仑玻璃 处理器 CPU 型号 麒麟9025 操作系统 HarmonyOS 7.0 存储 运行内存 12 GB RAM *可使用的内存容量小于此值，因",
+        "note": "已核"
       },
       {
         "field": "处理器",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "麒麟9025",
+        "valueAtAudit": "麒麟9025",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+        "evidenceText": "CPU 型号 麒麟9025 操作系统 HarmonyOS 7.0 存储 运行内存 12 GB RAM",
+        "note": "已核"
       },
       {
         "field": "影像",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "后置 5000 万像素一英寸超大底（F1.6-F4.0，OIS）+ 4800 万像素超聚光微距长焦（F2.1，OIS）+ 4000 万像素超广角（F2.2）+ 150 万多光谱红枫原色镜头；前置 1300 万像素超广角（F2.0，自动对焦）",
+        "valueAtAudit": "后置 5000 万像素一英寸超大底（F1.6-F4.0，OIS）+ 4800 万像素超聚光微距长焦（F2.1，OIS）+ 4000 万像素超广角（F2.2）+ 150 万多光谱红枫原色镜头；前置 1300 万像素超广角（F2.0，自动对焦）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+        "evidenceText": "后置摄像头 5000 万像素一英寸超大底摄像头（F1.6-F4.0 光圈，OIS 光学防抖） 4800 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖） 4000 万像素超广角摄像头（F2.2 光圈） 150 万多光谱通道红枫原色摄像头 *不同模式的照片和视频像素可能有差异，请以实际为准。 后置摄像头变焦模式 支持 4 倍光学变焦（4 倍变焦为近似值，镜头焦段分别为 13 mm，22.5 mm，92.5 mm）、100 倍数字变焦 后置摄像头对焦方式 自动对焦 后置摄像头照片分辨率 最大可支持 819……前置摄像头 1300 万像素超广角摄像头（F2.0 光圈，自动对焦） *不同模式的照片和视频像素可能有差异，请以实际为准。 前置摄像头照片分",
+        "note": "已核"
       },
       {
         "field": "电池",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "5700mAh（典型值）/ 5580mAh（额定容量）",
+        "valueAtAudit": "5700mAh（典型值）/ 5580mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+        "evidenceText": "5700 mAh（典型值） *电池额定容量为 5580 mAh。 **电池内置不可拆卸。 充电 有线充电：手机支持最大超级快充 100 W（20V/5A），兼容",
+        "note": "已核"
       },
       {
         "field": "充电",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "100W 有线超级快充 / 80W 无线超级快充",
+        "valueAtAudit": "100W 有线超级快充 / 80W 无线超级快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+        "evidenceText": "充电 有线充电：手机支持最大超级快充 100 W（20V/5A），兼容 20V/4.4A 或 11V/6A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充，支持 18 W 有线反向充电。 无线充电：支持 80 W 华为无线超级快充，支持无线反向充电。 *最大支持 100 W 华为有线超级快充，需搭配 100 W 华为超级快充充电套装使用。最大支持 18 W 有线反向充电，支持对通过华为实验室测试的设备进行反向充电。 **最大支持 80 W 华为无线超级快充，需单独购买华为超级快充立式无线",
+        "note": "已核"
       },
       {
         "field": "重量",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "约 220g（含电池）",
+        "valueAtAudit": "约 220g（含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/pura90-plus/specs/",
+        "evidenceText": "重量 约 220 克（含电池） *实际尺寸与重量依配置、制造工艺、测量方法的不同可能有所差异。 屏幕",
+        "note": "已核"
       },
       {
         "field": "容量组合",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 12GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.vmall.com/product/comdetail/index.html?prdId=10086663062178",
+        "evidenceText": "版本 12GB+256GB 12GB+512GB 12GB+1TB 保障服务 无忧服务 HUAWEI Care+ 意外无 ｜官网规格页「存储」只列机身内存 ROM，RAM 取自华为商城同型商品页「版本」列表",
+        "note": "已核（RAM 来自厂商商城页，ROM 容量档与官网规格页一致）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "2026年10月28日（官网发布会页 releaseDate）",
+        "valueAtAudit": "2026.10.28",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/press/events/2026/huawei-double-eleven-renewal-season-and-all-scenario-new-product-launch-event/",
+        "evidenceText": "\"releaseDate\":\"2026.10.28\",\"additionalLi",
+        "note": "已核（官网发布会页 releaseDate）"
       },
       {
         "field": "官方首发起售价",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "¥5,499（12GB+256GB）",
+        "valueAtAudit": "¥5,499",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/press/events/2026/huawei-double-eleven-renewal-season-and-all-scenario-new-product-launch-event/",
+        "evidenceText": "\"productTitle\":\"HUAWEI Pura 90 Plus\",\"enableFullImage\":\"false\",\"productLink\":\"/cn/phones/pura90-plus\",\"productData\":{\"marketingName\":\"HUAWEI Pura 90 Plus\",\"productId\":\"SPCG80005313\",\"price\":\"5499\",\"onePriceDisplay\":false,\"enableEc\":true,\"ec ｜官网产品卡标价，按最小容量组合 12GB+256GB 记档",
+        "note": "已核（价格来自厂商官网发布会页；档位按最小容量组合口径）"
       }
     ],
     "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "auto-honor-2183003",
