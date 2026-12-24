@@ -902,6 +902,9 @@ def run(argv: list[str] | None = None) -> int:
         batch_keys: dict[str, dict] = {}
         launch_cache: dict = {}
         require_digit = bool((cfg.get("filters") or {}).get("requireDigit", True))
+        exclude_res = [re.compile(p, re.I) for p in
+                       ((cfg.get("filters") or {}).get("excludeNamePatterns") or []) if str(p).strip()]
+        excluded_items: list[dict] = []
 
         for src in cfg["sources"]:
             if not src.get("enabled", True):
@@ -931,6 +934,16 @@ def run(argv: list[str] | None = None) -> int:
                 for row in rows:
                     try:
                         name = format_display_name(row["modelRaw"], aliases, prefix)
+                        hit = next((r for r in exclude_res if r.search(name)), None)
+                        if hit is not None:
+                            # 配件/捆绑套装不是独立机型：记录日志与报告，但不入库
+                            logger.event("INFO", "filter",
+                                         f"命中排除规则（配件/捆绑套装），跳过：{hit.pattern}",
+                                         sourceId=sid, pid=row["pid"], name=name)
+                            st["excludedBundle"] = st.get("excludedBundle", 0) + 1
+                            excluded_items.append({"sourceId": sid, "pid": row["pid"],
+                                                   "name": name, "pattern": hit.pattern})
+                            continue
                         key = canonical_key(name, src.get("brand"))
                         if not key or (require_digit and not has_digit(key)):
                             logger.event("WARN", "filter", "候选型号缺少数字或归一化键为空，跳过",
@@ -1097,9 +1110,11 @@ def run(argv: list[str] | None = None) -> int:
                 "addedRecords": len(new_records),
                 "writtenRecords": written,
                 "duplicatesSkipped": len(skipped_duplicates),
+                "excludedBundle": len(excluded_items),
                 "errors": len(errors),
             },
             "sources": source_stats,
+            "excludedSample": excluded_items[:30],
             "newCandidates": [{
                 "name": c["name"], "key": c["key"], "sourceId": c["sourceId"],
                 "pid": c["pid"], "pageUrl": c["pageUrl"],

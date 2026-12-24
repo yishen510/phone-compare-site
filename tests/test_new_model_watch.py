@@ -139,7 +139,7 @@ class EndToEndTests(unittest.TestCase):
                 "stateFile": str(self.dir / "state.json"),
                 "lockFile": str(self.dir / "watch.lock"),
             },
-            "filters": {"requireDigit": True},
+            "filters": {"requireDigit": True, "excludeNamePatterns": ["套装", "防窥屏", "手写笔"]},
             "sources": [{
                 "id": "fixture-json",
                 "enabled": True,
@@ -191,6 +191,26 @@ class EndToEndTests(unittest.TestCase):
         self.assertIn("added=0 written=0", r2.stdout)
         saved2 = json.loads(self.db_path.read_text(encoding="utf-8"))
         self.assertEqual(len(saved2), 3)
+
+    def test_bundle_and_accessory_listings_are_excluded(self):
+        self.write_fixture(
+            [{"id": "9601", "name": "小米18 Pro 摄影师套装"},
+             {"id": "9602", "name": "小米18 Pro 灵盾防窥屏"},
+             {"id": "9603", "name": "小米18 Pro 手写笔套装"},
+             {"id": "9604", "name": "小米18 Pro 典藏版"}],
+            [],
+        )
+        r = self.run_script()
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        saved = json.loads(self.db_path.read_text(encoding="utf-8"))
+        self.assertEqual([x["name"] for x in saved], ["小米 18 Pro 典藏版"])
+        report = json.loads((self.dir / "reports" / "latest.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["totals"]["excludedBundle"], 3)
+        self.assertEqual(len(report["excludedSample"]), 3)
+        # 再跑一次也不会把被排除的套装当新机入库
+        r2 = self.run_script()
+        self.assertEqual(r2.returncode, 0)
+        self.assertEqual(len(json.loads(self.db_path.read_text(encoding="utf-8"))), 1)
 
     def test_missing_schedule_key_with_due_does_not_crash(self):
         self.write_fixture([{"id": "9100", "name": "小米19"}], [], omit_schedule=True)

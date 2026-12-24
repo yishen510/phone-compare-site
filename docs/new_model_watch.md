@@ -21,6 +21,8 @@
 - `schedule.cron/timezone`：给外部调度器/WorkBuddy 自动化使用的周期参考（默认每日 09:00）；
 - `paths.*`：数据库、详情目录、日志、报告、下载缓存、状态文件、锁文件；
 - `filters.requireDigit`：候选型号名必须含数字（过滤列表里的占位/无效条目）；
+- `filters.excludeNamePatterns`：配件/捆绑套装类标题正则（默认 `套装 / 防窥屏 / 手写笔 / 保护壳 / 贴膜 / 充电器 / 数据线 / 耳机 / 礼盒`），
+  命中则**不入库**，记入报告 `excludedSample` 与日志（`ZOL` 会把 摄影师套装、哈苏大师套装、灵盾防窥屏 等捆绑包列为独立产品页，它们不是独立机型）；
 - `sources[]`：机型数据来源，`enabled` 可单独开关，支持三种类型：
   - `zol_brand_year`：中关村在线品牌页的**当年度筛选入口**（自动识别 `2026年` 链接，次年自动切换）；
     字段：`brand`（规范品牌名）、`brandId`、`brandAliases`、`namePrefix`、`idPrefix`、

@@ -21,7 +21,19 @@
   },
   "filters": {
     "requireDigit": true,
-    "note": "候选展示名必须含数字（过滤 ZOL 列表里无型号名的占位条目）；归一化去重后仅写入 data/phones.json 中不存在的机型"
+    "excludeNamePatterns": [
+      "套装",
+      "防窥屏",
+      "手写笔",
+      "保护壳",
+      "贴膜",
+      "保护膜",
+      "充电器",
+      "数据线",
+      "耳机",
+      "礼盒"
+    ],
+    "note": "requireDigit：候选展示名必须含数字（过滤 ZOL 列表里无型号名的占位条目）；excludeNamePatterns：配件/捆绑套装类条目标题正则，命中则不入库（如 摄影师套装、哈苏大师套装、灵盾防窥屏、手写笔套装）；归一化去重后仅写入 data/phones.json 中不存在的机型"
   },
   "sources": [
     {

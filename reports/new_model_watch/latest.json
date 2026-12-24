@@ -1,8 +1,8 @@
 {
-  "runId": "20261225-000333-0101",
-  "startedAt": "2026-12-25T00:03:33+08:00",
-  "finishedAt": "2026-12-25T00:03:55+08:00",
-  "durationSec": 21.727,
+  "runId": "20261225-005514-9aa3",
+  "startedAt": "2026-12-25T00:55:14+08:00",
+  "finishedAt": "2026-12-25T00:55:27+08:00",
+  "durationSec": 13.055,
   "dryRun": false,
   "status": "ok",
   "config": "D:\\Codex\\_deploy_phone\\config\\new_model_watch.json",
@@ -18,10 +18,11 @@
     "sourcesOk": 14,
     "sourcesFailed": 0,
     "fetchedItems": 436,
-    "candidatesNew": 13,
-    "addedRecords": 13,
-    "writtenRecords": 13,
-    "duplicatesSkipped": 125,
+    "candidatesNew": 0,
+    "addedRecords": 0,
+    "writtenRecords": 0,
+    "duplicatesSkipped": 133,
+    "excludedBundle": 5,
     "errors": 0
   },
   "sources": [
@@ -31,9 +32,9 @@
       "status": "ok",
       "fetched": 23,
       "candidates": 8,
-      "duplicates": 21,
-      "new": 2,
-      "durationMs": 1966
+      "duplicates": 23,
+      "new": 0,
+      "durationMs": 687
     },
     {
       "id": "zol-redmi",
@@ -43,7 +44,7 @@
       "candidates": 12,
       "duplicates": 44,
       "new": 0,
-      "durationMs": 832,
+      "durationMs": 610,
       "filtered": 3
     },
     {
@@ -51,11 +52,12 @@
       "type": "zol_brand_year",
       "status": "ok",
       "fetched": 70,
-      "candidates": 26,
-      "duplicates": 59,
-      "new": 4,
-      "durationMs": 3519,
-      "filtered": 7
+      "candidates": 24,
+      "duplicates": 61,
+      "new": 0,
+      "durationMs": 1097,
+      "filtered": 7,
+      "excludedBundle": 2
     },
     {
       "id": "zol-honor",
@@ -65,7 +67,7 @@
       "candidates": 21,
       "duplicates": 65,
       "new": 0,
-      "durationMs": 974,
+      "durationMs": 1282,
       "filtered": 5
     },
     {
@@ -73,21 +75,23 @@
       "type": "zol_brand_year",
       "status": "ok",
       "fetched": 48,
-      "candidates": 18,
-      "duplicates": 44,
-      "new": 3,
-      "durationMs": 2828,
-      "filtered": 1
+      "candidates": 17,
+      "duplicates": 46,
+      "new": 0,
+      "durationMs": 595,
+      "filtered": 1,
+      "excludedBundle": 1
     },
     {
       "id": "zol-vivo",
       "type": "zol_brand_year",
       "status": "ok",
       "fetched": 51,
-      "candidates": 19,
-      "duplicates": 48,
-      "new": 3,
-      "durationMs": 2665
+      "candidates": 17,
+      "duplicates": 49,
+      "new": 0,
+      "durationMs": 918,
+      "excludedBundle": 2
     },
     {
       "id": "zol-iqoo",
@@ -97,7 +101,7 @@
       "candidates": 9,
       "duplicates": 38,
       "new": 0,
-      "durationMs": 586
+      "durationMs": 598
     },
     {
       "id": "zol-oneplus",
@@ -107,7 +111,7 @@
       "candidates": 9,
       "duplicates": 36,
       "new": 0,
-      "durationMs": 654
+      "durationMs": 625
     },
     {
       "id": "zol-realme",
@@ -117,7 +121,7 @@
       "candidates": 1,
       "duplicates": 5,
       "new": 0,
-      "durationMs": 564
+      "durationMs": 498
     },
     {
       "id": "zol-samsung",
@@ -127,7 +131,7 @@
       "candidates": 1,
       "duplicates": 2,
       "new": 0,
-      "durationMs": 541
+      "durationMs": 551
     },
     {
       "id": "zol-nubia",
@@ -137,7 +141,7 @@
       "candidates": 4,
       "duplicates": 9,
       "new": 0,
-      "durationMs": 658,
+      "durationMs": 584,
       "filtered": 3
     },
     {
@@ -148,7 +152,7 @@
       "candidates": 8,
       "duplicates": 6,
       "new": 0,
-      "durationMs": 3252,
+      "durationMs": 3784,
       "filteredOld": 4
     },
     {
@@ -157,9 +161,9 @@
       "status": "ok",
       "fetched": 10,
       "candidates": 3,
-      "duplicates": 6,
-      "new": 1,
-      "durationMs": 1568,
+      "duplicates": 7,
+      "new": 0,
+      "durationMs": 556,
       "filtered": 3
     },
     {
@@ -170,129 +174,43 @@
       "candidates": 3,
       "duplicates": 10,
       "new": 0,
-      "durationMs": 823,
+      "durationMs": 577,
       "filtered": 4
     }
   ],
-  "newCandidates": [
+  "excludedSample": [
     {
-      "name": "小米 18 Pro 特别版",
-      "key": "xiaomi|18pro特别版",
-      "sourceId": "zol-xiaomi",
-      "pid": "2178750",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2178750.shtml",
-      "launchMonth": "2026-09",
-      "recordId": "auto-xiaomi-2178750"
-    },
-    {
-      "name": "小米 18 Fold 陶瓷特别版",
-      "key": "xiaomi|18fold陶瓷特别版",
-      "sourceId": "zol-xiaomi",
-      "pid": "2177243",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2177243.shtml",
-      "launchMonth": "2026-09",
-      "recordId": "auto-xiaomi-2177243"
-    },
-    {
-      "name": "HUAWEI Mate X8 典藏版",
-      "key": "huawei|matex8典藏版",
-      "sourceId": "zol-huawei",
-      "pid": "2183596",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-      "launchMonth": "2026-11",
-      "recordId": "auto-huawei-2183596"
-    },
-    {
-      "name": "HUAWEI nova 16 Pro 泡泡玛特 Hirono 小野联名款",
-      "key": "huawei|nova16pro泡泡玛特hirono小野联名款",
-      "sourceId": "zol-huawei",
-      "pid": "2179281",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2179281.shtml",
-      "launchMonth": "2026-06",
-      "recordId": "auto-huawei-2179281"
-    },
-    {
-      "name": "HUAWEI Mate XT 2 非凡大师 手写笔套装 灵盾防窥屏",
-      "key": "huawei|matext2非凡大师手写笔套装灵盾防窥屏",
       "sourceId": "zol-huawei",
       "pid": "2177208",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2177208.shtml",
-      "launchMonth": "2026-09",
-      "recordId": "auto-huawei-2177208"
+      "name": "HUAWEI Mate XT 2 非凡大师 手写笔套装 灵盾防窥屏",
+      "pattern": "套装"
     },
     {
-      "name": "HUAWEI Mate XT 2 非凡大师 灵盾防窥屏",
-      "key": "huawei|matext2非凡大师灵盾防窥屏",
       "sourceId": "zol-huawei",
       "pid": "2177207",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2177207.shtml",
-      "launchMonth": "2026-09",
-      "recordId": "auto-huawei-2177207"
+      "name": "HUAWEI Mate XT 2 非凡大师 灵盾防窥屏",
+      "pattern": "防窥屏"
     },
     {
-      "name": "OPPO Find X9 Ultra 卫星通信版",
-      "key": "oppo|findx9ultra卫星通信版",
-      "sourceId": "zol-oppo",
-      "pid": "2164065",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2164065.shtml",
-      "launchMonth": "2026-04",
-      "recordId": "auto-oppo-2164065"
-    },
-    {
-      "name": "OPPO Find N6 卫星版",
-      "key": "oppo|findn6卫星版",
-      "sourceId": "zol-oppo",
-      "pid": "2160878",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2160878.shtml",
-      "launchMonth": "2026-03",
-      "recordId": "auto-oppo-2160878"
-    },
-    {
-      "name": "OPPO Find X9 Ultra 卫星通信版 哈苏大师套装",
-      "key": "oppo|findx9ultra卫星通信版哈苏大师套装",
       "sourceId": "zol-oppo",
       "pid": "2164066",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2164066.shtml",
-      "launchMonth": "2026-04",
-      "recordId": "auto-oppo-2164066"
+      "name": "OPPO Find X9 Ultra 卫星通信版 哈苏大师套装",
+      "pattern": "套装"
     },
     {
-      "name": "vivo X500 Pro Max 卫星通信版",
-      "key": "vivo|x500promax卫星通信版",
-      "sourceId": "zol-vivo",
-      "pid": "2178568",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2178568.shtml",
-      "launchMonth": "2026-09",
-      "recordId": "auto-vivo-2178568"
-    },
-    {
-      "name": "vivo X300 Ultra 摄影师套装",
-      "key": "vivo|x300ultra摄影师套装",
       "sourceId": "zol-vivo",
       "pid": "2161771",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2161771.shtml",
-      "launchMonth": "2026-03",
-      "recordId": "auto-vivo-2161771"
+      "name": "vivo X300 Ultra 摄影师套装",
+      "pattern": "套装"
     },
     {
-      "name": "vivo X300s 摄影师套装",
-      "key": "vivo|x300s摄影师套装",
       "sourceId": "zol-vivo",
       "pid": "2161777",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2161777.shtml",
-      "launchMonth": "2026-03",
-      "recordId": "auto-vivo-2161777"
-    },
-    {
-      "name": "Moto Razr Fold 2026FIFA 世界杯鎏金限定版",
-      "key": "motorola|razrfold2026fifa世界杯鎏金限定版",
-      "sourceId": "zol-motorola",
-      "pid": "2166714",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2166714.shtml",
-      "launchMonth": "2026-05",
-      "recordId": "auto-motorola-2166714"
+      "name": "vivo X300s 摄影师套装",
+      "pattern": "套装"
     }
   ],
+  "newCandidates": [],
   "duplicatesSample": [
     {
       "sourceId": "zol-xiaomi",
@@ -341,6 +259,22 @@
       "key": "xiaomi|17tpro",
       "reason": "existing_in_db",
       "existingId": "xia-17tp"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2178750",
+      "name": "小米 18 Pro 特别版",
+      "key": "xiaomi|18pro特别版",
+      "reason": "existing_in_db",
+      "existingId": "auto-xiaomi-2178750"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2177243",
+      "name": "小米 18 Fold 陶瓷特别版",
+      "key": "xiaomi|18fold陶瓷特别版",
+      "reason": "existing_in_db",
+      "existingId": "auto-xiaomi-2177243"
     },
     {
       "sourceId": "zol-redmi",
@@ -517,429 +451,9 @@
       "key": "huawei|mate90pro",
       "reason": "existing_in_db",
       "existingId": "hua-mate90p"
-    },
-    {
-      "sourceId": "zol-huawei",
-      "pid": "2181810",
-      "name": "HUAWEI 畅享 100",
-      "key": "huawei|畅享100",
-      "reason": "existing_in_db",
-      "existingId": "huawei-changxiang-100"
-    },
-    {
-      "sourceId": "zol-huawei",
-      "pid": "2167429",
-      "name": "HUAWEI nova 16 Pro",
-      "key": "huawei|nova16pro",
-      "reason": "existing_in_db",
-      "existingId": "auto-huawei-2167429"
     }
   ],
-  "records": [
-    {
-      "id": "auto-xiaomi-2178750",
-      "brand": "Xiaomi",
-      "name": "小米 18 Pro 特别版",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2178750.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-xiaomi-2177243",
-      "brand": "Xiaomi",
-      "name": "小米 18 Fold 陶瓷特别版",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2177243.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-huawei-2183596",
-      "brand": "Huawei",
-      "name": "HUAWEI Mate X8 典藏版",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-huawei-2179281",
-      "brand": "Huawei",
-      "name": "HUAWEI nova 16 Pro 泡泡玛特 Hirono 小野联名款",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2179281.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-huawei-2177208",
-      "brand": "Huawei",
-      "name": "HUAWEI Mate XT 2 非凡大师 手写笔套装 灵盾防窥屏",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2177208.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-huawei-2177207",
-      "brand": "Huawei",
-      "name": "HUAWEI Mate XT 2 非凡大师 灵盾防窥屏",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2177207.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-oppo-2164065",
-      "brand": "OPPO",
-      "name": "OPPO Find X9 Ultra 卫星通信版",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2164065.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-oppo-2160878",
-      "brand": "OPPO",
-      "name": "OPPO Find N6 卫星版",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2160878.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-oppo-2164066",
-      "brand": "OPPO",
-      "name": "OPPO Find X9 Ultra 卫星通信版 哈苏大师套装",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2164066.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-vivo-2178568",
-      "brand": "vivo",
-      "name": "vivo X500 Pro Max 卫星通信版",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2178568.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-vivo-2161771",
-      "brand": "vivo",
-      "name": "vivo X300 Ultra 摄影师套装",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2161771.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-vivo-2161777",
-      "brand": "vivo",
-      "name": "vivo X300s 摄影师套装",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2161777.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    },
-    {
-      "id": "auto-motorola-2166714",
-      "brand": "Motorola",
-      "name": "Moto Razr Fold 2026FIFA 世界杯鎏金限定版",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2166714.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
-    }
-  ],
+  "records": [],
   "errors": [],
   "stateUpdated": true
 }

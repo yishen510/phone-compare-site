@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-25T00:03:55+08:00",
-  "lastSuccessAt": "2026-12-25T00:03:55+08:00",
+  "lastRunAt": "2026-12-25T00:55:27+08:00",
+  "lastSuccessAt": "2026-12-25T00:55:27+08:00",
   "lastStatus": "ok",
   "discovered": {
     "redmi|k90至尊版": {
@@ -144,20 +144,6 @@
       "pid": "2179281",
       "firstSeenAt": "2026-12-25T00:03:55+08:00"
     },
-    "huawei|matext2非凡大师手写笔套装灵盾防窥屏": {
-      "recordId": "auto-huawei-2177208",
-      "name": "HUAWEI Mate XT 2 非凡大师 手写笔套装 灵盾防窥屏",
-      "sourceId": "zol-huawei",
-      "pid": "2177208",
-      "firstSeenAt": "2026-12-25T00:03:55+08:00"
-    },
-    "huawei|matext2非凡大师灵盾防窥屏": {
-      "recordId": "auto-huawei-2177207",
-      "name": "HUAWEI Mate XT 2 非凡大师 灵盾防窥屏",
-      "sourceId": "zol-huawei",
-      "pid": "2177207",
-      "firstSeenAt": "2026-12-25T00:03:55+08:00"
-    },
     "oppo|findx9ultra卫星通信版": {
       "recordId": "auto-oppo-2164065",
       "name": "OPPO Find X9 Ultra 卫星通信版",
@@ -172,32 +158,11 @@
       "pid": "2160878",
       "firstSeenAt": "2026-12-25T00:03:55+08:00"
     },
-    "oppo|findx9ultra卫星通信版哈苏大师套装": {
-      "recordId": "auto-oppo-2164066",
-      "name": "OPPO Find X9 Ultra 卫星通信版 哈苏大师套装",
-      "sourceId": "zol-oppo",
-      "pid": "2164066",
-      "firstSeenAt": "2026-12-25T00:03:55+08:00"
-    },
     "vivo|x500promax卫星通信版": {
       "recordId": "auto-vivo-2178568",
       "name": "vivo X500 Pro Max 卫星通信版",
       "sourceId": "zol-vivo",
       "pid": "2178568",
-      "firstSeenAt": "2026-12-25T00:03:55+08:00"
-    },
-    "vivo|x300ultra摄影师套装": {
-      "recordId": "auto-vivo-2161771",
-      "name": "vivo X300 Ultra 摄影师套装",
-      "sourceId": "zol-vivo",
-      "pid": "2161771",
-      "firstSeenAt": "2026-12-25T00:03:55+08:00"
-    },
-    "vivo|x300s摄影师套装": {
-      "recordId": "auto-vivo-2161777",
-      "name": "vivo X300s 摄影师套装",
-      "sourceId": "zol-vivo",
-      "pid": "2161777",
       "firstSeenAt": "2026-12-25T00:03:55+08:00"
     },
     "motorola|razrfold2026fifa世界杯鎏金限定版": {
@@ -209,10 +174,10 @@
     }
   },
   "lastSummary": {
-    "runId": "20261225-000333-0101",
-    "added": 13,
-    "written": 13,
-    "candidates": 13,
+    "runId": "20261225-005514-9aa3",
+    "added": 0,
+    "written": 0,
+    "candidates": 0,
     "errors": 0,
     "sources": 14
   }
