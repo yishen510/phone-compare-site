@@ -1,0 +1,1064 @@
+{
+  "runId": "20261224-234641-17dc",
+  "startedAt": "2026-12-24T23:46:41+08:00",
+  "finishedAt": "2026-12-24T23:47:14+08:00",
+  "durationSec": 32.425,
+  "dryRun": true,
+  "status": "ok",
+  "config": "D:\\Codex\\_deploy_phone\\config\\new_model_watch.json",
+  "schedule": {
+    "intervalHours": 24,
+    "cron": "0 9 * * *",
+    "timezone": "Asia/Shanghai",
+    "note": "intervalHours 供 --due 做到期判断；WorkBuddy 自动化任务每日 09:00 触发一次"
+  },
+  "totals": {
+    "sourcesEnabled": 14,
+    "sourcesOk": 14,
+    "sourcesFailed": 0,
+    "fetchedItems": 389,
+    "candidatesNew": 16,
+    "addedRecords": 16,
+    "writtenRecords": 0,
+    "duplicatesSkipped": 105,
+    "errors": 0
+  },
+  "sources": [
+    {
+      "id": "zol-xiaomi",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 23,
+      "candidates": 6,
+      "duplicates": 23,
+      "new": 0,
+      "durationMs": 645
+    },
+    {
+      "id": "zol-redmi",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 47,
+      "candidates": 12,
+      "duplicates": 41,
+      "new": 3,
+      "durationMs": 4969,
+      "filtered": 3
+    },
+    {
+      "id": "zol-huawei",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 22,
+      "duplicates": 36,
+      "new": 5,
+      "durationMs": 5926,
+      "filtered": 7
+    },
+    {
+      "id": "zol-honor",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 20,
+      "duplicates": 44,
+      "new": 1,
+      "durationMs": 2000,
+      "filtered": 3
+    },
+    {
+      "id": "zol-oppo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 15,
+      "duplicates": 44,
+      "new": 3,
+      "durationMs": 3728,
+      "filtered": 1
+    },
+    {
+      "id": "zol-vivo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 16,
+      "duplicates": 47,
+      "new": 1,
+      "durationMs": 1747
+    },
+    {
+      "id": "zol-iqoo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 38,
+      "candidates": 9,
+      "duplicates": 37,
+      "new": 1,
+      "durationMs": 1633
+    },
+    {
+      "id": "zol-oneplus",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 36,
+      "candidates": 7,
+      "duplicates": 36,
+      "new": 0,
+      "durationMs": 999
+    },
+    {
+      "id": "zol-realme",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 5,
+      "candidates": 1,
+      "duplicates": 5,
+      "new": 0,
+      "durationMs": 757
+    },
+    {
+      "id": "zol-samsung",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 2,
+      "candidates": 1,
+      "duplicates": 2,
+      "new": 0,
+      "durationMs": 753
+    },
+    {
+      "id": "zol-nubia",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 12,
+      "candidates": 4,
+      "duplicates": 8,
+      "new": 1,
+      "durationMs": 1635,
+      "filtered": 3
+    },
+    {
+      "id": "zol-meizu",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 10,
+      "candidates": 8,
+      "duplicates": 7,
+      "new": 0,
+      "durationMs": 4628,
+      "filteredOld": 3
+    },
+    {
+      "id": "zol-motorola",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 10,
+      "candidates": 2,
+      "duplicates": 5,
+      "new": 1,
+      "durationMs": 1979,
+      "filtered": 4
+    },
+    {
+      "id": "zol-apple",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 14,
+      "candidates": 1,
+      "duplicates": 10,
+      "new": 0,
+      "durationMs": 934,
+      "filtered": 4
+    }
+  ],
+  "newCandidates": [
+    {
+      "name": "REDMI K90 至尊版",
+      "key": "k90至尊版",
+      "sourceId": "zol-redmi",
+      "pid": "2170296",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+      "launchMonth": "2026-06",
+      "recordId": "auto-redmi-2170296"
+    },
+    {
+      "name": "REDMI Note 18 Pro Max",
+      "key": "note18promax",
+      "sourceId": "zol-redmi",
+      "pid": "2186214",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+      "launchMonth": "2026-12",
+      "recordId": "auto-redmi-2186214"
+    },
+    {
+      "name": "REDMI Note 18 Pro",
+      "key": "note18pro",
+      "sourceId": "zol-redmi",
+      "pid": "2186213",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+      "launchMonth": "2026-12",
+      "recordId": "auto-redmi-2186213"
+    },
+    {
+      "name": "HUAWEI Mate 90 Pro Max 典藏版",
+      "key": "mate90promax典藏版",
+      "sourceId": "zol-huawei",
+      "pid": "2179099",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+      "launchMonth": "2026-10",
+      "recordId": "auto-huawei-2179099"
+    },
+    {
+      "name": "HUAWEI nova 16 Pro",
+      "key": "nova16pro",
+      "sourceId": "zol-huawei",
+      "pid": "2167429",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+      "launchMonth": "2026-06",
+      "recordId": "auto-huawei-2167429"
+    },
+    {
+      "name": "HUAWEI nova 16 Ultra",
+      "key": "nova16ultra",
+      "sourceId": "zol-huawei",
+      "pid": "2167870",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+      "launchMonth": "2026-06",
+      "recordId": "auto-huawei-2167870"
+    },
+    {
+      "name": "HUAWEI Mate 80 Pro Max 风驰版",
+      "key": "mate80promax风驰版",
+      "sourceId": "zol-huawei",
+      "pid": "2161458",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+      "launchMonth": "2026-03",
+      "recordId": "auto-huawei-2161458"
+    },
+    {
+      "name": "HUAWEI Pura 90 Plus",
+      "key": "pura90plus",
+      "sourceId": "zol-huawei",
+      "pid": "2181465",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+      "launchMonth": "2026-10",
+      "recordId": "auto-huawei-2181465"
+    },
+    {
+      "name": "荣耀 X70 Pro Max",
+      "key": "x70promax",
+      "sourceId": "zol-honor",
+      "pid": "2183003",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+      "launchMonth": null,
+      "recordId": "auto-honor-2183003"
+    },
+    {
+      "name": "OPPO Find X10 E",
+      "key": "findx10e",
+      "sourceId": "zol-oppo",
+      "pid": "2178470",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+      "launchMonth": "2026-09",
+      "recordId": "auto-oppo-2178470"
+    },
+    {
+      "name": "OPPO K15 Pro",
+      "key": "k15pro",
+      "sourceId": "zol-oppo",
+      "pid": "2161710",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+      "launchMonth": "2026-04",
+      "recordId": "auto-oppo-2161710"
+    },
+    {
+      "name": "OPPO Reno16 Pro",
+      "key": "reno16pro",
+      "sourceId": "zol-oppo",
+      "pid": "2166009",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+      "launchMonth": "2026-05",
+      "recordId": "auto-oppo-2166009"
+    },
+    {
+      "name": "vivo S50t",
+      "key": "s50t",
+      "sourceId": "zol-vivo",
+      "pid": "2167621",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+      "launchMonth": null,
+      "recordId": "auto-vivo-2167621"
+    },
+    {
+      "name": "iQOO Z11 Turbo",
+      "key": "z11turbo",
+      "sourceId": "zol-iqoo",
+      "pid": "2153748",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+      "launchMonth": "2026-01",
+      "recordId": "auto-iqoo-2153748"
+    },
+    {
+      "name": "努比亚红魔 11S Pro",
+      "key": "11spro",
+      "sourceId": "zol-nubia",
+      "pid": "2165516",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+      "launchMonth": "2026-05",
+      "recordId": "auto-nubia-2165516"
+    },
+    {
+      "name": "Moto razr 70 Ultra",
+      "key": "razr70ultra",
+      "sourceId": "zol-motorola",
+      "pid": "2166778",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+      "launchMonth": "2026-05",
+      "recordId": "auto-motorola-2166778"
+    }
+  ],
+  "duplicatesSample": [
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2178572",
+      "name": "小米 18 Pro Max",
+      "key": "18promax",
+      "reason": "existing_in_db",
+      "existingId": "apple-18pm"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2185513",
+      "name": "小米 18",
+      "key": "18",
+      "reason": "existing_in_db",
+      "existingId": "xia-18"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2178429",
+      "name": "小米 18 Pro",
+      "key": "18pro",
+      "reason": "existing_in_db",
+      "existingId": "apple-18p"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2176528",
+      "name": "小米 18 Fold",
+      "key": "18fold",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-18-fold"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2168622",
+      "name": "小米 17T",
+      "key": "17t",
+      "reason": "existing_in_db",
+      "existingId": "xia-17t"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2168674",
+      "name": "小米 17T Pro",
+      "key": "17tpro",
+      "reason": "existing_in_db",
+      "existingId": "xia-17tp"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2174675",
+      "name": "REDMI K100 Pro Max",
+      "key": "k100promax",
+      "reason": "existing_in_db",
+      "existingId": "red-k100pm"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2181679",
+      "name": "REDMI K100",
+      "key": "k100",
+      "reason": "existing_in_db",
+      "existingId": "red-k100"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2155531",
+      "name": "REDMI Turbo 5 MAX",
+      "key": "turbo5max",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-turbo-5-max"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2173757",
+      "name": "REDMI K100 Pro",
+      "key": "k100pro",
+      "reason": "existing_in_db",
+      "existingId": "red-k100-pro"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2171667",
+      "name": "REDMI Note 17",
+      "key": "note17",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-note-17"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2155768",
+      "name": "REDMI Turbo 5",
+      "key": "turbo5",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-turbo-5"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2162942",
+      "name": "REDMI K90 Max",
+      "key": "k90max",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-k90-max"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2175583",
+      "name": "REDMI M100",
+      "key": "m100",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-m100"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2163139",
+      "name": "REDMI R70m 5G",
+      "key": "r70m5g",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-r70m-5g"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2183460",
+      "name": "HUAWEI Mate X8",
+      "key": "matex8",
+      "reason": "existing_in_db",
+      "existingId": "hua-matex8"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179098",
+      "name": "HUAWEI Mate 90 Pro Max",
+      "key": "mate90promax",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90pm"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179096",
+      "name": "HUAWEI Mate 90",
+      "key": "mate90",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2183723",
+      "name": "HUAWEI Mate 90 Air",
+      "key": "mate90air",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90air"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2167426",
+      "name": "HUAWEI nova 16",
+      "key": "nova16",
+      "reason": "existing_in_db",
+      "existingId": "hua-nova16"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2160696",
+      "name": "HUAWEI 畅享 90 Pro Max",
+      "key": "畅享90promax",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-90-pro-max"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2181807",
+      "name": "HUAWEI 畅享 100 Pro Max",
+      "key": "畅享100promax",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-100-pro-max"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179100",
+      "name": "HUAWEI Mate 90 RS 非凡大师",
+      "key": "mate90rs非凡大师",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90rs"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179097",
+      "name": "HUAWEI Mate 90 Pro",
+      "key": "mate90pro",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90p"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2181810",
+      "name": "HUAWEI 畅享 100",
+      "key": "畅享100",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-100"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2181812",
+      "name": "HUAWEI 畅享 100 Pro",
+      "key": "畅享100pro",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-100-pro"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2173975",
+      "name": "HUAWEI nova 16 SE",
+      "key": "nova16se",
+      "reason": "existing_in_db",
+      "existingId": "huawei-nova-16-se"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2162804",
+      "name": "HUAWEI Pura 90 Pro",
+      "key": "pura90pro",
+      "reason": "existing_in_db",
+      "existingId": "hua-pura90p"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2160695",
+      "name": "HUAWEI 畅享 90 Plus",
+      "key": "畅享90plus",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-90-plus"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2162800",
+      "name": "HUAWEI Pura 90 Pro Max",
+      "key": "pura90promax",
+      "reason": "existing_in_db",
+      "existingId": "hua-pura90pm"
+    }
+  ],
+  "records": [
+    {
+      "id": "auto-redmi-2170296",
+      "brand": "Xiaomi",
+      "name": "REDMI K90 至尊版",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-redmi-2186214",
+      "brand": "Xiaomi",
+      "name": "REDMI Note 18 Pro Max",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-redmi-2186213",
+      "brand": "Xiaomi",
+      "name": "REDMI Note 18 Pro",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-huawei-2179099",
+      "brand": "Huawei",
+      "name": "HUAWEI Mate 90 Pro Max 典藏版",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-huawei-2167429",
+      "brand": "Huawei",
+      "name": "HUAWEI nova 16 Pro",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-huawei-2167870",
+      "brand": "Huawei",
+      "name": "HUAWEI nova 16 Ultra",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-huawei-2161458",
+      "brand": "Huawei",
+      "name": "HUAWEI Mate 80 Pro Max 风驰版",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-huawei-2181465",
+      "brand": "Huawei",
+      "name": "HUAWEI Pura 90 Plus",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-honor-2183003",
+      "brand": "Honor",
+      "name": "荣耀 X70 Pro Max",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-oppo-2178470",
+      "brand": "OPPO",
+      "name": "OPPO Find X10 E",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-oppo-2161710",
+      "brand": "OPPO",
+      "name": "OPPO K15 Pro",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-oppo-2166009",
+      "brand": "OPPO",
+      "name": "OPPO Reno16 Pro",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-vivo-2167621",
+      "brand": "vivo",
+      "name": "vivo S50t",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-iqoo-2153748",
+      "brand": "iQOO",
+      "name": "iQOO Z11 Turbo",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-nubia-2165516",
+      "brand": "nubia",
+      "name": "努比亚红魔 11S Pro",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-motorola-2166778",
+      "brand": "Motorola",
+      "name": "Moto razr 70 Ultra",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    }
+  ],
+  "errors": [],
+  "stateUpdated": false
+}

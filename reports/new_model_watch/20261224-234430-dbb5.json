@@ -1,0 +1,810 @@
+{
+  "runId": "20261224-234430-dbb5",
+  "startedAt": "2026-12-24T23:44:30+08:00",
+  "finishedAt": "2026-12-24T23:44:39+08:00",
+  "durationSec": 8.916,
+  "dryRun": true,
+  "status": "partial_success",
+  "config": "D:\\Codex\\_deploy_phone\\config\\new_model_watch.json",
+  "schedule": {
+    "intervalHours": 24,
+    "cron": "0 9 * * *",
+    "timezone": "Asia/Shanghai",
+    "note": "intervalHours 供 --due 做到期判断；WorkBuddy 自动化任务每日 09:00 触发一次"
+  },
+  "totals": {
+    "sourcesEnabled": 14,
+    "sourcesOk": 8,
+    "sourcesFailed": 6,
+    "fetchedItems": 271,
+    "candidatesNew": 9,
+    "addedRecords": 9,
+    "writtenRecords": 0,
+    "duplicatesSkipped": 71,
+    "errors": 6
+  },
+  "sources": [
+    {
+      "id": "zol-xiaomi",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 23,
+      "candidates": 6,
+      "duplicates": 23,
+      "new": 0,
+      "durationMs": 755
+    },
+    {
+      "id": "zol-redmi",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 47,
+      "candidates": 12,
+      "duplicates": 41,
+      "new": 3,
+      "durationMs": 834
+    },
+    {
+      "id": "zol-huawei",
+      "type": "zol_brand_year",
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
+      "new": 0,
+      "durationMs": 439,
+      "error": "品牌页未找到 2026 年筛选入口（brandId=613）",
+      "errorPhase": "parse"
+    },
+    {
+      "id": "zol-honor",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 20,
+      "duplicates": 44,
+      "new": 1,
+      "durationMs": 832
+    },
+    {
+      "id": "zol-oppo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 15,
+      "duplicates": 44,
+      "new": 3,
+      "durationMs": 896
+    },
+    {
+      "id": "zol-vivo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 16,
+      "duplicates": 47,
+      "new": 1,
+      "durationMs": 717
+    },
+    {
+      "id": "zol-iqoo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 38,
+      "candidates": 9,
+      "duplicates": 37,
+      "new": 1,
+      "durationMs": 790
+    },
+    {
+      "id": "zol-oneplus",
+      "type": "zol_brand_year",
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
+      "new": 0,
+      "durationMs": 350,
+      "error": "品牌页未找到 2026 年筛选入口（brandId=35579）",
+      "errorPhase": "parse"
+    },
+    {
+      "id": "zol-realme",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 5,
+      "candidates": 1,
+      "duplicates": 5,
+      "new": 0,
+      "durationMs": 652
+    },
+    {
+      "id": "zol-samsung",
+      "type": "zol_brand_year",
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
+      "new": 0,
+      "durationMs": 483,
+      "error": "品牌页未找到 2026 年筛选入口（brandId=98）",
+      "errorPhase": "parse"
+    },
+    {
+      "id": "zol-nubia",
+      "type": "zol_brand_year",
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
+      "new": 0,
+      "durationMs": 325,
+      "error": "品牌页未找到 2026 年筛选入口（brandId=35005）",
+      "errorPhase": "parse"
+    },
+    {
+      "id": "zol-meizu",
+      "type": "zol_brand_year",
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
+      "new": 0,
+      "durationMs": 698,
+      "error": "品牌页未找到 2026 年筛选入口（brandId=1434）",
+      "errorPhase": "parse"
+    },
+    {
+      "id": "zol-motorola",
+      "type": "zol_brand_year",
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
+      "new": 0,
+      "durationMs": 451,
+      "error": "品牌页未找到 2026 年筛选入口（brandId=295）",
+      "errorPhase": "parse"
+    },
+    {
+      "id": "zol-apple",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 14,
+      "candidates": 1,
+      "duplicates": 10,
+      "new": 0,
+      "durationMs": 592
+    }
+  ],
+  "newCandidates": [
+    {
+      "name": "REDMI K90 至尊版",
+      "key": "k90至尊版",
+      "sourceId": "zol-redmi",
+      "pid": "2170296",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+      "recordId": "auto-redmi-2170296"
+    },
+    {
+      "name": "REDMI Note 18 Pro Max",
+      "key": "note18promax",
+      "sourceId": "zol-redmi",
+      "pid": "2186214",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+      "recordId": "auto-redmi-2186214"
+    },
+    {
+      "name": "REDMI Note 18 Pro",
+      "key": "note18pro",
+      "sourceId": "zol-redmi",
+      "pid": "2186213",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+      "recordId": "auto-redmi-2186213"
+    },
+    {
+      "name": "荣耀 X70 Pro Max",
+      "key": "x70promax",
+      "sourceId": "zol-honor",
+      "pid": "2183003",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+      "recordId": "auto-honor-2183003"
+    },
+    {
+      "name": "OPPO Find X10 E",
+      "key": "findx10e",
+      "sourceId": "zol-oppo",
+      "pid": "2178470",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+      "recordId": "auto-oppo-2178470"
+    },
+    {
+      "name": "OPPO K15 Pro",
+      "key": "k15pro",
+      "sourceId": "zol-oppo",
+      "pid": "2161710",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+      "recordId": "auto-oppo-2161710"
+    },
+    {
+      "name": "OPPO Reno16 Pro",
+      "key": "reno16pro",
+      "sourceId": "zol-oppo",
+      "pid": "2166009",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+      "recordId": "auto-oppo-2166009"
+    },
+    {
+      "name": "vivo S50t",
+      "key": "s50t",
+      "sourceId": "zol-vivo",
+      "pid": "2167621",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+      "recordId": "auto-vivo-2167621"
+    },
+    {
+      "name": "iQOO Z11 Turbo",
+      "key": "z11turbo",
+      "sourceId": "zol-iqoo",
+      "pid": "2153748",
+      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+      "recordId": "auto-iqoo-2153748"
+    }
+  ],
+  "duplicatesSample": [
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2178572",
+      "name": "小米 18 Pro Max",
+      "key": "18promax",
+      "reason": "existing_in_db",
+      "existingId": "apple-18pm"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2185513",
+      "name": "小米 18",
+      "key": "18",
+      "reason": "existing_in_db",
+      "existingId": "xia-18"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2178429",
+      "name": "小米 18 Pro",
+      "key": "18pro",
+      "reason": "existing_in_db",
+      "existingId": "apple-18p"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2176528",
+      "name": "小米 18 Fold",
+      "key": "18fold",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-18-fold"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2168622",
+      "name": "小米 17T",
+      "key": "17t",
+      "reason": "existing_in_db",
+      "existingId": "xia-17t"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2168674",
+      "name": "小米 17T Pro",
+      "key": "17tpro",
+      "reason": "existing_in_db",
+      "existingId": "xia-17tp"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2174675",
+      "name": "REDMI K100 Pro Max",
+      "key": "k100promax",
+      "reason": "existing_in_db",
+      "existingId": "red-k100pm"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2181679",
+      "name": "REDMI K100",
+      "key": "k100",
+      "reason": "existing_in_db",
+      "existingId": "red-k100"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2155531",
+      "name": "REDMI Turbo 5 MAX",
+      "key": "turbo5max",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-turbo-5-max"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2173757",
+      "name": "REDMI K100 Pro",
+      "key": "k100pro",
+      "reason": "existing_in_db",
+      "existingId": "red-k100-pro"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2171667",
+      "name": "REDMI Note 17",
+      "key": "note17",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-note-17"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2155768",
+      "name": "REDMI Turbo 5",
+      "key": "turbo5",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-turbo-5"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2162942",
+      "name": "REDMI K90 Max",
+      "key": "k90max",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-k90-max"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2175583",
+      "name": "REDMI M100",
+      "key": "m100",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-m100"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2163139",
+      "name": "REDMI R70m 5G",
+      "key": "r70m5g",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-r70m-5g"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2178348",
+      "name": "荣耀 Magic9 Pro Max",
+      "key": "magic9promax",
+      "reason": "existing_in_db",
+      "existingId": "honor-magic9pm"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2182869",
+      "name": "荣耀 700",
+      "key": "700",
+      "reason": "existing_in_db",
+      "existingId": "honor-700"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2178347",
+      "name": "荣耀 Magic9",
+      "key": "magic9",
+      "reason": "existing_in_db",
+      "existingId": "honor-magic9"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2170102",
+      "name": "荣耀 X80 Pro Max",
+      "key": "x80promax",
+      "reason": "existing_in_db",
+      "existingId": "honor-x80-pro-max"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2182872",
+      "name": "荣耀 700 Pro",
+      "key": "700pro",
+      "reason": "existing_in_db",
+      "existingId": "honor-700-pro"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2181347",
+      "name": "荣耀 WIN RT2",
+      "key": "winrt2",
+      "reason": "existing_in_db",
+      "existingId": "honor-win-rt2"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2152522",
+      "name": "荣耀 Power2",
+      "key": "power2",
+      "reason": "existing_in_db",
+      "existingId": "honor-power2"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2158917",
+      "name": "荣耀 Magic V6",
+      "key": "magicv6",
+      "reason": "existing_in_db",
+      "existingId": "honor-v6"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2178512",
+      "name": "荣耀 Magic9 超能版",
+      "key": "magic9超能版",
+      "reason": "existing_in_db",
+      "existingId": "honor-magic9-ultra"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2180287",
+      "name": "荣耀 WIN2",
+      "key": "win2",
+      "reason": "existing_in_db",
+      "existingId": "honor-win2"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2166092",
+      "name": "荣耀 600 超级版",
+      "key": "600超级版",
+      "reason": "existing_in_db",
+      "existingId": "honor-600-super"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2153746",
+      "name": "荣耀 Magic8 Pro Air",
+      "key": "magic8proair",
+      "reason": "existing_in_db",
+      "existingId": "honor-magic8-pro-air"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2166089",
+      "name": "荣耀 600 Pro",
+      "key": "600pro",
+      "reason": "existing_in_db",
+      "existingId": "honor-600-pro"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2181342",
+      "name": "荣耀 WIN Turbo2",
+      "key": "winturbo2",
+      "reason": "existing_in_db",
+      "existingId": "honor-win-turbo2"
+    },
+    {
+      "sourceId": "zol-honor",
+      "pid": "2182880",
+      "name": "荣耀 700S",
+      "key": "700s",
+      "reason": "existing_in_db",
+      "existingId": "honor-700s"
+    }
+  ],
+  "records": [
+    {
+      "id": "auto-redmi-2170296",
+      "brand": "Xiaomi",
+      "name": "REDMI K90 至尊版",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-redmi-2186214",
+      "brand": "Xiaomi",
+      "name": "REDMI Note 18 Pro Max",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-redmi-2186213",
+      "brand": "Xiaomi",
+      "name": "REDMI Note 18 Pro",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-honor-2183003",
+      "brand": "Honor",
+      "name": "荣耀 X70 Pro Max",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-oppo-2178470",
+      "brand": "OPPO",
+      "name": "OPPO Find X10 E",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-oppo-2161710",
+      "brand": "OPPO",
+      "name": "OPPO K15 Pro",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-oppo-2166009",
+      "brand": "OPPO",
+      "name": "OPPO Reno16 Pro",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-vivo-2167621",
+      "brand": "vivo",
+      "name": "vivo S50t",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    },
+    {
+      "id": "auto-iqoo-2153748",
+      "brand": "iQOO",
+      "name": "iQOO Z11 Turbo",
+      "year": 2026,
+      "auditStatus": "needs_parameter_price_audit",
+      "priceCN": null,
+      "source": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+      "specsGroup": [
+        {
+          "group": "自动发现",
+          "items": [
+            [
+              "状态",
+              "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            ]
+          ]
+        }
+      ],
+      "fieldAuditStatuses": {
+        "屏幕": "unverified_missing_or_insufficient_official_evidence",
+        "处理器": "unverified_missing_or_insufficient_official_evidence",
+        "影像": "unverified_missing_or_insufficient_official_evidence",
+        "电池": "unverified_missing_or_insufficient_official_evidence",
+        "充电": "unverified_missing_or_insufficient_official_evidence",
+        "重量": "unverified_missing_or_insufficient_official_evidence",
+        "容量组合": "unverified_missing_or_insufficient_official_evidence",
+        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
+        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
+      }
+    }
+  ],
+  "errors": [
+    {
+      "phase": "parse",
+      "sourceId": "zol-huawei",
+      "message": "品牌页未找到 2026 年筛选入口（brandId=613）"
+    },
+    {
+      "phase": "parse",
+      "sourceId": "zol-oneplus",
+      "message": "品牌页未找到 2026 年筛选入口（brandId=35579）"
+    },
+    {
+      "phase": "parse",
+      "sourceId": "zol-samsung",
+      "message": "品牌页未找到 2026 年筛选入口（brandId=98）"
+    },
+    {
+      "phase": "parse",
+      "sourceId": "zol-nubia",
+      "message": "品牌页未找到 2026 年筛选入口（brandId=35005）"
+    },
+    {
+      "phase": "parse",
+      "sourceId": "zol-meizu",
+      "message": "品牌页未找到 2026 年筛选入口（brandId=1434）"
+    },
+    {
+      "phase": "parse",
+      "sourceId": "zol-motorola",
+      "message": "品牌页未找到 2026 年筛选入口（brandId=295）"
+    }
+  ],
+  "stateUpdated": false
+}

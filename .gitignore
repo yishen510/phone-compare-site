@@ -52,3 +52,7 @@ p.html
 /*.html
 !/index.html
 !/phone-compare-demo.html
+
+# 新机型自动监测：原始抓取缓存（体积大、可重跑；日志与报告 JSON 仍保留）
+reports/new_model_watch/downloads/
+data/.new_model_watch.lock

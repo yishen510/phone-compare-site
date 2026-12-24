@@ -208865,5 +208865,2341 @@
         "decidedBy": "审计"
       }
     ]
+  },
+  {
+    "id": "auto-redmi-2170296",
+    "brand": "Xiaomi",
+    "name": "REDMI K90 至尊版",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-06",
+    "launchDateDisplay": "2026年06月30日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-redmi）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-redmi（pid 2170296），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2170296.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-redmi-2186214",
+    "brand": "Xiaomi",
+    "name": "REDMI Note 18 Pro Max",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-12",
+    "launchDateDisplay": "2026年12月22日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-redmi）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-redmi（pid 2186214），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186214.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-redmi-2186213",
+    "brand": "Xiaomi",
+    "name": "REDMI Note 18 Pro",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-12",
+    "launchDateDisplay": "2026年12月22日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-redmi）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-redmi（pid 2186213），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2186213.shtml",
+        "evidenceText": "自动监测发现（来源 zol-redmi），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-huawei-2179099",
+    "brand": "Huawei",
+    "name": "HUAWEI Mate 90 Pro Max 典藏版",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-10",
+    "launchDateDisplay": "2026年10月01日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2179099），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-huawei-2167429",
+    "brand": "Huawei",
+    "name": "HUAWEI nova 16 Pro",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-06",
+    "launchDateDisplay": "2026年06月01日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2167429），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167429.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-huawei-2167870",
+    "brand": "Huawei",
+    "name": "HUAWEI nova 16 Ultra",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-06",
+    "launchDateDisplay": "2026年06月01日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2167870），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167870.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-huawei-2161458",
+    "brand": "Huawei",
+    "name": "HUAWEI Mate 80 Pro Max 风驰版",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-03",
+    "launchDateDisplay": "2026年03月23日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2161458），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-huawei-2181465",
+    "brand": "Huawei",
+    "name": "HUAWEI Pura 90 Plus",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-10",
+    "launchDateDisplay": "2026年10月28日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2181465），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2181465.shtml",
+        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-honor-2183003",
+    "brand": "Honor",
+    "name": "荣耀 X70 Pro Max",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "",
+    "launchDateDisplay": "2026 年（自动发现；发布/开售日期待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-honor）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-honor（pid 2183003），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183003.shtml",
+        "evidenceText": "自动监测发现（来源 zol-honor），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-oppo-2178470",
+    "brand": "OPPO",
+    "name": "OPPO Find X10 E",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-09",
+    "launchDateDisplay": "2026年09月22日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-oppo）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-oppo（pid 2178470），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2178470.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-oppo-2161710",
+    "brand": "OPPO",
+    "name": "OPPO K15 Pro",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-04",
+    "launchDateDisplay": "2026年04月01日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-oppo）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-oppo（pid 2161710），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161710.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-oppo-2166009",
+    "brand": "OPPO",
+    "name": "OPPO Reno16 Pro",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-05",
+    "launchDateDisplay": "2026年05月25日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-oppo）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-oppo（pid 2166009），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166009.shtml",
+        "evidenceText": "自动监测发现（来源 zol-oppo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-vivo-2167621",
+    "brand": "vivo",
+    "name": "vivo S50t",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "",
+    "launchDateDisplay": "2026 年（自动发现；发布/开售日期待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-vivo）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-vivo（pid 2167621），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2167621.shtml",
+        "evidenceText": "自动监测发现（来源 zol-vivo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-iqoo-2153748",
+    "brand": "iQOO",
+    "name": "iQOO Z11 Turbo",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-01",
+    "launchDateDisplay": "2026年01月15日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-iqoo）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-iqoo（pid 2153748），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2153748.shtml",
+        "evidenceText": "自动监测发现（来源 zol-iqoo），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-nubia-2165516",
+    "brand": "nubia",
+    "name": "努比亚红魔 11S Pro",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-05",
+    "launchDateDisplay": "2026年05月18日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-nubia）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-nubia（pid 2165516），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2165516.shtml",
+        "evidenceText": "自动监测发现（来源 zol-nubia），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
+  },
+  {
+    "id": "auto-motorola-2166778",
+    "brand": "Motorola",
+    "name": "Moto razr 70 Ultra",
+    "year": 2026,
+    "type": "待分类",
+    "market": "中国大陆正式销售",
+    "display": "待复核（自动发现，尚未人工核验）",
+    "chip": "待复核（自动发现，尚未人工核验）",
+    "camera": "待复核（自动发现，尚未人工核验）",
+    "battery": "待复核（自动发现，尚未人工核验）",
+    "charging": "待复核（自动发现，尚未人工核验）",
+    "weight": "待复核（自动发现，尚未人工核验）",
+    "storage": "待复核（自动发现，尚未人工核验）",
+    "os": "待复核（自动发现，尚未人工核验）",
+    "priceCN": null,
+    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
+    "selling": "自动发现的新机型，待人工核验参数与价格",
+    "bestFor": [],
+    "source": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
+    "verified": false,
+    "launchMonth": "2026-05",
+    "launchDateDisplay": "2026年05月19日（中关村在线参数页；自动发现待核）",
+    "priceType": "price_pending",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-motorola）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
+    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+    "priceSource": "",
+    "priceSourceName": "待核价（自动发现）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "",
+    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
+    "auditStatus": "needs_parameter_price_audit",
+    "auditNotes": [
+      "2026-12-24 自动监测发现：来自 zol-motorola（pid 2166778），仅登记机型身份；参数/价格/日期待人工核验"
+    ],
+    "priceAuditStatus": "pending",
+    "parameterAuditStatus": "pending",
+    "specSource": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
+    "specFieldCount": 0,
+    "specCollectedAt": "2026-12-24",
+    "specs": [
+      {
+        "group": "自动发现",
+        "items": [
+          [
+            "状态",
+            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "处理器",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "影像",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "电池",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "充电",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "重量",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "容量组合",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "待复核",
+        "valueAtAudit": "待复核",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2166778.shtml",
+        "evidenceText": "自动监测发现（来源 zol-motorola），尚未读取官方规格页或权威报道，待人工核验",
+        "note": "自动发现机型：字段未核验，不满足准入条件"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   }
 ]

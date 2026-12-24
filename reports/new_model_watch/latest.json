@@ -1,0 +1,422 @@
+{
+  "runId": "20261224-234840-04bf",
+  "startedAt": "2026-12-24T23:48:40+08:00",
+  "finishedAt": "2026-12-24T23:49:00+08:00",
+  "durationSec": 19.72,
+  "dryRun": false,
+  "status": "ok",
+  "config": "D:\\Codex\\_deploy_phone\\config\\new_model_watch.json",
+  "schedule": {
+    "intervalHours": 24,
+    "cron": "0 9 * * *",
+    "timezone": "Asia/Shanghai",
+    "note": "intervalHours 供 --due 做到期判断；WorkBuddy 自动化任务每日 09:00 触发一次"
+  },
+  "totals": {
+    "sourcesEnabled": 14,
+    "sourcesOk": 14,
+    "sourcesFailed": 0,
+    "fetchedItems": 389,
+    "candidatesNew": 0,
+    "addedRecords": 0,
+    "writtenRecords": 0,
+    "duplicatesSkipped": 121,
+    "errors": 0
+  },
+  "sources": [
+    {
+      "id": "zol-xiaomi",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 23,
+      "candidates": 6,
+      "duplicates": 23,
+      "new": 0,
+      "durationMs": 774
+    },
+    {
+      "id": "zol-redmi",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 47,
+      "candidates": 12,
+      "duplicates": 44,
+      "new": 0,
+      "durationMs": 713,
+      "filtered": 3
+    },
+    {
+      "id": "zol-huawei",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 22,
+      "duplicates": 41,
+      "new": 0,
+      "durationMs": 1380,
+      "filtered": 7
+    },
+    {
+      "id": "zol-honor",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 20,
+      "duplicates": 45,
+      "new": 0,
+      "durationMs": 968,
+      "filtered": 3
+    },
+    {
+      "id": "zol-oppo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 15,
+      "duplicates": 47,
+      "new": 0,
+      "durationMs": 1331,
+      "filtered": 1
+    },
+    {
+      "id": "zol-vivo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 48,
+      "candidates": 16,
+      "duplicates": 48,
+      "new": 0,
+      "durationMs": 5484
+    },
+    {
+      "id": "zol-iqoo",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 38,
+      "candidates": 9,
+      "duplicates": 38,
+      "new": 0,
+      "durationMs": 907
+    },
+    {
+      "id": "zol-oneplus",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 36,
+      "candidates": 7,
+      "duplicates": 36,
+      "new": 0,
+      "durationMs": 674
+    },
+    {
+      "id": "zol-realme",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 5,
+      "candidates": 1,
+      "duplicates": 5,
+      "new": 0,
+      "durationMs": 766
+    },
+    {
+      "id": "zol-samsung",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 2,
+      "candidates": 1,
+      "duplicates": 2,
+      "new": 0,
+      "durationMs": 848
+    },
+    {
+      "id": "zol-nubia",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 12,
+      "candidates": 4,
+      "duplicates": 9,
+      "new": 0,
+      "durationMs": 693,
+      "filtered": 3
+    },
+    {
+      "id": "zol-meizu",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 10,
+      "candidates": 8,
+      "duplicates": 7,
+      "new": 0,
+      "durationMs": 3219,
+      "filteredOld": 3
+    },
+    {
+      "id": "zol-motorola",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 10,
+      "candidates": 2,
+      "duplicates": 6,
+      "new": 0,
+      "durationMs": 919,
+      "filtered": 4
+    },
+    {
+      "id": "zol-apple",
+      "type": "zol_brand_year",
+      "status": "ok",
+      "fetched": 14,
+      "candidates": 1,
+      "duplicates": 10,
+      "new": 0,
+      "durationMs": 953,
+      "filtered": 4
+    }
+  ],
+  "newCandidates": [],
+  "duplicatesSample": [
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2178572",
+      "name": "小米 18 Pro Max",
+      "key": "18promax",
+      "reason": "existing_in_db",
+      "existingId": "apple-18pm"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2185513",
+      "name": "小米 18",
+      "key": "18",
+      "reason": "existing_in_db",
+      "existingId": "xia-18"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2178429",
+      "name": "小米 18 Pro",
+      "key": "18pro",
+      "reason": "existing_in_db",
+      "existingId": "apple-18p"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2176528",
+      "name": "小米 18 Fold",
+      "key": "18fold",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-18-fold"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2168622",
+      "name": "小米 17T",
+      "key": "17t",
+      "reason": "existing_in_db",
+      "existingId": "xia-17t"
+    },
+    {
+      "sourceId": "zol-xiaomi",
+      "pid": "2168674",
+      "name": "小米 17T Pro",
+      "key": "17tpro",
+      "reason": "existing_in_db",
+      "existingId": "xia-17tp"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2174675",
+      "name": "REDMI K100 Pro Max",
+      "key": "k100promax",
+      "reason": "existing_in_db",
+      "existingId": "red-k100pm"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2181679",
+      "name": "REDMI K100",
+      "key": "k100",
+      "reason": "existing_in_db",
+      "existingId": "red-k100"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2155531",
+      "name": "REDMI Turbo 5 MAX",
+      "key": "turbo5max",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-turbo-5-max"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2173757",
+      "name": "REDMI K100 Pro",
+      "key": "k100pro",
+      "reason": "existing_in_db",
+      "existingId": "red-k100-pro"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2170296",
+      "name": "REDMI K90 至尊版",
+      "key": "k90至尊版",
+      "reason": "existing_in_db",
+      "existingId": "auto-redmi-2170296"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2171667",
+      "name": "REDMI Note 17",
+      "key": "note17",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-note-17"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2155768",
+      "name": "REDMI Turbo 5",
+      "key": "turbo5",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-turbo-5"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2162942",
+      "name": "REDMI K90 Max",
+      "key": "k90max",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-k90-max"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2175583",
+      "name": "REDMI M100",
+      "key": "m100",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-m100"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2163139",
+      "name": "REDMI R70m 5G",
+      "key": "r70m5g",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-r70m-5g"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2186214",
+      "name": "REDMI Note 18 Pro Max",
+      "key": "note18promax",
+      "reason": "existing_in_db",
+      "existingId": "auto-redmi-2186214"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2186213",
+      "name": "REDMI Note 18 Pro",
+      "key": "note18pro",
+      "reason": "existing_in_db",
+      "existingId": "auto-redmi-2186213"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2183460",
+      "name": "HUAWEI Mate X8",
+      "key": "matex8",
+      "reason": "existing_in_db",
+      "existingId": "hua-matex8"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179098",
+      "name": "HUAWEI Mate 90 Pro Max",
+      "key": "mate90promax",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90pm"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179096",
+      "name": "HUAWEI Mate 90",
+      "key": "mate90",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179099",
+      "name": "HUAWEI Mate 90 Pro Max 典藏版",
+      "key": "mate90promax典藏版",
+      "reason": "existing_in_db",
+      "existingId": "auto-huawei-2179099"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2183723",
+      "name": "HUAWEI Mate 90 Air",
+      "key": "mate90air",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90air"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2167426",
+      "name": "HUAWEI nova 16",
+      "key": "nova16",
+      "reason": "existing_in_db",
+      "existingId": "hua-nova16"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2160696",
+      "name": "HUAWEI 畅享 90 Pro Max",
+      "key": "畅享90promax",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-90-pro-max"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2181807",
+      "name": "HUAWEI 畅享 100 Pro Max",
+      "key": "畅享100promax",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-100-pro-max"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179100",
+      "name": "HUAWEI Mate 90 RS 非凡大师",
+      "key": "mate90rs非凡大师",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90rs"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2179097",
+      "name": "HUAWEI Mate 90 Pro",
+      "key": "mate90pro",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90p"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2181810",
+      "name": "HUAWEI 畅享 100",
+      "key": "畅享100",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-100"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2167429",
+      "name": "HUAWEI nova 16 Pro",
+      "key": "nova16pro",
+      "reason": "existing_in_db",
+      "existingId": "auto-huawei-2167429"
+    }
+  ],
+  "records": [],
+  "errors": [],
+  "stateUpdated": true
+}
