@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-25T00:55:27+08:00",
+  "lastRunAt": "2026-12-26T01:09:03+08:00",
   "lastSuccessAt": "2026-12-25T00:55:27+08:00",
-  "lastStatus": "ok",
+  "lastStatus": "partial_success",
   "discovered": {
     "redmi|k90至尊版": {
       "recordId": "auto-redmi-2170296",
@@ -174,11 +174,11 @@
     }
   },
   "lastSummary": {
-    "runId": "20261225-005514-9aa3",
+    "runId": "20261226-010817-a2d8",
     "added": 0,
     "written": 0,
     "candidates": 0,
-    "errors": 0,
+    "errors": 5,
     "sources": 14
   }
 }

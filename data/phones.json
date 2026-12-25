@@ -209309,56 +209309,142 @@
     "brand": "Huawei",
     "name": "HUAWEI Mate 90 Pro Max 典藏版",
     "year": 2026,
-    "type": "待分类",
+    "type": "全能旗舰",
     "market": "中国大陆正式销售",
-    "display": "待复核（自动发现，尚未人工核验）",
-    "chip": "待复核（自动发现，尚未人工核验）",
-    "camera": "待复核（自动发现，尚未人工核验）",
-    "battery": "待复核（自动发现，尚未人工核验）",
-    "charging": "待复核（自动发现，尚未人工核验）",
-    "weight": "待复核（自动发现，尚未人工核验）",
-    "storage": "待复核（自动发现，尚未人工核验）",
-    "os": "待复核（自动发现，尚未人工核验）",
-    "priceCN": null,
-    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
-    "selling": "自动发现的新机型，待人工核验参数与价格",
-    "bestFor": [],
-    "source": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
-    "verified": false,
+    "display": "6.9 英寸双层 OLED · 2848 × 1320 · 1-120Hz LTPO",
+    "chip": "麒麟9050 Pro",
+    "camera": "后置 5000 万像素超高动态（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 超大底 2 亿像素长焦（F2.6，OIS，RYYB）+ 第三代红枫原色摄像头；前置 1300 万像素超广角（F2.0，AF）+ 3D 深感摄像头",
+    "battery": "6800mAh（典型值）/ 6615mAh（额定容量）",
+    "charging": "100W 有线超级快充 / 50W 无线超级快充",
+    "weight": "约 235g（典藏版，含电池）",
+    "storage": "16GB+512GB / 16GB+1TB",
+    "os": "HarmonyOS 7.0",
+    "priceCN": 10999,
+    "priceText": "官方首发起售价（16GB+512GB），非当前售价",
+    "selling": "Mate 90 Pro Max 典藏版（麒麟9050 Pro + 16GB RAM + 玄武昆仑玻璃 + 2 亿像素长焦）",
+    "bestFor": [
+      "拍照视频",
+      "日常全能"
+    ],
+    "source": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+    "sourceName": "华为中国官网规格页 + 官方购买指引/发布会页",
+    "verified": true,
     "launchMonth": "2026-10",
-    "launchDateDisplay": "2026年10月01日（中关村在线参数页；自动发现待核）",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2026年10月1日 12:08 开售（官网购买指引）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "16GB+512GB",
+      "16GB+1TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
-    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-    "priceSource": "",
-    "priceSourceName": "待核价（自动发现）",
+    "dataNote": "九字段均来自厂商自有域名：屏幕/处理器/影像/电池/充电/重量/容量组合取自 consumer.huawei.com 机型规格页（变体独立段/独立页原文）；日期与价格取自 consumer.huawei.com 官方购买指引或发布会页。",
+    "announcementSource": "https://consumer.huawei.com/cn/support/content/zh-cn16119533/",
+    "priceSource": "https://consumer.huawei.com/cn/support/content/zh-cn16119533/",
+    "priceSourceName": "华为官方支持·Mate 90 系列购买指引（首发价格表）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "",
-    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "16GB+512GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified",
     "auditNotes": [
-      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2179099），仅登记机型身份；参数/价格/日期待人工核验"
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2179099），仅登记机型身份；参数/价格/日期待人工核验",
+      "2026-12-25 自动发现转人工终审：屏幕/处理器/影像/电池/充电/重量/容量组合七项对照华为官网 Mate 90 Pro Max 规格页「典藏版」独立段（玄武昆仑玻璃、麒麟9050 Pro、16GB RAM、235g 均按典藏版段原文）",
+      "2026-12-25 日期与价格取华为官方支持页《Mate 90 系列购买指引》首发价格表：典藏版 16GB+512GB 10999 元、16GB+1TB 12999 元，正式开售 2026年10月1日12:08",
+      "2026-12-25 九字段全部按官方原文核验（verified_official_page_reviewed），整机终审通过：auditStatus=verified，开放排名与推荐资格。"
     ],
-    "priceAuditStatus": "pending",
-    "parameterAuditStatus": "pending",
-    "specSource": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
-    "specFieldCount": 0,
-    "specCollectedAt": "2026-12-24",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+    "specSourceName": "华为官网规格页（字段审计证据整理）",
+    "specFieldCount": 14,
+    "specCollectedAt": "2026-12-25",
     "specs": [
       {
-        "group": "自动发现",
+        "group": "基本参数",
         "items": [
           [
-            "状态",
-            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            "产品名称",
+            "HUAWEI Mate 90 Pro Max 典藏版"
+          ],
+          [
+            "操作系统",
+            "HarmonyOS 7.0"
+          ],
+          [
+            "首发参考价",
+            "¥10,999（16GB+512GB）"
+          ],
+          [
+            "发布/开售",
+            "2026年10月1日 12:08 开售（官网购买指引）"
+          ]
+        ]
+      },
+      {
+        "group": "屏幕",
+        "items": [
+          [
+            "屏幕",
+            "6.9 英寸双层 OLED · 2848 × 1320 · 1-120Hz LTPO"
+          ],
+          [
+            "屏幕玻璃",
+            "玄武昆仑玻璃"
+          ]
+        ]
+      },
+      {
+        "group": "性能与存储",
+        "items": [
+          [
+            "处理器",
+            "麒麟9050 Pro"
+          ],
+          [
+            "容量组合",
+            "16GB+512GB / 16GB+1TB"
+          ]
+        ]
+      },
+      {
+        "group": "影像",
+        "items": [
+          [
+            "后置摄像头",
+            "5000 万像素超高动态（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 超大底 2 亿像素长焦（F2.6，OIS，RYYB）+ 第三代红枫原色摄像头"
+          ],
+          [
+            "前置摄像头",
+            "1300 万像素超广角（F2.0，AF）+ 3D 深感摄像头"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
+          [
+            "电池",
+            "6800mAh（典型值）/ 6615mAh（额定容量）"
+          ],
+          [
+            "充电",
+            "100W 有线超级快充 / 50W 无线超级快充"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "机身尺寸",
+            "164.5 × 78.7 × 8.15 mm"
+          ],
+          [
+            "重量",
+            "约 235g（典藏版，含电池）"
           ]
         ]
       }
@@ -209366,89 +209452,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "6.9 英寸双层 OLED · 2848 × 1320 · 1-120Hz LTPO",
+        "valueAtAudit": "6.9 英寸双层 OLED · 2848 × 1320 · 1-120Hz LTPO",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+        "evidenceText": "HUAWEI Mate 90 Pro Max 典藏版 尺寸 6.9 英寸 *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 6.9 英寸（实际可视区域略小）。 色彩 10.7 亿色，BT.2020 超广色域 类型 双层 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率 分辨率 FHD+ 2848 × 1320 像素 *该分辨率对应标准矩形，实际屏幕有效像素略少。 玻璃类型 玄武昆仑玻璃 处理器 HUAWEI Mate 90 Pro Max 麒麟9050 Pro 麒麟9050",
+        "note": "已核"
       },
       {
         "field": "处理器",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "麒麟9050 Pro",
+        "valueAtAudit": "麒麟9050 Pro",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+        "evidenceText": "HUAWEI Mate 90 Pro Max 典藏版 麒麟9050 Pro 操作系统 HarmonyOS 7.0 存储 ",
+        "note": "已核"
       },
       {
         "field": "影像",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "后置 5000 万像素超高动态（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 超大底 2 亿像素长焦（F2.6，OIS，RYYB）+ 第三代红枫原色摄像头；前置 1300 万像素超广角（F2.0，AF）+ 3D 深感摄像头",
+        "valueAtAudit": "后置 5000 万像素超高动态（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 超大底 2 亿像素长焦（F2.6，OIS，RYYB）+ 第三代红枫原色摄像头；前置 1300 万像素超广角（F2.0，AF）+ 3D 深感摄像头",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+        "evidenceText": "后置摄像头 后置摄像头 5000 万像素超高动态摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器） 超大底 2 亿长焦摄像头（F2.6 光圈，OIS 光学防抖，长焦微距，RYYB 传感器） 第三代红枫原色摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。 后置摄像头变焦模式 支持 4 倍光学变焦（4 倍变焦为近似值，镜头焦段分别为 24 mm，13 mm，89 mm） 8 倍光学品质……前置摄像头 前置摄像头 1300 万像素超广角摄像头（F2.0 光圈，自动对焦） 3D 深感摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。 前置摄像头照片分辨率 最大可支持 4160 × ",
+        "note": "已核"
       },
       {
         "field": "电池",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "6800mAh（典型值）/ 6615mAh（额定容量）",
+        "valueAtAudit": "6800mAh（典型值）/ 6615mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+        "evidenceText": "电池 6800 mAh（典型值） *电池额定容量为 6615 mAh。 **电池内置不可拆卸。 充电 有线充电 手机支持最大超级快充 100",
+        "note": "已核"
       },
       {
         "field": "充电",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "100W 有线超级快充 / 50W 无线超级快充",
+        "valueAtAudit": "100W 有线超级快充 / 50W 无线超级快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+        "evidenceText": "充电 有线充电 手机支持最大超级快充 100 W（20V/5A），兼容 20V/4.4A 或 11V/6A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充，支持 18 W 有线反向充电。 无线充电 支持 50 W 华为无线超级快充，支持无线反向充电。 *最大支持 100 W 华为有线超级快充，需搭配 100 W 华为超级快充充电套装使用。最大支持 18 W 有线反向充电，支持对通过华为实验室测试的设备进行反向充电。 **最大支持……无线充电 支持 50 W 华为无线超级快充，支持无线反向充电。 *最大支持 100 W 华为有线超级快充，需搭配 100",
+        "note": "已核"
       },
       {
         "field": "重量",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "约 235g（典藏版，含电池）",
+        "valueAtAudit": "约 235g（典藏版，含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+        "evidenceText": "HUAWEI Mate 90 Pro Max 典藏版：约 235 g（含电⁠池） *实际尺寸与重量依配置、制造",
+        "note": "已核"
       },
       {
         "field": "容量组合",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate90-pro-max/specs/",
+        "evidenceText": "HUAWEI Mate 90 Pro Max 典藏版 运行内存（RAM） 16 GB RAM 机身内存（ROM） 512 GB / 1 TB ROM *可使用的内存容量小于此值，因为手机软件占用部分空",
+        "note": "已核（官网规格页典藏版独立存储段：16GB RAM + 512GB/1TB ROM）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "2026年10月1日 12:08 开售（官网购买指引）",
+        "valueAtAudit": "2026年10月1日12:08",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16119533/",
+        "evidenceText": "正式开售时间 首发价格（元） HUAWEI Mate 90 HUAWEI Mate 90 全网通版 12GB+256GB 晶格绿、晶格粉、零度白、曜石黑 2026年10月1日12：08 5999元 HUAWEI Mate 90 HUAWEI Mate 90 全网通版 12GB+512GB 晶格绿、晶格粉、零度白、曜石黑 6999元 HUAWEI Mate 90 HUAWEI Mate 90 全网通版 12GB+1TB 晶格绿、晶格粉、零",
+        "note": "已核（华为官方购买指引）"
       },
       {
         "field": "官方首发起售价",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2179099.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "¥10,999（16GB+512GB）",
+        "valueAtAudit": "¥10,999",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16119533/",
+        "evidenceText": "HUAWEI Mate 90 Pro Max 典藏版 HUAWEI Mate 90 Pro Max 典藏版 全网通版 16GB+512GB 翡冷翠、玫瑰金、晶钻白、曜石黑 10999元 HUAWEI Mate 90 Pro Max 典藏版 HUAWEI Mate 90 Pro Max 典藏版 全网通版 16GB+1TB 翡冷翠、玫瑰金、晶钻白、曜石黑 12999元 HUAWEI Mate 90 Pro Max 典藏版 华为睿影Z10 模块相机套装 HUAWEI Mate 90 Pro Max 典藏版 华为睿影Z10 ｜来源：华为官方购买指引原文",
+        "note": "已核（价格来自厂商官方页面；档位取最小容量组合 16GB+512GB）"
       }
     ],
     "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "auto-huawei-2167429",
@@ -209834,56 +209920,143 @@
     "brand": "Huawei",
     "name": "HUAWEI Mate 80 Pro Max 风驰版",
     "year": 2026,
-    "type": "待分类",
+    "type": "顶级全能旗舰",
     "market": "中国大陆正式销售",
-    "display": "待复核（自动发现，尚未人工核验）",
-    "chip": "待复核（自动发现，尚未人工核验）",
-    "camera": "待复核（自动发现，尚未人工核验）",
-    "battery": "待复核（自动发现，尚未人工核验）",
-    "charging": "待复核（自动发现，尚未人工核验）",
-    "weight": "待复核（自动发现，尚未人工核验）",
-    "storage": "待复核（自动发现，尚未人工核验）",
-    "os": "待复核（自动发现，尚未人工核验）",
-    "priceCN": null,
-    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
-    "selling": "自动发现的新机型，待人工核验参数与价格",
-    "bestFor": [],
-    "source": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
-    "verified": false,
+    "display": "6.9 英寸双层 OLED · 2848 × 1320 · 1-120Hz LTPO",
+    "chip": "麒麟9030 Pro",
+    "camera": "后置 5000 万像素超高动态（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 5000 万像素超聚光微距长焦（F2.1，OIS，RYYB）；前置 1300 万像素超广角（F2.0，AF）+ 3D 深感摄像头",
+    "battery": "6000mAh（典型值）/ 5870mAh（额定容量）",
+    "charging": "100W 有线超级快充 / 80W 无线超级快充",
+    "weight": "约 239g（含电池）",
+    "storage": "16GB+512GB / 16GB+1TB",
+    "os": "HarmonyOS 6.0",
+    "priceCN": 9499,
+    "priceText": "官方首发起售价（16GB+512GB），非当前售价",
+    "selling": "Mate 80 Pro Max 风驰版（麒麟9030 Pro + 16GB RAM + 100W/80W + 6000mAh）",
+    "bestFor": [
+      "拍照视频",
+      "大屏办公",
+      "日常全能"
+    ],
+    "source": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+    "sourceName": "华为中国官网规格页 + 官方购买指引/发布会页",
+    "verified": true,
     "launchMonth": "2026-03",
-    "launchDateDisplay": "2026年03月23日（中关村在线参数页；自动发现待核）",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2026年3月23日（官网发布会页 releaseDate）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "16GB+512GB",
+      "16GB+1TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "2026-12-24 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
-    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-    "priceSource": "",
-    "priceSourceName": "待核价（自动发现）",
+    "dataNote": "九字段均来自厂商自有域名：屏幕/处理器/影像/电池/充电/重量/容量组合取自 consumer.huawei.com 机型规格页（变体独立段/独立页原文）；日期与价格取自 consumer.huawei.com 官方购买指引或发布会页。",
+    "announcementSource": "https://consumer.huawei.com/cn/press/events/2026/huawei-all-scenario-new-product-spring-launch-event/",
+    "priceSource": "https://consumer.huawei.com/cn/press/events/2026/huawei-all-scenario-new-product-spring-launch-event/",
+    "priceSourceName": "华为官网春季发布会页面（产品卡标价）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "",
-    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "16GB+512GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified",
     "auditNotes": [
-      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2161458），仅登记机型身份；参数/价格/日期待人工核验"
+      "2026-12-24 自动监测发现：来自 zol-huawei（pid 2161458），仅登记机型身份；参数/价格/日期待人工核验",
+      "2026-12-25 自动发现转人工终审：屏幕/处理器/影像/电池/充电/重量/容量组合七项对照华为官网 Mate 80 Pro Max 风驰版独立规格页（麒麟9030 Pro、三摄 50MP 主摄+40MP 超广角+50MP 微距长焦、6000mAh、16GB+512GB/1TB）",
+      "2026-12-25 日期与价格取华为官网 2026 春季全场景新品发布会页：releaseDate=2026.03.23，产品卡 HUAWEI Mate 80 Pro Max 风驰版 price=9499（16GB+512GB）",
+      "2026-12-25 九字段全部按官方原文核验（verified_official_page_reviewed），整机终审通过：auditStatus=verified，开放排名与推荐资格。"
     ],
-    "priceAuditStatus": "pending",
-    "parameterAuditStatus": "pending",
-    "specSource": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
-    "specFieldCount": 0,
-    "specCollectedAt": "2026-12-24",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+    "specSourceName": "华为官网规格页（字段审计证据整理）",
+    "specFieldCount": 14,
+    "specCollectedAt": "2026-12-25",
     "specs": [
       {
-        "group": "自动发现",
+        "group": "基本参数",
         "items": [
           [
-            "状态",
-            "待人工核验（2026-12-24 自动监测发现，参数尚未抓取）"
+            "产品名称",
+            "HUAWEI Mate 80 Pro Max 风驰版"
+          ],
+          [
+            "操作系统",
+            "HarmonyOS 6.0"
+          ],
+          [
+            "首发参考价",
+            "¥9,499（16GB+512GB）"
+          ],
+          [
+            "发布/开售",
+            "2026年3月23日（官网发布会页 releaseDate）"
+          ]
+        ]
+      },
+      {
+        "group": "屏幕",
+        "items": [
+          [
+            "屏幕",
+            "6.9 英寸双层 OLED · 2848 × 1320 · 1-120Hz LTPO"
+          ],
+          [
+            "屏幕玻璃",
+            "第二代昆仑玻璃"
+          ]
+        ]
+      },
+      {
+        "group": "性能与存储",
+        "items": [
+          [
+            "处理器",
+            "麒麟9030 Pro"
+          ],
+          [
+            "容量组合",
+            "16GB+512GB / 16GB+1TB"
+          ]
+        ]
+      },
+      {
+        "group": "影像",
+        "items": [
+          [
+            "后置摄像头",
+            "5000 万像素超高动态（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 5000 万像素超聚光微距长焦（F2.1，OIS，RYYB）"
+          ],
+          [
+            "前置摄像头",
+            "1300 万像素超广角（F2.0，AF）+ 3D 深感摄像头"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
+          [
+            "电池",
+            "6000mAh（典型值）/ 5870mAh（额定容量）"
+          ],
+          [
+            "充电",
+            "100W 有线超级快充 / 80W 无线超级快充"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "机身尺寸",
+            "164.4 × 79 × 8.25 mm"
+          ],
+          [
+            "重量",
+            "约 239g（含电池）"
           ]
         ]
       }
@@ -209891,89 +210064,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "6.9 英寸双层 OLED · 2848 × 1320 · 1-120Hz LTPO",
+        "valueAtAudit": "6.9 英寸双层 OLED · 2848 × 1320 · 1-120Hz LTPO",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+        "evidenceText": "屏幕 屏幕尺寸 6.9 英寸 *显示屏采用圆角设计，按照标准矩形测量时，屏幕的对角线长度是 6.9 英寸（实际可视区域略小）。 屏幕色彩 10.7 亿色，P3 广色域 屏幕类型 双层 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，300 Hz 触控采样率 分辨率 FHD+ 2848 × 1320 像素 *该分辨率对应标准矩形，实际屏幕有效像素略少。 玻璃类型 第二代昆仑玻璃 处理器 麒麟9030 Pro 操作系统 HarmonyOS 6.0 存储 运行内存（RAM） 16 GB RAM *可使用的内存容量小",
+        "note": "已核"
       },
       {
         "field": "处理器",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "麒麟9030 Pro",
+        "valueAtAudit": "麒麟9030 Pro",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+        "evidenceText": "处理器 麒麟9030 Pro 操作系统 HarmonyOS 6.0 存储 运行内存（RAM） 16 GB RA",
+        "note": "已核"
       },
       {
         "field": "影像",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "后置 5000 万像素超高动态（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 5000 万像素超聚光微距长焦（F2.1，OIS，RYYB）；前置 1300 万像素超广角（F2.0，AF）+ 3D 深感摄像头",
+        "valueAtAudit": "后置 5000 万像素超高动态（F1.4-F4.0，OIS，RYYB）+ 4000 万像素超广角（F2.2，RYYB）+ 5000 万像素超聚光微距长焦（F2.1，OIS，RYYB）；前置 1300 万像素超广角（F2.0，AF）+ 3D 深感摄像头",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+        "evidenceText": "后置摄像头 后置摄像头 5000 万像素超高动态摄像头（F1.4-F4.0 光圈，OIS 光学防抖，RYYB 传感器） 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器） 5000 万像素超聚光微距长焦摄像头（F2.1 光圈，OIS 光学防抖，RYYB 传感器） *不同拍照模式的照片像素可能有差异，请以实际为准。 后置摄像头变焦模式 支持 4 倍光学变焦(4 倍变焦为近似值，镜头焦段分别为 24 mm，13 mm，90.5 mm）、100 倍……前置摄像头 前置摄像头 1300 万像素超广角摄像头（F2.0 光圈，自动对焦） 3D 深感摄像头 *不同拍照模式的照片像素可能有差异，请以实际为准。 前置摄像头照片分辨率 最大可支持 4160 × ",
+        "note": "已核"
       },
       {
         "field": "电池",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "6000mAh（典型值）/ 5870mAh（额定容量）",
+        "valueAtAudit": "6000mAh（典型值）/ 5870mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+        "evidenceText": "电池 6000 mAh（典型值） *电池额定容量为 5870 mAh。 **电池内置不可拆卸。 充电 有线充电 手机支持最大超级快充 100",
+        "note": "已核"
       },
       {
         "field": "充电",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "100W 有线超级快充 / 80W 无线超级快充",
+        "valueAtAudit": "100W 有线超级快充 / 80W 无线超级快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+        "evidenceText": "充电 有线充电 手机支持最大超级快充 100 W (20V/5A)，兼容 20V/4.4A 或 11V/6A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9V/2A 快充，支持 18 W 有线反向充电。 无线充电 支持 80 W 华为无线超级快充，支持无线反向充电。 *最大支持 100 W 华为有线超级快充，需搭配 100 W 华为超级快充充电套装使用。最大支持 18 W 有线反向充电，支持对通过华为实验室测试的设备进行反……无线充电 支持 80 W 华为无线超级快充，支持无线反向充电。 *最大支持 100 W 华为有线超级",
+        "note": "已核"
       },
       {
         "field": "重量",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "约 239g（含电池）",
+        "valueAtAudit": "约 239g（含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+        "evidenceText": "重量 约 239 g（含电池） *实际尺寸与重量依配置、制造工艺、测量方法的不同可能有所差",
+        "note": "已核"
       },
       {
         "field": "容量组合",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate80-pro-max-fengchiban/specs/",
+        "evidenceText": "存储 运行内存（RAM） 16 GB RAM *可使用的内存容量小于此值，因为手机软件占用部分空间。 机身内存（ROM） 512 GB / 1 TB ROM *可使用的内存容量小于此值，因为手机软件占用部分空间。 **不支持存储卡扩展。 后置摄像头 后置摄像头 5000 万像素超高动态摄像头（F1.4-F4.0 光圈，OIS 光",
+        "note": "已核（官网规格页存储段同时列出 RAM 16GB 与 ROM 512GB/1TB）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "2026年3月23日（官网发布会页 releaseDate）",
+        "valueAtAudit": "2026.03.23",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/press/events/2026/huawei-all-scenario-new-product-spring-launch-event/",
+        "evidenceText": "\"releaseDate\":\"2026.03.23\",\"additionalLi",
+        "note": "已核（华为官方发布会页）"
       },
       {
         "field": "官方首发起售价",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2161458.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "¥9,499（16GB+512GB）",
+        "valueAtAudit": "¥9,499",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/press/events/2026/huawei-all-scenario-new-product-spring-launch-event/",
+        "evidenceText": "\"marketingName\":\"HUAWEI Mate 80 Pro Max 风驰版\",\"productId\":\"SPCG80004444\",\"price\":\"9499\",\"onePriceDisplay\":false,\"enableEc\":true,\"ec ｜来源：华为官方发布会页原文",
+        "note": "已核（价格来自厂商官方页面；档位取最小容量组合 16GB+512GB）"
       }
     ],
     "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "auto-huawei-2181465",
@@ -211673,56 +211846,144 @@
     "brand": "Huawei",
     "name": "HUAWEI Mate X8 典藏版",
     "year": 2026,
-    "type": "待分类",
+    "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "待复核（自动发现，尚未人工核验）",
-    "chip": "待复核（自动发现，尚未人工核验）",
-    "camera": "待复核（自动发现，尚未人工核验）",
-    "battery": "待复核（自动发现，尚未人工核验）",
-    "charging": "待复核（自动发现，尚未人工核验）",
-    "weight": "待复核（自动发现，尚未人工核验）",
-    "storage": "待复核（自动发现，尚未人工核验）",
-    "os": "待复核（自动发现，尚未人工核验）",
-    "priceCN": null,
-    "priceText": "待核价（自动发现新机型，尚未核验官方首发起售价）",
-    "selling": "自动发现的新机型，待人工核验参数与价格",
-    "bestFor": [],
-    "source": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-    "sourceName": "中关村在线品牌年款列表（自动发现；待人工核验）",
-    "verified": false,
+    "display": "内屏 8.2 英寸 2424×2340 / 外屏 6.54 英寸 2444×1132 · 双 1-120Hz LTPO",
+    "chip": "麒麟9050 Pro",
+    "camera": "后置 5000 万像素超高动态（F1.49-F4.0 连续可变光圈，OIS，RYYB，1/1.28\"）+ 4000 万像素超广角（F2.2，RYYB）+ 5000 万像素潜望长焦（F2.2，OIS，RYYB）+ 第三代红枫原色摄像头；前置 800 万像素超广角（F2.4，内外屏）",
+    "battery": "6200mAh（典型值）/ 6025mAh（额定容量）",
+    "charging": "66W 有线超级快充 / 50W 无线超级快充",
+    "weight": "约 239g（典藏版，含电池）",
+    "storage": "16GB+512GB / 16GB+1TB / 16GB+2TB",
+    "os": "HarmonyOS 7.0",
+    "priceCN": 15999,
+    "priceText": "官方首发起售价（16GB+512GB），非当前售价",
+    "selling": "Mate X8 典藏版（麒麟9050 Pro + 16GB RAM + 玄武昆仑外屏 + 1/1.28\" 主摄）",
+    "bestFor": [
+      "大屏办公",
+      "拍照视频",
+      "日常全能"
+    ],
+    "source": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+    "sourceName": "华为中国官网规格页 + 官方购买指引/发布会页",
+    "verified": true,
     "launchMonth": "2026-11",
-    "launchDateDisplay": "2026年11月24日（中关村在线参数页；自动发现待核）",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2026年11月24日发布，12月4日10:08开售（官网购买指引）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "16GB+512GB",
+      "16GB+1TB",
+      "16GB+2TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "2026-12-25 由自动监测脚本 new_model_watch 发现（source=zol-huawei）：仅登记机型身份与候选名称；参数、价格与日期均待人工按官方页/媒体报道核验，不参与排名与推荐。",
-    "announcementSource": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-    "priceSource": "",
-    "priceSourceName": "待核价（自动发现）",
+    "dataNote": "九字段均来自厂商自有域名：屏幕/处理器/影像/电池/充电/重量/容量组合取自 consumer.huawei.com 机型规格页（变体独立段/独立页原文）；日期与价格取自 consumer.huawei.com 官方购买指引或发布会页。",
+    "announcementSource": "https://consumer.huawei.com/cn/support/content/zh-cn16126004/",
+    "priceSource": "https://consumer.huawei.com/cn/support/content/zh-cn16126004/",
+    "priceSourceName": "华为官方支持·Mate X8 购买指引（首发价格表）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "",
-    "quoteTargetStorageReason": "自动发现新机型，容量组合待人工核验；未确定容量组合前不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "16GB+512GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified",
     "auditNotes": [
-      "2026-12-25 自动监测发现：来自 zol-huawei（pid 2183596），仅登记机型身份；参数/价格/日期待人工核验"
+      "2026-12-25 自动监测发现：来自 zol-huawei（pid 2183596），仅登记机型身份；参数/价格/日期待人工核验",
+      "2026-12-25 自动发现转人工终审：屏幕/处理器/影像/电池/充电/重量/容量组合七项对照华为官网 Mate X8 规格页「典藏版」独立段（玄武昆仑外屏、1/1.28\" 主摄、麒麟9050 Pro、16GB RAM、239g 均按典藏版段原文）",
+      "2026-12-25 日期与价格取华为官方支持页《Mate X8 购买指引》首发价格表：典藏版 16GB+512GB 15999 元、16GB+1TB 16999 元、16GB+2TB 20999 元；16GB+512GB/1TB 于 2026年12月4日10:08 开售，16GB+2TB 于 12月20日10:08 开售",
+      "2026-12-25 九字段全部按官方原文核验（verified_official_page_reviewed），整机终审通过：auditStatus=verified，开放排名与推荐资格。"
     ],
-    "priceAuditStatus": "pending",
-    "parameterAuditStatus": "pending",
-    "specSource": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-    "specSourceName": "中关村在线产品页（自动发现，尚未抓取参数）",
-    "specFieldCount": 0,
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+    "specSourceName": "华为官网规格页（字段审计证据整理）",
+    "specFieldCount": 14,
     "specCollectedAt": "2026-12-25",
     "specs": [
       {
-        "group": "自动发现",
+        "group": "基本参数",
         "items": [
           [
-            "状态",
-            "待人工核验（2026-12-25 自动监测发现，参数尚未抓取）"
+            "产品名称",
+            "HUAWEI Mate X8 典藏版"
+          ],
+          [
+            "操作系统",
+            "HarmonyOS 7.0"
+          ],
+          [
+            "首发参考价",
+            "¥15,999（16GB+512GB）"
+          ],
+          [
+            "发布/开售",
+            "2026年11月24日发布，12月4日10:08开售（官网购买指引）"
+          ]
+        ]
+      },
+      {
+        "group": "屏幕",
+        "items": [
+          [
+            "屏幕",
+            "内屏 8.2 英寸 2424×2340 / 外屏 6.54 英寸 2444×1132 · 双 1-120Hz LTPO"
+          ],
+          [
+            "屏幕玻璃",
+            "外屏玄武昆仑玻璃 / 内屏可折叠柔性屏 UTG"
+          ]
+        ]
+      },
+      {
+        "group": "性能与存储",
+        "items": [
+          [
+            "处理器",
+            "麒麟9050 Pro"
+          ],
+          [
+            "容量组合",
+            "16GB+512GB / 16GB+1TB / 16GB+2TB"
+          ]
+        ]
+      },
+      {
+        "group": "影像",
+        "items": [
+          [
+            "后置摄像头",
+            "5000 万像素超高动态（F1.49-F4.0 连续可变光圈，OIS，RYYB，1/1.28\"）+ 4000 万像素超广角（F2.2，RYYB）+ 5000 万像素潜望长焦（F2.2，OIS，RYYB）+ 第三代红枫原色摄像头"
+          ],
+          [
+            "前置摄像头",
+            "800 万像素超广角（F2.4，内外屏）"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
+          [
+            "电池",
+            "6200mAh（典型值）/ 6025mAh（额定容量）"
+          ],
+          [
+            "充电",
+            "66W 有线超级快充 / 50W 无线超级快充"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "机身尺寸",
+            "折叠态 156.9 × 77.3 × 8.95 mm；展开态 156.9 × 152 × 4.2 mm"
+          ],
+          [
+            "重量",
+            "约 239g（典藏版，含电池）"
           ]
         ]
       }
@@ -211730,89 +211991,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "内屏 8.2 英寸 2424×2340 / 外屏 6.54 英寸 2444×1132 · 双 1-120Hz LTPO",
+        "valueAtAudit": "内屏 8.2 英寸 2424×2340 / 外屏 6.54 英寸 2444×1132 · 双 1-120Hz LTPO",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+        "evidenceText": "HUAWEI Mate X8 典藏版 屏幕尺寸 内屏：8.2 英寸 外屏：6.54 英寸 *显示屏采用圆角设计，按照标准矩形测量时，展开态时屏幕的对角线长度是 8.2 英寸（实际可视区域略小）；折叠态时屏幕的对角线长度是 6.54 英寸（实际可视区域略小）。 屏幕色彩 外屏：10.7 亿色，P3 广色域 内屏：10.7 亿色，P3 广色域 屏幕类型 内屏：可折叠柔性 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，最高 240 Hz 触控采样率 外屏：3D 四曲 双层 OLED，支持 1-120 Hz LTPO 自适应刷新率，1440 Hz 高频 PWM 调光，最高 300 Hz 触控采样率 分辨率 内屏：2424 × 2340 像素 外屏：2444 × 1132 像素 *该分辨率对应标准矩形，实际屏幕有效像素略少。 PPI 外屏：412 内屏：412 玻璃类型 外屏：玄武昆仑玻璃 内屏：可折叠柔性屏，UTG HUAWEI Mate X8 屏幕尺寸 内屏：8.2 英寸 外屏：6.5",
+        "note": "已核"
       },
       {
         "field": "处理器",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "麒麟9050 Pro",
+        "valueAtAudit": "麒麟9050 Pro",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+        "evidenceText": "处理器 麒麟9050 Pro 操作系统 HarmonyOS 7.0 存储 HUAWEI Mate X",
+        "note": "已核"
       },
       {
         "field": "影像",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "后置 5000 万像素超高动态（F1.49-F4.0 连续可变光圈，OIS，RYYB，1/1.28\"）+ 4000 万像素超广角（F2.2，RYYB）+ 5000 万像素潜望长焦（F2.2，OIS，RYYB）+ 第三代红枫原色摄像头；前置 800 万像素超广角（F2.4，内外屏）",
+        "valueAtAudit": "后置 5000 万像素超高动态（F1.49-F4.0 连续可变光圈，OIS，RYYB，1/1.28\"）+ 4000 万像素超广角（F2.2，RYYB）+ 5000 万像素潜望长焦（F2.2，OIS，RYYB）+ 第三代红枫原色摄像头；前置 800 万像素超广角（F2.4，内外屏）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+        "evidenceText": "HUAWEI Mate X8 典藏版 后置摄像头 5000 万像素超高动态范围摄像头（F1.49-F4.0 连续可变光圈，OIS 光学防抖，RYYB 传感器，1/1.28\"） 4000 万像素超广角摄像头（F2.2 光圈，RYYB 传感器） 5000 万像素超大光圈潜望式长焦摄像头（F2.2 光圈，RYYB，OIS 光学防抖） 第三代红枫原色摄像头 *不同模式的照片和视频像素可能有差异，请以实际为准。 后置摄像头变焦模式 支持 3.5 倍光学变焦（3.5 倍变焦为近似值，镜头焦段分别为 23 mm，13 mm，81 mm）、支持 7 倍光学品质变焦、100 倍数字变焦 后置摄像头对焦方式 自动……外屏：800 万像素超广角摄像头（F2.4 光圈） 内屏：800 万像素超广角摄像头（F2.4 光圈） *不同模式的照片和视频像素可能有差异，请以实际为准。 前置摄像头照",
+        "note": "已核"
       },
       {
         "field": "电池",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "6200mAh（典型值）/ 6025mAh（额定容量）",
+        "valueAtAudit": "6200mAh（典型值）/ 6025mAh（额定容量）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+        "evidenceText": "电池 6200 mAh（典型值） *电池额定容量为 6025 mAh。 **电池内置不可拆卸。 充电 无线充电 最大支持 50 W 华为无线",
+        "note": "已核"
       },
       {
         "field": "充电",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "66W 有线超级快充 / 50W 无线超级快充",
+        "valueAtAudit": "66W 有线超级快充 / 50W 无线超级快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+        "evidenceText": "充电 无线充电 最大支持 50 W 华为无线超级快充，支持无线反向充电 *最大支持 50 W 华为无线超级快充，需单独购……有线充电 支持最大超级快充 66 W（11V/6A），兼容 20V/3.25A 或 10V/4A 或 10V/2.25A 或 4.5V/5A 或 5V/4.5A 超级快充，兼容 9",
+        "note": "已核"
       },
       {
         "field": "重量",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "约 239g（典藏版，含电池）",
+        "valueAtAudit": "约 239g（典藏版，含电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+        "evidenceText": "重量 约 239 克（含电池） *实际重量依配置、制造工艺、测量方法的不同可能有所差异，上",
+        "note": "已核"
       },
       {
         "field": "容量组合",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "16GB+512GB / 16GB+1TB / 16GB+2TB",
+        "valueAtAudit": "16GB+512GB / 16GB+1TB / 16GB+2TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/phones/mate-x8/specs/",
+        "evidenceText": "存储 HUAWEI Mate X8 典藏版 16 GB RAM + 512 GB / 1 TB / 2 TB ROM HUAWEI Mate X8 12 GB RAM + 256 ",
+        "note": "已核（官网规格页典藏版独立存储段：16GB RAM + 512GB/1TB/2TB ROM）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "2026年11月24日发布，12月4日10:08开售（官网购买指引）",
+        "valueAtAudit": "2026/11/24 14:30 / 2026/12/04 10:08",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16126004/",
+        "evidenceText": "HUAWEI Mate X8 典藏版 HUAWEI Mate X8 典藏版 全网通版 16GB+512GB 紫金锦、丹霞锦、青云锦、苍穹黑、雪域白 16GB+512GB 2026/11/16 10:08 2026/11/24 14:30 2026/11/24 18:08 2026/12/04 10:08 15999 HUAWEI Mate X8 典藏版 全网通版 16GB+1TB 紫金锦、丹霞锦、青云锦、苍穹黑、雪域白 16GB+1TB 2026/11/16 10:08 2026/11/24 18:08 2026/",
+        "note": "已核（华为官方购买指引）"
       },
       {
         "field": "官方首发起售价",
-        "value": "待复核",
-        "valueAtAudit": "待复核",
-        "status": "unverified_missing_or_insufficient_official_evidence",
-        "sourceUrl": "https://detail.zol.com.cn/cell_phone/index2183596.shtml",
-        "evidenceText": "自动监测发现（来源 zol-huawei），尚未读取官方规格页或权威报道，待人工核验",
-        "note": "自动发现机型：字段未核验，不满足准入条件"
+        "value": "¥15,999（16GB+512GB）",
+        "valueAtAudit": "¥15,999",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16126004/",
+        "evidenceText": "HUAWEI Mate X8 典藏版 HUAWEI Mate X8 典藏版 全网通版 16GB+512GB 紫金锦、丹霞锦、青云锦、苍穹黑、雪域白 16GB+512GB 2026/11/16 10:08 2026/11/24 14:30 2026/11/24 18:08 2026/12/04 10:08 15999 HUAWEI Mate X8 典藏版 全网通版 16GB+1TB 紫金锦、丹霞锦、青云锦、苍穹黑、雪域白 16GB+1TB 2026/11/16 10:08 2026/11/24 18:08 2026/ ｜来源：华为官方购买指引原文",
+        "note": "已核（价格来自厂商官方页面；档位取最小容量组合 16GB+512GB）"
       }
     ],
     "fieldExemptions": [],
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "auto-huawei-2179281",

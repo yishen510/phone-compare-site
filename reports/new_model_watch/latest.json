@@ -1,10 +1,10 @@
 {
-  "runId": "20261225-005514-9aa3",
-  "startedAt": "2026-12-25T00:55:14+08:00",
-  "finishedAt": "2026-12-25T00:55:27+08:00",
-  "durationSec": 13.055,
+  "runId": "20261226-010817-a2d8",
+  "startedAt": "2026-12-26T01:08:17+08:00",
+  "finishedAt": "2026-12-26T01:09:03+08:00",
+  "durationSec": 46.681,
   "dryRun": false,
-  "status": "ok",
+  "status": "partial_success",
   "config": "D:\\Codex\\_deploy_phone\\config\\new_model_watch.json",
   "schedule": {
     "intervalHours": 24,
@@ -15,26 +15,28 @@
   },
   "totals": {
     "sourcesEnabled": 14,
-    "sourcesOk": 14,
-    "sourcesFailed": 0,
-    "fetchedItems": 436,
+    "sourcesOk": 9,
+    "sourcesFailed": 5,
+    "fetchedItems": 338,
     "candidatesNew": 0,
     "addedRecords": 0,
     "writtenRecords": 0,
-    "duplicatesSkipped": 133,
-    "excludedBundle": 5,
-    "errors": 0
+    "duplicatesSkipped": 99,
+    "excludedBundle": 4,
+    "errors": 5
   },
   "sources": [
     {
       "id": "zol-xiaomi",
       "type": "zol_brand_year",
-      "status": "ok",
-      "fetched": 23,
-      "candidates": 8,
-      "duplicates": 23,
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
       "new": 0,
-      "durationMs": 687
+      "durationMs": 4754,
+      "error": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway",
+      "errorPhase": "fetch"
     },
     {
       "id": "zol-redmi",
@@ -44,18 +46,18 @@
       "candidates": 12,
       "duplicates": 44,
       "new": 0,
-      "durationMs": 610,
+      "durationMs": 1136,
       "filtered": 3
     },
     {
       "id": "zol-huawei",
       "type": "zol_brand_year",
       "status": "ok",
-      "fetched": 70,
+      "fetched": 72,
       "candidates": 24,
-      "duplicates": 61,
+      "duplicates": 63,
       "new": 0,
-      "durationMs": 1097,
+      "durationMs": 1643,
       "filtered": 7,
       "excludedBundle": 2
     },
@@ -67,30 +69,30 @@
       "candidates": 21,
       "duplicates": 65,
       "new": 0,
-      "durationMs": 1282,
+      "durationMs": 1761,
       "filtered": 5
     },
     {
       "id": "zol-oppo",
       "type": "zol_brand_year",
-      "status": "ok",
-      "fetched": 48,
-      "candidates": 17,
-      "duplicates": 46,
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
       "new": 0,
-      "durationMs": 595,
-      "filtered": 1,
-      "excludedBundle": 1
+      "durationMs": 5920,
+      "error": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway",
+      "errorPhase": "fetch"
     },
     {
       "id": "zol-vivo",
       "type": "zol_brand_year",
       "status": "ok",
-      "fetched": 51,
+      "fetched": 53,
       "candidates": 17,
-      "duplicates": 49,
+      "duplicates": 51,
       "new": 0,
-      "durationMs": 918,
+      "durationMs": 2066,
       "excludedBundle": 2
     },
     {
@@ -101,7 +103,7 @@
       "candidates": 9,
       "duplicates": 38,
       "new": 0,
-      "durationMs": 598
+      "durationMs": 1022
     },
     {
       "id": "zol-oneplus",
@@ -111,17 +113,19 @@
       "candidates": 9,
       "duplicates": 36,
       "new": 0,
-      "durationMs": 625
+      "durationMs": 1241
     },
     {
       "id": "zol-realme",
       "type": "zol_brand_year",
-      "status": "ok",
-      "fetched": 5,
-      "candidates": 1,
-      "duplicates": 5,
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
       "new": 0,
-      "durationMs": 498
+      "durationMs": 4594,
+      "error": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway",
+      "errorPhase": "fetch"
     },
     {
       "id": "zol-samsung",
@@ -131,18 +135,19 @@
       "candidates": 1,
       "duplicates": 2,
       "new": 0,
-      "durationMs": 551
+      "durationMs": 1009
     },
     {
       "id": "zol-nubia",
       "type": "zol_brand_year",
-      "status": "ok",
-      "fetched": 12,
-      "candidates": 4,
-      "duplicates": 9,
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
       "new": 0,
-      "durationMs": 584,
-      "filtered": 3
+      "durationMs": 5226,
+      "error": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway",
+      "errorPhase": "fetch"
     },
     {
       "id": "zol-meizu",
@@ -150,10 +155,10 @@
       "status": "ok",
       "fetched": 10,
       "candidates": 8,
-      "duplicates": 6,
+      "duplicates": 5,
       "new": 0,
-      "durationMs": 3784,
-      "filteredOld": 4
+      "durationMs": 10313,
+      "filteredOld": 5
     },
     {
       "id": "zol-motorola",
@@ -163,19 +168,20 @@
       "candidates": 3,
       "duplicates": 7,
       "new": 0,
-      "durationMs": 556,
+      "durationMs": 1065,
       "filtered": 3
     },
     {
       "id": "zol-apple",
       "type": "zol_brand_year",
-      "status": "ok",
-      "fetched": 14,
-      "candidates": 3,
-      "duplicates": 10,
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
       "new": 0,
-      "durationMs": 577,
-      "filtered": 4
+      "durationMs": 4844,
+      "error": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway",
+      "errorPhase": "fetch"
     }
   ],
   "excludedSample": [
@@ -192,12 +198,6 @@
       "pattern": "防窥屏"
     },
     {
-      "sourceId": "zol-oppo",
-      "pid": "2164066",
-      "name": "OPPO Find X9 Ultra 卫星通信版 哈苏大师套装",
-      "pattern": "套装"
-    },
-    {
       "sourceId": "zol-vivo",
       "pid": "2161771",
       "name": "vivo X300 Ultra 摄影师套装",
@@ -212,70 +212,6 @@
   ],
   "newCandidates": [],
   "duplicatesSample": [
-    {
-      "sourceId": "zol-xiaomi",
-      "pid": "2178572",
-      "name": "小米 18 Pro Max",
-      "key": "xiaomi|18promax",
-      "reason": "existing_in_db",
-      "existingId": "xia-18pm"
-    },
-    {
-      "sourceId": "zol-xiaomi",
-      "pid": "2185513",
-      "name": "小米 18",
-      "key": "xiaomi|18",
-      "reason": "existing_in_db",
-      "existingId": "xia-18"
-    },
-    {
-      "sourceId": "zol-xiaomi",
-      "pid": "2178429",
-      "name": "小米 18 Pro",
-      "key": "xiaomi|18pro",
-      "reason": "existing_in_db",
-      "existingId": "xia-18p"
-    },
-    {
-      "sourceId": "zol-xiaomi",
-      "pid": "2176528",
-      "name": "小米 18 Fold",
-      "key": "xiaomi|18fold",
-      "reason": "existing_in_db",
-      "existingId": "xiaomi-18-fold"
-    },
-    {
-      "sourceId": "zol-xiaomi",
-      "pid": "2168622",
-      "name": "小米 17T",
-      "key": "xiaomi|17t",
-      "reason": "existing_in_db",
-      "existingId": "xia-17t"
-    },
-    {
-      "sourceId": "zol-xiaomi",
-      "pid": "2168674",
-      "name": "小米 17T Pro",
-      "key": "xiaomi|17tpro",
-      "reason": "existing_in_db",
-      "existingId": "xia-17tp"
-    },
-    {
-      "sourceId": "zol-xiaomi",
-      "pid": "2178750",
-      "name": "小米 18 Pro 特别版",
-      "key": "xiaomi|18pro特别版",
-      "reason": "existing_in_db",
-      "existingId": "auto-xiaomi-2178750"
-    },
-    {
-      "sourceId": "zol-xiaomi",
-      "pid": "2177243",
-      "name": "小米 18 Fold 陶瓷特别版",
-      "key": "xiaomi|18fold陶瓷特别版",
-      "reason": "existing_in_db",
-      "existingId": "auto-xiaomi-2177243"
-    },
     {
       "sourceId": "zol-redmi",
       "pid": "2174675",
@@ -350,6 +286,14 @@
     },
     {
       "sourceId": "zol-redmi",
+      "pid": "2186213",
+      "name": "REDMI Note 18 Pro",
+      "key": "redmi|note18pro",
+      "reason": "existing_in_db",
+      "existingId": "auto-redmi-2186213"
+    },
+    {
+      "sourceId": "zol-redmi",
       "pid": "2163139",
       "name": "REDMI R70m 5G",
       "key": "redmi|r70m5g",
@@ -363,14 +307,6 @@
       "key": "redmi|note18promax",
       "reason": "existing_in_db",
       "existingId": "auto-redmi-2186214"
-    },
-    {
-      "sourceId": "zol-redmi",
-      "pid": "2186213",
-      "name": "REDMI Note 18 Pro",
-      "key": "redmi|note18pro",
-      "reason": "existing_in_db",
-      "existingId": "auto-redmi-2186213"
     },
     {
       "sourceId": "zol-huawei",
@@ -406,19 +342,19 @@
     },
     {
       "sourceId": "zol-huawei",
-      "pid": "2183723",
-      "name": "HUAWEI Mate 90 Air",
-      "key": "huawei|mate90air",
-      "reason": "existing_in_db",
-      "existingId": "hua-mate90air"
-    },
-    {
-      "sourceId": "zol-huawei",
       "pid": "2167426",
       "name": "HUAWEI nova 16",
       "key": "huawei|nova16",
       "reason": "existing_in_db",
       "existingId": "hua-nova16"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2183723",
+      "name": "HUAWEI Mate 90 Air",
+      "key": "huawei|mate90air",
+      "reason": "existing_in_db",
+      "existingId": "hua-mate90air"
     },
     {
       "sourceId": "zol-huawei",
@@ -446,14 +382,104 @@
     },
     {
       "sourceId": "zol-huawei",
+      "pid": "2181810",
+      "name": "HUAWEI 畅享 100",
+      "key": "huawei|畅享100",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-100"
+    },
+    {
+      "sourceId": "zol-huawei",
       "pid": "2179097",
       "name": "HUAWEI Mate 90 Pro",
       "key": "huawei|mate90pro",
       "reason": "existing_in_db",
       "existingId": "hua-mate90p"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2167429",
+      "name": "HUAWEI nova 16 Pro",
+      "key": "huawei|nova16pro",
+      "reason": "existing_in_db",
+      "existingId": "auto-huawei-2167429"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2181812",
+      "name": "HUAWEI 畅享 100 Pro",
+      "key": "huawei|畅享100pro",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-100-pro"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2173975",
+      "name": "HUAWEI nova 16 SE",
+      "key": "huawei|nova16se",
+      "reason": "existing_in_db",
+      "existingId": "huawei-nova-16-se"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2162804",
+      "name": "HUAWEI Pura 90 Pro",
+      "key": "huawei|pura90pro",
+      "reason": "existing_in_db",
+      "existingId": "hua-pura90p"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2160695",
+      "name": "HUAWEI 畅享 90 Plus",
+      "key": "huawei|畅享90plus",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-90-plus"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2162800",
+      "name": "HUAWEI Pura 90 Pro Max",
+      "key": "huawei|pura90promax",
+      "reason": "existing_in_db",
+      "existingId": "hua-pura90pm"
+    },
+    {
+      "sourceId": "zol-huawei",
+      "pid": "2161470",
+      "name": "HUAWEI 畅享 90",
+      "key": "huawei|畅享90",
+      "reason": "existing_in_db",
+      "existingId": "huawei-changxiang-90"
     }
   ],
   "records": [],
-  "errors": [],
+  "errors": [
+    {
+      "phase": "fetch",
+      "sourceId": "zol-xiaomi",
+      "message": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway"
+    },
+    {
+      "phase": "fetch",
+      "sourceId": "zol-oppo",
+      "message": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway"
+    },
+    {
+      "phase": "fetch",
+      "sourceId": "zol-realme",
+      "message": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway"
+    },
+    {
+      "phase": "fetch",
+      "sourceId": "zol-nubia",
+      "message": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway"
+    },
+    {
+      "phase": "fetch",
+      "sourceId": "zol-apple",
+      "message": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway"
+    }
+  ],
   "stateUpdated": true
 }
