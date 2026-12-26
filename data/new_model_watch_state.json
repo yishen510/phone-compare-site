@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-26T01:09:03+08:00",
-  "lastSuccessAt": "2026-12-25T00:55:27+08:00",
-  "lastStatus": "partial_success",
+  "lastRunAt": "2026-12-26T20:12:31+08:00",
+  "lastSuccessAt": "2026-12-26T20:12:31+08:00",
+  "lastStatus": "ok",
   "discovered": {
     "redmi|k90至尊版": {
       "recordId": "auto-redmi-2170296",
@@ -171,14 +171,21 @@
       "sourceId": "zol-motorola",
       "pid": "2166714",
       "firstSeenAt": "2026-12-25T00:03:55+08:00"
+    },
+    "oppo|a7ultra": {
+      "recordId": "auto-oppo-2186890",
+      "name": "OPPO A7 Ultra",
+      "sourceId": "zol-oppo",
+      "pid": "2186890",
+      "firstSeenAt": "2026-12-26T20:12:31+08:00"
     }
   },
   "lastSummary": {
-    "runId": "20261226-010817-a2d8",
-    "added": 0,
-    "written": 0,
-    "candidates": 0,
-    "errors": 5,
+    "runId": "20261226-201127-2dcf",
+    "added": 1,
+    "written": 1,
+    "candidates": 1,
+    "errors": 0,
     "sources": 14
   }
 }
