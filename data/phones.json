@@ -77106,42 +77106,50 @@
     "brand": "Xiaomi",
     "name": "REDMI K70至尊版",
     "year": 2024,
-    "type": "全能旗舰",
+    "type": "性能旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.67 英寸 · 144Hz",
-    "chip": "联发科 天玑9300+",
-    "camera": "5000 万像素超清主摄 + 800 万像素超广角 + 200 万像素微距；前置 2000 万像素",
-    "battery": "5500mAh",
-    "charging": "120W 有线",
-    "weight": "212g",
-    "storage": "12GB+256GB / 1TB（后者运存未收录）",
-    "os": "以官方页面为准",
+    "display": "6.67 英寸 AMOLED 直屏 · 2712×1220 · 最高144Hz · 峰值亮度4000nit",
+    "chip": "天玑9300+（台积电第三代4nm，八核最高3.4GHz，Immortalis-G720 MC12）+ 狂暴游戏独显 D1",
+    "camera": "后置 5000 万像素索尼 IMX906 主摄（1/1.56\"，ƒ/1.6，OIS，DAG HDR）+ 800 万像素超广角 + 200 万像素微距；前置 2000 万像素高清人像相机",
+    "battery": "5500mAh（典型值）/ 5380mAh（额定值）",
+    "charging": "120W 有线快充",
+    "weight": "211g（冠军版 212g）",
+    "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
+    "os": "Xiaomi HyperOS",
     "priceCN": 2599,
-    "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
-    "selling": "第三方参数页补录",
+    "priceText": "发布会口径首发价（12GB+256GB 2599元；12GB+512GB 2899元、16GB+512GB 3199元、16GB+1TB 3599元、冠军版 24GB+1TB 3999元），非当前售价；官网参数页不列价格",
+    "selling": "REDMI K70 至尊版（天玑9300+ + 独显D1 + 5500mAh + 120W + 1.5K 144Hz 直屏）",
     "bestFor": [
-      "日常全能"
+      "游戏性能",
+      "续航",
+      "性价比"
     ],
-    "source": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-    "sourceName": "中关村在线参数页（第三方）",
-    "verified": false,
+    "source": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+    "sourceName": "小米官网 Redmi K70 至尊版 参数页",
+    "verified": true,
     "launchMonth": "2024-07",
-    "launchDateDisplay": "2024年7月",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2024年7月19日发布（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "12GB+256GB",
+      "12GB+512GB",
+      "16GB+512GB",
+      "16GB+1TB",
+      "24GB+1TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
-    "announcementSource": null,
-    "priceSource": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-    "priceSourceName": "中关村在线商品页参考价",
+    "dataNote": "2026-12-27 存量未过审转官方终审：硬件 7 项按小米中国官网参数页原文逐条核验（快照落盘），官方参数页不列首发价，价格取发布会/首销媒体一致报道（https://www.163.com/dy/article/J7MOTEL40530WJIN.html、https://wap.zol.com.cn/2082/2081390/index.html），界面按「媒体价」展示；官网参数页不含上市日期，日期按可豁免登记并标注媒体口径。",
+    "announcementSource": "https://www.163.com/dy/article/J7MOTEL40530WJIN.html",
+    "priceSource": "https://www.163.com/dy/article/J7MOTEL40530WJIN.html",
+    "priceSourceName": "齐鲁壹点 / 中关村在线（口径一致：12GB+256GB 2599 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": null,
-    "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-31 修正电池写法：5500 mAh → 5500mAh（统一电池单位写法（数值不变））",
       "由中关村在线参数页补录，第三方来源",
@@ -77149,91 +77157,98 @@
       "整机准入保持关闭",
       "2026-10-20 补录完整参数表：9 组 / 57 项（中关村在线参数页（第三方核验））",
       "2026-10-21 回扫剔除误匹配参数（来源页非手机或型号不符）：【红米Redmi K70至尊版 24GB/1TB/冠军版参数】Redmi Redmi K70至尊版 24GB/1TB/冠",
-      "2026-10-21 自动补录完整参数：9 组 / 57 项（中关村在线，标题比对通过）"
+      "2026-10-21 自动补录完整参数：9 组 / 57 项（中关村在线，标题比对通过）",
+      "2026-12-27 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按小米中国官网参数页原文核验（快照落盘逐片段校验）",
+      "2026-12-27 价格取发布会报道两家口径一致：¥2,599（12GB+256GB），界面标注「媒体价」；档位 verified_press_price",
+      "2026-12-27 官网参数页不含上市/开售日期，日期按可豁免字段登记，展示标注媒体口径（2024年7月19日发布（媒体口径））"
     ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial_secondary_source",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.67 英寸 · 144Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-        "evidenceText": "第三方参数页列出：6.67 英寸 · 144Hz。",
-        "valueAtAudit": "6.67 英寸 · 144Hz",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+        "value": "6.67 英寸 AMOLED 直屏 · 2712×1220 · 最高144Hz · 峰值亮度4000nit",
+        "valueAtAudit": "6.67 英寸 AMOLED 直屏 · 2712×1220 · 最高144Hz · 峰值亮度4000nit",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+        "evidenceText": "尺寸：6.67 英寸；分辨率：2712*1220；显示帧率：最高 144Hz；峰值亮度：4000nit（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "联发科 天玑9300+",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-        "evidenceText": "第三方参数页列出：联发科 天玑9300+。",
-        "valueAtAudit": "联发科 天玑9300+",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "充电",
-        "value": "120W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-        "evidenceText": "第三方参数页列出：120W 有线。",
-        "valueAtAudit": "120W 有线",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "重量",
-        "value": "212g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-        "evidenceText": "第三方参数页列出：212g。",
-        "valueAtAudit": "212g",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "正式发布/开售日期",
-        "value": "2024年07月23日",
-        "valueAtAudit": "2024年07月23日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2024年07月23日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "value": "天玑9300+（台积电第三代4nm，八核最高3.4GHz，Immortalis-G720 MC12）+ 狂暴游戏独显 D1",
+        "valueAtAudit": "天玑9300+（台积电第三代4nm，八核最高3.4GHz，Immortalis-G720 MC12）+ 狂暴游戏独显 D1",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+        "evidenceText": "台积电第三代 4nm 工艺制程；最高主频 3.4GHz；Immortalis-G720 MC12；天玑 9300+ 处理器（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素超清主摄 + 800 万像素超广角 + 200 万像素微距；前置 2000 万像素",
-        "valueAtAudit": "5000 万像素超清主摄 + 800 万像素超广角 + 200 万像素微距；前置 2000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2082/2081390/param.shtml",
-        "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素超清主摄 + 800万像素超广角 + 200万像素微距；前置 2000万像素",
-        "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-      },
-      {
-        "field": "官方首发起售价",
-        "value": 2599,
-        "valueAtAudit": 2599,
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-        "evidenceText": "首发价来源：中关村在线商品页参考价",
-        "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+        "value": "后置 5000 万像素索尼 IMX906 主摄（1/1.56\"，ƒ/1.6，OIS，DAG HDR）+ 800 万像素超广角 + 200 万像素微距；前置 2000 万像素高清人像相机",
+        "valueAtAudit": "后置 5000 万像素索尼 IMX906 主摄（1/1.56\"，ƒ/1.6，OIS，DAG HDR）+ 800 万像素超广角 + 200 万像素微距；前置 2000 万像素高清人像相机",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+        "evidenceText": "索尼主摄：50MP 传感器｜DAG HDR｜OIS 光学防抖｜1/1.56″感光元件；6P 镜头｜f/1.6 光圈；800万像素 超广角镜头；200万像素 微距镜头；前置 2000万 像素高清人像相机（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "5500mAh",
-        "valueAtAudit": "5500mAh",
-        "status": "corrected",
-        "sourceUrl": "https://detail.zol.com.cn/2099/2098425/param.shtml",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 5500 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "value": "5500mAh（典型值）/ 5380mAh（额定值）",
+        "valueAtAudit": "5500mAh（典型值）/ 5380mAh（额定值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+        "evidenceText": "5500mAh（typ）/ 5380mAh（min）（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "充电",
+        "value": "120W 有线快充",
+        "valueAtAudit": "120W 有线快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+        "evidenceText": "120W 有线快充*（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "重量",
+        "value": "211g（冠军版 212g）",
+        "valueAtAudit": "211g（冠军版 212g）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+        "evidenceText": "重量：211g；重量：212g ( K70 至尊冠军版 ）（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+256GB / 1TB（后者运存未收录）",
-        "valueAtAudit": "12GB+256GB / 1TB（后者运存未收录）",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2082/2081390/param.shtml",
-        "evidenceText": "中关村在线参数页：RAM容量 12GB；ROM容量 256GB",
-        "note": "2026-10-31 按参数页的 RAM/ROM 重建容量组合；参数页只列 12GB+256GB 这一版本。原值「1TB>」。原记录写的存储容量与参数表的不是同一版本，两个都保留。"
+        "value": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+        "evidenceText": "内存：12GB / 16GB / 24GB 存储：256GB / 512GB / 1TB；16GB + 1TB 最高可选；24GB + 1TB 最高可选（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2024年7月19日发布（媒体口径）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+        "evidenceText": "厂商官网规格/参数页不含上市/开售日期字段；日期仅见发布会/首销报道。",
+        "note": "官方未列，按可豁免字段处理（展示标注媒体口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥2,599（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥2,599（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://www.163.com/dy/article/J7MOTEL40530WJIN.html",
+        "sourceUrls": [
+          "https://www.163.com/dy/article/J7MOTEL40530WJIN.html",
+          "https://wap.zol.com.cn/2082/2081390/index.html"
+        ],
+        "evidenceText": "齐鲁壹点（网易号）2024-07-22：Redmi K70 至尊版 12GB+256GB 2599元、12GB+512GB 2899元、16GB+512GB 3199元、16GB+1TB 3599元；K70 至尊冠军版 24GB+1TB 3999元；中关村在线参数页可选版本同列 2599 / 2899 / 3199 / 3599 / 3999 元。",
+        "note": "官网参数页不列价格；两家媒体一致报道，界面标注「媒体价」"
       }
     ],
     "specs": [
@@ -77241,98 +77256,20 @@
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年7月19日"
-          ],
-          [
-            "上市日期",
-            "2024年7月23日"
-          ],
-          [
-            "产品型号",
-            "红米 K70至尊版"
-          ],
-          [
-            "使用场景",
-            "游戏手机> ， 拍照手机> ， 智能手机> ， 平板手机> ， 5G手机>"
-          ],
-          [
-            "机身颜色",
-            "墨羽黑,晴雪白,冰璃蓝"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "160.38mm"
-          ],
-          [
-            "宽度",
-            "75.14mm"
-          ],
-          [
-            "厚度",
-            "8.39mm"
-          ],
-          [
-            "重量",
-            "211g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "联发科 天玑9300+ 更多联发科 天玑9300+手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频 3.4GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "lmmortalis-G720 MC12"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "256GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.0>"
+            "产品名称",
+            "REDMI K70至尊版"
           ],
           [
             "操作系统",
             "Xiaomi HyperOS"
           ],
           [
-            "扬声器",
-            "立体声双扬声器"
+            "首发参考价",
+            "¥2,599（12GB+256GB，媒体口径）"
+          ],
+          [
+            "发布/开售",
+            "2024年7月19日发布（媒体口径）"
           ]
         ]
       },
@@ -77340,181 +77277,78 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.67英寸"
-          ],
-          [
-            "分辨率",
-            "2712x1220px"
-          ],
-          [
-            "屏幕刷新率",
-            "144Hz>"
-          ],
-          [
-            "触控采样率",
-            "最高480Hz,瞬时触控采样率:最高:2160Hz"
-          ],
-          [
-            "屏幕色彩",
-            "12bit 色深(687亿色),P3广色域"
-          ],
-          [
-            "其他屏幕参数",
-            "专业原色屏，超动态显示，HDR Vivid，Dolby Vision，帧享超高清，光学屏下指纹，暗光解锁，心率检测，湿手触控 2.0，多屏同色"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "对比度",
-            "5000000:1"
-          ],
-          [
-            "屏幕亮度",
-            "4000nits峰值亮度 全局激发亮度:1600nit"
+            "屏幕",
+            "6.67 英寸 AMOLED 直屏 · 2712×1220 · 最高144Hz · 峰值亮度4000nit"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "四摄像头（前一后三）>"
+            "处理器",
+            "天玑9300+（台积电第三代4nm，八核最高3.4GHz，Immortalis-G720 MC12）+ 狂暴游戏独显 D1"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：超清主摄 后置摄像头2：超广角镜头 后置摄像头3：微距镜头 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：800万像素 后置摄像头3：200万像素 前置摄像头1：2000万像素"
-          ],
-          [
-            "光圈",
-            "F/1.6"
-          ],
-          [
-            "传感器型号",
-            "索尼50MP 传感器"
-          ],
-          [
-            "传感器尺寸",
-            "1/1.56英寸"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "镜头片数",
-            "6P"
-          ],
-          [
-            "后置拍照功能",
-            "EIS 电子防抖，全链路 P3，导演模式，短视频，AI 水印，万物追焦，AI 抓拍，延时摄影胶片水印，萌拍 4.0，人像超清，实时文本提取，文档模式，前后双景，声控拍照，曝光反馈定时连拍，语音字幕，动态照片(livephoto)，AI 相机，身份证影印模式，超级夜景"
-          ],
-          [
-            "后置视频拍摄",
-            "8K 视频拍摄:24/30FPS4K 视频拍摄:24/30/60FPS1080p 视频拍摄:30/60FPS1080p 慢动作视频拍摄:120FPS/240FPS/960FPS 720p 视频拍摄:30FPS 720p 慢动作视频拍摄:120FPS/240FPS/960FPS"
-          ],
-          [
-            "前置拍照功能",
-            "屏幕补光，音量键倒计时拍照，超级夜景，声控拍照，定时连拍，萌拍4.0，短视频，延时摄影语音字幕，动态照片(livephoto)，AI水印，人像美颜，人脸识别，视频美颜，视频标记"
-          ],
-          [
-            "前置视频拍摄",
-            "1080p 视频拍摄:30FPS720p 视频拍摄:30FPS720p 慢动作视频拍摄:120FPS"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB / 16GB+512GB / 16GB+1TB / 24GB+1TB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G> ，2G"
+            "后置摄像头",
+            "5000 万像素索尼 IMX906 主摄（1/1.56\"，ƒ/1.6，OIS，DAG HDR）+ 800 万像素超广角 + 200 万像素微距"
           ],
           [
-            "网络频段",
-            "5G:n1/n3/n5/n7/n8/n28/n66/n38/n40/n41/n48/n77/n78,4G:FDD-LTE:B1/B3/B4/B5/B7/B8/B18/B19/B26/B28/B66 TDD-LTE:B34/B38/B39/B40/B41/B42/B48,3G:WCDMA:B1/B4/B5/B6/B8/B19,2G:GSM:B3/B5/B8;CDMA1X:BC0"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WLAN 协议:Wi-Fi7、Wi-Fi6、Wi-Fi 5、Wi-Fi4 以及 802.11a/b/gWLAN 频率:2.4G Wi-Fil5G Wi-Fi"
-          ],
-          [
-            "定位导航",
-            "北斗:B11+B1C+B2a+B2b，GPS:L1+L5，Galileo: E1+E5a+E5b，GLONASS:G1，QZSS:L1+L5INav，C:L5AGNSS，数据网络定位，Wi-Fi 网络定位，sensor 辅助定位"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.4，支持:AAC/LDAC/LHDC5.0/LC3/ASHA/Auracast"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "前置摄像头",
+            "2000 万像素高清人像相机"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "5500mAh（典型值）/ 5380mAh（额定值）"
           ],
           [
-            "电池容量",
-            "5500mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "120w"
+            "充电",
+            "120W 有线快充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP68"
+            "机身尺寸",
+            "160.38 × 75.14 × 8.39mm"
           ],
           [
-            "感应器",
-            "光学距离传感器，360° 前后双光感，加速度传感器，环境色温传感器，电子罗盘，陀螺仪红外遥控Flicker传感器，X轴线性马达"
-          ],
-          [
-            "视频支持",
-            "MP3，FLAC，AAC,OGG，WAV，AMR，AWBHi-Res Audio 认证，Hi-Res Wireless 认证，杜比全景声 MP4，MKV，AVI，WMV，WEBM，3GP，ASF播放支持 HDR10/10+视频"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 电源适配器 x1 USB Type-C 数据线 x1 手机保护壳 x1 贴膜(已覆在屏幕上) x1 插针 x1 说明书(内含三包凭证) x1"
+            "重量",
+            "211g（冠军版 212g）"
           ]
         ]
       }
     ],
-    "specSource": "https://detail.zol.com.cn/2082/2081390/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 57,
-    "specCollectedAt": "2026-10-21"
+    "specSource": "https://www.mi.com/prod/redmi-k70-ultra/specs",
+    "specSourceName": "小米官网 Redmi K70 至尊版 参数页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-27",
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "小米官网 Redmi K70 至尊版 参数页不含上市/开售日期字段；该机于 2024年7月19日 Redmi K70 至尊版发布会发布，仅见媒体报道，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-27",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "huawei-z14281427336",
@@ -104501,29 +104335,30 @@
     "brand": "Xiaomi",
     "name": "REDMI Note 17",
     "year": 2026,
-    "type": "中端续航",
+    "type": "入门大屏长续航",
     "market": "中国大陆正式销售",
-    "display": "7 英寸 · OLED · 120Hz",
-    "chip": "骁龙4 Gen4",
-    "camera": "5000 万像素高清主摄；前置 800 万像素",
-    "battery": "8000mAh",
-    "charging": "45W 有线",
+    "display": "7 英寸 OLED 直屏 · 2396×1080 · 最高120Hz · 多场景峰值亮度1800nits",
+    "chip": "第四代骁龙4（4nm，八核最高2.3GHz，Adreno GPU）",
+    "camera": "后置 5000 万像素主摄（ƒ/1.8，5P 镜头）+ ƒ/2.0 光圈副摄；前置 800 万像素高清相机",
+    "battery": "8000mAh（典型值）/ 7850mAh（额定值）",
+    "charging": "45W 有线快充 / 22.5W 有线反充",
     "weight": "225g",
     "storage": "6GB+128GB / 8GB+128GB / 8GB+256GB",
     "os": "Xiaomi HyperOS 3",
-    "priceCN": 1199,
-    "priceText": "中关村在线参考报价（非官方首发价，仅供比价参考）；6GB+128GB 版本 1199 元起",
-    "selling": "中端价位机型，参数与参考报价见详情",
+    "priceCN": 1299,
+    "priceText": "发布会口径首发价（6GB+128GB 1299元；8GB+128GB 1399元、8GB+256GB 1599元），非当前售价；官网参数页不列价格",
+    "selling": "REDMI Note 17（7 英寸 OLED 大屏 + 8000mAh + 45W + 第四代骁龙4）",
     "bestFor": [
+      "大屏",
       "续航",
-      "日常全能"
+      "性价比"
     ],
-    "source": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.mi.com/prod/redmi-note-17/specs",
+    "sourceName": "小米官网 REDMI Note 17 参数页",
+    "verified": true,
     "launchMonth": "2026-07",
-    "launchDateDisplay": "2026年07月14日",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2026年7月14日发布（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -104533,139 +104368,48 @@
       "8GB+256GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-    "priceSourceName": "中关村在线商品页参考价",
+    "dataNote": "2026-12-27 存量未过审转官方终审：硬件 7 项按小米中国官网参数页原文逐条核验（快照落盘），官方参数页不列首发价，价格取发布会/首销媒体一致报道（https://www.ithome.com/0/976/714.htm、https://m.zol.com.cn/article/12158602.html），界面按「媒体价」展示；官网参数页不含上市日期，日期按可豁免登记并标注媒体口径。",
+    "announcementSource": "https://www.ithome.com/0/976/714.htm",
+    "priceSource": "https://www.ithome.com/0/976/714.htm",
+    "priceSourceName": "IT之家 / 中关村在线（口径一致：6GB+128GB 1299 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "6GB+128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-29 新增机型：66 项参数（中关村在线，标题比对通过）",
       "2026 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1199~1599 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-27 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按小米中国官网参数页原文核验（快照落盘逐片段校验）",
+      "2026-12-27 价格取发布会报道两家口径一致：¥1,299（6GB+128GB），界面标注「媒体价」；档位 verified_press_price",
+      "2026-12-27 官网参数页不含上市/开售日期，日期按可豁免字段登记，展示标注媒体口径（2026年7月14日发布（媒体口径））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 66,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.mi.com/prod/redmi-note-17/specs",
+    "specSourceName": "小米官网 REDMI Note 17 参数页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-27",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2026年7月14日"
-          ],
-          [
-            "电商报价",
-            "￥1199"
-          ],
-          [
-            "上市日期",
-            "2026年7月14日"
-          ],
-          [
-            "产品型号",
-            "Redmi Note 17"
-          ],
-          [
-            "使用场景",
-            "三防手机> ， 智能手机> ， 4G手机> ， 快充手机> ， 5G手机> ， 3G手机> ， 新品手机> ， 热门手机>"
-          ],
-          [
-            "机身颜色",
-            "黑色，浅水青，流星紫"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "169.7mm"
-          ],
-          [
-            "宽度",
-            "79.14mm"
-          ],
-          [
-            "厚度",
-            "8.26mm"
-          ],
-          [
-            "重量",
-            "225g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙4 Gen4 更多高通 骁龙4 Gen4手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频2.3GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno"
-          ],
-          [
-            "RAM容量",
-            "6GB> 游戏运行良好"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR4X>"
-          ],
-          [
-            "ROM容量",
-            "128GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 2.2>"
-          ],
-          [
-            "存储卡",
-            "MicroSD卡>"
-          ],
-          [
-            "扩展容量",
-            "2TB"
-          ],
-          [
-            "出厂系统内核",
-            "Android 16"
+            "产品名称",
+            "REDMI Note 17"
           ],
           [
             "操作系统",
             "Xiaomi HyperOS 3"
           ],
           [
-            "扬声器",
-            "立体声双扬声器"
+            "首发参考价",
+            "¥1,299（6GB+128GB，媒体口径）"
+          ],
+          [
+            "发布/开售",
+            "2026年7月14日发布（媒体口径）"
           ]
         ]
       },
@@ -104673,193 +104417,60 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "7英寸>"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "2396x1080px"
-          ],
-          [
-            "屏幕材质",
-            "OLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "像素密度",
-            "376ppi"
-          ],
-          [
-            "触控采样率",
-            "240Hz,瞬时触控采样率：最高2160Hz"
-          ],
-          [
-            "屏幕色彩",
-            "8bit 色深（1678万色）,DCI-P3 广色域"
-          ],
-          [
-            "其他屏幕参数",
-            "阳光屏，经典护眼，纸质护眼，节律护眼2.0，湿手触控2.0"
-          ],
-          [
-            "对比度",
-            "5000000:1"
-          ],
-          [
-            "屏幕亮度",
-            "多场景峰值亮度：1800nits"
+            "屏幕",
+            "7 英寸 OLED 直屏 · 2396×1080 · 最高120Hz · 多场景峰值亮度1800nits"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "双摄像头（前一后一）>"
+            "处理器",
+            "第四代骁龙4（4nm，八核最高2.3GHz，Adreno GPU）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：高清主摄 前置摄像头1：高清相机"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 前置摄像头1：800万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.8 前置摄像头1：f/2.0"
-          ],
-          [
-            "镜头片数",
-            "5P"
-          ],
-          [
-            "后置拍照功能",
-            "胶片滤镜｜胶片画框｜人像超清｜文档模式｜声控拍照｜曝光反馈｜定时连拍｜倒计时 语音字幕｜动态照片｜身份证影印模式｜专业｜慢动作｜全景｜延时摄影｜超清"
-          ],
-          [
-            "后置视频拍摄",
-            "1080p 视频拍摄：30FPS 720p 视频拍摄：30FPS 720p 慢动作视频拍摄：120FPS"
-          ],
-          [
-            "前置拍照功能",
-            "补光灯｜动态照片｜美颜｜滤镜｜倒计时｜水印｜声控拍照｜手势拍照｜延时摄影 提词器｜人像｜视频美颜"
-          ],
-          [
-            "前置视频拍摄",
-            "1080P 视频拍摄：30FPS 720P 视频拍摄：30FPS"
+            "容量组合",
+            "6GB+128GB / 8GB+128GB / 8GB+256GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G> ，2G"
+            "后置摄像头",
+            "5000 万像素主摄（ƒ/1.8，5P 镜头）+ ƒ/2.0 光圈副摄"
           ],
           [
-            "5G网络",
-            "移动5G（NR），联通5G（NR），电信5G（NR），广电5G（NR） 更多5G手机＞"
-          ],
-          [
-            "网络频段",
-            "5G：NR FDD：n1/3/5/8/28A NR TDD：n38/40/41/48/77/78,4G：FDD-LTE：1/3/5/8/28A TDD-LTE：34/38/39/40/41/42/48,3G：WCDMA：1/5/8,2G：GSM850/GSM900/GSM1800,支持 4x4 MIMO 天线技术 “HPUE” HORxD"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WLAN 协议：802.11 a/b/g/n/ac，WLAN 频率： 2.4G Wi-Fi | 5G Wi-Fi"
-          ],
-          [
-            "定位导航",
-            "北斗，GPS，GLONASS，Galileo，A-GPS 辅助定位，数据网络定位，Wi-Fi 网络定位"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.1"
-          ],
-          [
-            "NFC",
-            "支持NFC（多功能）>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "前置摄像头",
+            "800 万像素高清相机"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "锂离子聚合物电池,小米金沙江电池"
+            "电池",
+            "8000mAh（典型值）/ 7850mAh（额定值）"
           ],
           [
-            "电池容量",
-            "8000mAh 大电池"
-          ],
-          [
-            "续航时间",
-            "DOU 续航：2.33天,刷短视频：22小时,电话通话：62小时,外放音乐：33.6小时,户外导航：10小时"
-          ],
-          [
-            "有线充电",
-            "45w有线快充，22.5w有线反充"
+            "充电",
+            "45W 有线快充 / 22.5W 有线反充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP65等级"
+            "机身尺寸",
+            "169.70 × 79.14 × 8.26mm"
           ],
           [
-            "感应器",
-            "虚拟距离传感器，前置光感，加速度传感器，电子罗盘，红外遥控"
-          ],
-          [
-            "音频支持",
-            "MP3，FLAC，AAC，OGG，WAV，3Gp，ALAC，APE，WMA"
-          ],
-          [
-            "视频支持",
-            "MP4，MKV，AVI，WEBM，3GP，H.264"
-          ],
-          [
-            "多媒体技术",
-            "Hi-Res Audio 认证"
-          ],
-          [
-            "其他功能",
-            "AI 智能反诈系统"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 电源适配器 x1 USB Type-C 数据线 x1 卡针 x1 手机保护壳 x1 说明书（含三包凭证） x1 屏幕保护膜（出厂贴在手机上） x1"
+            "重量",
+            "225g"
           ]
         ]
       }
@@ -104867,77 +104478,100 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "7 英寸 · OLED · 120Hz",
-        "valueAtAudit": "7 英寸 · OLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 7 英寸 · OLED · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "7 英寸 OLED 直屏 · 2396×1080 · 最高120Hz · 多场景峰值亮度1800nits",
+        "valueAtAudit": "7 英寸 OLED 直屏 · 2396×1080 · 最高120Hz · 多场景峰值亮度1800nits",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-17/specs",
+        "evidenceText": "7″ OLED 护眼屏；类型：OLED 直屏；分辨率：2396 × 1080；显示帧率：最高 120Hz；多场景峰值亮度：1800nits（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙4 Gen4",
-        "valueAtAudit": "骁龙4 Gen4",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙4 Gen4",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "第四代骁龙4（4nm，八核最高2.3GHz，Adreno GPU）",
+        "valueAtAudit": "第四代骁龙4（4nm，八核最高2.3GHz，Adreno GPU）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-17/specs",
+        "evidenceText": "第四代骁龙®4移动平台；工艺制程：4nm 工艺制程；最高主频 2.3GHz；Adreno GPU（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素高清主摄；前置 800 万像素",
-        "valueAtAudit": "5000 万像素高清主摄；前置 800 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素高清主摄；前置 800 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（ƒ/1.8，5P 镜头）+ ƒ/2.0 光圈副摄；前置 800 万像素高清相机",
+        "valueAtAudit": "后置 5000 万像素主摄（ƒ/1.8，5P 镜头）+ ƒ/2.0 光圈副摄；前置 800 万像素高清相机",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-17/specs",
+        "evidenceText": "5000万高清主摄；ƒ/1.8 光圈 | 5P 镜头；ƒ/2.0 光圈；前置 800万高清相机（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "8000mAh",
-        "valueAtAudit": "8000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-        "evidenceText": "参数表/官方页：电池 8000mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "8000mAh（典型值）/ 7850mAh（额定值）",
+        "valueAtAudit": "8000mAh（典型值）/ 7850mAh（额定值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-17/specs",
+        "evidenceText": "8000mAh(typ) / 7850mAh(min)（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "45W 有线",
-        "valueAtAudit": "45W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-        "evidenceText": "参数表/官方页：充电 45W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "45W 有线快充 / 22.5W 有线反充",
+        "valueAtAudit": "45W 有线快充 / 22.5W 有线反充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-17/specs",
+        "evidenceText": "45W 有线快充* 22.5W 有线反充*（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "225g",
         "valueAtAudit": "225g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-        "evidenceText": "参数表/官方页：重量 225g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-17/specs",
+        "evidenceText": "重量：225g（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "6GB+128GB",
-        "valueAtAudit": "6GB+128GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 6GB+128GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6GB+128GB / 8GB+128GB / 8GB+256GB",
+        "valueAtAudit": "6GB+128GB / 8GB+128GB / 8GB+256GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-17/specs",
+        "evidenceText": "8GB+256GB 最高可选；内存：6GB/8GB 存储：128GB/256GB；LPDDR4x 内存 UFS 2.2（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2026年07月14日",
-        "valueAtAudit": "2026年07月14日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2172/2171667/param.shtml",
-        "evidenceText": "发布会/官网信息：2026年07月14日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2026年7月14日发布（媒体口径）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-17/specs",
+        "evidenceText": "厂商官网规格/参数页不含上市/开售日期字段；日期仅见发布会/首销报道。",
+        "note": "官方未列，按可豁免字段处理（展示标注媒体口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥1,299（6GB+128GB，发布会口径）",
+        "valueAtAudit": "¥1,299（6GB+128GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://www.ithome.com/0/976/714.htm",
+        "sourceUrls": [
+          "https://www.ithome.com/0/976/714.htm",
+          "https://m.zol.com.cn/article/12158602.html"
+        ],
+        "evidenceText": "IT之家 2026-07-14：REDMI Note 17 定价 1299 元起——6GB+128GB 1299 元、8GB+128GB 1399 元、8GB+256GB 1599 元；中关村在线：REDMI Note 17 6GB+128GB 售价 1299 元、8GB+128GB 首销价 1399 元、8GB+256GB 首销价 1599 元。",
+        "note": "官网参数页不列价格；两家媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "小米官网 REDMI Note 17 参数页不含上市/开售日期字段；该机于 2026年7月14日 REDMI Note 17 系列发布会发布，仅见媒体报道，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-27",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "xiaomi-note-17-pro",
@@ -188226,29 +187860,30 @@
     "brand": "Xiaomi",
     "name": "REDMI Note 15 Pro",
     "year": 2025,
-    "type": "中端续航",
+    "type": "中端耐用长续航",
     "market": "中国大陆正式销售",
-    "display": "6.83 英寸 · OLED · 120Hz",
-    "chip": "天玑 7400-Ultra",
-    "camera": "5000 万像素索尼大光圈主摄 + 800 万像素超广角；前置 2000 万像素",
-    "battery": "7000mAh",
-    "charging": "45W 有线",
+    "display": "6.83 英寸 OLED 直屏 · 2772×1280 · 最高120Hz · 峰值亮度3200nits",
+    "chip": "天玑7400-Ultra（台积电4nm，八核最高2.6GHz，Mali-G615 MC2）",
+    "camera": "后置 5000 万像素索尼 LYT-600 主摄（1/1.95\"，ƒ/1.5，OIS）+ 800 万像素超广角（112°）；前置 2000 万像素高清人像前摄",
+    "battery": "7000mAh（典型值）/ 6880mAh（额定值）",
+    "charging": "45W 有线快充 / 22.5W 有线反充",
     "weight": "210.6g",
     "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB",
-    "os": "Android 15 / Xiaomi HyperOS 2",
-    "priceCN": 1349,
-    "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
-    "selling": "7000mAh 电池 + 天玑 7400-Ultra，6.83 英寸 OLED",
+    "os": "Xiaomi HyperOS 2",
+    "priceCN": 1399,
+    "priceText": "发布会口径首发价（8GB+256GB 首发 1399元，定价 1499元；12GB+256GB 首发 1599元、12GB+512GB 首发 1799元），非当前售价；官网参数页不列价格",
+    "selling": "REDMI Note 15 Pro（天玑7400-Ultra + 7000mAh + 45W + 6.83″1.5K 屏 + IP68）",
     "bestFor": [
       "续航",
+      "耐用防护",
       "性价比"
     ],
-    "source": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+    "sourceName": "小米官网 REDMI Note 15 Pro 参数页",
+    "verified": true,
     "launchMonth": "2025-08",
-    "launchDateDisplay": "2025年08月21日",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2025年8月21日发布（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -188258,137 +187893,46 @@
       "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-    "announcementSource": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2139/2139079/",
-    "priceSourceName": "中关村在线商品页（站内参考报价）",
+    "dataNote": "2026-12-27 存量未过审转官方终审：硬件 7 项按小米中国官网参数页原文逐条核验（快照落盘），官方参数页不列首发价，价格取发布会/首销媒体一致报道（https://www.ithome.com/0/877/104.htm、https://m.weibo.cn/detail/5202164881821530），界面按「媒体价」展示；官网参数页不含上市日期，日期按可豁免登记并标注媒体口径。",
+    "announcementSource": "https://www.ithome.com/0/877/104.htm",
+    "priceSource": "https://www.ithome.com/0/877/104.htm",
+    "priceSourceName": "IT之家 / REDMI 官方微博（口径一致：8GB+256GB 首发 1399 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "8GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
-      "2026-10-31 新增机型：68 项参数（中关村在线，标题比对通过）"
+      "2026-10-31 新增机型：68 项参数（中关村在线，标题比对通过）",
+      "2026-12-27 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按小米中国官网参数页原文核验（快照落盘逐片段校验）",
+      "2026-12-27 价格取发布会报道两家口径一致：¥1,399（8GB+256GB），界面标注「媒体价」；档位 verified_press_price",
+      "2026-12-27 官网参数页不含上市/开售日期，日期按可豁免字段登记，展示标注媒体口径（2025年8月21日发布（媒体口径））"
     ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 68,
-    "specCollectedAt": "2026-10-31",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+    "specSourceName": "小米官网 REDMI Note 15 Pro 参数页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-27",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2025年8月21日"
-          ],
-          [
-            "电商报价",
-            "￥1739"
-          ],
-          [
-            "上市日期",
-            "2025年8月21日"
-          ],
-          [
-            "产品型号",
-            "Redmi Note 15 Pro"
-          ],
-          [
-            "使用场景",
-            "三防手机> ， 智能手机> ， 4G手机> ， 快充手机> ， 5G手机> ， 3G手机> ， 新品手机> ， 热门手机>"
-          ],
-          [
-            "机身颜色",
-            "子夜黑，云霞紫，天青蓝，雪松白"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "163.61mm"
-          ],
-          [
-            "宽度",
-            "78.09mm"
-          ],
-          [
-            "厚度",
-            "7.78mm"
-          ],
-          [
-            "重量",
-            "210.6g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "联发科 天玑 7400-Ultra 更多联发科 天玑 7400-Ultra手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频2.6GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "ARM Mali-G615 MC2"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR4X>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 2.2>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
-          ],
-          [
-            "出厂系统内核",
-            "Android 15"
+            "产品名称",
+            "REDMI Note 15 Pro"
           ],
           [
             "操作系统",
             "Xiaomi HyperOS 2"
           ],
           [
-            "振动马达",
-            "X轴线性马达"
+            "首发参考价",
+            "¥1,399（8GB+256GB，媒体口径）"
           ],
           [
-            "扬声器",
-            "立体声双扬声器"
+            "发布/开售",
+            "2025年8月21日发布（媒体口径）"
           ]
         ]
       },
@@ -188396,201 +187940,60 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.83英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "2772x1280px"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "像素密度",
-            "446ppi"
-          ],
-          [
-            "触控采样率",
-            "480Hz,瞬时触控采样率：2560Hz"
-          ],
-          [
-            "屏幕色彩",
-            "12bit 色深（687亿色），DCI-P3 色域"
-          ],
-          [
-            "其他屏幕参数",
-            "专业原色屏，阳光屏，经典护眼，纸质护眼，节律护眼，HDR10+，HDR Vivid，Dolby Vision，帧享超高清，高频 PWM 调光，光学屏下指纹，暗光解锁"
-          ],
-          [
-            "对比度",
-            "8000000:1"
-          ],
-          [
-            "屏幕亮度",
-            "3200nits局部峰值亮度"
-          ],
-          [
-            "屏幕盖板",
-            "小米龙晶玻璃"
+            "屏幕",
+            "6.83 英寸 OLED 直屏 · 2772×1280 · 最高120Hz · 峰值亮度3200nits"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "天玑7400-Ultra（台积电4nm，八核最高2.6GHz，Mali-G615 MC2）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：索尼大光圈主摄 后置摄像头2：超广角镜头 前置摄像头1：高清人像前摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：800万像素 前置摄像头1：2000万像素"
-          ],
-          [
-            "光圈",
-            "f/1.5"
-          ],
-          [
-            "传感器型号",
-            "Sony's LYT-600 传感器"
-          ],
-          [
-            "传感器尺寸",
-            "1/1.95英寸"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "镜头片数",
-            "后置摄像头1：6P 后置摄像头2：5P"
-          ],
-          [
-            "广角",
-            "112°"
-          ],
-          [
-            "对焦方式",
-            "2.5X 光学变焦"
-          ],
-          [
-            "后置拍照功能",
-            "EIS 电子防抖，万物追焦，胶片滤镜，胶片水印，人像超清算法，文档模式，电影画幅，声控拍照，曝光反馈，定时连拍，身份证影印模式，高速连拍，全景，慢动作，延时摄影，夜景，人像，触屏拍照，声控拍照，超清50MP"
-          ],
-          [
-            "后置视频拍摄",
-            "4K 视频拍摄：30FPS 1080p 视频拍摄：30/60FPS 1080p 慢动作视频拍摄：120FPS 720p 视频拍摄：30FPS 720p 慢动作视频拍摄：120FPS/240FPS"
-          ],
-          [
-            "前置拍照功能",
-            "屏幕补光，倒计时拍照，手势拍照，触屏拍照，超级夜景，声控拍照，定时连拍，延时摄影，人像美颜，人脸识别，视频美颜，标准水印，打卡水印，慢动作，前置智能切换"
-          ],
-          [
-            "前置视频拍摄",
-            "1080p 视频拍摄：30FPS/60FPS 720p 视频拍摄：30FPS 720p 慢动作视频拍摄：120FPS"
+            "容量组合",
+            "8GB+256GB / 12GB+256GB / 12GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
+            "后置摄像头",
+            "5000 万像素索尼 LYT-600 主摄（1/1.95\"，ƒ/1.5，OIS）+ 800 万像素超广角（112°）"
           ],
           [
-            "5G网络",
-            "移动5G（NR），联通5G（NR），电信5G（NR），广电5G（NR） 更多5G手机＞"
-          ],
-          [
-            "网络频段",
-            "5G：n1/n3/n5/n8/n28a/n66/n38/n40/n41/n48/n77/n78 4G：FDD-LTE：B1/B3/B4/B5/B8/B19/B28a/B66 TDD-LTE：B34/B38/B39/B40/B41/B42/B48 3G：WCDMA：B1/B4/B5/B6/B8/B19 2G：GSM：B3/B5/B8"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WLAN 协议：WiFi 6、WiFi 5、Wi-Fi 4以及 802.11a/b/g WLAN 频率： 2.4G Wi-Fi/5G Wi-Fi"
-          ],
-          [
-            "定位导航",
-            "北斗（B1I + B1C），GPS（L1），Galileo（E1），GLONASS（E1），QZSS（L1），A-GPS ，数据网络定位，Wi-Fi 网络定位，sensor 辅助定位"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.4，支持：SBC/AAC/LHDC 5.0/LDAC"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "前置摄像头",
+            "2000 万像素高清人像前摄"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "锂离子聚合物电池"
+            "电池",
+            "7000mAh（典型值）/ 6880mAh（额定值）"
           ],
           [
-            "电池容量",
-            "7000mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "45w"
+            "充电",
+            "45W 有线快充 / 22.5W 有线反充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP68等级>"
+            "机身尺寸",
+            "163.61 × 78.09 × 7.78mm"
           ],
           [
-            "感应器",
-            "超声波距离传感器，环境光传感器，电子罗盘，加速度传感器，陀螺仪，红外遥控，X轴线性马达"
-          ],
-          [
-            "音频支持",
-            "MP3，FLAC，AAC，OGG，WAV，AMR，AWB"
-          ],
-          [
-            "视频支持",
-            "MP4，MKV，WEBM，3GP 播放"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 电源适配器 x1 USB Type-C 数据线 x1 插针 x1 手机保护壳 x1 说明书（含三包凭证） x1 屏幕保护膜（出厂贴在手机上） x1"
+            "重量",
+            "210.6g"
           ]
         ]
       }
@@ -188598,106 +188001,130 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.83 英寸 · OLED · 120Hz",
-        "valueAtAudit": "6.83 英寸 · OLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.83 英寸 · OLED · 120Hz",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "6.83 英寸 OLED 直屏 · 2772×1280 · 最高120Hz · 峰值亮度3200nits",
+        "valueAtAudit": "6.83 英寸 OLED 直屏 · 2772×1280 · 最高120Hz · 峰值亮度3200nits",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+        "evidenceText": "尺寸：6.83 英寸；分辨率：2772*1280；峰值亮度：3200nits；显示帧率：最高 120Hz（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "天玑 7400-Ultra",
-        "valueAtAudit": "天玑 7400-Ultra",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-        "evidenceText": "中关村在线参数页：处理器 天玑 7400-Ultra",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "天玑7400-Ultra（台积电4nm，八核最高2.6GHz，Mali-G615 MC2）",
+        "valueAtAudit": "天玑7400-Ultra（台积电4nm，八核最高2.6GHz，Mali-G615 MC2）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+        "evidenceText": "天玑 7400-Ultra；台积电 4nm 工艺制程；最高主频 2.6GHz；Mali-G615 MC2（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素索尼大光圈主摄 + 800 万像素超广角；前置 2000 万像素",
-        "valueAtAudit": "5000 万像素索尼大光圈主摄 + 800 万像素超广角；前置 2000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-        "evidenceText": "中关村在线参数页：影像 5000 万像素索尼大光圈主摄 + 800 万像素超广角；前置 2000 万像素",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "后置 5000 万像素索尼 LYT-600 主摄（1/1.95\"，ƒ/1.5，OIS）+ 800 万像素超广角（112°）；前置 2000 万像素高清人像前摄",
+        "valueAtAudit": "后置 5000 万像素索尼 LYT-600 主摄（1/1.95\"，ƒ/1.5，OIS）+ 800 万像素超广角（112°）；前置 2000 万像素高清人像前摄",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+        "evidenceText": "Sony's LYT-600 传感器｜OIS 光学防抖｜1/1.95\" 感光元件；6P 镜头｜f/1.5 光圈；800万像素超广角镜头 112° FOV；2000万像素高清人像前摄（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "7000mAh",
-        "valueAtAudit": "7000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 7000mAh",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "7000mAh（典型值）/ 6880mAh（额定值）",
+        "valueAtAudit": "7000mAh（典型值）/ 6880mAh（额定值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+        "evidenceText": "7000mAh（typ）/ 6880mAh(min)（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "45W 有线",
-        "valueAtAudit": "45W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 45W 有线",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "45W 有线快充 / 22.5W 有线反充",
+        "valueAtAudit": "45W 有线快充 / 22.5W 有线反充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+        "evidenceText": "45W 有线快充 22.5W 有线反充（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "210.6g",
         "valueAtAudit": "210.6g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 210.6g",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+        "evidenceText": "重量：210.6g（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+512GB",
-        "valueAtAudit": "12GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-        "evidenceText": "中关村在线参数页：容量组合 12GB+512GB",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "8GB+256GB / 12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+        "evidenceText": "12GB+512GB 最高可选；内存：8GB / 12GB 存储：256GB / 512GB（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年08月21日",
-        "valueAtAudit": "2025年08月21日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2139/2139079/param.shtml",
-        "evidenceText": "中关村在线参数页上市日期：2025年08月21日",
-        "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+        "value": "2025年8月21日发布（媒体口径）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.mi.com/prod/redmi-note-15-pro/specs",
+        "evidenceText": "厂商官网规格/参数页不含上市/开售日期字段；日期仅见发布会/首销报道。",
+        "note": "官方未列，按可豁免字段处理（展示标注媒体口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥1,399（8GB+256GB，发布会口径）",
+        "valueAtAudit": "¥1,399（8GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://www.ithome.com/0/877/104.htm",
+        "sourceUrls": [
+          "https://www.ithome.com/0/877/104.htm",
+          "https://m.weibo.cn/detail/5202164881821530"
+        ],
+        "evidenceText": "IT之家 2025-08-21：REDMI Note 15 Pro 定价 1499 元起、首发 1399 元起（8GB+256GB 起步）——8GB+256GB 定价 1499 元/首发 1399 元、12GB+256GB 定价 1699 元/首发 1599 元、12GB+512GB 定价 1899 元/首发 1799 元；REDMI 红米手机官方微博（2025-08-21）：Note 15 Pro 首销到手价 1399 元起。",
+        "note": "官网参数页不列价格；两家媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "小米官网 REDMI Note 15 Pro 参数页不含上市/开售日期字段；该机于 2025年8月21日 REDMI Note 15 系列发布会发布，仅见媒体报道，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-27",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "xia-civi4p",
     "brand": "Xiaomi",
     "name": "小米 Civi 4 Pro",
     "year": 2024,
-    "type": "中端影像",
+    "type": "潮流影像轻旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.55 英寸 · AMOLED · 120Hz",
-    "chip": "骁龙8S Gen3",
-    "camera": "5000 万像素徕卡光学主摄 + 5000 万像素徕卡专业人像 + 1200 万像素徕卡超广角；前置 3200 万像素双摄",
-    "battery": "4700mAh",
-    "charging": "67W 有线",
-    "weight": "179.3g",
+    "display": "6.55 英寸 AMOLED 全等深微曲屏 · 2750×1236 · 最高120Hz · 峰值亮度3000nit",
+    "chip": "第三代骁龙8s（台积电4nm，八核最高3.0GHz）",
+    "camera": "后置 5000 万像素徕卡光学 Summilux 主摄（光影猎人800，ƒ/1.63，OIS）+ 5000 万像素徕卡专业人像镜头（50mm，ƒ/1.98，AF）+ 1200 万像素徕卡超广角（120°，ƒ/2.2）；前置 3200 万像素 78° 美人镜主摄（等效 26mm，f/2.0，AF）+ 3200 万像素 100° 超广角主摄（f/2.4）",
+    "battery": "4700mAh（典型值）/ 4600mAh（额定值）",
+    "charging": "67W 疾速秒充",
+    "weight": "179.3g（柔雾粉、微风蓝、星空黑）/ 177.6g（春野绿）/ 180.9g（限量定制色）",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
     "os": "Xiaomi HyperOS",
-    "priceCN": 2099,
-    "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
-    "selling": "徕卡光学三摄 + 179g 轻薄机身，骁龙 8s Gen3",
+    "priceCN": 2999,
+    "priceText": "发布会口径首发价（12GB+256GB 2999元；12GB+512GB 3299元、16GB+512GB 3599元），非当前售价；官网参数页不列价格",
+    "selling": "小米 Civi 4 Pro（第三代骁龙8s + 徕卡三摄 + 前置仿生双主摄 + 4700mAh）",
     "bestFor": [
+      "自拍",
       "拍照视频",
-      "小屏手感"
+      "轻薄"
     ],
-    "source": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+    "sourceName": "小米官网 Xiaomi Civi 4 Pro 参数页",
+    "verified": true,
     "launchMonth": "2024-03",
-    "launchDateDisplay": "2024年03月26日",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2024年3月21日发布，3月26日开售（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -188707,126 +188134,47 @@
       "16GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-    "announcementSource": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2036/2036645/",
-    "priceSourceName": "中关村在线商品页（站内参考报价）",
+    "dataNote": "2026-12-27 存量未过审转官方终审：硬件 7 项按小米中国官网参数页原文逐条核验（快照落盘），官方参数页不列首发价，价格取发布会/首销媒体一致报道（https://finance.ce.cn/stock/gsgdbd/202403/22/t20240322_38944239.shtml、https://www.chinaz.com/tags/761596.shtml），界面按「媒体价」展示；官网参数页不含上市日期，日期按可豁免登记并标注媒体口径。",
+    "announcementSource": "https://finance.ce.cn/stock/gsgdbd/202403/22/t20240322_38944239.shtml",
+    "priceSource": "https://finance.ce.cn/stock/gsgdbd/202403/22/t20240322_38944239.shtml",
+    "priceSourceName": "中国经济网 / 站长之家（口径一致：12GB+256GB 2999 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-31 新增机型：68 项参数（中关村在线，标题比对通过）",
-      "参数页取的是「迪士尼公主限定版」标题页，硬件参数与标准版一致；影像摘要已去掉版本限定词。"
+      "参数页取的是「迪士尼公主限定版」标题页，硬件参数与标准版一致；影像摘要已去掉版本限定词。",
+      "2026-12-27 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按小米中国官网参数页原文核验（快照落盘逐片段校验）",
+      "2026-12-27 价格取发布会报道两家口径一致：¥2,999（12GB+256GB），界面标注「媒体价」；档位 verified_press_price",
+      "2026-12-27 官网参数页不含上市/开售日期，日期按可豁免字段登记，展示标注媒体口径（2024年3月21日发布，3月26日开售（媒体口径））"
     ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 68,
-    "specCollectedAt": "2026-10-31",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+    "specSourceName": "小米官网 Xiaomi Civi 4 Pro 参数页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-27",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "上市日期",
-            "2024年06月27日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "小米 Civi 4 Pro"
-          ],
-          [
-            "使用场景",
-            "游戏手机> ， 时尚手机> ， 拍照手机> ， 音乐手机> ， 快充手机> ， 5G手机>"
-          ],
-          [
-            "机身颜色",
-            "迪士尼公主"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "157.2mm"
-          ],
-          [
-            "宽度",
-            "72.77mm"
-          ],
-          [
-            "厚度",
-            "7.45mm"
-          ],
-          [
-            "重量",
-            "179.3g"
-          ],
-          [
-            "其他外观参数",
-            "厚度：柔雾粉、微风蓝、星空黑7.45mm；春野绿7.75mm；限量定制色7.75mm,重量：柔雾粉、微风蓝、星空黑179.3g；春野绿177.6g；限量定制色180.9g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8S Gen3 更多高通 骁龙8S Gen3手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频可达：3.0GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.0>"
           ],
           [
             "操作系统",
             "Xiaomi HyperOS"
           ],
           [
-            "散热",
-            "4184mm 环形冷泵散热"
+            "首发参考价",
+            "¥2,999（12GB+256GB，媒体口径）"
           ],
           [
-            "其他硬件参数",
-            "AI：Hexagon Tensor Processor,SoC 工艺：台积电 4nm 工艺制程,自研小米澎湃 T1信号增强芯片"
+            "发布/开售",
+            "2024年3月21日发布，3月26日开售（媒体口径）"
           ]
         ]
       },
@@ -188834,218 +188182,60 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.55英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏 (中置挖孔屏)，全等深微曲屏"
-          ],
-          [
-            "屏幕比例",
-            "20:9"
-          ],
-          [
-            "分辨率",
-            "2750x1236px"
-          ],
-          [
-            "屏幕材质",
-            "AMOLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "触控采样率",
-            "240Hz"
-          ],
-          [
-            "屏幕色彩",
-            "DCI-P3色域,12bit，"
-          ],
-          [
-            "其他屏幕参数",
-            "专业原色屏，经典护眼 ，节律护眼，超动态显示，阳光屏，HDR10+，HDR Vivid，Dolby Vision，屏下指纹，湿手触控"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "屏幕亮度",
-            "峰值亮度：3000nit"
-          ],
-          [
-            "屏幕盖板",
-            "康宁大猩猩Victus2玻璃"
+            "屏幕",
+            "6.55 英寸 AMOLED 全等深微曲屏 · 2750×1236 · 最高120Hz · 峰值亮度3000nit"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "五摄像头（前二后三）>"
+            "处理器",
+            "第三代骁龙8s（台积电4nm，八核最高3.0GHz）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：徕卡光学Summilux镜头 后置摄像头2：徕卡专业人像镜头 后置摄像头3：徕卡超广角镜头 前置摄像头1：美人镜主镜头 前置摄像头2：超广角主镜头"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 后置摄像头3：1200万像素 前置摄像头1：3200万像素 前置摄像头2：3200万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.63 后置摄像头2：f/1.9 后置摄像头3：f/2.2 前置摄像头1：f/2.0 前置摄像头2：f/2.4"
-          ],
-          [
-            "传感器型号",
-            "光影猎人800传感器"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 前置摄像头2：EIS视频防抖"
-          ],
-          [
-            "对焦方式",
-            "后置摄像头2：AF自动对焦 前置摄像头1：AF"
-          ],
-          [
-            "广角",
-            "后置摄像头3：120° 前置摄像头1：78° 前置摄像头2：100°"
-          ],
-          [
-            "微距",
-            "4cm"
-          ],
-          [
-            "后置拍照功能",
-            "5000万超清，AI相机，超级夜景，文档模式，身份证影印模式，萌拍，4K视频拍摄，语音字幕，运动抓拍，延时摄影，视频大师LUTs，视频美颜，短视频，视频超级防抖，1920fps 慢动作拍摄，人像模式背景虚化，大师镜头，全景模式，专业模式，动态照片，倒计时拍照，水平仪，定时连拍，人脸识别，HDR，AI美颜，超广角畸变矫正，自定义水印，帮拍，徕卡水印，徕卡双风格，人像双风格，智能广角切换"
-          ],
-          [
-            "后置视频拍摄",
-            "后置视频拍摄帧率 4K 24/30/60fps 1080p 30/60fps 720p 30fps,后置视频慢动作帧率 1080p 120/240/960fps 720p 120/240/480/960/1920fps"
-          ],
-          [
-            "焦距",
-            "26mm"
-          ],
-          [
-            "前置拍照功能",
-            "超级夜景，近物对焦，语音字幕，萌拍，视频滤镜，视频美颜，短视频，前置慢动作，短视频， 人像模式，AI 智能美颜，拍照全屏画幅，手势拍照，前置 HDR，前置屏幕柔光环，倒计时拍照，化妆镜，帮拍，妆容，大光圈镜头，自拍写真风格，大师人像"
-          ],
-          [
-            "前置视频拍摄",
-            "前置视频拍摄帧率 4K 30fps 1080p 30fps/60fps 720p 30fps"
-          ],
-          [
-            "其他摄像头参数",
-            "前置美人镜主摄：1.6μm 融合大像素，2X人像特写，ALD超低反镀膜 前置超广角主摄：AI畸变矫正算法，4K超清晰画质,后置光学Summilux镜头：2.0μm 融合大像素 后置徕卡超广角镜头：1.12μm 大像素"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB / 16GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
+            "后置摄像头",
+            "5000 万像素徕卡光学 Summilux 主摄（光影猎人800，ƒ/1.63，OIS）+ 5000 万像素徕卡专业人像镜头（50mm，ƒ/1.98，AF）+ 1200 万像素徕卡超广角（120°，ƒ/2.2）"
           ],
           [
-            "网络频段",
-            "5G：n1/n3/n5/n8/n28a/n38/n41/n77/n78 注：实际网络和频段使用情况取决于当地运营商部署；n28a (上行：703-733MHz，下行：758-788MHz) 4G：FDD-LTE B1/B3/B4/B5/B8/B18/B19/B26 4G：TDD-LTE B34/B38/B39/B40/B41/B42 注：LTE B41（2496-2690 194MHz） 3G：WCDMA B1/B4/B5/B6/B8/B19 3G：CDMA EVDO BC0 2G：GSM B3/B5/B8 2G：CDMA 1X BC0 支持 4×4 MIMO 天线技术/HPUE/HO RxD"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "双频WIFI，WiFi6（IEEE 802.11 a/b/g/n/ac/ax），2x2 MIMO，WiFi Direct，Miracast，8x8 Sounding for MU-MIMO，WiFi Direct，Miracas"
-          ],
-          [
-            "定位导航",
-            "北斗（B1I+B1C双频），GPS（L1单频），Galileo（E1单频） ，GLONASS（G1单频），QZSS（L1单频），AGNSS辅助定位，数据网络定位，Wi-Fi 网络定位，sensor辅助定位"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.4，支持AAC/LDAC/LHDC"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "前置摄像头",
+            "3200 万像素 78° 美人镜主摄（等效 26mm，f/2.0，AF）+ 3200 万像素 100° 超广角主摄（f/2.4）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "4700mAh（典型值）/ 4600mAh（额定值）"
           ],
           [
-            "电池容量",
-            "4700mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "67w（40分钟充至100%）"
+            "充电",
+            "67W 疾速秒充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "感应器",
-            "超声波距离传感器，环境光传感器，后置光线（色温）传感器，Flicker传感器，加速度传感器，陀螺仪，电子罗盘，线性马达，红外线遥控器"
+            "机身尺寸",
+            "157.2 × 72.77 × 7.45mm（柔雾粉/微风蓝/星空黑）/ 7.75mm（春野绿、限量定制色）"
           ],
           [
-            "音频支持",
-            "MP3, FLAC, APE, AAC, OGG, WAV, WMA, AMR, AWB Hi-Res Audio 认证（高解析度音频丨小米音效） Hi-Res Wireless认证 Dolby Atmos"
-          ],
-          [
-            "视频支持",
-            "MP4，MKV，AVI，WMV，WEBM，3GP，ASF 播放 HDR10 视频内容时支持高动态范围显示 支持HDR10+ Dolby Vision"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 电源适配器 x1 USB Type-C 数据线 x1 插针 x1 手机保护壳 x1 说明书（含三包凭证） x1 贴纸 x1 屏幕保护膜（出厂贴在手机上） x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
-          ],
-          [
-            "质保时间",
-            "1年"
-          ],
-          [
-            "详细内容",
-            "自购机日起（以购机发票为准），如因质量问题或故障，凭厂商维修中心或特约维修点的质量检测证明，享受15日内退货或更换一部享有重新计算1年保修期的设备，15日以上在质保期内根据具体情况更换相关部件或提供一台部分重新装配的设备，仅保留消费者现有设备后盖。更换的部件和"
+            "重量",
+            "179.3g（柔雾粉、微风蓝、星空黑）/ 177.6g（春野绿）/ 180.9g（限量定制色）"
           ]
         ]
       }
@@ -189053,77 +188243,100 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.55 英寸 · AMOLED · 120Hz",
-        "valueAtAudit": "6.55 英寸 · AMOLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.55 英寸 · AMOLED · 120Hz",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "6.55 英寸 AMOLED 全等深微曲屏 · 2750×1236 · 最高120Hz · 峰值亮度3000nit",
+        "valueAtAudit": "6.55 英寸 AMOLED 全等深微曲屏 · 2750×1236 · 最高120Hz · 峰值亮度3000nit",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+        "evidenceText": "尺寸：6.55″；类型：AMOLED全等深微曲屏；分辨率：2750 x 1236；显示帧率：最高120Hz；峰值亮度：3000nit（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙8S Gen3",
-        "valueAtAudit": "骁龙8S Gen3",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-        "evidenceText": "中关村在线参数页：处理器 骁龙8S Gen3",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "第三代骁龙8s（台积电4nm，八核最高3.0GHz）",
+        "valueAtAudit": "第三代骁龙8s（台积电4nm，八核最高3.0GHz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+        "evidenceText": "第三代骁龙®8s移动平台；台积电 4nm 工艺制程；最高主频可达：3.0GHz；Hexagon Tensor Processor（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素徕卡光学主摄 + 5000 万像素徕卡专业人像 + 1200 万像素徕卡超广角；前置 3200 万像素双摄",
-        "valueAtAudit": "5000 万像素徕卡光学主摄 + 5000 万像素徕卡专业人像 + 1200 万像素徕卡超广角；前置 3200 万像素双摄",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-        "evidenceText": "中关村在线参数页：影像 5000 万像素徕卡光学主摄 + 5000 万像素徕卡专业人像 + 1200 万像素徕卡超广角；前置 3200 万像素双摄",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "后置 5000 万像素徕卡光学 Summilux 主摄（光影猎人800，ƒ/1.63，OIS）+ 5000 万像素徕卡专业人像镜头（50mm，ƒ/1.98，AF）+ 1200 万像素徕卡超广角（120°，ƒ/2.2）；前置 3200 万像素 78° 美人镜主摄（等效 26mm，f/2.0，AF）+ 3200 万像素 100° 超广角主摄（f/2.4）",
+        "valueAtAudit": "后置 5000 万像素徕卡光学 Summilux 主摄（光影猎人800，ƒ/1.63，OIS）+ 5000 万像素徕卡专业人像镜头（50mm，ƒ/1.98，AF）+ 1200 万像素徕卡超广角（120°，ƒ/2.2）；前置 3200 万像素 78° 美人镜主摄（等效 26mm，f/2.0，AF）+ 3200 万像素 100° 超广角主摄（f/2.4）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+        "evidenceText": "后置5000万徕卡光学Summilux镜头 光影猎人800传感器｜ƒ/1.63 大光圈；OIS光学防抖；50mm人像经典焦段｜ƒ/1.98 大光圈｜AF自动对焦；后置1200万徕卡超广角镜头 120°超大广角｜ƒ/2.2 大光圈；前置32MP像素 78°美人镜主摄 等效焦距26mm｜f/2.0超大光圈（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "4700mAh",
-        "valueAtAudit": "4700mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 4700mAh",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "4700mAh（典型值）/ 4600mAh（额定值）",
+        "valueAtAudit": "4700mAh（典型值）/ 4600mAh（额定值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+        "evidenceText": "4700mAh(typ)/4600mAh(min)（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "67W 有线",
-        "valueAtAudit": "67W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 67W 有线",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "67W 疾速秒充",
+        "valueAtAudit": "67W 疾速秒充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+        "evidenceText": "67W 疾速秒充（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
-        "value": "179.3g",
-        "valueAtAudit": "179.3g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 179.3g",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "179.3g（柔雾粉、微风蓝、星空黑）/ 177.6g（春野绿）/ 180.9g（限量定制色）",
+        "valueAtAudit": "179.3g（柔雾粉、微风蓝、星空黑）/ 177.6g（春野绿）/ 180.9g（限量定制色）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+        "evidenceText": "重量：柔雾粉、微风蓝、星空黑179.3g；春野绿177.6g；限量定制色180.9g（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+512GB",
-        "valueAtAudit": "12GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-        "evidenceText": "中关村在线参数页：容量组合 12GB+512GB",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+        "evidenceText": "12GB+256GB / 12GB+512GB / 16GB+512GB；运行内存：LPDDR5X 高速内存；机身存储：256GB / 512GB UFS 4.0高速存储（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年03月26日",
-        "valueAtAudit": "2024年03月26日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2036/2036645/param.shtml",
-        "evidenceText": "中关村在线参数页上市日期：2024年03月26日",
-        "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+        "value": "2024年3月21日发布，3月26日开售（媒体口径）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-civi-4-pro/specs",
+        "evidenceText": "厂商官网规格/参数页不含上市/开售日期字段；日期仅见发布会/首销报道。",
+        "note": "官方未列，按可豁免字段处理（展示标注媒体口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥2,999（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥2,999（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://finance.ce.cn/stock/gsgdbd/202403/22/t20240322_38944239.shtml",
+        "sourceUrls": [
+          "https://finance.ce.cn/stock/gsgdbd/202403/22/t20240322_38944239.shtml",
+          "https://www.chinaz.com/tags/761596.shtml"
+        ],
+        "evidenceText": "中国经济网（经济日报）2024-03-22：Xiaomi Civi 4 Pro 12GB+256GB 售价2999元，12GB+512GB 售价3299元，16GB+512GB 售价3599元，3月26日正式开售；站长之家：小米 Civi 4 Pro 提供三种存储组合，12+256GB 2999元、12+512GB 3299元、16+512GB 3599元，顶配版另有潮流限定色同价。",
+        "note": "官网参数页不列价格；两家媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "小米官网 Xiaomi Civi 4 Pro 参数页不含上市/开售日期字段；该机于 2024年3月21日发布会发布、3月26日开售，仅见媒体报道，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-27",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "oppo-reno14",
