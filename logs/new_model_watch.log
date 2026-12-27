@@ -819,3 +819,4 @@
 {"ts": "2026-12-26T20:12:31+08:00", "runId": "20261226-201127-2dcf", "level": "INFO", "phase": "source", "message": "来源已禁用，跳过", "sourceId": "ithome-rss", "status": "disabled"}
 {"ts": "2026-12-26T20:12:31+08:00", "runId": "20261226-201127-2dcf", "level": "INFO", "phase": "write", "message": "已写入 1 台新机型", "count": 1}
 {"ts": "2026-12-26T20:12:31+08:00", "runId": "20261226-201127-2dcf", "level": "INFO", "phase": "finish", "message": "监测完成：新增候选 1，入库 1（dryRun=False），错误 0", "status": "ok", "report": "D:\\Codex\\_deploy_phone\\reports\\new_model_watch\\20261226-201127-2dcf.json"}
+{"ts": "2026-12-27T11:45:30+08:00", "runId": "20261227-114530-7386", "level": "INFO", "phase": "schedule", "message": "未到期：下次检查时间 2026-12-27T20:12:31+08:00", "due": false, "status": "due_check"}
