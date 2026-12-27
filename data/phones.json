@@ -3863,38 +3863,43 @@
     "brand": "Xiaomi",
     "name": "小米 MIX Flip 2",
     "year": 2025,
-    "type": "折叠屏旗舰",
+    "type": "小折叠旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.86 英寸 · 主：全面屏 · 120Hz",
-    "chip": "骁龙 8 至尊版（规格需官方页复核）",
-    "camera": "5000 万像素徕卡高动态主摄 + 5000 万像素徕卡超广角；前置 3200 万像素",
-    "battery": "5165mAh",
-    "charging": "67W 有线 / 50W 无线",
+    "display": "内屏 6.86 英寸（2912×1224，最高120Hz，3200nits）+ 外屏 4.01 英寸（1392×1208，最高120Hz，3200nits）· AMOLED",
+    "chip": "骁龙8至尊版（台积电第二代3nm，八核最高4.32GHz）",
+    "camera": "后置 5000 万像素徕卡高动态主摄（光影猎人800，ƒ/1.7，23mm，OIS）+ 5000 万像素徕卡超广角（ƒ/2.2，14mm，115°）；前置 3200 万像素高清相机",
+    "battery": "5165mAh（典型值）/ 5050mAh（额定值）",
+    "charging": "67W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充",
     "weight": "199g",
-    "storage": "12GB+512GB",
-    "os": "HyperOS",
+    "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+    "os": "Xiaomi HyperOS 2",
     "priceCN": 5999,
-    "priceText": "官方起售价（对应容量组合未公布，非当前售价）",
-    "selling": "小折叠旗舰",
+    "priceText": "发布会口径首发价（12GB+256GB 建议零售价；12GB+512GB 6499元、16GB+1TB 7299元），非当前售价；官网参数页不列价格",
+    "selling": "小米 MIX Flip 2（4.01″大外屏 + 骁龙8至尊版 + 5165mAh + 67W/50W无线）",
     "bestFor": [
-      "游戏性能",
+      "小折叠",
+      "拍照视频",
       "日常全能"
     ],
-    "source": "https://www.mi.com/",
-    "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
-    "verified": false,
+    "source": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+    "sourceName": "小米官网 Xiaomi MIX Flip 2 参数页",
+    "verified": true,
     "launchMonth": "2025-06",
-    "launchDateDisplay": "2025年06月",
-    "priceType": "official_starting_price",
+    "launchDateDisplay": "2025年6月26日发布（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "12GB+256GB",
+      "12GB+512GB",
+      "16GB+1TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "本条已确认机型发布/上市存在；参数中标注“待复核”的字段不得视为已核实。价格仅在有可追溯官方/可靠发布来源时录入。 当前价格因来源不足已清空，待官方发布价来源复核。",
-    "announcementSource": "https://www.mi.com/",
-    "priceSource": "https://g.pconline.com.cn/product/note/57022.html",
-    "priceSourceName": "太平洋科技产品对比（标注官方价 5999 元）",
+    "dataNote": "2026-12-27 存量未过审转官方终审：硬件 7 项按小米中国官网参数页原文逐条核验（快照落盘），官方参数页不列首发价，价格取发布会/首销媒体一致报道（https://tech.cnr.cn/techxp/20250627/t20250627_527231531.shtml、https://tech.cnr.cn/techxp/20250627/t20250627_527231870.shtml、https://www.mi.com/global/discover/article?id=5172），界面按「媒体价」展示；官网参数页不含上市日期，日期按可豁免登记并标注媒体口径。",
+    "announcementSource": "https://tech.cnr.cn/techxp/20250627/t20250627_527231531.shtml",
+    "priceSource": "https://tech.cnr.cn/techxp/20250627/t20250627_527231531.shtml",
+    "priceSourceName": "央广网 / 小米全球官网新闻稿（口径一致：12GB+256GB 5999 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "sourceAudit": {
@@ -3917,89 +3922,107 @@
       "priceIsCurrent": false,
       "reviewBatch": "mainland-flagship-review-2026-10"
     },
-    "quoteTargetStorage": null,
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "partial_verified",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "已核实该机型在目标年份发布/上市及来源页",
       "价格/参数仅按 source 与 priceSource 字段所列来源录入",
       "标记“待复核”的字段尚未完成逐项交叉核验",
       "2026-10-20 回填官方首发价：5999元（12GB+256GB）（交叉核对）",
-      "2026-10-21 自动补录完整参数：10 组 / 76 项（中关村在线，标题比对通过）"
+      "2026-10-21 自动补录完整参数：10 组 / 76 项（中关村在线，标题比对通过）",
+      "2026-12-27 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按小米中国官网参数页原文核验（快照落盘逐片段校验）",
+      "2026-12-27 价格取发布会报道两家口径一致：¥5,999（12GB+256GB），界面标注「媒体价」；档位 verified_press_price",
+      "2026-12-27 官网参数页不含上市/开售日期，日期按可豁免字段登记，展示标注媒体口径（2025年6月26日发布（媒体口径））"
     ],
-    "priceAuditStatus": "starting_price_only",
-    "parameterAuditStatus": "partial",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
-        "field": "官方首发起售价",
-        "value": "5999元起；对应容量组合未公布",
-        "status": "starting_price_only_sku_mapping_unverified",
-        "sourceUrl": "https://g.pconline.com.cn/product/note/57022.html",
-        "evidenceText": "太平洋科技注明 Xiaomi MIX Flip 2 官方价 5999 元，为全系最低价；官方未在发布稿中逐字给出 5999 元对应的容量组合。另有 2025-08-22 钻石限定版 12GB+512GB 6999 元的独立 SKU。",
-        "note": "官方只给出起售价，未逐字公布该价位对应的容量 SKU；前端按「官方起售价（容量待核）」展示，不得当作已核验首发价。"
-      },
-      {
-        "field": "正式发布/开售日期",
-        "value": "2025年06月26日",
-        "valueAtAudit": "2025年06月26日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2132/2131588/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2025年06月26日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-      },
-      {
         "field": "屏幕",
-        "value": "6.86 英寸 · 主：全面屏 · 120Hz",
-        "valueAtAudit": "6.86 英寸 · 主：全面屏 · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2132/2131588/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.86 英寸 · 主：全面屏 · 120Hz",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+        "value": "内屏 6.86 英寸（2912×1224，最高120Hz，3200nits）+ 外屏 4.01 英寸（1392×1208，最高120Hz，3200nits）· AMOLED",
+        "valueAtAudit": "内屏 6.86 英寸（2912×1224，最高120Hz，3200nits）+ 外屏 4.01 英寸（1392×1208，最高120Hz，3200nits）· AMOLED",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+        "evidenceText": "内屏 6.86 英寸 1.5K 低功耗超级阳光屏；分辨率： 2912*1224；外屏 4.01 英寸 1.5K 低功耗超级阳光屏；分辨率： 1392*1208；显示帧率：最高 120Hz；多场景峰值亮度：3200nits（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "处理器",
+        "value": "骁龙8至尊版（台积电第二代3nm，八核最高4.32GHz）",
+        "valueAtAudit": "骁龙8至尊版（台积电第二代3nm，八核最高4.32GHz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+        "evidenceText": "骁龙8至尊版移动平台；台积电第二代 3nm 工艺制程；最高主频可达：4.32GHz（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "影像",
+        "value": "后置 5000 万像素徕卡高动态主摄（光影猎人800，ƒ/1.7，23mm，OIS）+ 5000 万像素徕卡超广角（ƒ/2.2，14mm，115°）；前置 3200 万像素高清相机",
+        "valueAtAudit": "后置 5000 万像素徕卡高动态主摄（光影猎人800，ƒ/1.7，23mm，OIS）+ 5000 万像素徕卡超广角（ƒ/2.2，14mm，115°）；前置 3200 万像素高清相机",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+        "evidenceText": "徕卡高动态主摄：50MP｜光影猎人800影像传感器｜ƒ/1.7 大光圈｜等效 23mm 焦距；徕卡超广角：50MP｜ƒ/2.2 光圈｜等效 14mm 焦距｜115° 超广视角；前置 3200 万高清相机（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "5165mAh",
-        "valueAtAudit": "5165mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2132/2131588/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 5165mAh",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+        "value": "5165mAh（典型值）/ 5050mAh（额定值）",
+        "valueAtAudit": "5165mAh（典型值）/ 5050mAh（额定值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+        "evidenceText": "5165mAh(typ) / 5050mAh(min)（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "67W 有线 / 50W 无线",
-        "valueAtAudit": "67W 有线 / 50W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2132/2131588/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 67W 有线 / 50W 无线",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+        "value": "67W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充",
+        "valueAtAudit": "67W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+        "evidenceText": "67W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "199g",
         "valueAtAudit": "199g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2132/2131588/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 199g",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+        "evidenceText": "重量：199g（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+512GB",
-        "valueAtAudit": "12GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2132/2131588/param.shtml",
-        "evidenceText": "中关村在线参数页：容量组合 12GB+512GB",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站，非厂商官方页。"
+        "value": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+        "evidenceText": "16GB+1TB 最高可选；运行内存：12GB / 16GB LPDDR5X 高速内存（8533Mbps）；机身存储：256GB / 512GB / 1TB UFS 4.1 高速存储（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
-        "field": "影像",
-        "value": "5000 万像素徕卡高动态主摄 + 5000 万像素徕卡超广角；前置 3200 万像素",
-        "valueAtAudit": "5000 万像素徕卡高动态主摄 + 5000 万像素徕卡超广角；前置 3200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2132/2131588/param.shtml",
-        "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素徕卡高动态主摄 + 5000万像素徕卡超广角；前置 3200万像素",
-        "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
+        "field": "正式发布/开售日期",
+        "value": "2025年6月26日发布（媒体口径）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+        "evidenceText": "厂商官网规格/参数页不含上市/开售日期字段；日期仅见发布会/首销报道。",
+        "note": "官方未列，按可豁免字段处理（展示标注媒体口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥5,999（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥5,999（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://tech.cnr.cn/techxp/20250627/t20250627_527231531.shtml",
+        "sourceUrls": [
+          "https://tech.cnr.cn/techxp/20250627/t20250627_527231531.shtml",
+          "https://tech.cnr.cn/techxp/20250627/t20250627_527231870.shtml",
+          "https://www.mi.com/global/discover/article?id=5172"
+        ],
+        "evidenceText": "央广网 2025-06-26 发布会报道：小米MIX Flip 2共三个配置版本，12GB+256GB售价5999元、12GB+512GB售价6499元、16GB+1TB售价7299元；央广网另一篇 6月27日 报道：12G+256G定价5999元、12G+512G定价6499元、16G+1TB定价7299元；小米官网全球新闻稿（2025-06-26）：三档存储 12GB+256GB / 12GB+512GB / 16GB+1TB，起售 5,999 元。",
+        "note": "官网参数页不列价格；两家媒体一致报道，界面标注「媒体价」"
       }
     ],
     "specs": [
@@ -4007,110 +4030,20 @@
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2025年6月26日"
-          ],
-          [
-            "电商报价",
-            "￥5499"
-          ],
-          [
-            "上市日期",
-            "2025年6月26日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "小米 MIX Flip 2"
-          ],
-          [
-            "使用场景",
-            "游戏手机> ， 拍照手机> ， 智能手机> ， 快充手机> ， 5G手机> ， 折叠屏手机>"
-          ],
-          [
-            "机身颜色",
-            "星云紫，星云紫，贝壳白，梅子青"
-          ],
-          [
-            "指纹识别",
-            "侧面指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "产品尺寸：166.89mm 折叠尺寸：86.13mm"
-          ],
-          [
-            "宽度",
-            "产品尺寸：73.8mm 折叠尺寸：73.8mm"
-          ],
-          [
-            "厚度",
-            "产品尺寸：7.57mm 折叠尺寸：15.87mm"
-          ],
-          [
-            "重量",
-            "199g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙 8 Elite 更多高通 骁龙 8 Elite手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频4.32GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5x 8533Mbps>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.1>"
           ],
           [
             "操作系统",
             "Xiaomi HyperOS 2"
           ],
           [
-            "散热",
-            "双VC立体散热系统"
+            "首发参考价",
+            "¥5,999（12GB+256GB，媒体口径）"
           ],
           [
-            "振动马达",
-            "X轴线性马达"
-          ],
-          [
-            "扬声器",
-            "立体声双扬声器"
+            "发布/开售",
+            "2025年6月26日发布（媒体口径）"
           ]
         ]
       },
@@ -4118,250 +4051,78 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：6.86英寸 副：4.01英寸"
-          ],
-          [
-            "屏幕类型",
-            "主：全面屏（中置挖孔屏），直面屏 副：全面屏（左上挖孔屏），曲面屏"
-          ],
-          [
-            "分辨率",
-            "主：2912x1224px 副：1392x1208px"
-          ],
-          [
-            "屏幕材质",
-            "主：柔性AMOLED 副：AMOLED"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "像素密度",
-            "460ppi"
-          ],
-          [
-            "触控采样率",
-            "最高300Hz"
-          ],
-          [
-            "屏幕色彩",
-            "主：支持 P3 广色域 副：支持 P3 广色域"
-          ],
-          [
-            "其他屏幕参数",
-            "主：专业原色屏，超动态显示，湿手触控，多屏同色，HDR Vivid，Dolby Vision,TV莱茵硬件级低蓝光认证，TV莱茵节律友好认证，TV莱茵无频闪认证,M9发光材料 副：触控采样率：最高120Hz,显示帧率：最高120Hz,像素密度：460PPI,M9发光材料,全亮度DC调光,专业原色屏"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "屏幕亮度",
-            "峰值亮度：3200nits"
-          ],
-          [
-            "屏幕盖板",
-            "小米龙晶玻璃2.0"
+            "屏幕",
+            "内屏 6.86 英寸（2912×1224，最高120Hz，3200nits）+ 外屏 4.01 英寸（1392×1208，最高120Hz，3200nits）· AMOLED"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "骁龙8至尊版（台积电第二代3nm，八核最高4.32GHz）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：徕卡高动态主摄 后置摄像头2：徕卡超广角 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 前置摄像头1：3200万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.7 后置摄像头2：f/2.2"
-          ],
-          [
-            "传感器型号",
-            "光影猎人800影像传感器"
-          ],
-          [
-            "对焦方式",
-            "后置摄像头1：QPD 后置摄像头2：AF"
-          ],
-          [
-            "焦距",
-            "后置摄像头1：23mm 后置摄像头2：14mm 前置摄像头1：21mm"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "镜头片数",
-            "1G+6P"
-          ],
-          [
-            "广角",
-            "115°"
-          ],
-          [
-            "微距",
-            "5cm"
-          ],
-          [
-            "后置拍照功能",
-            "徕卡原生双画质，杜比视界，万物追焦，大师镜头包，运动抓拍，人像模式，超清模式，延时摄影，慢动作拍摄，文档模式，全景模式，专业模式，人像虚化调节，AI美颜，视频滤镜，视频美颜，视频超级防抖，动态照片，倒计时拍照，水平仪，定时连拍，HDR，人脸检测，自定义水印，声控拍照"
-          ],
-          [
-            "后置视频拍摄",
-            "录像后置主摄 8K 视频拍摄：24fps 4K 视频拍摄：0/60fps 1080P 视频拍摄：30/60fps 720P 视频拍摄：30fps,录像后置超广角 4K 视频拍摄：30/60fps 1080P 视频拍摄：30/60fps 720P 视频拍摄：30fps"
-          ],
-          [
-            "前置拍照功能",
-            "杜比视界，人像模式，慢动作拍摄，延时摄影，提词器，视频滤镜，倒计时拍照，AI智能美颜，写真风格，人像虚化调节，动态照片，声控拍照"
-          ],
-          [
-            "前置视频拍摄",
-            "4K 视频拍摄：30/60fps 1080P 视频拍摄：30/60fps 720P 视频拍摄：30fps"
-          ],
-          [
-            "联名品牌",
-            "徕卡"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB / 16GB+1TB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G> ，2G"
+            "后置摄像头",
+            "5000 万像素徕卡高动态主摄（光影猎人800，ƒ/1.7，23mm，OIS）+ 5000 万像素徕卡超广角（ƒ/2.2，14mm，115°）"
           ],
           [
-            "网络频段",
-            "5G：n1 / n2 / n3 / n5 / n7 / n8 / n12 / n20 / n26 / n28 / n38 / n40 / n41 / n48 / n66 / n77 / n78 / n80 / n81 / n83 / n84 / n89 ,4G：FDD-LTE：B1 / B2 / B3 / B4 / B5 / B7 / B8 / B12 / B17 / B18 / B19 / B20 / B26 / B28 / B66 TDD-LTE：B34 / B38 / B39 / B40 / B41 / B42 / B48,3G：WCDMA：B1 / B2 / B4 / B5 / B6 / B8 / B19,2G：GSM：B2 / B3 / B5 / B8,支持 4×4 MIMO天线技术 / HPUE / HO RxD"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WLAN 协议：Wi-Fi 7，Wi-Fi 6 增强版，Wi-Fi 5，Wi-Fi 4 以及 802.11a/b/ g WLAN 频率：2.4G Wi-Fi | 5G Wi-Fi 支持MLO，支持2x2 MIMO，8x8 Sounding for MU-MIMO，Wi-Fi Direct，Miracast，2.4G、5G双路并发"
-          ],
-          [
-            "定位导航",
-            "北斗导航（B1I+B1C+B2a三频），GPS导航（L1+L5双频），Galileo导航（E1+E5a双频），GLONASS导航（G1单频），QZSS导航（L1+L5双频），NavIC导航（L5单频）AGNSS，数据网络定位，Wi-Fi 网络定位，sensor辅助定位"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.4，支持SBC/AAC/AptX/AptX HD/AptX Adaptive/LDAC/LHDC 5.0/LC3"
-          ],
-          [
-            "NFC",
-            "支持NFC（多功能）>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
-          ],
-          [
-            "其他网络参数",
-            "小米星辰无网通,小米超级天线设计"
+            "前置摄像头",
+            "3200 万像素高清相机"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "5165mAh（典型值）/ 5050mAh（额定值）"
           ],
           [
-            "电池容量",
-            "5165mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "67w小米澎湃有线秒充"
-          ],
-          [
-            "无线充电",
-            "50w小米澎湃无线秒充"
+            "充电",
+            "67W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "感应器",
-            "距离感应器，屏下环境光（色温）传感器，后置环境光（色温）传感器，加速度传感器，陀螺仪，电子罗盘，X轴线性马达，红外线遥控器，flicker传感器，指纹传感器，霍尔传感器，气压计"
+            "机身尺寸",
+            "展开 166.89 × 73.8 × 7.57mm / 折叠 86.13 × 73.8 × 15.87mm"
           ],
           [
-            "音频支持",
-            "MP3，FLAC，APE，AAC，OGG，WAV，AMR，AWB"
-          ],
-          [
-            "视频支持",
-            "MP4，MKV，WEBM，3GP 播放"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 电源适配器 x1 USB Type-C 数据线 x1 手机保护壳 x1 屏幕保护膜（出厂贴在手机上） x1 取卡针 x1 说明书(含三包凭证) x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
-          ],
-          [
-            "质保时间",
-            "1年"
-          ],
-          [
-            "质保备注",
-            "主机1年，电池1年，充电器1年"
-          ],
-          [
-            "客服电话",
-            "400-100-5678"
-          ],
-          [
-            "电话备注",
-            "周一至周日:8:00 - 18:00(仅收市话费)"
-          ],
-          [
-            "详细内容",
-            "自购机日起（以购机发票为准），如因质量问题或故障，凭厂商维修中心或特约维修点的质量检测证明，享受7日内退货，15日内换货，15日以上在质保期内享受免费保修等三包服务！注：单独购买手机配件产品的用户，请完好保存配件外包装以及发票原件，如无法提供上述凭证的，将无法进行正常的配件保修或更换。 进入官网>>>"
+            "重量",
+            "199g"
           ]
         ]
       }
     ],
-    "specSource": "https://detail.zol.com.cn/2132/2131588/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 76,
-    "specCollectedAt": "2026-10-21"
+    "specSource": "https://www.mi.com/prod/xiaomi-mix-flip2/specs",
+    "specSourceName": "小米官网 Xiaomi MIX Flip 2 参数页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-27",
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "小米官网 Xiaomi MIX Flip 2 参数页不含上市/开售日期字段；该机于 2025年6月26日小米人车家全生态发布会发布，仅见媒体报道，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-27",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "hua-pura80",
@@ -187721,169 +187482,80 @@
     "brand": "Xiaomi",
     "name": "小米 17 Max",
     "year": 2026,
-    "type": "全能旗舰",
+    "type": "大屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.9 英寸 · AMOLED（LTPO） · 120Hz",
-    "chip": "骁龙 8 Elite Gen5",
-    "camera": "2 亿像素主摄 + 5000 万像素徕卡潜望长焦 + 5000 万像素徕卡超广角；前置 3200 万像素",
-    "battery": "8000mAh",
-    "charging": "100W 有线 / 50W 无线",
-    "weight": "225g",
-    "storage": "16GB+256GB / 16GB+512GB",
+    "display": "6.9 英寸 AMOLED 直屏 · 2608×1200 超级像素 · 最高120Hz · 多场景峰值亮度3500nits",
+    "chip": "第五代骁龙8至尊版（台积电第三代3nm，最高主频4.6GHz）",
+    "camera": "后置 2 亿像素徕卡主摄（HP9，ƒ/1.65，23mm，OIS）+ 5000 万像素徕卡潜望长焦（1/2\" 大底，ƒ/2.4，3 倍光学变焦）+ 5000 万像素徕卡超广角（ƒ/2.4，17mm，102°）；前置 3200 万像素相机（ƒ/2.2，90° 广视角）",
+    "battery": "8000mAh（典型值）/ 7830mAh（额定值）",
+    "charging": "100W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充 / 22.5W 有线反充",
+    "weight": "225g（玻璃版，白色、晴空蓝）/ 219g（玻纤版，像素黑）",
+    "storage": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
     "os": "Xiaomi HyperOS 3",
-    "priceCN": 5099,
-    "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
-    "selling": "6.9 英寸 LTPO + 8000mAh，2 亿主摄 + 徕卡潜望长焦",
+    "priceCN": 4799,
+    "priceText": "发布会口径首发价（12GB+256GB 建议零售价；16GB+256GB 5099元、12GB+512GB 5399元、16GB+512GB 5799元），非当前售价；国补到手价另算；官网参数页不列价格",
+    "selling": "小米 17 Max（6.9″大直屏 + 第五代骁龙8至尊版 + 8000mAh + 2亿像素主摄）",
     "bestFor": [
-      "大屏办公",
-      "拍照视频",
-      "续航"
+      "大屏",
+      "续航",
+      "拍照视频"
     ],
-    "source": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.mi.com/prod/xiaomi-17-max/specs",
+    "sourceName": "小米官网 Xiaomi 17 Max 参数页",
+    "verified": true,
     "launchMonth": "2026-05",
-    "launchDateDisplay": "2026年05月21日",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2026年5月21日发布，5月25日10:00开售（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
+      "12GB+256GB",
       "16GB+256GB",
+      "12GB+512GB",
       "16GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-    "announcementSource": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2166/2166982/",
-    "priceSourceName": "中关村在线商品页（站内参考报价）",
+    "dataNote": "2026-12-27 存量未过审转官方终审：硬件 7 项按小米中国官网参数页原文逐条核验（快照落盘），官方参数页不列首发价，价格取发布会/首销媒体一致报道（https://www.ithome.com/0/953/645.htm、https://3g.china.com/act/news/10000169/20260521/49507373.html），界面按「媒体价」展示；官网参数页不含上市日期，日期按可豁免登记并标注媒体口径。",
+    "announcementSource": "https://www.ithome.com/0/953/645.htm",
+    "priceSource": "https://www.ithome.com/0/953/645.htm",
+    "priceSourceName": "IT之家 / 中华网（口径一致：12GB+256GB 4799 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
-      "2026-10-31 新增机型：72 项参数（中关村在线，标题比对通过）"
+      "2026-10-31 新增机型：72 项参数（中关村在线，标题比对通过）",
+      "2026-12-27 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按小米中国官网参数页原文核验（快照落盘逐片段校验）",
+      "2026-12-27 价格取发布会报道两家口径一致：¥4,799（12GB+256GB），界面标注「媒体价」；档位 verified_press_price",
+      "2026-12-27 官网参数页不含上市/开售日期，日期按可豁免字段登记，展示标注媒体口径（2026年5月21日发布，5月25日10:00开售（媒体口径））"
     ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 72,
-    "specCollectedAt": "2026-10-31",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.mi.com/prod/xiaomi-17-max/specs",
+    "specSourceName": "小米官网 Xiaomi 17 Max 参数页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-27",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "电商报价",
-            "￥5799"
-          ],
-          [
-            "国内发布时间",
-            "2026年05月21日"
-          ],
-          [
-            "产品型号",
-            "Xiaomi 17 Max"
-          ],
-          [
-            "使用场景",
-            "三防手机> ， 智能手机> ， 4G手机> ， 快充手机> ， 5G手机> ， 3G手机> ， 新品手机> ， 热门手机>"
-          ],
-          [
-            "机身颜色",
-            "白色，像素黑，晴空蓝"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别（3D超声波指纹）>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "162.9mm"
-          ],
-          [
-            "宽度",
-            "77.6mm"
-          ],
-          [
-            "厚度",
-            "8.2mm"
-          ],
-          [
-            "重量",
-            "225g"
-          ],
-          [
-            "其他外观参数",
-            "厚度：玻璃版8.20mm（白色、晴空蓝），玻纤版8.15mm（像素黑）,重量：玻璃版225g（白色、晴空蓝），玻纤版219g（像素黑）"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "骁龙 8 Elite Gen5 更多骁龙 8 Elite Gen5手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频可达：4.6GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.1>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
+            "产品名称",
+            "小米 17 Max"
           ],
           [
             "操作系统",
             "Xiaomi HyperOS 3"
           ],
           [
-            "振动马达",
-            "X轴线性马达"
+            "首发参考价",
+            "¥4,799（12GB+256GB，媒体口径）"
           ],
           [
-            "扬声器",
-            "立体声双扬声器"
-          ],
-          [
-            "其他硬件参数",
-            "高通AI引擎"
+            "发布/开售",
+            "2026年5月21日发布，5月25日10:00开售（媒体口径）"
           ]
         ]
       },
@@ -187891,217 +187563,60 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.9英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "2608x1200px"
-          ],
-          [
-            "屏幕材质",
-            "AMOLED（LTPO）>"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "触控采样率",
-            "300Hz"
-          ],
-          [
-            "屏幕色彩",
-            "支持P3广色域"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "屏幕亮度",
-            "3500nits多场景峰值亮度 1nits最低亮度"
-          ],
-          [
-            "屏幕盖板",
-            "小米龙晶玻璃3.0"
+            "屏幕",
+            "6.9 英寸 AMOLED 直屏 · 2608×1200 超级像素 · 最高120Hz · 多场景峰值亮度3500nits"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "四摄像头（后三）>"
+            "处理器",
+            "第五代骁龙8至尊版（台积电第三代3nm，最高主频4.6GHz）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：主摄 后置摄像头2：徕卡潜望长焦 后置摄像头3：徕卡超广角 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：2亿像素 后置摄像头2：5000万像素 后置摄像头3：5000万像素 前置摄像头1：3200万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.65 后置摄像头2：f/2.4 后置摄像头3：f/2.4 前置摄像头1：f/2.2"
-          ],
-          [
-            "对焦方式",
-            "后置摄像头1：QPD 前置摄像头1：AF"
-          ],
-          [
-            "焦距",
-            "后置摄像头1：23mm 后置摄像头3：17mm"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 后置摄像头2：OIS光学防抖"
-          ],
-          [
-            "镜头片数",
-            "后置摄像头1：7P非球面高透镜组 后置摄像头3：6P"
-          ],
-          [
-            "传感器尺寸",
-            "1/2\""
-          ],
-          [
-            "微距",
-            "15cm"
-          ],
-          [
-            "广角",
-            "后置摄像头3：102° 前置摄像头1：90°"
-          ],
-          [
-            "后置拍照功能",
-            "2亿超清，实况运镜，智能场景推荐，智能构图，动态照片，自动超级月亮，照片水印，徕卡原生双画质，杜比视界，运动抓拍，专业预设，超级夜景，万物追焦，音源追焦，人像虚化，大师镜头包，智能美颜，视频美颜，街拍，专业模式，延时摄影，文档模式，慢动作，长曝光，身份证影印，全景，前后双景，倒计时拍照，声控拍照，触屏拍照，定时连拍，参考线，水平仪"
-          ],
-          [
-            "后置视频拍摄",
-            "后置视频 8K 视频拍摄: 30fps 4K 视频拍摄: 30 / 60 / 120fps 1080P 视频拍摄: 30 / 60fps 720P 视频拍摄: 30fps 后置慢动作：4K 120fps 1080P 120fps / 240fps / 960fps 720P 120fps / 240fps / 960fps"
-          ],
-          [
-            "前置拍照功能",
-            "动态照片，智能美颜，人像虚化，照片水印，视频美颜，延时摄影，慢动作，前后双景，视频提词器，倒计时拍照，手势拍照，声控拍照，触屏拍照，参考线"
-          ],
-          [
-            "前置视频拍摄",
-            "前置视频 4K 视频拍摄：30 fps 1080P 视频拍摄：30 / 60fps 720P 视频拍摄：30fps 前置慢动作：720P 120fps"
-          ],
-          [
-            "联名品牌",
-            "徕卡"
-          ],
-          [
-            "闪光灯",
-            "LED闪光灯"
+            "容量组合",
+            "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G> ，2G"
+            "后置摄像头",
+            "2 亿像素徕卡主摄（HP9，ƒ/1.65，23mm，OIS）+ 5000 万像素徕卡潜望长焦（1/2\" 大底，ƒ/2.4，3 倍光学变焦）+ 5000 万像素徕卡超广角（ƒ/2.4，17mm，102°）"
           ],
           [
-            "5G网络",
-            "移动5G（NR），联通5G（NR），电信5G（NR），广电5G（NR） 更多5G手机＞"
-          ],
-          [
-            "网络频段",
-            "4G：FDD-LTE: B1/B2 /B3/B4/B5/B7/B8/B12/B17/B18/B19/B20/B25/B26/B28/B66 TDD-LTE：B34/B38/B39/B40/B41/B42/B48 3G：WCDMA: B1/B2/B4/B5/B6/B8/B19 2G：GSM：B2/B3/B5/B8 支持 4×4 MIMO天线技术/HPUE/HO RxD"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "支持WLAN协议：Wi-Fi 7，Wi-Fi 6增强版，Wi-Fi 5，Wi-Fi 4以及802.11a/b/g，WLAN 频率：2.4G Wi-Fi，5G Wi-Fi，支持MLO，支持2x2 MIMO，8x8 Sounding for MU-MIMO，Wi-Fi Direct，Miracast，2.4G、5G双路并发"
-          ],
-          [
-            "定位导航",
-            "北斗（B1I+B1C+B2a），GPS（L1+L5），Galileo（E1+E5a），GLONASS（G1），QZSS（L1+L5），NavIC（L5），AGNSS ，数据网络定位，Wi-Fi 网络定位，Sensor 辅助定位"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.4，支持 SBC/AAC/AptX/AptX HD/AptX Adaptive/LDAC/LHDC 5.0/LC3/MIHC"
-          ],
-          [
-            "NFC",
-            "支持NFC（多功能）>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "前置摄像头",
+            "3200 万像素相机（ƒ/2.2，90° 广视角）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "内置高能量密度电池"
+            "电池",
+            "8000mAh（典型值）/ 7830mAh（额定值）"
           ],
           [
-            "电池容量",
-            "8000mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "100w"
-          ],
-          [
-            "无线充电",
-            "50w"
-          ],
-          [
-            "无线反向充电",
-            "支持，22.5w"
+            "充电",
+            "100W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充 / 22.5W 有线反充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP68防尘防水"
+            "机身尺寸",
+            "162.9 × 77.6 × 8.20mm（玻璃版）/ 8.15mm（玻纤版）"
           ],
           [
-            "感应器",
-            "距离感应器，屏下环境光（色温）传感器，后置环境光（色温）传感器，加速度传感器，陀螺仪，电子罗盘，X轴线性马达，红外线遥控器，flicker传感器，激光对焦传感器，气压计"
-          ],
-          [
-            "音频支持",
-            "MP3，FLAC，APE，AAC，OGG，WAV，AMR，AWB"
-          ],
-          [
-            "视频支持",
-            "MP4，MKV，WEBM，3GP，TS播放"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 电源适配器 x1 USB Type-C 数据线 x1 手机保护壳 x1 屏幕保护膜（出厂贴在手机上） x1 说明书（含三包凭证） x1 取卡针 x1"
+            "重量",
+            "225g（玻璃版，白色、晴空蓝）/ 219g（玻纤版，像素黑）"
           ]
         ]
       }
@@ -188109,107 +187624,130 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.9 英寸 · AMOLED（LTPO） · 120Hz",
-        "valueAtAudit": "6.9 英寸 · AMOLED（LTPO） · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.9 英寸 · AMOLED（LTPO） · 120Hz",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "6.9 英寸 AMOLED 直屏 · 2608×1200 超级像素 · 最高120Hz · 多场景峰值亮度3500nits",
+        "valueAtAudit": "6.9 英寸 AMOLED 直屏 · 2608×1200 超级像素 · 最高120Hz · 多场景峰值亮度3500nits",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17-max/specs",
+        "evidenceText": "6.9英寸 低功耗超级阳光屏；分辨率：2608 × 1200 超级像素；显示帧率：最高 120Hz；多场景峰值亮度：3500nits（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙 8 Elite Gen5",
-        "valueAtAudit": "骁龙 8 Elite Gen5",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-        "evidenceText": "中关村在线参数页：处理器 骁龙 8 Elite Gen5",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "第五代骁龙8至尊版（台积电第三代3nm，最高主频4.6GHz）",
+        "valueAtAudit": "第五代骁龙8至尊版（台积电第三代3nm，最高主频4.6GHz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17-max/specs",
+        "evidenceText": "第五代骁龙®8至尊版移动平台；台积电第三代 3nm 工艺制程；最高主频4.6GHz（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "2 亿像素主摄 + 5000 万像素徕卡潜望长焦 + 5000 万像素徕卡超广角；前置 3200 万像素",
-        "valueAtAudit": "2 亿像素主摄 + 5000 万像素徕卡潜望长焦 + 5000 万像素徕卡超广角；前置 3200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-        "evidenceText": "中关村在线参数页：影像 2 亿像素主摄 + 5000 万像素徕卡潜望长焦 + 5000 万像素徕卡超广角；前置 3200 万像素",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "后置 2 亿像素徕卡主摄（HP9，ƒ/1.65，23mm，OIS）+ 5000 万像素徕卡潜望长焦（1/2\" 大底，ƒ/2.4，3 倍光学变焦）+ 5000 万像素徕卡超广角（ƒ/2.4，17mm，102°）；前置 3200 万像素相机（ƒ/2.2，90° 广视角）",
+        "valueAtAudit": "后置 2 亿像素徕卡主摄（HP9，ƒ/1.65，23mm，OIS）+ 5000 万像素徕卡潜望长焦（1/2\" 大底，ƒ/2.4，3 倍光学变焦）+ 5000 万像素徕卡超广角（ƒ/2.4，17mm，102°）；前置 3200 万像素相机（ƒ/2.2，90° 广视角）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17-max/specs",
+        "evidenceText": "徕卡主摄 200MP HP9｜ƒ/1.65大光圈｜等效23mm焦距；徕卡潜望长焦：50MP｜1/2\"超大底传感器｜ƒ/2.4大光圈｜3倍光学变焦；徕卡超广角：50MP｜ƒ/2.4光圈｜等效17mm焦距｜102°超广视角；前置3200万相机：32MP｜ƒ/2.2大光圈｜90°广视角（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "8000mAh",
-        "valueAtAudit": "8000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 8000mAh",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "8000mAh（典型值）/ 7830mAh（额定值）",
+        "valueAtAudit": "8000mAh（典型值）/ 7830mAh（额定值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17-max/specs",
+        "evidenceText": "8000mAh（typ）/7830mAh（min）（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "100W 有线 / 50W 无线",
-        "valueAtAudit": "100W 有线 / 50W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 100W 有线 / 50W 无线",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "100W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充 / 22.5W 有线反充",
+        "valueAtAudit": "100W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充 / 22.5W 有线反充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17-max/specs",
+        "evidenceText": "100W 小米澎湃有线秒充 / 50W 小米澎湃无线秒充（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
-        "value": "225g",
-        "valueAtAudit": "225g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 225g",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "225g（玻璃版，白色、晴空蓝）/ 219g（玻纤版，像素黑）",
+        "valueAtAudit": "225g（玻璃版，白色、晴空蓝）/ 219g（玻纤版，像素黑）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17-max/specs",
+        "evidenceText": "重量：玻璃版225g（白色、晴空蓝），玻纤版219g（像素黑）（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+512GB",
-        "valueAtAudit": "16GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-        "evidenceText": "中关村在线参数页：容量组合 16GB+512GB",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
+        "valueAtAudit": "12GB+256GB / 16GB+256GB / 12GB+512GB / 16GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17-max/specs",
+        "evidenceText": "16GB+512GB 最高可选；运行内存：12GB / 16GB LPDDR5X 高速内存；机身存储：256GB /512GB UFS 4.1 高速存储（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2026年05月21日",
-        "valueAtAudit": "2026年05月21日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166982/param.shtml",
-        "evidenceText": "中关村在线参数页上市日期：2026年05月21日",
-        "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+        "value": "2026年5月21日发布，5月25日10:00开售（媒体口径）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17-max/specs",
+        "evidenceText": "厂商官网规格/参数页不含上市/开售日期字段；日期仅见发布会/首销报道。",
+        "note": "官方未列，按可豁免字段处理（展示标注媒体口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥4,799（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥4,799（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://www.ithome.com/0/953/645.htm",
+        "sourceUrls": [
+          "https://www.ithome.com/0/953/645.htm",
+          "https://3g.china.com/act/news/10000169/20260521/49507373.html"
+        ],
+        "evidenceText": "IT之家 2026-05-21 发布会汇总：小米 17 Max 12GB+256GB 售价 4799 元、16GB+256GB 售价 5099 元、12GB+512GB 售价 5399 元、16GB+512GB 售价 5799 元；中华网 2026-05-21 发布会报道：12GB+256GB 售价 4799 元、16GB+256GB 售价 5099 元、12GB+512GB 售价 5399 元、16GB+512GB 售价 5799 元。",
+        "note": "官网参数页不列价格；两家媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "小米官网 Xiaomi 17 Max 参数页不含上市/开售日期字段；该机于 2026年5月21日小米人车家全生态发布会发布、5月25日开售，仅见媒体报道，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-27",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "xia-17tp",
     "brand": "Xiaomi",
     "name": "小米 17T Pro",
     "year": 2026,
-    "type": "全能旗舰",
+    "type": "影像旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.83 英寸 · 柔性 OLED · 144Hz",
-    "chip": "天玑 9500",
-    "camera": "5000 万像素光影猎人 950 高动态主摄 + 5000 万像素徕卡5X潜望长焦 + 1200 万像素徕卡超广角；前置 3200 万像素",
-    "battery": "7000mAh",
-    "charging": "100W 有线 / 50W 无线",
+    "display": "6.83 英寸 OLED 柔性直屏 · 2772×1280 · 最高144Hz · 多场景峰值亮度3500nits",
+    "chip": "天玑9500（台积电第三代3nm，八核最高4.21GHz，G1-Ultra GPU）",
+    "camera": "后置 5000 万像素光影猎人950 高动态主摄（ƒ/1.67，23mm，OIS）+ 5000 万像素徕卡 5X 潜望长焦（ƒ/3.0，115mm，OIS）+ 1200 万像素徕卡超广角（ƒ/2.2，120°）；前置 3200 万像素超清前置",
+    "battery": "7000mAh 小米金沙江电池",
+    "charging": "100W 小米澎湃有线秒充（PPS 100W）/ 50W 小米澎湃无线秒充 / 22.5W 有线反向快充",
     "weight": "219g",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+512GB",
     "os": "Xiaomi HyperOS 3",
     "priceCN": 4299,
-    "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
-    "selling": "天玑 9500 + 徕卡 5 倍潜望，6.83 英寸 144Hz",
+    "priceText": "发布会口径首发价（12GB+256GB 官方定价；12GB+512GB 4799元、16GB+512GB 5099元），非当前售价；暑期特惠/国补价另算；官网参数页不列价格",
+    "selling": "小米 17T Pro（天玑9500 + 6.83″144Hz 屏 + 徕卡 5X 潜望 + 7000mAh + 100W/50W）",
     "bestFor": [
       "拍照视频",
-      "日常全能",
-      "游戏性能"
+      "游戏性能",
+      "日常全能"
     ],
-    "source": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+    "sourceName": "小米官网 Xiaomi 17T Pro 参数页",
+    "verified": true,
     "launchMonth": "2026-06",
-    "launchDateDisplay": "2026年06月08日",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2026年6月8日发布并开售（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -188219,125 +187757,46 @@
       "16GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-    "announcementSource": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2168/2168676/",
-    "priceSourceName": "中关村在线商品页（站内参考报价）",
+    "dataNote": "2026-12-27 存量未过审转官方终审：硬件 7 项按小米中国官网参数页原文逐条核验（快照落盘），官方参数页不列首发价，价格取发布会/首销媒体一致报道（https://m.zol.com.cn/article/11960174.html、https://www.cnstock.com/commonDetail/726460、https://m.zol.com.cn/article/11956411.html），界面按「媒体价」展示；官网参数页不含上市日期，日期按可豁免登记并标注媒体口径。",
+    "announcementSource": "https://m.zol.com.cn/article/11960174.html",
+    "priceSource": "https://m.zol.com.cn/article/11960174.html",
+    "priceSourceName": "中关村在线 / 上海证券报（口径一致：12GB+256GB 4299 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
-      "2026-10-31 新增机型：67 项参数（中关村在线，标题比对通过）"
+      "2026-10-31 新增机型：67 项参数（中关村在线，标题比对通过）",
+      "2026-12-27 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按小米中国官网参数页原文核验（快照落盘逐片段校验）",
+      "2026-12-27 价格取发布会报道两家口径一致：¥4,299（12GB+256GB），界面标注「媒体价」；档位 verified_press_price",
+      "2026-12-27 官网参数页不含上市/开售日期，日期按可豁免字段登记，展示标注媒体口径（2026年6月8日发布并开售（媒体口径））"
     ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 67,
-    "specCollectedAt": "2026-10-31",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+    "specSourceName": "小米官网 Xiaomi 17T Pro 参数页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-27",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2026年06月8日"
-          ],
-          [
-            "电商报价",
-            "￥5098"
-          ],
-          [
-            "上市日期",
-            "2026年06月8日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "小米 17T Pro"
-          ],
-          [
-            "使用场景",
-            "游戏手机> ， 时尚手机> ， 拍照手机> ， 音乐手机> ， 快充手机> ， 5G手机> ， 新品手机> ， 热门手机> ， 自拍手机>"
-          ],
-          [
-            "机身颜色",
-            "黑色，午夜蓝，星云紫"
-          ],
-          [
-            "指纹识别",
-            "屏下光学指纹>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "162.28mm"
-          ],
-          [
-            "宽度",
-            "77.51mm"
-          ],
-          [
-            "厚度",
-            "8.25mm"
-          ],
-          [
-            "重量",
-            "219g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "联发科 天玑 9500 更多联发科 天玑 9500手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频4.21GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "Mali G1-Ultra"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.1>"
           ],
           [
             "操作系统",
             "Xiaomi HyperOS 3"
           ],
           [
-            "其他硬件参数",
-            "AI 引擎：Qualcomm Hexagon NPU"
+            "首发参考价",
+            "¥4,299（12GB+256GB，媒体口径）"
+          ],
+          [
+            "发布/开售",
+            "2026年6月8日发布并开售（媒体口径）"
           ]
         ]
       },
@@ -188345,214 +187804,60 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.83英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
-          ],
-          [
-            "屏幕比例",
-            "20:9"
-          ],
-          [
-            "分辨率",
-            "2772x1280px"
-          ],
-          [
-            "屏幕材质",
-            "柔性OLED屏>"
-          ],
-          [
-            "屏幕刷新率",
-            "144Hz>"
-          ],
-          [
-            "触控采样率",
-            "最高480Hz"
-          ],
-          [
-            "其他屏幕参数",
-            "专业原色屏，多屏同色，DCI-P3，超动态显示，HDR10+丨HDR Vivid，Dolby Vision，帧享超高清认证 ， 湿手触控"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "屏幕亮度",
-            "多场景峰值亮度：3500nits"
+            "屏幕",
+            "6.83 英寸 OLED 柔性直屏 · 2772×1280 · 最高144Hz · 多场景峰值亮度3500nits"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "四摄像头（前一后三）>"
+            "处理器",
+            "天玑9500（台积电第三代3nm，八核最高4.21GHz，G1-Ultra GPU）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：光影猎人 950 高动态主摄 后置摄像头2：徕卡5X潜望长焦 后置摄像头3：徕卡超广角镜头 前置摄像头1：超感光前置主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 后置摄像头3：1200万像素 前置摄像头1：3200万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.67 后置摄像头2：f/3.0 后置摄像头3：f/2.2 前置摄像头1：f/2.0"
-          ],
-          [
-            "传感器型号",
-            "光影猎人950定制影像传感器"
-          ],
-          [
-            "焦距",
-            "后置摄像头1：23mm 后置摄像头2：115mm"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 后置摄像头2：OIS光学防抖"
-          ],
-          [
-            "镜头片数",
-            "后置摄像头1：1G+6P 后置摄像头3：5P"
-          ],
-          [
-            "广角",
-            "120°"
-          ],
-          [
-            "后置拍照功能",
-            "实况运镜，场景推荐，动态照片，照片水印，HDR10+，运动抓拍，专业预设，夜景，万物追焦，人像虚化，视频美颜，专业模式，延时摄影，文档模式，慢动作，长曝光，身份证影印，全景，倒计时拍照，声控拍照，触屏拍照，定时连拍，参考线，水平仪"
-          ],
-          [
-            "后置视频拍摄",
-            "后置视频 8K 视频拍摄：30fps 4K 视频拍摄：30/60/120fps 1080P 视频拍摄：30/60fps 720P 视频拍摄：30fps 慢动作后置 720P 视频拍摄：120/240/480/960/1920fps 1080P 视频拍摄：120/240/960fps 4K 视频拍摄：120fps"
-          ],
-          [
-            "前置拍照功能",
-            "动态照片，人像虚化，照片水印，视频美颜，延时摄影，慢动作，视频提词器，倒计时拍照，手势拍照，声控拍照，触屏拍照，参考线"
-          ],
-          [
-            "前置视频拍摄",
-            "4K 视频拍摄：30fps 1080P 视频拍摄：30 / 60fps 720P 视频拍摄：30fps"
-          ],
-          [
-            "其他摄像头参数",
-            "5000万 光影猎人 950 高动态主摄：超大感光元件，支持四合一 2.4μm 大像素输出，QPD 相位对焦，LSC 镀膜，ALD 镀膜，MgF2镀膜"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB / 16GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
+            "后置摄像头",
+            "5000 万像素光影猎人950 高动态主摄（ƒ/1.67，23mm，OIS）+ 5000 万像素徕卡 5X 潜望长焦（ƒ/3.0，115mm，OIS）+ 1200 万像素徕卡超广角（ƒ/2.2，120°）"
           ],
           [
-            "网络频段",
-            "5G: n1/n2/n3/n5/n7/n8/n12/n20/n25/n26/n28/n34/n38/n39/n40/n41/n48/n66/n71/n75/n77/n78 4G: FDD-LTE: B1/B2/B3/B4/B5/B7/B8/B12/B13/B17/B18/B19/B20/B25/B26/B28/B32/B66/B71 TDD-LTE: B34/B38/B39/B40/B41/B42/B48 3G: WCDMA: B1/B2/B4/B5/B8 2G: GSM: B2/B3/B5/B8 支持 4×4 MIMO天线技术/HPUE/HO RxD"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "双频WiFi，WiFi 7，WiFi 6，WiFi 5，WiFi 4以及802.11a/b/g ，2.4G/5G频率，支持：2x2 MIMO，Wi-Fi Direct，Miracast，2.4G、5G双路并发"
-          ],
-          [
-            "定位导航",
-            "北斗: B1I + B1C + B2a + B2b，GPS: L1+ L5，Galileo: E1+ E5a + E5b，GLONASS: G1，QZSS: L1 + L5，NavIC: L5，AGNSS，数据网络定位，Wi-Fi 网络定位，Sensor辅助定位"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.4，支持SBC，AAC，AptX，AptX HD，LDAC，LHDC 5.0，ASHA，LC3，Auracast，MIHC，HID"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "前置摄像头",
+            "3200 万像素超清前置"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "7000mAh 小米金沙江电池"
           ],
           [
-            "电池容量",
-            "7000mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "100w"
-          ],
-          [
-            "无线充电",
-            "50W 小米澎湃无线秒充"
+            "充电",
+            "100W 小米澎湃有线秒充（PPS 100W）/ 50W 小米澎湃无线秒充 / 22.5W 有线反向快充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP68 防尘防水"
+            "机身尺寸",
+            "162.28 × 77.51 × 8.25mm"
           ],
           [
-            "感应器",
-            "距离感应器，屏下环境光（色温）传感器，后置环境光（色温）传感器，加速度传感器，陀螺仪，电子罗盘，X轴线性马达，红外线遥控器，flicker传感器"
-          ],
-          [
-            "音频支持",
-            "MP3, FLAC, APE, AAC, OGG, WAV, AMR, AWB,Hi-Res & Hi-Res Audio Wireless 认证丨立体声双扬声器｜杜比全景声丨空间音频丨音频分享丨 微信/QQ通话录音丨高清录音2.0"
-          ],
-          [
-            "视频支持",
-            "MP4, MKV, WEBM, 3GP, TS播放,HDR 10+, Dolby Vision, HDR Vivid 视频内容时支持高动态范围显示"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 电源适配器 x1 USB Type-C 数据线 x1 手机保护壳 x1 屏幕保护膜（出厂贴在手机上） x1 卡针 x1 说明书（含三包凭证） x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
-          ],
-          [
-            "质保时间",
-            "1年"
-          ],
-          [
-            "详细内容",
-            "自购机日起（以购机发票为准），如因质量问题或故障，凭厂商维修中心或特约维修点的质量检测证明，享受15日内退货或更换一部享有重新计算1年保修期的设备，15日以上在质保期内根据具体情况更换相关部件或提供一台部分重新装配的设备，仅保留消费者现有设备后盖。更换的部件和"
+            "重量",
+            "219g"
           ]
         ]
       }
@@ -188560,77 +187865,101 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.83 英寸 · 柔性 OLED · 144Hz",
-        "valueAtAudit": "6.83 英寸 · 柔性 OLED · 144Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.83 英寸 · 柔性 OLED · 144Hz",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "6.83 英寸 OLED 柔性直屏 · 2772×1280 · 最高144Hz · 多场景峰值亮度3500nits",
+        "valueAtAudit": "6.83 英寸 OLED 柔性直屏 · 2772×1280 · 最高144Hz · 多场景峰值亮度3500nits",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+        "evidenceText": "6.83 英寸 1.5K 超级阳光屏；类型：OLED柔性直屏；分辨率：2772 x 1280；显示帧率：最高 144Hz；多场景峰值亮度：3500nits（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "天玑 9500",
-        "valueAtAudit": "天玑 9500",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-        "evidenceText": "中关村在线参数页：处理器 天玑 9500",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "天玑9500（台积电第三代3nm，八核最高4.21GHz，G1-Ultra GPU）",
+        "valueAtAudit": "天玑9500（台积电第三代3nm，八核最高4.21GHz，G1-Ultra GPU）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+        "evidenceText": "天玑 9500 旗舰移动平台；台积电第三代 3nm 工艺制程；最高主频可达：4.21GHz；G1-Ultra 图形处理器（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素光影猎人 950 高动态主摄 + 5000 万像素徕卡5X潜望长焦 + 1200 万像素徕卡超广角；前置 3200 万像素",
-        "valueAtAudit": "5000 万像素光影猎人 950 高动态主摄 + 5000 万像素徕卡5X潜望长焦 + 1200 万像素徕卡超广角；前置 3200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-        "evidenceText": "中关村在线参数页：影像 5000 万像素光影猎人 950 高动态主摄 + 5000 万像素徕卡5X潜望长焦 + 1200 万像素徕卡超广角；前置 3200 万像素",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "后置 5000 万像素光影猎人950 高动态主摄（ƒ/1.67，23mm，OIS）+ 5000 万像素徕卡 5X 潜望长焦（ƒ/3.0，115mm，OIS）+ 1200 万像素徕卡超广角（ƒ/2.2，120°）；前置 3200 万像素超清前置",
+        "valueAtAudit": "后置 5000 万像素光影猎人950 高动态主摄（ƒ/1.67，23mm，OIS）+ 5000 万像素徕卡 5X 潜望长焦（ƒ/3.0，115mm，OIS）+ 1200 万像素徕卡超广角（ƒ/2.2，120°）；前置 3200 万像素超清前置",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+        "evidenceText": "5000万 光影猎人 950 高动态主摄：光影猎人 950 定制影像传感器｜超大感光元件｜ƒ/1.67 大光圈；5000万 徕卡 5X 潜望长焦：ƒ/3.0 光圈｜等效 115mm 焦距；1200万 徕卡超广角：ƒ/2.2 光圈｜120° 超广视角；3200 万超清前置（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "7000mAh",
-        "valueAtAudit": "7000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 7000mAh",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "7000mAh 小米金沙江电池",
+        "valueAtAudit": "7000mAh 小米金沙江电池",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+        "evidenceText": "7000mAh 小米金沙江电池（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "100W 有线 / 50W 无线",
-        "valueAtAudit": "100W 有线 / 50W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 100W 有线 / 50W 无线",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "100W 小米澎湃有线秒充（PPS 100W）/ 50W 小米澎湃无线秒充 / 22.5W 有线反向快充",
+        "valueAtAudit": "100W 小米澎湃有线秒充（PPS 100W）/ 50W 小米澎湃无线秒充 / 22.5W 有线反向快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+        "evidenceText": "有线充电：100W 小米澎湃有线秒充 / PPS协议100W快充 / 22.5W 有线反向快充；无线充电：50W 小米澎湃无线秒充（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "219g",
         "valueAtAudit": "219g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 219g",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+        "evidenceText": "重量：219 g（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+512GB",
-        "valueAtAudit": "16GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-        "evidenceText": "中关村在线参数页：容量组合 16GB+512GB",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+        "evidenceText": "16GB+512GB 最高可选；运行内存：12GB / 16GB LPDDR5X 高速内存；机身存储：256GB / 512GB UFS 4.1 高速存储（官网原文摘录）",
+        "note": "已核（官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2026年06月08日",
-        "valueAtAudit": "2026年06月08日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2168/2168676/param.shtml",
-        "evidenceText": "中关村在线参数页上市日期：2026年06月08日",
-        "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+        "value": "2026年6月8日发布并开售（媒体口径）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.mi.com/prod/xiaomi-17t-pro/specs",
+        "evidenceText": "厂商官网规格/参数页不含上市/开售日期字段；日期仅见发布会/首销报道。",
+        "note": "官方未列，按可豁免字段处理（展示标注媒体口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥4,299（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥4,299（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://m.zol.com.cn/article/11960174.html",
+        "sourceUrls": [
+          "https://m.zol.com.cn/article/11960174.html",
+          "https://www.cnstock.com/commonDetail/726460",
+          "https://m.zol.com.cn/article/11956411.html"
+        ],
+        "evidenceText": "中关村在线 2026-06-08：小米17T Pro 12GB+256GB 官方定价 4299 元、12GB+512GB 4799 元、16GB+512GB 5099 元（暑期特惠价 3999 / 4499 / 4799 元，国补后 3499 / 3999 / 4299 元）；上海证券报·中国证券网：小米17T Pro 原价 4299 元起；中关村在线发布会汇总同列三档官方定价 4299 / 4799 / 5099 元。",
+        "note": "官网参数页不列价格；两家媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "正式发布/开售日期",
+        "reason": "小米官网 Xiaomi 17T Pro 参数页不含上市/开售日期字段；该机于 2026年6月8日小米17T系列国行发布会发布并开售，仅见媒体报道，按可豁免字段登记并在展示处标注媒体口径。",
+        "decidedAt": "2026-12-27",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "red-k90",
