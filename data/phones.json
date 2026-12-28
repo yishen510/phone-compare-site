@@ -1144,7 +1144,7 @@
     "sourceName": "厂商官方页面或官方产品资料；字段核验状态见 auditStatus",
     "verified": false,
     "launchMonth": "2025-07",
-    "launchDateDisplay": "2025年07月",
+    "launchDateDisplay": "2025年7月9日开启预约，7月25日全渠道开售",
     "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
@@ -1170,7 +1170,8 @@
       "2026-10-20 回填官方首发价：7999元（12GB+256GB）（官网核验）",
       "2026-10-21 自动补录完整参数：9 组 / 50 项（中关村在线，标题比对通过）",
       "2026-10-24 占位文案改为明确的信息状态：2 项厂商未公开字段。",
-      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合 改为官网规格页/产品页/购买页证据"
+      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合 改为官网规格页/产品页/购买页证据",
+      "2026-12-28 按三星中国官网发布稿（samsung.com.cn/news/product/z-flip7/）将「正式发布/开售日期」升级为官网已核（2025年7月9日开启预约，7月25日全渠道开售）；处理器型号与充电功率三星中国官网未公布（均不可豁免），故 key fields 未齐、维持 partial_verified、不参与排名。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
@@ -1185,12 +1186,12 @@
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年07月22日",
-        "valueAtAudit": "2025年07月22日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2132978/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2025年07月22日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "value": "2025年7月9日开启预约，7月25日全渠道开售",
+        "valueAtAudit": "2025年7月9日开启预约，7月25日全渠道开售",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/z-flip7/",
+        "evidenceText": "「三星Galaxy Z Flip7将于7月9日23:00…正式开启预约，并于7月25日全渠道正式开售。」（三星中国官网发布稿原文）",
+        "note": "已核（2026-12-28 三星中国官网发布稿「发售信息」）；原 ZOL 口径 2025年07月22日为第三方参数站日期"
       },
       {
         "field": "电池",
@@ -129996,20 +129997,20 @@
     "weight": "187g",
     "storage": "8GB+256GB",
     "os": "One UI 8",
-    "priceCN": null,
-    "priceText": "厂商与参数站均未公布参考价，价格待核；以在售版本为准 版本待补",
+    "priceCN": 6499,
+    "priceText": "官方建议零售价（2025-07-09 官方发布稿，非当前售价）",
     "selling": "中端价位机型，参数与参考报价见详情",
     "bestFor": [
       "大屏办公",
       "拍照视频",
       "日常全能"
     ],
-    "source": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
+    "source": "https://www.samsung.com.cn/news/product/z-flip7/",
+    "sourceName": "三星中国官网发布稿（字段核验状态见 auditStatus）",
     "verified": false,
     "launchMonth": "2025-07",
-    "launchDateDisplay": "2025年07月22日",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2025年7月9日发布（与 Galaxy Z Flip7 同步推出）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -130019,21 +130020,22 @@
     ],
     "chinaOfficial": true,
     "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-    "priceSourceName": "中关村在线商品页（未提供参考价）",
+    "announcementSource": "https://www.samsung.com.cn/news/product/z-flip7/",
+    "priceSource": "https://www.samsung.com.cn/news/product/z-flip7/",
+    "priceSourceName": "三星中国官网 Galaxy Z Flip7 系列发布稿（同稿公布 Z Flip7 FE 建议零售价）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以在售版本为准",
+    "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
     "auditStatus": "needs_parameter_price_audit",
     "auditNotes": [
       "2026-10-29 新增机型：50 项参数（中关村在线，标题比对通过）",
       "2025 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合 改为官网规格页/产品页/购买页证据"
+      "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合 改为官网规格页/产品页/购买页证据",
+      "2026-12-28 按三星中国官网发布稿补价与日期：Z Flip7 FE 与 Z Flip7 同步推出（2025年7月9日），厂商建议零售价 6499 元（8GB+256GB）；价格由 price_pending 改为 official_launch_msrp，新增「官方首发起售价」字段。处理器型号官网未公布（不可豁免），暂不满足过审门槛。"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
+    "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
     "specSource": "https://detail.zol.com.cn/2133/2133000/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
@@ -130343,12 +130345,12 @@
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年07月22日",
-        "valueAtAudit": "2025年07月22日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2133/2133000/param.shtml",
-        "evidenceText": "发布会/官网信息：2025年07月22日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2025年7月9日发布（与 Galaxy Z Flip7 同步推出；开售日期官网未列）",
+        "valueAtAudit": "2025年7月9日发布（与 Galaxy Z Flip7 同步推出；开售日期官网未列）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/z-flip7/",
+        "evidenceText": "「2025年7月9日，三星电子正式发布…」「三星电子还同步推出了三星Galaxy Z Flip7 FE」（三星中国官网发布稿原文）",
+        "note": "已核（2026-12-28 三星中国官网发布稿）；发布稿只写「同步推出」与价格，未单列开售日期"
       },
       {
         "field": "充电",
@@ -130358,6 +130360,15 @@
         "sourceUrl": "https://detail.zol.com.cn/2133/2133000/param.shtml",
         "evidenceText": "ZOL 参数页无「有线充电 / 无线充电」条目；三星中国官网规格页不列充电功率（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "6499元（8GB+256GB）",
+        "valueAtAudit": "6499元（8GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/news/product/z-flip7/",
+        "evidenceText": "「三星Galaxy Z Flip7 FE提供炫熠黑与炫羽白两种配色，厂商建议零售价6499元。」（三星中国官网发布稿原文）",
+        "note": "已核（2026-12-28 三星中国官网发布稿原文）；2026-12-28 前为 price_pending（价格待核）"
       }
     ]
   },
