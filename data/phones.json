@@ -1161,7 +1161,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "partial_verified",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-30 补参数（屏幕）：内屏 6.9 英寸 · AMOLED · 120Hz；来源 https://product.pconline.com.cn/mobile/samsung/2688879_detail.html",
       "已核实该机型在目标年份发布/上市及来源页",
@@ -1171,7 +1171,8 @@
       "2026-10-21 自动补录完整参数：9 组 / 50 项（中关村在线，标题比对通过）",
       "2026-10-24 占位文案改为明确的信息状态：2 项厂商未公开字段。",
       "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合 改为官网规格页/产品页/购买页证据",
-      "2026-12-28 按三星中国官网发布稿（samsung.com.cn/news/product/z-flip7/）将「正式发布/开售日期」升级为官网已核（2025年7月9日开启预约，7月25日全渠道开售）；处理器型号与充电功率三星中国官网未公布（均不可豁免），故 key fields 未齐、维持 partial_verified、不参与排名。"
+      "2026-12-28 按三星中国官网发布稿（samsung.com.cn/news/product/z-flip7/）将「正式发布/开售日期」升级为官网已核（2025年7月9日开启预约，7月25日全渠道开售）；处理器型号与充电功率三星中国官网未公布（均不可豁免），故 key fields 未齐、维持 partial_verified、不参与排名。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 partial_verified）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
@@ -1507,7 +1508,11 @@
     "specSource": "https://detail.zol.com.cn/2133/2132978/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 50,
-    "specCollectedAt": "2026-10-21"
+    "specCollectedAt": "2026-10-21",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "sam-26",
@@ -14496,13 +14501,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "partial_verified",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "已核实该机型在目标年份发布/上市及来源页",
       "价格/参数仅按 source 与 priceSource 字段所列来源录入",
       "标记“待复核”的字段尚未完成逐项交叉核验",
       "2026-10-20 回填官方首发价：4999元（12GB+256GB）（交叉核对）",
-      "2026-10-21 自动补录完整参数：7 组 / 49 项（中关村在线，标题比对通过）"
+      "2026-10-21 自动补录完整参数：7 组 / 49 项（中关村在线，标题比对通过）",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 partial_verified）；原因：国行 10 Pro 为 6500mAh+80W，海外 redmagic-10-pro 页写 7050mAh+100W（实为国行 10 Pro+ 规格），不可当国行值；国行参数页 detail/1961/* 返回商品不存在；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "cross_checked_secondary",
     "fieldAudit": [
@@ -14814,7 +14820,11 @@
     "specSource": "https://detail.zol.com.cn/2112/2111339/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 49,
-    "specCollectedAt": "2026-10-21"
+    "specCollectedAt": "2026-10-21",
+    "blockedReason": "国行 10 Pro 为 6500mAh+80W，海外 redmagic-10-pro 页写 7050mAh+100W（实为国行 10 Pro+ 规格），不可当国行值；国行参数页 detail/1961/* 返回商品不存在",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "sam-26u",
@@ -28349,7 +28359,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：232 g → 232g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 57 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 57 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 57 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -28379,7 +28390,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 232 g",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "xia-14u",
@@ -29007,7 +29023,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：约 226 g → 约 226g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 60 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -29037,7 +29054,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 226 g",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "vivo-x100u",
@@ -31174,7 +31196,8 @@
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
       "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9020；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://m.ithome.com/html/815614.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
-      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70-pro/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70-pro/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -31269,7 +31292,7 @@
     "priceAuditStatus": "verified",
     "eligibleForRanking": false,
     "eligibleForRecommendation": false,
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "fieldExemptions": [
       {
         "field": "正式发布/开售日期",
@@ -31277,7 +31300,9 @@
         "decidedAt": "2026-12-24",
         "decidedBy": "审计"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28"
   },
   {
     "id": "realme-gt7-pro",
@@ -32383,7 +32408,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：234 g → 234g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 57 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 57 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 57 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -32413,7 +32439,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 234 g",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "honor-magic5-pro",
@@ -32991,7 +33022,8 @@
       "2026-10-21 自动补录完整参数：5 组 / 25 项（中关村在线，标题比对通过）",
       "2026-10-21 回扫剔除误匹配参数（来源页非手机或型号不符）：【罗梅达尔P60 Pro参数】Rommedal P60 Pro耳机参数_规格_性能_功能-ZOL中关村在线",
       "2026-10-21 自动补录完整参数：10 组 / 65 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 65 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 65 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "specs": [
       {
@@ -33346,7 +33378,12 @@
         "evidenceText": "统一电池单位写法（数值不变）；原值 4815 mAh",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "oppo-x6p",
@@ -34477,7 +34514,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：约 225 g → 约 225g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 60 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -34498,7 +34536,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 225 g",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "apple-15pm",
@@ -37135,7 +37178,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：约 228 g → 约 228g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 64 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -37165,7 +37209,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 228 g",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "honor-magic4-pro",
@@ -38819,7 +38868,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：约 209 g（玻璃版） → 约 209g（玻璃版）（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 60 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -38849,7 +38899,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 209 g（玻璃版）",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "vivo-x90p",
@@ -39778,7 +39833,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：227 g → 227g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 69 项（中关村在线，标题比对通过）",
-      "2026-10-29 外链体检：source 原地址已失效（404 或无法访问），已替换为当前可达的官方页面，取证结论未变。"
+      "2026-10-29 外链体检：source 原地址已失效（404 或无法访问），已替换为当前可达的官方页面，取证结论未变。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -39808,7 +39864,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 227 g",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "xia-11u",
@@ -40469,7 +40530,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：约 195 g → 约 195g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 69 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 69 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 69 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -40499,7 +40561,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 195 g",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "honor-magic3-pro",
@@ -40930,7 +40997,8 @@
     "auditNotes": [
       "2026-10-31 修正重量写法：约 213 g → 约 213g（统一重量单位与空格写法（数值不变））",
       "2026-10-21 自动补录完整参数：10 组 / 76 项（中关村在线，标题比对通过）",
-      "2026-10-29 外链体检：source 原地址已失效（404 或无法访问），已替换为当前可达的官方页面，取证结论未变。"
+      "2026-10-29 外链体检：source 原地址已失效（404 或无法访问），已替换为当前可达的官方页面，取证结论未变。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）；原因：honor.com/cn 产品页 404（magic3-pro）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "fieldAudit": [
       {
@@ -40960,7 +41028,12 @@
         "evidenceText": "统一重量单位与空格写法（数值不变）；原值 约 213 g",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "auditStatus": "official_source_exhausted",
+    "blockedReason": "honor.com/cn 产品页 404（magic3-pro）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "apple-13p",
@@ -45773,7 +45846,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4000 mAh（典型值） → 4000mAh（典型值）（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：167 g → 167g（统一重量单位与空格写法（数值不变））",
@@ -45781,7 +45854,8 @@
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
       "2026-10-21 自动补录完整参数：8 组 / 42 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：8 组 / 42 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：8 组 / 42 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -46054,7 +46128,11 @@
     "specSource": "https://detail.zol.com.cn/1466/1465382/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 42,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "sam-24p",
@@ -46101,13 +46179,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4900 mAh → 4900mAh（统一电池单位写法（数值不变））",
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-      "2026-10-20 补录完整参数表：8 组 / 42 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：8 组 / 42 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -46380,7 +46459,11 @@
     "specSource": "https://detail.zol.com.cn/1976/1975492/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 42,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "sam-zf6",
@@ -46428,7 +46511,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4400 mAh（典型值） → 4400mAh（典型值）（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：239 g → 239g（统一重量单位与空格写法（数值不变））",
@@ -46436,7 +46519,8 @@
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
       "2026-10-21 自动补录完整参数：9 组 / 58 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：9 组 / 58 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：9 组 / 58 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -46778,7 +46862,11 @@
     "specSource": "https://detail.zol.com.cn/1985/1984415/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 58,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "sam-zflip6",
@@ -46825,14 +46913,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4000 mAh（典型值） → 4000mAh（典型值）（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：187 g → 187g（统一重量单位与空格写法（数值不变））",
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-      "2026-10-21 自动补录完整参数：8 组 / 59 项（中关村在线，标题比对通过）"
+      "2026-10-21 自动补录完整参数：8 组 / 59 项（中关村在线，标题比对通过）",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -47173,7 +47262,11 @@
     "specSource": "https://detail.zol.com.cn/2081/2080340/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 59,
-    "specCollectedAt": "2026-10-21"
+    "specCollectedAt": "2026-10-21",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "sam-zf5",
@@ -47221,14 +47314,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4400 mAh → 4400mAh（统一电池单位写法（数值不变））",
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
       "2026-10-20 按用户填写表补入：12999元 / 12GB+512GB（核对国行版本序列后升级为官方首发价）",
-      "2026-10-20 补录完整参数表：9 组 / 51 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：9 组 / 51 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "cross_checked_secondary",
     "parameterAuditStatus": "partial",
@@ -47541,7 +47635,11 @@
     "specSource": "https://detail.zol.com.cn/1439/1438747/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 51,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "sam-zflip5",
@@ -47588,14 +47686,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：3700 mAh → 3700mAh（统一电池单位写法（数值不变））",
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
       "2026-10-20 按用户填写表补入：8499元 / 8GB+512GB（用户确认 512GB，与官方首发价一致）",
-      "2026-10-20 补录完整参数表：8 组 / 45 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：8 组 / 45 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "cross_checked_secondary",
     "parameterAuditStatus": "partial",
@@ -47888,7 +47987,11 @@
     "specSource": "https://detail.zol.com.cn/1439/1438746/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 45,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "sam-25e",
@@ -50937,13 +51040,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4665 mAh → 4665mAh（统一电池单位写法（数值不变））",
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：mi.com/prod/xiaomi-mix-flip/specs 渲染仅进网许可壳，无逐字段参数；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -51323,7 +51427,11 @@
     "specSource": "https://detail.zol.com.cn/2031/2030412/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 64,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "mi.com/prod/xiaomi-mix-flip/specs 渲染仅进网许可壳，无逐字段参数",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "redmi-k80p",
@@ -51869,7 +51977,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5300 mAh → 5300mAh（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：约 203 g（含电池） → 约 203g（含电池）（统一重量单位与空格写法（数值不变））",
@@ -51882,7 +51990,8 @@
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
       "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9010；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://baike.baidu.com/item/HUAWEI%20Mate%2070/64325200），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
-      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
@@ -52297,7 +52406,9 @@
         "decidedAt": "2026-12-24",
         "decidedBy": "审计"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28"
   },
   {
     "id": "hua-mate70pp",
@@ -52344,7 +52455,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "16GB+512GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5700 mAh → 5700mAh（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：约 226 g（含电池） → 约 226g（含电池）（统一重量单位与空格写法（数值不变））",
@@ -52356,7 +52467,8 @@
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
       "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 9020；https://finance.sina.cn/tech/2024-12-05/detail-incyksvt3078465.d.html + https://m.ithome.com/html/815614.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
-      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/mate70-pro-plus/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
@@ -52735,7 +52847,9 @@
         "decidedAt": "2026-12-24",
         "decidedBy": "审计"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28"
   },
   {
     "id": "hua-matex6",
@@ -52784,7 +52898,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5110 mAh → 5110mAh（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：约 239 g → 约 239g（统一重量单位与空格写法（数值不变））",
@@ -52792,7 +52906,8 @@
       "屏幕、影像、电池、充电、重量、容量组合已按官方规格页逐项核对（2026-10-19）",
       "处理器、上市日期与官方首发价不在规格页内，仍未核验，整机准入保持关闭",
       "2026-10-21 自动补录完整参数：9 组 / 46 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：9 组 / 46 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：9 组 / 46 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -53104,7 +53219,11 @@
     "specSource": "https://detail.zol.com.cn/2114/2113955/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 46,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "hua-matex5",
@@ -53153,14 +53272,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5060 mAh → 5060mAh（统一电池单位写法（数值不变））",
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
       "2026-10-20 按用户填写表补入参考价：12999元 / 256GB（第三方参考价，缺链接）",
-      "2026-10-20 补录完整参数表：10 组 / 61 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 61 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial",
@@ -53518,7 +53638,11 @@
     "specSource": "https://detail.zol.com.cn/1858/1857626/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 61,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "hua-pura70",
@@ -53565,7 +53689,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4900 mAh（典型值） → 4900mAh（典型值）（统一电池单位写法（数值不变））",
       "2026-10-31 修正重量写法：207 g → 207g（统一重量单位与空格写法（数值不变））",
@@ -53573,7 +53697,8 @@
       "第三方来源仅作参考，与官方核验分开记录",
       "整机准入保持关闭",
       "2026-10-21 自动补录完整参数：10 组 / 58 项（中关村在线，标题比对通过）",
-      "2026-10-20 补录完整参数表：10 组 / 58 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 58 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial_secondary_source",
@@ -53947,7 +54072,11 @@
     "specSource": "https://detail.zol.com.cn/1987/1986304/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 58,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "hua-pura70p",
@@ -53995,13 +54124,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5050 mAh → 5050mAh（统一电池单位写法（数值不变））",
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -54356,7 +54486,11 @@
     "specSource": "https://detail.zol.com.cn/2000/1999703/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 60,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "hua-purax",
@@ -54405,14 +54539,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
       "2026-10-20 补录完整参数表：10 组 / 66 项（中关村在线参数页（第三方核验））",
       "2026-10-23 修正：此前误用「Pura X View」页面，已换为 Pura X 12GB/256GB 页面",
-      "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。"
+      "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -54810,7 +54945,11 @@
     "specSource": "https://detail.zol.com.cn/2124/2123956/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 64,
-    "specCollectedAt": "2026-10-23"
+    "specCollectedAt": "2026-10-23",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "honor-magic7",
@@ -71510,14 +71649,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：3700 mAh → 3700mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 12；来源 https://product.pconline.com.cn/mobile/samsung/1612707_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：8 组 / 48 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：8 组 / 48 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -71850,7 +71990,11 @@
     "specSource": "https://detail.zol.com.cn/1425/1424046/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 48,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-z13651364781",
@@ -71892,14 +72036,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：3700 mAh → 3700mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 12 / One UI 4.1；来源 https://product.pconline.com.cn/mobile/samsung/1162208_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 63 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 63 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -72302,7 +72447,11 @@
     "specSource": "https://detail.zol.com.cn/1365/1364781/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 63,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-z14491448934",
@@ -72344,14 +72493,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：3900 mAh → 3900mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 13 / One UI 5；来源 https://product.pconline.com.cn/mobile/samsung/1095129_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：9 组 / 57 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：9 组 / 57 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -72725,7 +72875,11 @@
     "specSource": "https://detail.zol.com.cn/1449/1448934/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 57,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-z13481347064",
@@ -72767,14 +72921,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4400 mAh → 4400mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 11；来源 https://product.pconline.com.cn/mobile/samsung/1408527_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：9 组 / 61 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：9 组 / 61 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -73164,7 +73319,11 @@
     "specSource": "https://detail.zol.com.cn/1348/1347064/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 61,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-z14081407687",
@@ -73206,14 +73365,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4400 mAh → 4400mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 12；来源 https://product.pconline.com.cn/mobile/samsung/1612687_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：8 组 / 49 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：8 组 / 49 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -73550,7 +73710,11 @@
     "specSource": "https://detail.zol.com.cn/1408/1407687/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 49,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-z13831382507",
@@ -73592,13 +73756,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：3300 mAh → 3300mAh（统一电池单位写法（数值不变））",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：9 组 / 66 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：9 组 / 66 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -73999,7 +74164,11 @@
     "specSource": "https://detail.zol.com.cn/1383/1382507/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 66,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "xiaomi-z13721371752",
@@ -75257,14 +75426,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4750 mAh → 4750mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：HarmonyOS 4.0；来源 https://product.pconline.com.cn/mobile/huawei/1074393_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 62 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 62 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -75654,7 +75824,11 @@
     "specSource": "https://detail.zol.com.cn/1428/1427336/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 62,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "huawei-z14791478249",
@@ -75696,7 +75870,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4800 mAh → 4800mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：HarmonyOS 3.1；来源 https://product.pconline.com.cn/mobile/huawei/1509287_detail.html",
@@ -75705,7 +75879,8 @@
       "整机准入保持关闭",
       "2026-10-20 补录完整参数表：10 组 / 62 项（中关村在线参数页（第三方核验））",
       "2026-10-21 回扫剔除误匹配参数（来源页非手机或型号不符）：【华为HUAWEI Mate X3 12GB+512GB参数】华为 HUAWEI Mate X3 12GB+512GB手",
-      "2026-10-21 自动补录完整参数：10 组 / 62 项（中关村在线，标题比对通过）"
+      "2026-10-21 自动补录完整参数：10 组 / 62 项（中关村在线，标题比对通过）",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -76104,7 +76279,11 @@
     "specSource": "https://detail.zol.com.cn/1479/1478249/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 62,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "huawei-z21162115265",
@@ -76146,14 +76325,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5700 mAh → 5700mAh（统一电池单位写法（数值不变））",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
       "2026-10-20 补录完整参数表：10 组 / 60 项（中关村在线参数页（第三方核验））",
-      "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。"
+      "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -76535,7 +76715,11 @@
     "specSource": "https://detail.zol.com.cn/2116/2115265/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 60,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "huawei-z20001999708",
@@ -76577,7 +76761,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5050 mAh → 5050mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：HarmonyOS 4.2；来源 https://product.pconline.com.cn/mobile/huawei/2191899_detail.html",
@@ -76585,7 +76769,8 @@
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
       "2026-10-20 补录完整参数表：10 组 / 58 项（中关村在线参数页（第三方核验））",
-      "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。"
+      "2026-10-24 占位文案改为明确的信息状态：1 项厂商未公开字段。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -76968,7 +77153,11 @@
     "specSource": "https://detail.zol.com.cn/2000/1999708/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 58,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "huawei-z21292128093",
@@ -77014,7 +77203,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5500 mAh → 5500mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：HarmonyOS 5.0；来源 https://product.pconline.com.cn/mobile/huawei/2642339_detail.html",
@@ -77027,7 +77216,8 @@
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；华为商城官方机型对比页（nova 14 Ultra / MRT-AL10）「CPU型号」一栏为「-」；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
       "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 8020；https://news.pconline.com.cn/1927/19277993.html + https://baike.baidu.com/item/HUAWEI%20nova%2014/65682291），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
-      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/nova14-ultra/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/nova14-ultra/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial_secondary_source",
@@ -77455,7 +77645,9 @@
         "decidedAt": "2026-12-24",
         "decidedBy": "审计"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28"
   },
   {
     "id": "vivo-z13931392791",
@@ -82330,13 +82522,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4800 mAh → 4800mAh（统一电池单位写法（数值不变））",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：7 组 / 53 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：7 组 / 53 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：oneplus.com/cn 规格页已下线；支持页有参数但影像无光圈；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -82675,7 +82868,11 @@
     "specSource": "https://detail.zol.com.cn/1415/1414643/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 53,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "oneplus.com/cn 规格页已下线；支持页有参数但影像无光圈",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "oneplus-z15091508911",
@@ -82717,14 +82914,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5000 mAh → 5000mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 13 / ColorOS 13.1；来源 https://product.pconline.com.cn/mobile/oneplus/1871967_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：oneplus.com/cn 规格页已下线；支持页有参数但影像无光圈；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -83131,7 +83329,11 @@
     "specSource": "https://detail.zol.com.cn/1509/1508911/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 64,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "oneplus.com/cn 规格页已下线；支持页有参数但影像无光圈",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "oneplus-z20312030190",
@@ -83609,14 +83811,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4500 mAh → 4500mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 12 / One UI 4.1；来源 https://product.pconline.com.cn/mobile/samsung/1237405_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 62 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 62 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -84015,7 +84218,11 @@
     "specSource": "https://detail.zol.com.cn/1399/1398124/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 62,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-z14041403118",
@@ -84057,14 +84264,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：4700 mAh → 4700mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 13 / One UI 5；来源 https://product.pconline.com.cn/mobile/samsung/1722187_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：9 组 / 55 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：9 组 / 55 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -84430,7 +84638,11 @@
     "specSource": "https://detail.zol.com.cn/1404/1403118/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 55,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "vivo-z14351434232",
@@ -87070,13 +87282,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5000 mAh → 5000mAh（统一电池单位写法（数值不变））",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 68 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 68 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -87481,7 +87694,11 @@
     "specSource": "https://detail.zol.com.cn/1433/1432133/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 68,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "realme-z18571856215",
@@ -88799,14 +89016,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：5000 mAh → 5000mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 13 / MyOS13；来源 https://product.pconline.com.cn/mobile/nubia/1750587_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 73 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 73 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z50 Ultra：无官方文字参数页（商城页/长图体系）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -89249,7 +89467,11 @@
     "specSource": "https://detail.zol.com.cn/1465/1464807/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 73,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "努比亚 Z50 Ultra：无官方文字参数页（商城页/长图体系）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-z19611960082",
@@ -89291,14 +89513,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：6000 mAh → 6000mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 14 / MyOS 14；来源 https://product.pconline.com.cn/mobile/nubia/2029609_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 72 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 72 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z60 Ultra：无官方文字参数页（商城页/长图体系）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -89737,7 +89960,11 @@
     "specSource": "https://detail.zol.com.cn/1961/1960082/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 72,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "努比亚 Z60 Ultra：无官方文字参数页（商城页/长图体系）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-z14341433615",
@@ -89779,14 +90006,15 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": null,
     "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正电池写法：6000 mAh → 6000mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 13 / REDMAGIC OS 6.0；来源 https://product.pconline.com.cn/mobile/nubia/1091429_detail.html",
       "由中关村在线参数页补录，第三方来源",
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
-      "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））"
+      "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：红魔 8 Pro：海外 redmagic-8-pro 非规格页（落地页）；国行文字参数页不存在；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial_secondary_source",
@@ -90193,7 +90421,11 @@
     "specSource": "https://detail.zol.com.cn/1434/1433615/param.shtml",
     "specSourceName": "中关村在线参数页（第三方核验）",
     "specFieldCount": 64,
-    "specCollectedAt": "2026-10-20"
+    "specCollectedAt": "2026-10-20",
+    "blockedReason": "红魔 8 Pro：海外 redmagic-8-pro 非规格页（落地页）；国行文字参数页不存在",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "apple-z21052104329",
@@ -95749,11 +95981,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：57 项参数（中关村在线，标题比对通过）",
       "10 月 15 日 14:30 发布、当日 18:00 开售；6999 / 7999 / 8999 三档价目见四川网络广播电视台与华商网报道。",
-      "无线充电口径：ZOL 与中国深圳网均写 80W，华商网写 50W，本站按多数来源取 80W。"
+      "无线充电口径：ZOL 与中国深圳网均写 80W，华商网写 50W，本站按多数来源取 80W。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：红魔 12 Pro+ 海外 redmagic-12-pro-plus 404；国行文字参数页 detail/2178/3332 商品不存在；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -96104,7 +96337,11 @@
         "evidenceText": "发布会/官网信息：2026年10月15日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "红魔 12 Pro+ 海外 redmagic-12-pro-plus 404；国行文字参数页 detail/2178/3332 商品不存在",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "honor-win2",
@@ -111578,12 +111815,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "6GB+128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正操作系统写法：reakme UI5.0 → realme UI 5.0（修正品牌名拼写错误（reakme → realme），与站内其余真我机型写法统一）",
       "2026-10-29 新增机型：33 项参数（中关村在线，标题比对通过）",
       "2024 年 6 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1158~1158 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -111838,7 +112076,11 @@
         "evidenceText": "修正品牌名拼写错误（reakme → realme），与站内其余真我机型写法统一；原值 reakme UI5.0",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "oppo-a6i",
@@ -114288,11 +114530,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：72 项参数（中关村在线，标题比对通过）",
       "2025 年 12 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1799~1799 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品页 404、sitemap 无条目；A6 Max 支持文章为图片、A6l 无条目、A3i 缺影像光学参数/屏幕分辨率/重量；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -114713,7 +114956,11 @@
         "evidenceText": "发布会/官网信息：2025年12月09日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品页 404、sitemap 无条目；A6 Max 支持文章为图片、A6l 无条目、A3i 缺影像光学参数/屏幕分辨率/重量",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "iqoo-z11i",
@@ -115743,12 +115990,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-30 补参数（存储组合）：128GB / 256GB / 512GB（运存未收录）；来源 https://product.pconline.com.cn/mobile/huawei/2600879_detail.html",
       "2026-10-29 新增机型：54 项参数（中关村在线，标题比对通过）",
       "2025 年 1 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 1799~1799 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -116097,7 +116345,11 @@
         "evidenceText": "ZOL 参数页「硬件」分组无 CPU 型号条目，只有 CPU 核心数；华为官网规格页一贯不列 SoC 型号（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "xiaomi-note-13r-pro",
@@ -116379,12 +116631,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-30 补参数（存储组合）：256GB / 512GB（厂商未公布运存）；来源 https://consumer.huawei.com/cn/phones/nova14-huoliban/specs/",
       "2026-10-29 新增机型：66 项参数（中关村在线，标题比对通过）",
       "2025 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 2148~2148 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -116781,7 +117034,11 @@
         "evidenceText": "ZOL 参数页「硬件」分组无 CPU 型号条目，只有 CPU 核心数；华为官网规格页一贯不列 SoC 型号（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "vivo-y500",
@@ -127064,11 +127321,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：51 项参数（中关村在线，标题比对通过）",
       "2024 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 5299~5299 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：红魔 9S Pro+ 海外 404；国行文字参数页只有 9S Pro 表（1896/2646），不含 Plus 规格；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -127390,7 +127648,11 @@
         "evidenceText": "发布会/官网信息：2024年07月09日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "红魔 9S Pro+ 海外 404；国行文字参数页只有 9S Pro 表（1896/2646），不含 Plus 规格",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-navix-ultra",
@@ -127436,11 +127698,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：57 项参数（中关村在线，标题比对通过）",
       "2026 年 9 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 7479~7479 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 NaviX Ultra：官方参数仅长图，文字参数页不存在；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -127791,7 +128054,11 @@
         "evidenceText": "发布会/官网信息：2026年09月16日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "努比亚 NaviX Ultra：官方参数仅长图，文字参数页不存在",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-10s-pro",
@@ -127836,11 +128103,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：62 项参数（中关村在线，标题比对通过）",
       "2025 年 5 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 7499~7499 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：红魔 10S Pro+ 海外 redmagic-10s-pro-plus 为落地页；国行文字参数页无；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -128216,7 +128484,11 @@
         "evidenceText": "发布会/官网信息：2025年05月26日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "红魔 10S Pro+ 海外 redmagic-10s-pro-plus 为落地页；国行文字参数页无",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-11pro",
@@ -128261,11 +128533,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：57 项参数（中关村在线，标题比对通过）",
       "2025 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 7699~7699 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：红魔 11 Pro+（Plus）海外无独立规格页（redmagic-11-pro-plus 为落地页）；国行文字参数页无；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -128616,7 +128889,11 @@
         "evidenceText": "发布会/官网信息：2025年10月17日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "红魔 11 Pro+（Plus）海外无独立规格页（redmagic-11-pro-plus 为落地页）；国行文字参数页无",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-w27",
@@ -128662,11 +128939,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：61 项参数（中关村在线，标题比对通过）",
       "2026 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 21999~21999 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -129038,7 +129316,11 @@
         "evidenceText": "发布会/官网信息：2026年10月29日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-galaxy-z-trifold",
@@ -129320,11 +129602,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：54 项参数（中关村在线，标题比对通过）",
       "2025 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -129668,7 +129951,11 @@
         "evidenceText": "发布会/官网信息：2025年10月11日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-galaxy-z-flip7-fe",
@@ -129715,13 +130002,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：50 项参数（中关村在线，标题比对通过）",
       "2025 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
       "2026-12-14 三星存量转官方第一批：屏幕/影像/电池/重量/容量组合 改为官网规格页/产品页/购买页证据",
-      "2026-12-28 按三星中国官网发布稿补价与日期：Z Flip7 FE 与 Z Flip7 同步推出（2025年7月9日），厂商建议零售价 6499 元（8GB+256GB）；价格由 price_pending 改为 official_launch_msrp，新增「官方首发起售价」字段。处理器型号官网未公布（不可豁免），暂不满足过审门槛。"
+      "2026-12-28 按三星中国官网发布稿补价与日期：Z Flip7 FE 与 Z Flip7 同步推出（2025年7月9日），厂商建议零售价 6499 元（8GB+256GB）；价格由 price_pending 改为 official_launch_msrp，新增「官方首发起售价」字段。处理器型号官网未公布（不可豁免），暂不满足过审门槛。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
@@ -130058,7 +130346,11 @@
         "evidenceText": "「三星Galaxy Z Flip7 FE提供炫熠黑与炫羽白两种配色，厂商建议零售价6499元。」（三星中国官网发布稿原文）",
         "note": "已核（2026-12-28 三星中国官网发布稿原文）；2026-12-28 前为 price_pending（价格待核）"
       }
-    ]
+    ],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-galaxy-a56",
@@ -130103,12 +130395,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：46 项参数（中关村在线，标题比对通过）",
       "2025 年 4 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网 三星Galaxy A56 5G 参数页补齐。"
+      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网 三星Galaxy A56 5G 参数页补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -130415,7 +130708,11 @@
         "evidenceText": "发布会/官网信息：2025年04月01日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-w25",
@@ -130461,12 +130758,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：43 项参数（中关村在线，标题比对通过）",
       "2024 年 11 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。"
+      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -130766,7 +131064,11 @@
         "evidenceText": "发布会/官网信息：2024年11月15日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-galaxy-c55",
@@ -130811,11 +131113,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：42 项参数（中关村在线，标题比对通过）",
       "2024 年 4 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -131106,7 +131409,11 @@
         "evidenceText": "ZOL 参数页无「有线充电 / 无线充电」条目；三星中国官网规格页不列充电功率（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
       }
-    ]
+    ],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "samsung-w25-flip",
@@ -131152,12 +131459,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：42 项参数（中关村在线，标题比对通过）",
       "2024 年 11 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-      "2026-10-30 补录 os：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 三星W25 Flip 参数页补齐。"
+      "2026-10-30 补录 os：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 三星W25 Flip 参数页补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -131453,7 +131761,11 @@
         "evidenceText": "发布会/官网信息：2024年11月15日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-11s-pro",
@@ -131498,11 +131810,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：57 项参数（中关村在线，标题比对通过）",
       "2026 年 5 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：红魔 11S Pro+ 国行 Plus 版；海外 redmagic-11s-pro-plus 为落地页；国行文字参数页无；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -131853,7 +132166,11 @@
         "evidenceText": "发布会/官网信息：2026年05月18日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "红魔 11S Pro+ 国行 Plus 版；海外 redmagic-11s-pro-plus 为落地页；国行文字参数页无",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-11-air",
@@ -131898,11 +132215,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：48 项参数（中关村在线，标题比对通过）",
       "2026 年 1 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：国行 120W 快充，海外 redmagic-11-air 页写 80W；国行文字参数页不存在（detail/2086/3115 商品不存在）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -132217,7 +132535,11 @@
         "evidenceText": "发布会/官网信息：2026年01月20日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "国行 120W 快充，海外 redmagic-11-air 页写 80W；国行文字参数页不存在（detail/2086/3115 商品不存在）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-z80-ultra",
@@ -132730,11 +133052,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：69 项参数（中关村在线，标题比对通过）",
       "2024 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z60S Pro：官方参数仅长图，文字参数页不存在；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -133133,7 +133456,11 @@
         "evidenceText": "发布会/官网信息：2024年07月26日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "努比亚 Z60S Pro：官方参数仅长图，文字参数页不存在",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-1994765",
@@ -133178,12 +133505,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：40 项参数（中关村在线，标题比对通过）",
       "2024 年 4 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-      "2026-10-30 补录 charging：原参数站未收录，改由太平洋电脑网补齐。"
+      "2026-10-30 补录 charging：原参数站未收录，改由太平洋电脑网补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚小牛：官方参数仅长图，文字参数页不存在；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -133465,7 +133793,11 @@
         "sourceUrl": "https://product.pconline.com.cn/mobile/nubia/",
         "evidenceText": "太平洋电脑网 努比亚小牛 参数页：10W有线充电"
       }
-    ]
+    ],
+    "blockedReason": "努比亚小牛：官方参数仅长图，文字参数页不存在",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nubia-flip",
@@ -133741,11 +134073,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：59 项参数（中关村在线，标题比对通过）",
       "2024 年 3 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
-      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。"
+      "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：红魔 9 Pro+ 大黄蜂限定典藏版：官方文字参数页只有 9 Pro 表（1858 系），无限定版单独参数/价格；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -134114,7 +134447,11 @@
         "evidenceText": "发布会/官网信息：2024年03月29日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "红魔 9 Pro+ 大黄蜂限定典藏版：官方文字参数页只有 9 Pro 表（1858 系），无限定版单独参数/价格",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "meizu-21-pro",
@@ -135432,11 +135769,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：75 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 9 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品页 404、sitemap 无条目；A6 Max 支持文章为图片、A6l 无条目、A3i 缺影像光学参数/屏幕分辨率/重量；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -135869,7 +136207,11 @@
         "evidenceText": "发布会/官网信息：2025年09月10日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品页 404、sitemap 无条目；A6 Max 支持文章为图片、A6l 无条目、A3i 缺影像光学参数/屏幕分辨率/重量",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "realme-neo8",
@@ -136789,11 +137131,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：33 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 10 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：厂商与参数站均未公布参考价，价格待核（该机上市不足一年，可能尚未开售）"
+      "价格口径说明：厂商与参数站均未公布参考价，价格待核（该机上市不足一年，可能尚未开售）",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -137006,7 +137349,11 @@
         "evidenceText": "ZOL 参数页「硬件」分组无 CPU 型号条目，只有 CPU 核心数；华为官网规格页一贯不列 SoC 型号（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "oppo-a6-pro",
@@ -137246,11 +137593,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：56 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -137603,7 +137951,11 @@
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
     ],
-    "notes": []
+    "notes": [],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "vivo-y50-5g",
@@ -143211,11 +143563,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：60 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -143583,7 +143936,11 @@
         "evidenceText": "发布会/官网信息：2025年01月09日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "huawei-changxiang-70x",
@@ -143630,7 +143987,7 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：52 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
@@ -143640,7 +143997,8 @@
       "2026-12-22 处理器仍为华为官网不披露项（规格页无「处理器」条目），整机继续保持待审，不参与排名/推荐",
       "2026-12-22 处理器核查结论：华为中国大陆官网无处理器原文（规格页无「处理器」条目；产品页与支持站无麒麟/Kirin 字样；官方问答页 https://consumer.huawei.com/cn/support/content/zh-cn16061257/ 写明「其他在售产品暂无相关信息」）。港版/海外官网仅 nova 14 / nova 14 Pro 列有 Kirin，属不同区域版本不引用；第三方参数页按政策不作处理器来源。处理器维持未核验，整机继续待审、不参与排名/推荐。",
       "2026-12-22 处理器来源补齐：官方无原文，处理器填第三方交叉来源（麒麟 8000A；https://ku.ithome.com/shareproduct/46199 + https://www.ithome.com/0/822/89.htm），status=cross_checked_secondary_source；按政策第三方不作处理器入场依据，整机继续待审、不参与排名/推荐。",
-      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/changxiang-70x/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。"
+      "2026-12-24 官网逐项核：屏幕/影像/电池/充电/重量按华为中国大陆官网规格页 https://consumer.huawei.com/cn/phones/changxiang-70x/specs/ 逐字核对并改为 verified_official_page_reviewed（顶层展示字段同步官网口径）；发布/开售日期官网不列，按豁免登记并标注媒体口径；处理器官网整页无「处理器」条目（仍为第三方交叉参考，不满足准入），本机已核字段 6/9，仍低于 7 项门槛，整机维持待审、不参与排名/推荐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "verified",
     "parameterAuditStatus": "partial",
@@ -144007,7 +144365,9 @@
         "decidedAt": "2026-12-24",
         "decidedBy": "审计"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28"
   },
   {
     "id": "honor-play9t-pro",
@@ -146269,12 +146629,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正操作系统写法：reakme UI5.0 → realme UI 5.0（修正品牌名拼写错误（reakme → realme），与站内其余真我机型写法统一）",
       "2026-10-29 新增机型：58 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 11 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -146643,7 +147004,11 @@
         "evidenceText": "修正品牌名拼写错误（reakme → realme），与站内其余真我机型写法统一；原值 reakme UI5.0",
         "note": "2026-10-31 修正写法（数值未变）。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "realme-v60",
@@ -146689,12 +147054,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "6GB+128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 修正操作系统写法：reakme UI 5.0 → realme UI 5.0（修正品牌名拼写错误（reakme → realme），与站内其余真我机型写法统一）",
       "2026-10-29 新增机型：25 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -146927,7 +147293,11 @@
         "note": "2026-10-31 修正写法（数值未变）。"
       }
     ],
-    "notes": []
+    "notes": [],
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "vivo-s20-pro",
@@ -147882,12 +148252,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "16GB+1TB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：45 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 11 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
       "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-      "2026-10-30 补录 chip：原参数站（中关村在线）未收录该字段，改由华为（香港）官网 Mate X6 规格页补齐。"
+      "2026-10-30 补录 chip：原参数站（中关村在线）未收录该字段，改由华为（香港）官网 Mate X6 规格页补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -148194,7 +148565,11 @@
         "sourceUrl": "https://consumer.huawei.com/hk/phones/mate-x6/specs",
         "evidenceText": "华为（香港）官网 Mate X6 规格页：處理器 Kirin 9020"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "oppo-reno13-pro",
@@ -149878,11 +150253,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：62 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 10 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品页 404、sitemap 无条目；A6 Max 支持文章为图片、A6l 无条目、A3i 缺影像光学参数/屏幕分辨率/重量；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -150258,7 +150634,11 @@
         "evidenceText": "发布会/官网信息：2024年10月15日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品页 404、sitemap 无条目；A6 Max 支持文章为图片、A6l 无条目、A3i 缺影像光学参数/屏幕分辨率/重量",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "moto-g55",
@@ -151574,11 +151954,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：50 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 9 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -151901,7 +152282,11 @@
         "evidenceText": "发布会/官网信息：2024年09月",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "wiko-hichangxiang-70m",
@@ -153260,11 +153645,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "6GB+128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：46 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 8 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：/vivo/<slug>/param 渲染后只剩导航壳（产品页已下线）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -153571,7 +153957,11 @@
         "evidenceText": "发布会/官网信息：2024年08月",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "/vivo/<slug>/param 渲染后只剩导航壳（产品页已下线）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "realme-13-pro",
@@ -153859,12 +154249,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-30 补参数（存储组合）：256GB / 512GB / 1TB（运存未收录）；来源 https://product.pconline.com.cn/mobile/huawei/2312239_detail.html",
       "2026-10-29 新增机型：63 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 8 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -154249,7 +154640,11 @@
         "evidenceText": "ZOL 参数页「硬件」分组无 CPU 型号条目，只有 CPU 核心数；华为官网规格页一贯不列 SoC 型号（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "nio-phone-2",
@@ -154295,11 +154690,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+512GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：64 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 7 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网无对应产品参数页（nio.com 未列入官方域名白名单）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -154678,7 +155074,11 @@
         "evidenceText": "发布会/官网信息：2024年07月27日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网无对应产品参数页（nio.com 未列入官方域名白名单）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "honor-x60i",
@@ -154949,11 +155349,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：34 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 7 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方无参数页；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -155207,7 +155608,11 @@
         "evidenceText": "发布会/官网信息：2024年07月25日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官方无参数页",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "asus-rog-8",
@@ -156165,11 +156570,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "4GB+128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：26 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 3 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：zte.com.cn 产品页 404/跳 404 页；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -156368,7 +156774,11 @@
         "evidenceText": "发布会/官网信息：2024年03月",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "zte.com.cn 产品页 404/跳 404 页",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "zte-axon-60-ultra-tiantong",
@@ -158039,11 +158449,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+512GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：59 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 3 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -158412,7 +158823,11 @@
         "evidenceText": "发布会/官网信息：2024年03月",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "realme-12x",
@@ -158458,11 +158873,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+512GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：49 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 3 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -158781,7 +159197,11 @@
         "evidenceText": "发布会/官网信息：2024年03月",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "coolpad-cool-60",
@@ -158827,13 +159247,14 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "4GB+128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-30 电池存在来源差异：本条取中关村在线 4900mAh，太平洋电脑网记为 4500mAh(typ)；差异未消解，保留原值。",
       "2026-10-29 新增机型：29 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
       "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。"
+      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方无参数页（coolpad.com 未列入官方域名白名单）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -159058,7 +159479,11 @@
         "evidenceText": "发布会/官网信息：2024年05月16日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官方无参数页（coolpad.com 未列入官方域名白名单）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "vivo-y36t",
@@ -159103,11 +159528,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "6GB+128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：46 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：/vivo/<slug>/param 渲染后只剩导航壳（产品页已下线）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -159414,7 +159840,11 @@
         "evidenceText": "发布会/官网信息：2024年05月23日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "/vivo/<slug>/param 渲染后只剩导航壳（产品页已下线）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "realme-gt-neo6",
@@ -159655,11 +160085,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：44 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 3 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -159958,7 +160389,11 @@
         "evidenceText": "ZOL 参数页无「有线充电 / 无线充电」条目；三星中国官网规格页不列充电功率（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
       }
-    ]
+    ],
+    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "oppo-reno-12-pro",
@@ -162553,11 +162988,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "16GB+1TB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：44 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 4 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方无参数页（polestar.com 未列入官方域名白名单）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -162856,7 +163292,11 @@
         "evidenceText": "发布会/官网信息：2024年04月26日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官方无参数页（polestar.com 未列入官方域名白名单）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "iqoo-z9x",
@@ -166223,11 +166663,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：63 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 3 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官网产品/规格页已下线（realme.com/cn/* 404）；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -166612,7 +167053,11 @@
         "evidenceText": "发布会/官网信息：2024年03月01日",
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
-    ]
+    ],
+    "blockedReason": "官网产品/规格页已下线（realme.com/cn/* 404）",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "huawei-pocket-2",
@@ -166661,11 +167106,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+1TB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：66 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 3 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -167062,7 +167508,11 @@
         "evidenceText": "ZOL 参数页「硬件」分组无 CPU 型号条目，只有 CPU 核心数；华为官网规格页一贯不列 SoC 型号（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "asus-zenfone-11-ultra",
@@ -167108,11 +167558,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：53 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：rog.asus.com.cn 无 Zenfone 11 Ultra 页面（404）；www.asus.com.cn 302 到 w3 首页；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -167448,7 +167899,11 @@
         "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
       }
     ],
-    "notes": []
+    "notes": [],
+    "blockedReason": "rog.asus.com.cn 无 Zenfone 11 Ultra 页面（404）；www.asus.com.cn 302 到 w3 首页",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "asus-rog-8-pro",
@@ -168400,12 +168855,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：48 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
       "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-      "2026-10-30 补录 chip：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 HUAWEI nova 12 参数页补齐。"
+      "2026-10-30 补录 chip：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 HUAWEI nova 12 参数页补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -168720,7 +169176,11 @@
         "sourceUrl": "https://product.pconline.com.cn/mobile/huawei/1996507_detail.html",
         "evidenceText": "太平洋电脑网 HUAWEI nova 12 参数页：CPU 麒麟8000（与百度百科、中关村在线摘要一致）"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "huawei-nova-12-pro",
@@ -168766,12 +169226,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：53 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
       "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-      "2026-10-30 补录 chip：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 HUAWEI nova 12 Pro 参数页补齐。"
+      "2026-10-30 补录 chip：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 HUAWEI nova 12 Pro 参数页补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -169106,7 +169567,11 @@
         "sourceUrl": "https://product.pconline.com.cn/mobile/huawei/2029628_detail.html",
         "evidenceText": "太平洋电脑网 HUAWEI nova 12 Pro 参数页：CPU 麒麟8000"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "huawei-nova-12-ultra",
@@ -169151,12 +169616,13 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "1TB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-29 新增机型：55 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 1 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
       "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-      "2026-10-30 补录 chip：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 HUAWEI nova 12 Ultra 参数页补齐。"
+      "2026-10-30 补录 chip：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 HUAWEI nova 12 Ultra 参数页补齐。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "source_present_needs_crosscheck",
     "parameterAuditStatus": "partial",
@@ -169499,7 +169965,11 @@
         "sourceUrl": "https://product.pconline.com.cn/mobile/huawei/2049247_detail.html",
         "evidenceText": "太平洋电脑网 HUAWEI nova 12 Ultra 参数页：CPU 麒麟9000SL"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "vivo-s18e",
@@ -169934,11 +170404,12 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 新增机型：56 项参数（中关村在线，标题比对通过）",
       "参数站只收录一个容量版本（12GB+256GB），实际在售组合以官网为准。",
-      "屏幕刷新率参数页未单列，摘要只写尺寸与材质，不补猜测值。"
+      "屏幕刷新率参数页未单列，摘要只写尺寸与材质，不补猜测值。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial",
@@ -170295,7 +170766,11 @@
         "evidenceText": "中关村在线参数页上市日期：2025年11月06日",
         "note": "2026-10-31 新增机型时按参数页上市日期填写。"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "hua-pura90p",
@@ -171241,10 +171716,11 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 新增机型：58 项参数（中关村在线，标题比对通过）",
-      "华为官网与参数页均不列运行内存，容量组合只写存储。"
+      "华为官网与参数页均不列运行内存，容量组合只写存储。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial",
@@ -171609,7 +172085,11 @@
         "evidenceText": "中关村在线参数页上市日期：2024年10月25日",
         "note": "2026-10-31 新增机型时按参数页上市日期填写。"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "hua-nova14",
@@ -173000,10 +173480,11 @@
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "official_source_exhausted",
     "auditNotes": [
       "2026-10-31 新增机型：57 项参数（中关村在线，标题比对通过）",
-      "华为官网畅享系列规格页不列处理器型号与运行内存。"
+      "华为官网畅享系列规格页不列处理器型号与运行内存。",
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文；状态置为 official_source_exhausted，不参与排名与推荐。"
     ],
     "priceAuditStatus": "secondary_source_reference",
     "parameterAuditStatus": "partial",
@@ -173364,7 +173845,11 @@
         "evidenceText": "ZOL 参数页「硬件」分组无 CPU 型号条目，只有 CPU 核心数；华为官网规格页一贯不列 SoC 型号（2026-10-31 复核）",
         "note": "2026-10-31 复核后确认为厂商不公布，不是「还没查」；取值保留占位，页面按缺失说明渲染。"
       }
-    ]
+    ],
+    "blockedReason": "官方规格页/新闻稿不披露处理器型号（处理器不可豁免）；旧款规格页现多跳通用壳，2026-12-28 复测无「麒麟/处理器」原文",
+    "blockedCheckedAt": "2026-12-28",
+    "eligibleForRanking": false,
+    "eligibleForRecommendation": false
   },
   {
     "id": "honor-100",
