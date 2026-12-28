@@ -52,6 +52,7 @@ OFFICIAL_HOSTS = (
     "zte.com.cn", "ztedevices.com", "motorola.com.cn",
     "redmagic.gg", "redmagic.com", "nubia.com", "nubia.cn",
     "lenovo.com.cn", "lenovo.com",
+    "asus.com.cn",
 )
 PRICE_PENDING_TYPES = {"price_pending", "price_unavailable"}
 GAP_WORDS = ("未公布", "未采信", "待核", "媒体口径", "未列出")
