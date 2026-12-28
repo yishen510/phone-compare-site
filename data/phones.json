@@ -138971,27 +138971,28 @@
     "year": 2025,
     "type": "中端续航",
     "market": "中国大陆正式销售",
-    "display": "6.7 英寸 · OLED · 120Hz",
-    "chip": "骁龙7 Gen4",
-    "camera": "5000 万像素主摄 + 5000 万像素超广角微距；前置 5000 万像素",
+    "display": "6.7 英寸 OLED 直屏（2712×1220，120Hz）",
+    "chip": "第四代骁龙7处理器（八核，最高主频 2.8GHz，Adreno GPU）",
+    "camera": "后置 5000 万像素主摄（后摄主摄光圈 1/1.7~1/1.4）；前置 5000 万像素",
     "battery": "4800mAh",
-    "charging": "68W 有线 / 20W 无线",
+    "charging": "68W 有线快充 / 20W 及以下无线充电",
     "weight": "159g",
     "storage": "12GB+256GB / 12GB+512GB",
     "os": "Android 16",
-    "priceCN": null,
-    "priceText": "厂商与参数站均未公布参考价，价格待核（该机上市不足一年，可能尚未开售）",
-    "selling": "中端续航，2025 年 10 月上市；参数见详情，价格待补",
+    "priceCN": 2599,
+    "priceText": "发布会口径售价（12GB+256GB 2599元；12GB+512GB 2899元；首销优惠后 2399元起），2025年10月31日发布并开售，非当前售价",
+    "selling": "Moto X70 Air（第四代骁龙7 + 6.7 英寸 1.5K 直屏 + 4800mAh + 68W，5.99mm/159g）",
     "bestFor": [
+      "轻薄",
       "续航",
-      "日常全能"
+      "拍照视频"
     ],
-    "source": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1049828.html",
+    "sourceName": "联想商城 Moto X70 Air 商品页（基本参数）",
+    "verified": true,
     "launchMonth": "2025-10",
-    "launchDateDisplay": "2025年10月31日",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2025年10月上市（联想商城商品页）；10月31日发布开售（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -139000,119 +139001,48 @@
       "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-    "priceSourceName": "中关村在线参数页（未列出电商报价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：环球网 / 齐鲁网 / 中国信息产业网（口径一致：12GB+256GB 2599 元）；界面按「媒体价」展示。",
+    "announcementSource": "https://www.163.com/dy/article/KD99SC3D0514R9OJ.html",
+    "priceSource": "https://www.163.com/dy/article/KD99SC3D0514R9OJ.html",
+    "priceSourceName": "环球网 / 齐鲁网 / 中国信息产业网（口径一致：12GB+256GB 2599 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-29 新增机型：45 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 10 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：厂商与参数站均未公布参考价，价格待核（该机上市不足一年，可能尚未开售）"
+      "价格口径说明：厂商与参数站均未公布参考价，价格待核（该机上市不足一年，可能尚未开售）",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自发布会两家及以上媒体一致报道：¥2,599（12GB+256GB），界面按「媒体价」展示；档位 verified_press_price",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2025年10月）为官方依据，展示补充发布/开售节奏（2025年10月上市（联想商城商品页）；10月31日发布开售（媒体口径））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 45,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1049828.html",
+    "specSourceName": "联想商城 Moto X70 Air 商品页（基本参数）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2025年10月31日"
-          ],
-          [
-            "上市日期",
-            "2025年10月31日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "Moto X70 Air"
           ],
           [
-            "使用场景",
-            "游戏手机> ， 拍照手机> ， 智能手机> ， 5G手机> ， 新品手机> ， 热门手机> ， AI手机>"
-          ],
-          [
-            "机身材质",
-            "空气纳米皮/峡湾生态木 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "凌灰，青巧，韵绿"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "159.87mm"
-          ],
-          [
-            "宽度",
-            "74.28mm"
-          ],
-          [
-            "厚度",
-            "5.99mm"
-          ],
-          [
-            "重量",
-            "159g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙7 Gen4 更多高通 骁龙7 Gen4手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频可达2.8GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 3.1>"
-          ],
-          [
-            "出厂系统内核",
+            "操作系统",
             "Android 16"
+          ],
+          [
+            "首发参考价",
+            "¥2,599（12GB+256GB，媒体口径）"
+          ],
+          [
+            "发布/开售",
+            "2025年10月上市（联想商城商品页）；10月31日发布开售（媒体口径）"
           ]
         ]
       },
@@ -139120,129 +139050,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.7英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "2712x1220px"
-          ],
-          [
-            "屏幕材质",
-            "OLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "像素密度",
-            "446ppi"
-          ],
-          [
-            "屏占比",
-            "94.6%"
+            "屏幕",
+            "6.7 英寸 OLED 直屏（2712×1220，120Hz）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "第四代骁龙7处理器（八核，最高主频 2.8GHz，Adreno GPU）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：主摄 后置摄像头2：超广角微距镜头 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 前置摄像头1：5000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.88 后置摄像头2：f/2.0 前置摄像头1：f/2.0"
-          ],
-          [
-            "对焦方式",
-            "后置摄像头1：全像素双核自动对焦 后置摄像头2：PDAF自动对焦"
-          ],
-          [
-            "广角",
-            "后置摄像头2：120° 前置摄像头1：91.5°"
-          ],
-          [
-            "变焦倍数",
-            "后置100倍潜望式变焦"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WiFi7>"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（后摄主摄光圈 1/1.7~1/1.4）；前置 5000 万像素"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸电池"
+            "电池",
+            "4800mAh"
           ],
           [
-            "电池容量",
-            "4800mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "68w"
-          ],
-          [
-            "无线充电",
-            "20W及以下"
+            "充电",
+            "68W 有线快充 / 20W 及以下无线充电"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP68级与IP69级防尘抗水"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
+            "机身尺寸",
+            "159.87 × 74.28 × 5.99mm"
+          ],
           [
-            "包装清单",
-            "机头 ×1 用户膜(出厂贴好) ×1 保护壳 ×1 125W快充头 ×1 数据线 ×1 说明书 ×1 法律声明 ×1 取卡针 ×1"
+            "重量",
+            "159g"
           ]
         ]
       }
@@ -139250,77 +139107,94 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.7 英寸 · OLED · 120Hz",
-        "valueAtAudit": "6.7 英寸 · OLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 6.7 英寸 · OLED · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.7 英寸 OLED 直屏（2712×1220，120Hz）",
+        "valueAtAudit": "6.7 英寸 OLED 直屏（2712×1220，120Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1049828.html",
+        "evidenceText": "屏幕尺寸: 6.7英寸；分辨率: 2712*1220；屏幕材质: OLED直屏；屏幕刷新率: 120Hz（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙7 Gen4",
-        "valueAtAudit": "骁龙7 Gen4",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙7 Gen4",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "第四代骁龙7处理器（八核，最高主频 2.8GHz，Adreno GPU）",
+        "valueAtAudit": "第四代骁龙7处理器（八核，最高主频 2.8GHz，Adreno GPU）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1049828.html",
+        "evidenceText": "CPU 型号: 第四代骁龙7处理器；CPU 频率: 2.8GHz；CPU 核心数: 8；GPU 型号: Adreno GPU（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素主摄 + 5000 万像素超广角微距；前置 5000 万像素",
-        "valueAtAudit": "5000 万像素主摄 + 5000 万像素超广角微距；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 5000 万像素超广角微距；前置 5000 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（后摄主摄光圈 1/1.7~1/1.4）；前置 5000 万像素",
+        "valueAtAudit": "后置 5000 万像素主摄（后摄主摄光圈 1/1.7~1/1.4）；前置 5000 万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1049828.html",
+        "evidenceText": "后置摄像头: 5000万像素；前置摄像头: 5000万像素；后摄主摄光圈1/1.7~1/1.4（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
         "value": "4800mAh",
         "valueAtAudit": "4800mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4800mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1049828.html",
+        "evidenceText": "电池容量: 4800mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "68W 有线 / 20W 无线",
-        "valueAtAudit": "68W 有线 / 20W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-        "evidenceText": "参数表/官方页：充电 68W 有线 / 20W 无线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "68W 有线快充 / 20W 及以下无线充电",
+        "valueAtAudit": "68W 有线快充 / 20W 及以下无线充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1049828.html",
+        "evidenceText": "充电功率: 68W有线快充；无线充电: 20W及以下（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "159g",
         "valueAtAudit": "159g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-        "evidenceText": "参数表/官方页：重量 159g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1049828.html",
+        "evidenceText": "重量: 159g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+512GB",
-        "valueAtAudit": "12GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1049828.html",
+        "evidenceText": "运行内存(RAM): 12GB；机身内存(ROM): 256GB；机身内存(ROM): 512GB（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年10月31日",
-        "valueAtAudit": "2025年10月31日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2146/2145871/param.shtml",
-        "evidenceText": "发布会/官网信息：2025年10月31日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2025年10月",
+        "valueAtAudit": "2025年10月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1049828.html",
+        "evidenceText": "上市时间: 2025年10月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥2,599（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥2,599（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://www.163.com/dy/article/KD99SC3D0514R9OJ.html",
+        "sourceUrls": [
+          "https://www.163.com/dy/article/KD99SC3D0514R9OJ.html",
+          "https://www.qlwb.com.cn/detail/26824096.html",
+          "https://www.ccidcom.com/xinwenku/20251101/XOw9WoGsvn2GULdNG1c6xnj0bfgl8.html"
+        ],
+        "evidenceText": "环球网（网易转载）2025-11-01：联想moto X70 Air AI手机售价2599元起，首销福利限时优惠仅2399元起，10月31日晚8时全渠道正式开售；齐鲁网：联想moto X70 Air 12GB+256GB 售价2599元、12GB+512GB 售价2899元；中国信息产业网：售价2599元起，10月31日20:00 正式开售。",
+        "note": "官网商品页不列首发价；两家及以上媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "huawei-nova-flip-s",
@@ -143041,141 +142915,79 @@
     "year": 2025,
     "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "主 6.9 英寸 + 副 4 英寸 · POLED · 165Hz",
-    "chip": "骁龙8S Gen3",
-    "camera": "5000 万像素主摄 + 5000 万像素超广角微距；前置 5000 万像素",
+    "display": "内屏 6.9 英寸 POLED（1080×2640，413PPI，1-165Hz）/ 外屏 4.0 英寸（1056×1066，165Hz LTPO）",
+    "chip": "骁龙8s Gen3",
+    "camera": "后置 5000 万像素主摄（f/2.0）+ 5000 万像素超广角（f/1.79）；前置 3200 万像素（f/2.45）",
     "battery": "4300mAh",
-    "charging": "45W 有线 / 15W 无线",
+    "charging": "45W 有线快充 / 15W 无线充电",
     "weight": "189g",
-    "storage": "12GB+512GB",
-    "os": "Android",
-    "priceCN": null,
-    "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-    "selling": "折叠屏旗舰，2025 年 5 月上市；参数见详情，价格待补",
+    "storage": "12GB+256GB / 12GB+512GB",
+    "os": "Android（联想 myui）",
+    "priceCN": 5699,
+    "priceText": "发布会口径售价（12GB+256GB 5699元起，国补后5199元起），2025年5月8日发布、5月29日开售，非当前售价",
+    "selling": "Moto razr 60 Pro（骁龙8s Gen3 + 6.9 英寸 165Hz 内屏/4.0 英寸外屏 + 4300mAh + 45W）",
     "bestFor": [
-      "大屏办公",
+      "轻薄",
       "拍照视频",
       "日常全能"
     ],
-    "source": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1045735.html",
+    "sourceName": "联想商城 Moto razr 60 Pro 商品页（基本参数）+ 联想官网知识库商品页（影像细节）",
+    "verified": true,
     "launchMonth": "2025-05",
-    "launchDateDisplay": "2025年05月29日",
-    "priceType": "price_unavailable",
+    "launchDateDisplay": "2025年4月上市（联想商城商品页）；5月8日发布、5月29日开售（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
+      "12GB+256GB",
       "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-    "priceSourceName": "中关村在线参数页（未提供参考价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：新浪科技 / 齐鲁网（口径一致：12GB+256GB 5699 元起）；界面按「媒体价」展示。",
+    "announcementSource": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+    "priceSource": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+    "priceSourceName": "新浪科技 / 齐鲁网（口径一致：12GB+256GB 5699 元起）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "12GB+512GB",
+    "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-29 新增机型：41 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
       "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。"
+      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自发布会两家及以上媒体一致报道：¥5,699（12GB+256GB），界面按「媒体价」展示；档位 verified_press_price",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2025年4月）为官方依据，展示补充发布/开售节奏（2025年4月上市（联想商城商品页）；5月8日发布、5月29日开售（媒体口径））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 41,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1045735.html",
+    "specSourceName": "联想商城 Moto razr 60 Pro 商品页（基本参数）+ 联想官网知识库商品页（影像细节）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2025年05月8日"
+            "产品名称",
+            "Moto razr 60 Pro"
           ],
           [
-            "上市日期",
-            "2025年05月29日"
+            "操作系统",
+            "Android（联想 myui）"
           ],
           [
-            "产品型号",
-            "moto razr 60 Pro"
+            "首发参考价",
+            "¥5,699（12GB+256GB，媒体口径）"
           ],
           [
-            "使用场景",
-            "三防手机> ， 拍照手机> ， 快充手机> ， 双屏手机> ， 5G手机> ， 折叠屏手机> ， AI手机>"
-          ],
-          [
-            "机身材质",
-            "机身材质：PU 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "摩卡慕斯，哥特玫瑰，摩登艾绿"
-          ],
-          [
-            "指纹识别",
-            "侧面指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "171.42mm"
-          ],
-          [
-            "宽度",
-            "73.99mm"
-          ],
-          [
-            "厚度",
-            "7.09mm"
-          ],
-          [
-            "重量",
-            "189g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8S Gen3 更多高通 骁龙8S Gen3手机> ，"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
-          ],
-          [
-            "振动马达",
-            "X轴线性马达"
-          ],
-          [
-            "扬声器",
-            "立体双扬声器"
+            "发布/开售",
+            "2025年4月上市（联想商城商品页）；5月8日发布、5月29日开售（媒体口径）"
           ]
         ]
       },
@@ -143183,121 +142995,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：6.9英寸 副：4英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 折叠屏> ， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "主：2640x1080px 副：1066x1056px"
-          ],
-          [
-            "屏幕材质",
-            "主：POLED 副：GG Victus"
-          ],
-          [
-            "屏幕刷新率",
-            "165Hz>"
-          ],
-          [
-            "像素密度",
-            "413ppi"
-          ],
-          [
-            "其他屏幕参数",
-            "165Hz"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
+            "屏幕",
+            "内屏 6.9 英寸 POLED（1080×2640，413PPI，1-165Hz）/ 外屏 4.0 英寸（1056×1066，165Hz LTPO）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "骁龙8s Gen3"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：主摄 后置摄像头2：超广角微距镜头 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 前置摄像头1：5000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/2.0 后置摄像头2：f/1.08 前置摄像头1：f/2.0"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 前置摄像头1：OIS光学防抖"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（f/2.0）+ 5000 万像素超广角（f/1.79）；前置 3200 万像素（f/2.45）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "4300mAh"
           ],
           [
-            "电池容量",
-            "4300mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "45w"
-          ],
-          [
-            "无线充电",
-            "支持> ，15w"
+            "充电",
+            "45W 有线快充 / 15W 无线充电"
           ]
         ]
       },
       {
-        "group": "手机附件",
+        "group": "尺寸与重量",
         "items": [
           [
-            "包装清单",
-            "手机主机 x1 手机壳 x1 贴膜（贴在机器上） x1 全包膜（已经包着机器) x1 68W充电器 x1 Type-C数据线 x1 卡针 x1 快速指南（说明书） x1 法律安全和监管信息（附三包凭证） x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
+            "机身尺寸",
+            "171.42 × 73.99 × 7.09mm"
           ],
           [
-            "质保时间",
-            "1年"
+            "重量",
+            "189g"
           ]
         ]
       }
@@ -143305,77 +143052,93 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主 6.9 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "valueAtAudit": "主 6.9 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 主 6.9 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "内屏 6.9 英寸 POLED（1080×2640，413PPI，1-165Hz）/ 外屏 4.0 英寸（1056×1066，165Hz LTPO）",
+        "valueAtAudit": "内屏 6.9 英寸 POLED（1080×2640，413PPI，1-165Hz）/ 外屏 4.0 英寸（1056×1066，165Hz LTPO）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045735.html",
+        "evidenceText": "屏幕尺寸: 内屏6.9 外屏4.0；内屏1080 x 2640 | 413ppi 外屏1056 x1066 | 413ppi；内屏1-165Hz 外屏165Hz LTPO（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙8S Gen3",
-        "valueAtAudit": "骁龙8S Gen3",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙8S Gen3",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "骁龙8s Gen3",
+        "valueAtAudit": "骁龙8s Gen3",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045735.html",
+        "evidenceText": "CPU 型号: 骁龙8sGen3（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素主摄 + 5000 万像素超广角微距；前置 5000 万像素",
-        "valueAtAudit": "5000 万像素主摄 + 5000 万像素超广角微距；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 5000 万像素超广角微距；前置 5000 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（f/2.0）+ 5000 万像素超广角（f/1.79）；前置 3200 万像素（f/2.45）",
+        "valueAtAudit": "后置 5000 万像素主摄（f/2.0）+ 5000 万像素超广角（f/1.79）；前置 3200 万像素（f/2.45）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045735.html",
+        "evidenceText": "后置摄像头: 5000万像素；前置摄像头: 3200万像素；后置5000万像素f/2.0大光圈主摄；5000万像素f/1.79超广角防抖主摄；前置3200万像素f/2.45超清前摄（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com.cn/wiki/product-doc-45996.html"
       },
       {
         "field": "电池",
         "value": "4300mAh",
         "valueAtAudit": "4300mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4300mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045735.html",
+        "evidenceText": "电池容量: 4300mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "45W 有线 / 15W 无线",
-        "valueAtAudit": "45W 有线 / 15W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-        "evidenceText": "参数表/官方页：充电 45W 有线 / 15W 无线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "45W 有线快充 / 15W 无线充电",
+        "valueAtAudit": "45W 有线快充 / 15W 无线充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045735.html",
+        "evidenceText": "充电功率: 45W有线快充；无线充电: 15W无线充电（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "189g",
         "valueAtAudit": "189g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-        "evidenceText": "参数表/官方页：重量 189g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045735.html",
+        "evidenceText": "重量: 189g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+512GB",
-        "valueAtAudit": "12GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045735.html",
+        "evidenceText": "联想moto razr 60 Pro 12GB+256GB 摩卡慕斯；联想moto razr 60 pro 12GB+512GB 摩卡慕斯（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年05月29日",
-        "valueAtAudit": "2025年05月29日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127508/param.shtml",
-        "evidenceText": "发布会/官网信息：2025年05月29日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2025年4月",
+        "valueAtAudit": "2025年4月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045735.html",
+        "evidenceText": "上市时间: 2025年4月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥5,699（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥5,699（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+        "sourceUrls": [
+          "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+          "https://m.qlwb.com.cn/detail/26061113.html"
+        ],
+        "evidenceText": "新浪科技/天极网 2025-05-09：联想moto razr 60 Pro AI元启版起售价为5699元起，国补后价格仅为5199元起，5月8日发布、5月29日正式开售；齐鲁网：razr 60 Pro 起售价5699元起，国补后价格仅5199元起。",
+        "note": "官网商品页不列首发价；两家及以上媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "moto-razr-60-ultra",
@@ -143384,142 +143147,80 @@
     "year": 2025,
     "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "主 6.96 英寸 + 副 4 英寸 · POLED · 165Hz",
-    "chip": "骁龙 8 Elite",
-    "camera": "5000 万像素主摄 + 1300 万像素超广角微距；前置 5000 万像素",
+    "display": "6.96 英寸 pOLED（1224×2992，1-165Hz）",
+    "chip": "骁龙8至尊版",
+    "camera": "后置 5000 万像素主摄（f/1.83）+ 5000 万像素超广角微距（f/2.0）+ 5000 万像素长焦人像（f/1.95）；前置 5000 万像素",
     "battery": "4700mAh",
-    "charging": "68W 有线 / 30W 无线",
+    "charging": "68W 有线快充 / 支持无线充电",
     "weight": "199g",
-    "storage": "16GB+1TB / 16GB+512GB",
-    "os": "Android",
-    "priceCN": null,
-    "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-    "selling": "折叠屏旗舰，2025 年 5 月上市；参数见详情，价格待补",
+    "storage": "16GB+256GB / 16GB+512GB / 16GB+1TB",
+    "os": "Android（联想 myui）",
+    "priceCN": 5999,
+    "priceText": "发布会口径售价（16GB+256GB 5999元起，国补后5499元起），2025年5月8日发布并开售，非当前售价",
+    "selling": "Moto razr 60 Ultra（骁龙8至尊版 + 6.96 英寸 1-165Hz pOLED + 4700mAh + 68W/30W无线）",
     "bestFor": [
-      "大屏办公",
+      "性能游戏",
       "拍照视频",
-      "日常全能"
+      "轻薄"
     ],
-    "source": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1044890.html",
+    "sourceName": "联想商城 Moto razr 60 Ultra 商品页（基本参数）+ 联想官网知识库商品页（影像细节）",
+    "verified": true,
     "launchMonth": "2025-05",
-    "launchDateDisplay": "2025年05月29日",
-    "priceType": "price_unavailable",
+    "launchDateDisplay": "2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "16GB+1TB",
-      "16GB+512GB"
+      "16GB+256GB",
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-    "priceSourceName": "中关村在线参数页（未提供参考价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：新浪科技 / 齐鲁网（口径一致：16GB+256GB 5999 元起）；界面按「媒体价」展示。",
+    "announcementSource": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+    "priceSource": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+    "priceSourceName": "新浪科技 / 齐鲁网（口径一致：16GB+256GB 5999 元起）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "16GB+1TB",
+    "quoteTargetStorage": "16GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-29 新增机型：43 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
       "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。"
+      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自发布会两家及以上媒体一致报道：¥5,999（16GB+256GB），界面按「媒体价」展示；档位 verified_press_price",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2025年4月）为官方依据，展示补充发布/开售节奏（2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 43,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1044890.html",
+    "specSourceName": "联想商城 Moto razr 60 Ultra 商品页（基本参数）+ 联想官网知识库商品页（影像细节）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2025年05月8日"
+            "产品名称",
+            "Moto razr 60 Ultra"
           ],
           [
-            "上市日期",
-            "2025年05月29日"
+            "操作系统",
+            "Android（联想 myui）"
           ],
           [
-            "产品型号",
-            "moto razr 60 Ultra"
+            "首发参考价",
+            "¥5,999（16GB+256GB，媒体口径）"
           ],
           [
-            "使用场景",
-            "三防手机> ， 拍照手机> ， 快充手机> ， 双屏手机> ， 5G手机> ， 折叠屏手机> ， AI手机>"
-          ],
-          [
-            "机身材质",
-            "机身材质：空气纳米皮 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "意式奢绒，流金椴木，安可拉红"
-          ],
-          [
-            "指纹识别",
-            "侧面指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "171.48mm"
-          ],
-          [
-            "宽度",
-            "73.99mm"
-          ],
-          [
-            "厚度",
-            "7.29mm"
-          ],
-          [
-            "重量",
-            "199g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙 8 Elite 更多高通 骁龙 8 Elite手机> ，"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "ROM容量",
-            "1TB>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
-          ],
-          [
-            "振动马达",
-            "X轴线性马达"
-          ],
-          [
-            "扬声器",
-            "立体双扬声器"
+            "发布/开售",
+            "2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径）"
           ]
         ]
       },
@@ -143527,134 +143228,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：6.96英寸 副：4英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 折叠屏> ， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "主：2992x1224px 副：1272x1080px"
-          ],
-          [
-            "屏幕材质",
-            "POLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "165Hz>"
-          ],
-          [
-            "像素密度",
-            "417ppi"
-          ],
-          [
-            "屏幕色彩",
-            "主：123%DCI-P3 副：100%DCI-P3"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
+            "屏幕",
+            "6.96 英寸 pOLED（1224×2992，1-165Hz）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "骁龙8至尊版"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：主摄 后置摄像头2：超广角微距镜头 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：1300万像素 前置摄像头1：5000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.83 后置摄像头2：f/2.06 前置摄像头1：f/1.95"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 前置摄像头1：OIS光学防抖"
-          ],
-          [
-            "广角",
-            "122°"
+            "容量组合",
+            "16GB+256GB / 16GB+512GB / 16GB+1TB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（f/1.83）+ 5000 万像素超广角微距（f/2.0）+ 5000 万像素长焦人像（f/1.95）；前置 5000 万像素"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "4700mAh"
           ],
           [
-            "电池容量",
-            "4700mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "68w"
-          ],
-          [
-            "无线充电",
-            "支持> ，30w"
+            "充电",
+            "68W 有线快充 / 支持无线充电"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP48级防尘防水"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 手机壳 x1 贴膜（贴在机器上） x1 全包膜（已经包着机器) x1 68W充电器 x1 Type-C数据线 x1 卡针 x1 快速指南（说明书） x1 法律安全和监管信息（附三包凭证） x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
+            "机身尺寸",
+            "171.48 × 73.99 × 7.29mm"
           ],
           [
-            "质保时间",
-            "1年"
+            "重量",
+            "199g"
           ]
         ]
       }
@@ -143662,77 +143285,93 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主 6.96 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "valueAtAudit": "主 6.96 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 主 6.96 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.96 英寸 pOLED（1224×2992，1-165Hz）",
+        "valueAtAudit": "6.96 英寸 pOLED（1224×2992，1-165Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044890.html",
+        "evidenceText": "屏幕尺寸: 6.96；分辨率: 1224*2992；屏幕材质: pOLED；屏幕刷新率: 1-165Hz（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙 8 Elite",
-        "valueAtAudit": "骁龙 8 Elite",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙 8 Elite",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "骁龙8至尊版",
+        "valueAtAudit": "骁龙8至尊版",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044890.html",
+        "evidenceText": "CPU 型号: 骁龙8至尊版（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素主摄 + 1300 万像素超广角微距；前置 5000 万像素",
-        "valueAtAudit": "5000 万像素主摄 + 1300 万像素超广角微距；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 1300 万像素超广角微距；前置 5000 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（f/1.83）+ 5000 万像素超广角微距（f/2.0）+ 5000 万像素长焦人像（f/1.95）；前置 5000 万像素",
+        "valueAtAudit": "后置 5000 万像素主摄（f/1.83）+ 5000 万像素超广角微距（f/2.0）+ 5000 万像素长焦人像（f/1.95）；前置 5000 万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044890.html",
+        "evidenceText": "后置摄像头: 5000万像素；前置摄像头: 5000万像素；5000万像素主摄（f/1.83, 2.0μm 4合1）；5000万像素超广角微距镜头（f/2.0, 6.12μm 4合1）；5000万像素长焦人像镜头（f/1.95）（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com.cn/wiki/product-doc-33885.html"
       },
       {
         "field": "电池",
         "value": "4700mAh",
         "valueAtAudit": "4700mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4700mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044890.html",
+        "evidenceText": "电池容量: 4700mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "68W 有线 / 30W 无线",
-        "valueAtAudit": "68W 有线 / 30W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-        "evidenceText": "参数表/官方页：充电 68W 有线 / 30W 无线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "68W 有线快充 / 支持无线充电",
+        "valueAtAudit": "68W 有线快充 / 支持无线充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044890.html",
+        "evidenceText": "充电功率: 68W；无线充电: 支持（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "199g",
         "valueAtAudit": "199g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-        "evidenceText": "参数表/官方页：重量 199g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044890.html",
+        "evidenceText": "重量: 199g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+1TB",
-        "valueAtAudit": "16GB+1TB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 16GB+1TB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "16GB+256GB / 16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "16GB+256GB / 16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044890.html",
+        "evidenceText": "运行内存(RAM): 16GB；机身内存(ROM): 256GB/512GB/1T；联想razr 60 Ultra 16GB+1TB 意式奢绒（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年05月29日",
-        "valueAtAudit": "2025年05月29日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127504/param.shtml",
-        "evidenceText": "发布会/官网信息：2025年05月29日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2025年4月",
+        "valueAtAudit": "2025年4月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044890.html",
+        "evidenceText": "上市时间: 2025年4月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥5,999（16GB+256GB，发布会口径）",
+        "valueAtAudit": "¥5,999（16GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+        "sourceUrls": [
+          "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+          "https://m.qlwb.com.cn/detail/26061113.html"
+        ],
+        "evidenceText": "新浪科技/天极网 2025-05-09：联想moto razr 60 Ultra AI元启版起售价为5999元起，国补后价格仅5499元起，5月8日20:30 正式开售；齐鲁网：razr 60 Ultra 起售价为5999元起，国补后价格仅5499元起，5月8日20:30 正式开售。",
+        "note": "官网商品页不列首发价；两家及以上媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "moto-edge-60s",
@@ -143741,136 +143380,78 @@
     "year": 2025,
     "type": "中端全能",
     "market": "中国大陆正式销售",
-    "display": "6.7 英寸 · POLED · 120Hz",
+    "display": "6.7 英寸 pOLED（2712×1220，120Hz）",
     "chip": "天玑7400",
-    "camera": "5000 万像素主摄 + 1300 万像素广角微距；前置 3200 万像素",
+    "camera": "后置 5000 万像素主摄（f/1.88）+ 1300 万像素超广角；前置 3200 万像素",
     "battery": "5500mAh",
-    "charging": "68W 有线",
+    "charging": "68W 有线快充",
     "weight": "180g",
-    "storage": "12GB+256GB",
+    "storage": "12GB+256GB / 12GB+512GB",
     "os": "Android",
-    "priceCN": null,
-    "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-    "selling": "中端全能，2025 年 5 月上市；参数见详情，价格待补",
+    "priceCN": 1699,
+    "priceText": "发布会口径售价（12GB+256GB 1699元起，国补后1445元起；12GB+512GB 1999元），2025年5月8日发布并开售，非当前售价",
+    "selling": "Moto edge 60s（天玑7400 + 6.7 英寸 1.5K 120Hz pOLED + 5500mAh + 68W）",
     "bestFor": [
-      "游戏性能",
-      "日常全能",
-      "续航"
+      "轻薄",
+      "续航",
+      "日常全能"
     ],
-    "source": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1044992.html",
+    "sourceName": "联想商城 Moto edge 60s 商品页（基本参数）",
+    "verified": true,
     "launchMonth": "2025-05",
-    "launchDateDisplay": "2025年05月08日",
-    "priceType": "price_unavailable",
+    "launchDateDisplay": "2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "12GB+256GB"
+      "12GB+256GB",
+      "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-    "priceSourceName": "中关村在线参数页（未提供参考价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：齐鲁网 / PConline（口径一致：12GB+256GB 1699 元起）；界面按「媒体价」展示。",
+    "announcementSource": "https://m.qlwb.com.cn/detail/26061113.html",
+    "priceSource": "https://m.qlwb.com.cn/detail/26061113.html",
+    "priceSourceName": "齐鲁网 / PConline（口径一致：12GB+256GB 1699 元起）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-29 新增机型：58 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自发布会两家及以上媒体一致报道：¥1,699（12GB+256GB），界面按「媒体价」展示；档位 verified_press_price",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2025年4月）为官方依据，展示补充发布/开售节奏（2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 58,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1044992.html",
+    "specSourceName": "联想商城 Moto edge 60s 商品页（基本参数）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2025年05月08日"
+            "产品名称",
+            "Moto edge 60s"
           ],
           [
-            "上市日期",
-            "2025年05月08日"
-          ],
-          [
-            "产品型号",
-            "edge 60s"
-          ],
-          [
-            "使用场景",
-            "时尚手机> ， 拍照手机> ， 4G手机> ， 曲屏手机> ， 5G手机> ， 新品手机>"
-          ],
-          [
-            "机身材质",
-            "空气纳米皮 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "极地蔷薇，冰川薄荷，薄雾鸢尾"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "161.2mm"
-          ],
-          [
-            "宽度",
-            "73.08mm"
-          ],
-          [
-            "厚度",
-            "8.2mm"
-          ],
-          [
-            "重量",
-            "180g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "联发科 天玑7400 更多联发科 天玑7400手机> ，"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "ROM容量",
-            "256GB>"
-          ],
-          [
-            "出厂系统内核",
+            "操作系统",
             "Android"
+          ],
+          [
+            "首发参考价",
+            "¥1,699（12GB+256GB，媒体口径）"
+          ],
+          [
+            "发布/开售",
+            "2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径）"
           ]
         ]
       },
@@ -143878,193 +143459,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.7英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置药丸挖孔屏）曲面屏>"
-          ],
-          [
-            "分辨率",
-            "2712x1220px"
-          ],
-          [
-            "屏幕材质",
-            "POLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "像素密度",
-            "446ppi"
-          ],
-          [
-            "屏幕色彩",
-            "DCI-P3广色域,10bit"
-          ],
-          [
-            "其他屏幕参数",
-            "全程DC调光"
-          ],
-          [
-            "HDR技术",
-            "HDR 10>"
-          ],
-          [
-            "屏幕亮度",
-            "4500nits局部峰值亮度"
-          ],
-          [
-            "屏幕技术",
-            "康宁第七代大猩猩玻璃>"
+            "屏幕",
+            "6.7 英寸 pOLED（2712×1220，120Hz）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（前一后二）>"
+            "处理器",
+            "天玑7400"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：主摄镜头 后置摄像头2：广角微距镜头 前置摄像头1：超清人像自拍"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：1300万像素 前置摄像头1：3200万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.88 后置摄像头2：f/2.2 前置摄像头1：f/2.2"
-          ],
-          [
-            "传感器型号",
-            "后置摄像头1：索尼LYT-700C 前置摄像头1："
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "广角",
-            "120°"
-          ],
-          [
-            "传感器尺寸",
-            "三合一传感器"
-          ],
-          [
-            "闪光灯",
-            "LED补光灯>"
-          ],
-          [
-            "其他摄像头参数",
-            "Pantone联合调校,三合一传感器"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "网络频段",
-            "n1/n2/n3/n5/n7/n8/n28/n38/n40/n41/n66/n77/n78共13个5G频段,B1/B2/B3/B4/B5/B7/B8/B28/B34/B38/B39/B40/B41/B42/B43/B48/B66共17个4G频段"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "双频WiFi"
-          ],
-          [
-            "定位导航",
-            "GPS:L1+L5/Glonass/Galileo:E1+E5a/北斗：B1l+B1C+B2a/OZSS:L1+L5"
-          ],
-          [
-            "蓝牙",
-            "支持蓝牙>"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "红外功能",
-            "5G频段：n1/n2/n3/n5/n7/n8/n20/n26/n28/n38/n40/n41/n66/n71/n75/n77/n78"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（f/1.88）+ 1300 万像素超广角；前置 3200 万像素"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "5500mAh"
           ],
           [
-            "电池容量",
-            "5500mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "68w"
+            "充电",
+            "68W 有线快充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP68+IP69级防尘抗水"
+            "机身尺寸",
+            "161.20 × 73.08 × 8.2mm"
           ],
           [
-            "其他功能",
-            "天禧个人超级智能体,超级互联2.1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
-          ],
-          [
-            "质保时间",
-            "1年"
-          ],
-          [
-            "质保备注",
-            "主机1年，充电器1年"
-          ],
-          [
-            "客服电话",
-            "400-889-9090"
-          ],
-          [
-            "电话备注",
-            "周一至周五：9:00-21:00"
-          ],
-          [
-            "详细内容",
-            "自购机日起（以购机发票为准），如因质量问题或故障，凭厂商维修中心或特约维修点的质量检测证明，享受7日内退货，15日内换货，15日以上在质保期内享受免费保修等三包服务！注：销售者应当为消费者免费更换同品牌同型号同规格的附件。 进入官网>>>"
+            "重量",
+            "180g"
           ]
         ]
       }
@@ -144072,77 +143516,93 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.7 英寸 · POLED · 120Hz",
-        "valueAtAudit": "6.7 英寸 · POLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 6.7 英寸 · POLED · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.7 英寸 pOLED（2712×1220，120Hz）",
+        "valueAtAudit": "6.7 英寸 pOLED（2712×1220，120Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044992.html",
+        "evidenceText": "屏幕尺寸: 6.7；分辨率: 2712*1220；屏幕材质: pOLED；屏幕刷新率: 120Hz（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
         "value": "天玑7400",
         "valueAtAudit": "天玑7400",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 天玑7400",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044992.html",
+        "evidenceText": "CPU 型号: 天玑7400（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素主摄 + 1300 万像素广角微距；前置 3200 万像素",
-        "valueAtAudit": "5000 万像素主摄 + 1300 万像素广角微距；前置 3200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 1300 万像素广角微距；前置 3200 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（f/1.88）+ 1300 万像素超广角；前置 3200 万像素",
+        "valueAtAudit": "后置 5000 万像素主摄（f/1.88）+ 1300 万像素超广角；前置 3200 万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044992.html",
+        "evidenceText": "后摄主摄像素:5000万像素；后摄主摄光圈:f/1.88；后摄2-超广角像素:1300万像素；前置摄像头: 3200万像素（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
         "value": "5500mAh",
         "valueAtAudit": "5500mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-        "evidenceText": "参数表/官方页：电池 5500mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044992.html",
+        "evidenceText": "电池容量: 5500mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "68W 有线",
-        "valueAtAudit": "68W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-        "evidenceText": "参数表/官方页：充电 68W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "68W 有线快充",
+        "valueAtAudit": "68W 有线快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044992.html",
+        "evidenceText": "充电功率: 68W有线快充（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "180g",
         "valueAtAudit": "180g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-        "evidenceText": "参数表/官方页：重量 180g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044992.html",
+        "evidenceText": "重量: 180g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+256GB",
-        "valueAtAudit": "12GB+256GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 12GB+256GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044992.html",
+        "evidenceText": "运行内存(RAM): 12GB；机身内存(ROM): 256GB/512GB；联想moto edge 60s 12GB+512GB 冰川薄荷（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年05月08日",
-        "valueAtAudit": "2025年05月08日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127500/param.shtml",
-        "evidenceText": "发布会/官网信息：2025年05月08日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2025年4月",
+        "valueAtAudit": "2025年4月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1044992.html",
+        "evidenceText": "上市时间: 2025年4月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥1,699（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥1,699（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://m.qlwb.com.cn/detail/26061113.html",
+        "sourceUrls": [
+          "https://m.qlwb.com.cn/detail/26061113.html",
+          "https://g.pconline.com.cn/x/1924/19244492.html"
+        ],
+        "evidenceText": "齐鲁网 2025-05-08：联想moto edge 60s 起售价1699元起，国补后价格仅为1445元起，5月8日20:30 正式开售；PConline：联想moto edge 60s 12+256GB 国补价1445元、12+512GB 国补价1700元，5月8日20:30 开售。",
+        "note": "官网商品页不列首发价；两家及以上媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "moto-edge-60-pro",
@@ -144151,140 +143611,78 @@
     "year": 2025,
     "type": "中端全能",
     "market": "中国大陆正式销售",
-    "display": "6.7 英寸 · POLED · 120Hz",
+    "display": "6.7 英寸 pOLED（2712×1220，120Hz）",
     "chip": "天玑8350 Extreme",
-    "camera": "5000 万像素主摄 + 5000 万像素广角微距 + 1000 万像素光学长焦；前置 5000 万像素",
+    "camera": "后置 5000 万像素主摄（索尼 LYT-700C，f/1.88）+ 1000 万像素长焦（3X 光学变焦）+ 5000 万像素超广角微距（120°，f/2.0）；前置 5000 万像素",
     "battery": "6000mAh",
-    "charging": "90W 有线 / 15W 无线",
+    "charging": "90W 有线快充 / 15W 无线充电",
     "weight": "186g",
-    "storage": "12GB+512GB",
+    "storage": "12GB+256GB / 12GB+512GB",
     "os": "Android",
-    "priceCN": null,
-    "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-    "selling": "中端全能，2025 年 5 月上市；参数见详情，价格待补",
+    "priceCN": 2699,
+    "priceText": "发布会口径售价（12GB+256GB 2699元起，国补后2295元起），2025年5月8日发布并开售，非当前售价",
+    "selling": "Moto edge 60 Pro（天玑8350 Extreme + 6.7 英寸 1.5K 屏 + 6000mAh + 90W/15W无线）",
     "bestFor": [
-      "游戏性能",
-      "日常全能",
-      "续航"
+      "拍照视频",
+      "续航",
+      "日常全能"
     ],
-    "source": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1045239.html",
+    "sourceName": "联想商城 Moto edge 60 Pro 商品页（基本参数）+ 联想官网知识库商品页（影像细节）",
+    "verified": true,
     "launchMonth": "2025-05",
-    "launchDateDisplay": "2025年05月08日",
-    "priceType": "price_unavailable",
+    "launchDateDisplay": "2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
+      "12GB+256GB",
       "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-    "priceSourceName": "中关村在线参数页（未提供参考价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：新浪科技 / 齐鲁网（口径一致：12GB+256GB 2699 元起）；界面按「媒体价」展示。",
+    "announcementSource": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+    "priceSource": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+    "priceSourceName": "新浪科技 / 齐鲁网（口径一致：12GB+256GB 2699 元起）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "12GB+512GB",
+    "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-29 新增机型：58 项参数（中关村在线，标题比对通过）",
       "该机上市于 2025 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自发布会两家及以上媒体一致报道：¥2,699（12GB+256GB），界面按「媒体价」展示；档位 verified_press_price",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2025年4月）为官方依据，展示补充发布/开售节奏（2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 58,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1045239.html",
+    "specSourceName": "联想商城 Moto edge 60 Pro 商品页（基本参数）+ 联想官网知识库商品页（影像细节）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2025年05月08日"
+            "产品名称",
+            "Moto edge 60 Pro"
           ],
           [
-            "上市日期",
-            "2025年05月08日"
-          ],
-          [
-            "产品型号",
-            "edge 60 Pro"
-          ],
-          [
-            "使用场景",
-            "拍照手机> ， 4G手机> ， 曲屏手机> ， 5G手机> ， 新品手机>"
-          ],
-          [
-            "机身材质",
-            "空气纳米皮 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "极光蓝莓，谜香甘草"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "160.69mm"
-          ],
-          [
-            "宽度",
-            "73.06mm"
-          ],
-          [
-            "厚度",
-            "8.24mm"
-          ],
-          [
-            "重量",
-            "186g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "联发科 天玑8350 Extreme 更多联发科 天玑8350 Extreme手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频3.35GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "出厂系统内核",
+            "操作系统",
             "Android"
+          ],
+          [
+            "首发参考价",
+            "¥2,699（12GB+256GB，媒体口径）"
+          ],
+          [
+            "发布/开售",
+            "2025年4月上市（联想商城商品页）；5月8日发布并开售（媒体口径）"
           ]
         ]
       },
@@ -144292,189 +143690,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.7英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置药丸挖孔屏）曲面屏>"
-          ],
-          [
-            "分辨率",
-            "2712x1220px"
-          ],
-          [
-            "屏幕材质",
-            "POLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "像素密度",
-            "446ppi"
-          ],
-          [
-            "屏幕色彩",
-            "DCI-P3广色域,10bit"
-          ],
-          [
-            "其他屏幕参数",
-            "全程DC调光"
-          ],
-          [
-            "HDR技术",
-            "HDR 10>"
-          ],
-          [
-            "屏幕亮度",
-            "4500nits局部峰值亮度"
-          ],
-          [
-            "屏幕技术",
-            "康宁第七代大猩猩玻璃>"
+            "屏幕",
+            "6.7 英寸 pOLED（2712×1220，120Hz）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "四摄像头（前一后三）>"
+            "处理器",
+            "天玑8350 Extreme"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：主摄镜头 后置摄像头2：广角微距镜头 后置摄像头3：光学长焦镜头 前置摄像头1：超清前摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 后置摄像头3：1000万像素 前置摄像头1：5000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.88 后置摄像头2：f/2.0 后置摄像头3：f/2.0 前置摄像头1：f/2.2"
-          ],
-          [
-            "传感器型号",
-            "索尼LYT-700C"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 后置摄像头3：OIS光学防抖"
-          ],
-          [
-            "广角",
-            "120°"
-          ],
-          [
-            "闪光灯",
-            "LED补光灯>"
-          ],
-          [
-            "变焦倍数",
-            "3倍光学变焦，50倍混合变焦"
-          ],
-          [
-            "其他摄像头参数",
-            "Pantone联合调校"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "网络频段",
-            "n1/n2/n3/n5/n7/n8/n20/n26/n28/n38/n40/n41/n66/n71/n75/n77/n78共17个5G频段,B1/B2/B3/B4/B5/B7/B8/B11/B12/B13/B17/B18/B19/B20/B25/B26/B28/B32/B34/B34/B38/B39/B40/B41/B42/B43/B66/B71共27个4G 频段"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "双频WiFi"
-          ],
-          [
-            "蓝牙",
-            "支持蓝牙>"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（索尼 LYT-700C，f/1.88）+ 1000 万像素长焦（3X 光学变焦）+ 5000 万像素超广角微距（120°，f/2.0）；前置 5000 万像素"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "6000mAh"
           ],
           [
-            "电池容量",
-            "6000mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "90w"
-          ],
-          [
-            "无线充电",
-            "支持> ，15w"
+            "充电",
+            "90W 有线快充 / 15W 无线充电"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP68+IP69级防尘抗水"
+            "机身尺寸",
+            "160.69 × 73.06 × 8.24mm"
           ],
           [
-            "其他功能",
-            "天禧个人超级智能体,超级互联2.1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
-          ],
-          [
-            "质保时间",
-            "1年"
-          ],
-          [
-            "质保备注",
-            "主机1年，充电器1年"
-          ],
-          [
-            "客服电话",
-            "400-889-9090"
-          ],
-          [
-            "电话备注",
-            "周一至周五：9:00-21:00"
-          ],
-          [
-            "详细内容",
-            "自购机日起（以购机发票为准），如因质量问题或故障，凭厂商维修中心或特约维修点的质量检测证明，享受7日内退货，15日内换货，15日以上在质保期内享受免费保修等三包服务！注：销售者应当为消费者免费更换同品牌同型号同规格的附件。 进入官网>>>"
+            "重量",
+            "186g"
           ]
         ]
       }
@@ -144482,77 +143747,93 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.7 英寸 · POLED · 120Hz",
-        "valueAtAudit": "6.7 英寸 · POLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 6.7 英寸 · POLED · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.7 英寸 pOLED（2712×1220，120Hz）",
+        "valueAtAudit": "6.7 英寸 pOLED（2712×1220，120Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045239.html",
+        "evidenceText": "屏幕尺寸: 6.7；分辨率: 2712*1220；屏幕材质: pOLED；屏幕刷新率: 120Hz（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
         "value": "天玑8350 Extreme",
         "valueAtAudit": "天玑8350 Extreme",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 天玑8350 Extreme",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045239.html",
+        "evidenceText": "CPU 型号: 天玑8350 Extreme（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素主摄 + 5000 万像素广角微距 + 1000 万像素光学长焦；前置 5000 万像素",
-        "valueAtAudit": "5000 万像素主摄 + 5000 万像素广角微距 + 1000 万像素光学长焦；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 5000 万像素广角微距 + 1000 万像素光学长焦；前置 5000 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（索尼 LYT-700C，f/1.88）+ 1000 万像素长焦（3X 光学变焦）+ 5000 万像素超广角微距（120°，f/2.0）；前置 5000 万像素",
+        "valueAtAudit": "后置 5000 万像素主摄（索尼 LYT-700C，f/1.88）+ 1000 万像素长焦（3X 光学变焦）+ 5000 万像素超广角微距（120°，f/2.0）；前置 5000 万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045239.html",
+        "evidenceText": "后置摄像头: 5000万像素；前置摄像头: 5000万像素；5000万像素主摄（索尼LYT-700C传感器，f/1.88光圈）；1000万像素长焦镜头（3X光学变焦，50X混合变焦）；5000万像素超广角微距镜头（120°超广角，f/2.0光圈）；前置摄像头同样为5000万像素（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com.cn/wiki/product-doc-46002.html"
       },
       {
         "field": "电池",
         "value": "6000mAh",
         "valueAtAudit": "6000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-        "evidenceText": "参数表/官方页：电池 6000mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045239.html",
+        "evidenceText": "电池容量: 6000mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "90W 有线 / 15W 无线",
-        "valueAtAudit": "90W 有线 / 15W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-        "evidenceText": "参数表/官方页：充电 90W 有线 / 15W 无线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "90W 有线快充 / 15W 无线充电",
+        "valueAtAudit": "90W 有线快充 / 15W 无线充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045239.html",
+        "evidenceText": "充电功率: 90W有线快充 15W无线充电；无线充电: 支持（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "186g",
         "valueAtAudit": "186g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-        "evidenceText": "参数表/官方页：重量 186g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045239.html",
+        "evidenceText": "重量: 186g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+512GB",
-        "valueAtAudit": "12GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "12GB+256GB / 12GB+512GB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045239.html",
+        "evidenceText": "运行内存(RAM): 12GB；机身内存(ROM): 256GB/512GB（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年05月08日",
-        "valueAtAudit": "2025年05月08日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2128/2127497/param.shtml",
-        "evidenceText": "发布会/官网信息：2025年05月08日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2025年4月",
+        "valueAtAudit": "2025年4月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1045239.html",
+        "evidenceText": "上市时间: 2025年4月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥2,699（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥2,699（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+        "sourceUrls": [
+          "https://finance.sina.com.cn/tech/roll/2025-05-09/doc-inevxeui9577274.shtml",
+          "https://m.qlwb.com.cn/detail/26061113.html"
+        ],
+        "evidenceText": "新浪科技/天极网 2025-05-09：联想moto edge 60 Pro AI元启版起售价2699元起，国补后价格仅2295元起，5月8日20:30 正式开售；齐鲁网：edge 60 Pro 起售价2699元起，国补后价格仅2295元起。",
+        "note": "官网商品页不列首发价；两家及以上媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "vivo-y300i",
@@ -154302,28 +153583,28 @@
     "year": 2024,
     "type": "中端全能",
     "market": "中国大陆正式销售",
-    "display": "6.5 英寸 · LCD · 120Hz",
-    "chip": "天玑 7025",
-    "camera": "5000 万像素 + 800 万像素；前置 1600 万像素",
+    "display": "6.5 英寸 LCD（FHD+ 2400×1080，120Hz）",
+    "chip": "天玑7025",
+    "camera": "后置 5000 万像素主摄（f/1.8，OIS）+ 800 万像素超广角（f/2.2，118°）；前置 1600 万像素（f/2.4）",
     "battery": "5000mAh",
-    "charging": "30W 有线",
+    "charging": "30W 有线快充",
     "weight": "179g",
     "storage": "8GB+128GB / 8GB+256GB",
-    "os": "moto myui 7.0",
-    "priceCN": null,
-    "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-    "selling": "中端全能，2024 年 10 月上市；参数见详情，价格待补",
+    "os": "Android（myui 7.0）",
+    "priceCN": 1299,
+    "priceText": "官方发布稿售价（8GB+128GB 1299元；8GB+256GB 1399元），2024年11月1日开售，非当前售价",
+    "selling": "Moto g55（天玑7025 + 6.5 英寸 FHD+ 120Hz LCD + 5000mAh + 30W）",
     "bestFor": [
-      "游戏性能",
+      "续航",
       "日常全能",
-      "续航"
+      "性价比"
     ],
-    "source": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1042737.html",
+    "sourceName": "联想商城 Moto g55 商品页（基本参数）+ 联想官网同型号规格页（影像光圈）",
+    "verified": true,
     "launchMonth": "2024-10",
-    "launchDateDisplay": "2024年10月14日",
-    "priceType": "price_unavailable",
+    "launchDateDisplay": "2024年10月上市（联想商城商品页）；11月1日开售（官方发布稿）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -154332,107 +153613,48 @@
       "8GB+256GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-    "priceSourceName": "中关村在线参数页（未提供参考价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：联想官网《双十一爆款好物全覆盖》发布稿；界面按「官方发布稿价」展示。",
+    "announcementSource": "https://brand.lenovo.com.cn/brand/ppn03068.html",
+    "priceSource": "https://brand.lenovo.com.cn/brand/ppn03068.html",
+    "priceSourceName": "联想官网《双十一爆款好物全覆盖》发布稿",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "8GB+128GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-29 新增机型：33 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 10 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自官方发布稿：¥1,299（8GB+128GB），界面按「官方发布稿价」展示；档位 verified",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2024年10月）为官方依据，展示补充发布/开售节奏（2024年10月上市（联想商城商品页）；11月1日开售（官方发布稿））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 33,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1042737.html",
+    "specSourceName": "联想商城 Moto g55 商品页（基本参数）+ 联想官网同型号规格页（影像光圈）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年10月14日"
-          ],
-          [
-            "上市日期",
-            "2024年10月14日"
-          ],
-          [
-            "使用场景",
-            "智能手机> ， 4G手机> ， 5G手机> ， 3G手机> ， 新品手机>"
-          ],
-          [
-            "机身颜色",
-            "峰峦黑,浅草绿,霞光紫"
-          ],
-          [
-            "指纹识别",
-            "侧面指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "161.56mm"
-          ],
-          [
-            "宽度",
-            "73.82mm"
-          ],
-          [
-            "厚度",
-            "8.09mm"
-          ],
-          [
-            "重量",
-            "179g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "联发科 天玑 7025 更多联发科 天玑 7025手机> ，"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "8GB>"
-          ],
-          [
-            "ROM容量",
-            "256GB>"
-          ],
-          [
-            "出厂系统内核",
-            "Android"
+            "产品名称",
+            "Moto g55"
           ],
           [
             "操作系统",
-            "moto myui 7.0"
+            "Android（myui 7.0）"
           ],
           [
-            "扬声器",
-            "立体声双扬声器"
+            "首发参考价",
+            "¥1,299（8GB+128GB，官方发布稿）"
+          ],
+          [
+            "发布/开售",
+            "2024年10月上市（联想商城商品页）；11月1日开售（官方发布稿）"
           ]
         ]
       },
@@ -154440,83 +153662,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.5英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "2400x1080px"
-          ],
-          [
-            "屏幕材质",
-            "LCD>"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "屏幕亮度",
-            "1000nits局部峰值亮度"
+            "屏幕",
+            "6.5 英寸 LCD（FHD+ 2400×1080，120Hz）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "天玑7025"
           ],
           [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：800万像素 前置摄像头1：1600万像素"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "闪光灯",
-            "LED闪光灯"
+            "容量组合",
+            "8GB+128GB / 8GB+256GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "5G网络",
-            "移动5G（NR），联通5G（NR），电信5G（NR），广电5G（NR） 更多5G手机＞"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "机身接口",
-            "3.5mm耳机接口 USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（f/1.8，OIS）+ 800 万像素超广角（f/2.2，118°）；前置 1600 万像素（f/2.4）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池容量",
-            "5000mAh 大电池"
+            "电池",
+            "5000mAh"
           ],
           [
-            "有线充电",
-            "30w"
+            "充电",
+            "30W 有线快充"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "机身尺寸",
+            "161.56 × 73.82 × 8.09mm"
+          ],
+          [
+            "重量",
+            "179g"
           ]
         ]
       }
@@ -154524,77 +153719,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.5 英寸 · LCD · 120Hz",
-        "valueAtAudit": "6.5 英寸 · LCD · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 6.5 英寸 · LCD · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.5 英寸 LCD（FHD+ 2400×1080，120Hz）",
+        "valueAtAudit": "6.5 英寸 LCD（FHD+ 2400×1080，120Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042737.html",
+        "evidenceText": "屏幕尺寸: 6.5英寸；分辨率: FHD+ 2400*1080；屏幕刷新率: 120Hz；屏幕材质: LCD（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "天玑 7025",
-        "valueAtAudit": "天玑 7025",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 天玑 7025",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "天玑7025",
+        "valueAtAudit": "天玑7025",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042737.html",
+        "evidenceText": "CPU型号: 天玑7025（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素 + 800 万像素；前置 1600 万像素",
-        "valueAtAudit": "5000 万像素 + 800 万像素；前置 1600 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素 + 800 万像素；前置 1600 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（f/1.8，OIS）+ 800 万像素超广角（f/2.2，118°）；前置 1600 万像素（f/2.4）",
+        "valueAtAudit": "后置 5000 万像素主摄（f/1.8，OIS）+ 800 万像素超广角（f/2.2，118°）；前置 1600 万像素（f/2.4）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042737.html",
+        "evidenceText": "后置摄像头: 5000万像素；前置摄像头: 1600万像素；50MP sensor (f/1.8, Quad Pixel technology for 1.22μm)；8 MP (f/2.2, 1.12μm)；118 ° Ultra-wide angle；16MP sensor (f/2.4, 1.0μm/2.0μm Ultra Pixel)（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com/gb/en/p/phones/moto/moto-g-series/pmipmhf39mn/pb5u0000gb"
       },
       {
         "field": "电池",
         "value": "5000mAh",
         "valueAtAudit": "5000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-        "evidenceText": "参数表/官方页：电池 5000mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042737.html",
+        "evidenceText": "电池容量: 5000mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "30W 有线",
-        "valueAtAudit": "30W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-        "evidenceText": "参数表/官方页：充电 30W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "30W 有线快充",
+        "valueAtAudit": "30W 有线快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042737.html",
+        "evidenceText": "充电功率: 30W（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "179g",
         "valueAtAudit": "179g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-        "evidenceText": "参数表/官方页：重量 179g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042737.html",
+        "evidenceText": "机身重量: 179g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "8GB+256GB",
-        "valueAtAudit": "8GB+256GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 8GB+256GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "8GB+128GB / 8GB+256GB",
+        "valueAtAudit": "8GB+128GB / 8GB+256GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042737.html",
+        "evidenceText": "运行内存（RAM）: 8GB；机身内存（ROM）: 128GB；机身内存(ROM): 256GB（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年10月14日",
-        "valueAtAudit": "2024年10月14日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2111/2110093/param.shtml",
-        "evidenceText": "发布会/官网信息：2024年10月14日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2024年10月",
+        "valueAtAudit": "2024年10月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042737.html",
+        "evidenceText": "上市时间: 2024年10月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥1,299（8GB+128GB）",
+        "valueAtAudit": "¥1,299（8GB+128GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://brand.lenovo.com.cn/brand/ppn03068.html",
+        "evidenceText": "联想官网发布稿（2024-11-01）：联想moto g55 价格方面，8GB+128GB版本售价1299元，8GB+256GB版本售价1399元。",
+        "note": "已核（联想官网发布稿原文）"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "oppo-k12-plus",
@@ -156355,28 +155562,28 @@
     "year": 2024,
     "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "主 6.9 英寸 + 副 4 英寸 · POLED · 165Hz",
-    "chip": "骁龙8S Gen3",
-    "camera": "5000 万像素 + 5000 万像素；前置 3200 万像素",
-    "battery": "4000mAh",
-    "charging": "45W 有线",
+    "display": "主屏 6.9 英寸 FHD+ pOLED（2640×1080，413PPI，165Hz）/ 外屏 4.0 英寸 pOLED（1272×1080，417PPI）",
+    "chip": "骁龙8s Gen 3",
+    "camera": "后置 5000 万像素主摄（f/1.7，OIS）+ 5000 万像素长焦（f/2.0，2 倍光学变焦）；前置 3200 万像素（f/2.4）",
+    "battery": "4000mAh（典型值）",
+    "charging": "45W 有线快充 / 支持无线充电",
     "weight": "189g",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
-    "os": "moto myui 7.0",
-    "priceCN": null,
-    "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-    "selling": "折叠屏旗舰，2024 年 6 月上市；参数见详情，价格待补",
+    "os": "Android",
+    "priceCN": 5699,
+    "priceText": "官方发布稿售价（12GB+256GB 5699元起），2024年6月25日开售，非当前售价",
+    "selling": "Moto razr 50 Ultra（骁龙8s Gen 3 + 6.9 英寸 165Hz 内屏/4.0 英寸外屏 + 4000mAh + 45W）",
     "bestFor": [
-      "大屏办公",
+      "轻薄",
       "拍照视频",
       "日常全能"
     ],
-    "source": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1042755.html",
+    "sourceName": "联想商城 Moto razr 50 Ultra 商品页（基本参数）+ 联想官网同型号规格页（影像光圈）",
+    "verified": true,
     "launchMonth": "2024-06",
-    "launchDateDisplay": "2024年06月25日",
-    "priceType": "price_unavailable",
+    "launchDateDisplay": "2024年6月上市（联想商城商品页）；6月25日发布并开售（官方发布稿）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -156386,139 +155593,48 @@
       "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-    "priceSourceName": "中关村在线参数页（未提供参考价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：联想官网《联想AI终端“一体多端”战略发布》发布稿；界面按「官方发布稿价」展示。",
+    "announcementSource": "https://brand.lenovo.com.cn/brand/ppn02832.html",
+    "priceSource": "https://brand.lenovo.com.cn/brand/ppn02832.html",
+    "priceSourceName": "联想官网《联想AI终端“一体多端”战略发布》发布稿",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-29 新增机型：43 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 6 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自官方发布稿：¥5,699（12GB+256GB），界面按「官方发布稿价」展示；档位 verified",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2024年6月）为官方依据，展示补充发布/开售节奏（2024年6月上市（联想商城商品页）；6月25日发布并开售（官方发布稿））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 43,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1042755.html",
+    "specSourceName": "联想商城 Moto razr 50 Ultra 商品页（基本参数）+ 联想官网同型号规格页（影像光圈）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年6月25日"
-          ],
-          [
-            "上市日期",
-            "2024年6月25日"
-          ],
-          [
-            "产品型号",
-            "moto razr 50 Ultra"
-          ],
-          [
-            "使用场景",
-            "拍照手机> ， 智能手机> ， 4G手机> ， 社交手机> ， 女性手机> ， 快充手机> ， 5G手机> ， 折叠屏手机> ， 3G手机> ， 新品手机> ， 热门手机>"
-          ],
-          [
-            "机身材质",
-            "金属中框 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "复古单宁,摩登艾绿,柔和桃限定版,哥特玫瑰"
-          ],
-          [
-            "指纹识别",
-            "侧面指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "171.42mm"
-          ],
-          [
-            "宽度",
-            "73.99mm"
-          ],
-          [
-            "厚度",
-            "7.09mm"
-          ],
-          [
-            "重量",
-            "189g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8S Gen3 更多高通 骁龙8S Gen3手机> ，"
-          ],
-          [
-            "CPU频率",
-            "3.0GHz*1+2.8GHz*4+2.0GHz*3"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno 735"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "1TB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.x>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
-          ],
-          [
-            "出厂系统内核",
-            "Android"
+            "产品名称",
+            "Moto razr 50 Ultra"
           ],
           [
             "操作系统",
-            "moto myui 7.0"
+            "Android"
           ],
           [
-            "振动马达",
-            "X轴线性马达"
+            "首发参考价",
+            "¥5,699（12GB+256GB，官方发布稿）"
           ],
           [
-            "扬声器",
-            "立体声双扬声器"
+            "发布/开售",
+            "2024年6月上市（联想商城商品页）；6月25日发布并开售（官方发布稿）"
           ]
         ]
       },
@@ -156526,96 +155642,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：6.9英寸 副：4英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 折叠屏> ， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "主：2640x1080px 副：1272x1080px"
-          ],
-          [
-            "屏幕材质",
-            "主：POLED 副：POLED"
-          ],
-          [
-            "屏幕刷新率",
-            "165Hz>"
-          ],
-          [
-            "像素密度",
-            "413ppi"
+            "屏幕",
+            "主屏 6.9 英寸 FHD+ pOLED（2640×1080，413PPI，165Hz）/ 外屏 4.0 英寸 pOLED（1272×1080，417PPI）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "骁龙8s Gen 3"
           ],
           [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 前置摄像头1：3200万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/2.0 后置摄像头2：f/1.79"
-          ],
-          [
-            "传感器尺寸",
-            "后置摄像头1：1/1.95英寸 后置摄像头2：1/1.95英寸"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB / 16GB+1TB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "5G网络",
-            "移动5G（NR TDD），联通5G（NR TDD），电信5G（NR TDD） 更多5G手机＞"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（f/1.7，OIS）+ 5000 万像素长焦（f/2.0，2 倍光学变焦）；前置 3200 万像素（f/2.4）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池容量",
-            "4000mAh 大电池"
+            "电池",
+            "4000mAh（典型值）"
           ],
           [
-            "有线充电",
-            "45w"
-          ],
-          [
-            "无线充电",
-            "支持"
+            "充电",
+            "45W 有线快充 / 支持无线充电"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IPX8等级"
+            "机身尺寸",
+            "171.42 × 73.99 × 7.09mm"
+          ],
+          [
+            "重量",
+            "189g"
           ]
         ]
       }
@@ -156623,77 +155699,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主 6.9 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "valueAtAudit": "主 6.9 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 主 6.9 英寸 + 副 4 英寸 · POLED · 165Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "主屏 6.9 英寸 FHD+ pOLED（2640×1080，413PPI，165Hz）/ 外屏 4.0 英寸 pOLED（1272×1080，417PPI）",
+        "valueAtAudit": "主屏 6.9 英寸 FHD+ pOLED（2640×1080，413PPI，165Hz）/ 外屏 4.0 英寸 pOLED（1272×1080，417PPI）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042755.html",
+        "evidenceText": "屏幕尺寸: 主屏 : 6.9 FHD+ pOLED 外屏 : 4 pOLED；主屏 : FHD+ (2640 x 1080) | 413ppi 外屏 : 1272 x 1080 | 417ppi；屏幕刷新率: 165Hz（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙8S Gen3",
-        "valueAtAudit": "骁龙8S Gen3",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙8S Gen3",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "骁龙8s Gen 3",
+        "valueAtAudit": "骁龙8s Gen 3",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042755.html",
+        "evidenceText": "CPU 型号: 骁龙8s Gen 3（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素 + 5000 万像素；前置 3200 万像素",
-        "valueAtAudit": "5000 万像素 + 5000 万像素；前置 3200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素 + 5000 万像素；前置 3200 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（f/1.7，OIS）+ 5000 万像素长焦（f/2.0，2 倍光学变焦）；前置 3200 万像素（f/2.4）",
+        "valueAtAudit": "后置 5000 万像素主摄（f/1.7，OIS）+ 5000 万像素长焦（f/2.0，2 倍光学变焦）；前置 3200 万像素（f/2.4）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042755.html",
+        "evidenceText": "后摄主摄像素：5000万像素；后摄3-tele像素：5000万像素；前置摄像头: 3200万像素；50MP (f/1.7, 0.8μm) or 12.6MP (1.6μm Quad Pixel)；50MP telephoto lens (f/2.0, 0.64um) or 12.6MP (1.28μm Quad Pixel)；32MP (f/2.4, 0.7 μm)（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com/ch/en/p/phones/moto/motorola-razr-series/pmipmgs37ms/pb1t0100se"
       },
       {
         "field": "电池",
-        "value": "4000mAh",
-        "valueAtAudit": "4000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4000mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "4000mAh（典型值）",
+        "valueAtAudit": "4000mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042755.html",
+        "evidenceText": "电池容量: 典型电容量 4000mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "45W 有线",
-        "valueAtAudit": "45W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-        "evidenceText": "参数表/官方页：充电 45W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "45W 有线快充 / 支持无线充电",
+        "valueAtAudit": "45W 有线快充 / 支持无线充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042755.html",
+        "evidenceText": "充电功率: 45W；无线充电: 无线充电（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "189g",
         "valueAtAudit": "189g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-        "evidenceText": "参数表/官方页：重量 189g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042755.html",
+        "evidenceText": "重量: 189g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+1TB",
-        "valueAtAudit": "16GB+1TB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 16GB+1TB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042755.html",
+        "evidenceText": "运行内存(RAM): 12GB；机身内存(ROM): 256GB/512GB；联想moto razr 50 Ultra 16GB+1TB 哥特玫瑰（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年06月25日",
-        "valueAtAudit": "2024年06月25日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2106/2105806/param.shtml",
-        "evidenceText": "发布会/官网信息：2024年06月25日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2024年6月",
+        "valueAtAudit": "2024年6月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042755.html",
+        "evidenceText": "上市时间: 2024年6月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥5,699（12GB+256GB）",
+        "valueAtAudit": "¥5,699（12GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://brand.lenovo.com.cn/brand/ppn02832.html",
+        "evidenceText": "联想官网发布稿（2024-06-25）：联想moto razr 50 系列于6月25日15点30分现货开售，联想moto razr 50 Ultra AI元启版售价为5699元起。",
+        "note": "已核（联想官网发布稿原文）"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "honor-play9t",
@@ -161616,149 +160704,79 @@
     "year": 2024,
     "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "主 6.9 英寸 + 副 3.6 英寸 · POLED · 120Hz",
-    "chip": "天玑 7300X",
-    "camera": "5000 万像素主摄 + 1300 万像素超广角；前置 3200 万像素",
-    "battery": "4200mAh",
-    "charging": "30W 有线",
+    "display": "主屏 6.9 英寸 FHD+ pOLED（2640×1080，413PPI，120Hz）/ 外屏 3.6 英寸 pOLED（1066×1056，90Hz）",
+    "chip": "天玑7300X",
+    "camera": "后置 5000 万像素主摄（f/1.7，OIS）+ 1300 万像素超广角微距（f/2.2，120°）；前置 3200 万像素（f/2.4）",
+    "battery": "4200mAh（典型值）",
+    "charging": "30W 有线快充 / 支持无线充电",
     "weight": "188.4g",
-    "storage": "12GB+512GB",
+    "storage": "8GB+256GB / 12GB+512GB",
     "os": "Android",
-    "priceCN": null,
-    "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-    "selling": "折叠屏旗舰，2024 年 6 月上市；参数见详情，价格待补",
+    "priceCN": 3699,
+    "priceText": "官方发布稿售价（8GB+256GB 3699元起），2024年6月25日开售，非当前售价",
+    "selling": "Moto razr 50（天玑7300X + 6.9 英寸 120Hz 内屏/3.6 英寸外屏 + 4200mAh + 30W）",
     "bestFor": [
-      "大屏办公",
-      "拍照视频",
-      "日常全能"
+      "轻薄",
+      "日常全能",
+      "续航"
     ],
-    "source": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1042696.html",
+    "sourceName": "联想商城 Moto razr 50 商品页（基本参数）+ 联想官网同型号规格页（影像光圈）",
+    "verified": true,
     "launchMonth": "2024-06",
-    "launchDateDisplay": "2024年06月25日",
-    "priceType": "price_unavailable",
+    "launchDateDisplay": "2024年6月上市（联想商城商品页）；6月25日发布并开售（官方发布稿）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
+      "8GB+256GB",
       "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-    "priceSourceName": "中关村在线参数页（未提供参考价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：联想官网《联想AI终端“一体多端”战略发布》发布稿；界面按「官方发布稿价」展示。",
+    "announcementSource": "https://brand.lenovo.com.cn/brand/ppn02832.html",
+    "priceSource": "https://brand.lenovo.com.cn/brand/ppn02832.html",
+    "priceSourceName": "联想官网《联想AI终端“一体多端”战略发布》发布稿",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "12GB+512GB",
+    "quoteTargetStorage": "8GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-29 新增机型：47 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 6 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
       "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。"
+      "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自官方发布稿：¥3,699（8GB+256GB），界面按「官方发布稿价」展示；档位 verified",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2024年6月）为官方依据，展示补充发布/开售节奏（2024年6月上市（联想商城商品页）；6月25日发布并开售（官方发布稿））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 47,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1042696.html",
+    "specSourceName": "联想商城 Moto razr 50 商品页（基本参数）+ 联想官网同型号规格页（影像光圈）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年06月25日"
+            "产品名称",
+            "Moto razr 50"
           ],
           [
-            "上市日期",
-            "2024年06月25日"
+            "操作系统",
+            "Android"
           ],
           [
-            "产品型号",
-            "moto razr 50"
+            "首发参考价",
+            "¥3,699（8GB+256GB，官方发布稿）"
           ],
           [
-            "使用场景",
-            "三防手机> ， 拍照手机> ， 快充手机> ， 双屏手机> ， 5G手机> ， 折叠屏手机>"
-          ],
-          [
-            "机身材质",
-            "空气纳米皮 6000系列航空铝 (中框 ) 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "月绒黑，大象灰，热爱橙"
-          ],
-          [
-            "指纹识别",
-            "侧面指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "171.3mm"
-          ],
-          [
-            "宽度",
-            "73.99mm"
-          ],
-          [
-            "厚度",
-            "7.25mm"
-          ],
-          [
-            "重量",
-            "188.4g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "联发科 天玑 7300X 更多联发科 天玑 7300X手机> ，"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR4>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 2.x>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
-          ],
-          [
-            "振动马达",
-            "X轴线性马达"
-          ],
-          [
-            "扬声器",
-            "立体双扬声器"
+            "发布/开售",
+            "2024年6月上市（联想商城商品页）；6月25日发布并开售（官方发布稿）"
           ]
         ]
       },
@@ -161766,142 +160784,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：6.9英寸 副：3.6英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 折叠屏> ， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "主：2640x1080px 副：1066x1056px"
-          ],
-          [
-            "屏幕材质",
-            "主：POLED 副：POLED"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "像素密度",
-            "413ppi"
-          ],
-          [
-            "屏幕色彩",
-            "120% DCI-P3"
-          ],
-          [
-            "其他屏幕参数",
-            "413ppi,90Hz"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "屏幕技术",
-            "康宁第七代大猩猩玻璃>"
+            "屏幕",
+            "主屏 6.9 英寸 FHD+ pOLED（2640×1080，413PPI，120Hz）/ 外屏 3.6 英寸 pOLED（1066×1056，90Hz）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "天玑7300X"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：主摄 后置摄像头2：超广角镜头 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：1300万像素 前置摄像头1：3200万像素"
-          ],
-          [
-            "光圈",
-            "f/2.45"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖"
+            "容量组合",
+            "8GB+256GB / 12GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.3"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（f/1.7，OIS）+ 1300 万像素超广角微距（f/2.2，120°）；前置 3200 万像素（f/2.4）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "电池",
+            "4200mAh（典型值）"
           ],
           [
-            "电池容量",
-            "4200mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "30w"
-          ],
-          [
-            "无线充电",
-            "支持"
+            "充电",
+            "30W 有线快充 / 支持无线充电"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IPX8级防水"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "主机 x1 手机壳 x1 贴膜（贴在机器上） x1 全包膜（已经包着机器) x1 33W充电器 x1 Type-C数据线 x1 卡针 x1 快速指南（说明书） x1 法律安全和监管信息（附三包凭证） x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
+            "机身尺寸",
+            "171.3 × 73.99 × 7.25mm"
           ],
           [
-            "质保时间",
-            "1年"
+            "重量",
+            "188.4g"
           ]
         ]
       }
@@ -161909,77 +160841,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主 6.9 英寸 + 副 3.6 英寸 · POLED · 120Hz",
-        "valueAtAudit": "主 6.9 英寸 + 副 3.6 英寸 · POLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 主 6.9 英寸 + 副 3.6 英寸 · POLED · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "主屏 6.9 英寸 FHD+ pOLED（2640×1080，413PPI，120Hz）/ 外屏 3.6 英寸 pOLED（1066×1056，90Hz）",
+        "valueAtAudit": "主屏 6.9 英寸 FHD+ pOLED（2640×1080，413PPI，120Hz）/ 外屏 3.6 英寸 pOLED（1066×1056，90Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042696.html",
+        "evidenceText": "屏幕尺寸: 主屏 : 6.9 FHD+ pOLED 外屏 : 3.6 pOLED；主屏 : FHD+ (2640 x 1080) | 413ppi 外屏 : 1066 x 1056 | 413ppi；内屏：120Hz 外屏：90Hz（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "天玑 7300X",
-        "valueAtAudit": "天玑 7300X",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 天玑 7300X",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "天玑7300X",
+        "valueAtAudit": "天玑7300X",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042696.html",
+        "evidenceText": "CPU 型号: 天玑7300X（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素主摄 + 1300 万像素超广角；前置 3200 万像素",
-        "valueAtAudit": "5000 万像素主摄 + 1300 万像素超广角；前置 3200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 1300 万像素超广角；前置 3200 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（f/1.7，OIS）+ 1300 万像素超广角微距（f/2.2，120°）；前置 3200 万像素（f/2.4）",
+        "valueAtAudit": "后置 5000 万像素主摄（f/1.7，OIS）+ 1300 万像素超广角微距（f/2.2，120°）；前置 3200 万像素（f/2.4）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042696.html",
+        "evidenceText": "后摄主摄像素：5000万像素；后摄2-超广角像素：1300万像素；前置摄像头: 3200万像素；50MP (f/1.7, 0.8μm or 12.6MP 1.6μm Quad Pixel)；13MP (f/2.2, 1.12μm) Ultra wide/ macro FOV 120 °；32MP (f/2.4, 0.7 μm)（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com/ie/en/p/phones/moto/motorola-razr-series/pmipmgu37my/pb200016gb"
       },
       {
         "field": "电池",
-        "value": "4200mAh",
-        "valueAtAudit": "4200mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4200mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "4200mAh（典型值）",
+        "valueAtAudit": "4200mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042696.html",
+        "evidenceText": "电池容量: 典型电容量 4200mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "30W 有线",
-        "valueAtAudit": "30W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-        "evidenceText": "参数表/官方页：充电 30W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "30W 有线快充 / 支持无线充电",
+        "valueAtAudit": "30W 有线快充 / 支持无线充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042696.html",
+        "evidenceText": "充电功率: 30W；无线充电: 无线充电（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "188.4g",
         "valueAtAudit": "188.4g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-        "evidenceText": "参数表/官方页：重量 188.4g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042696.html",
+        "evidenceText": "重量: 188.4g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "12GB+512GB",
-        "valueAtAudit": "12GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "8GB+256GB / 12GB+512GB",
+        "valueAtAudit": "8GB+256GB / 12GB+512GB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042696.html",
+        "evidenceText": "运行内存(RAM): 8GB/12GB；机身内存(ROM): 256GB/512GB（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年06月25日",
-        "valueAtAudit": "2024年06月25日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2035/2034239/param.shtml",
-        "evidenceText": "发布会/官网信息：2024年06月25日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2024年6月",
+        "valueAtAudit": "2024年6月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1042696.html",
+        "evidenceText": "上市时间: 2024年6月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥3,699（8GB+256GB）",
+        "valueAtAudit": "¥3,699（8GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://brand.lenovo.com.cn/brand/ppn02832.html",
+        "evidenceText": "联想官网发布稿（2024-06-25）：联想moto razr 50 系列于6月25日15点30分现货开售，联想moto razr 50的售价为3699元起。",
+        "note": "已核（联想官网发布稿原文）"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "honor-changwan-60-plus",
@@ -167112,28 +166056,28 @@
     "year": 2024,
     "type": "全能旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.7 英寸 · POLED · 144Hz",
-    "chip": "骁龙8S Gen3",
-    "camera": "5000 万像素主摄 + 5000 万像素超广角 + 6400 万像素潜望式长焦；前置 5000 万像素",
+    "display": "6.7 英寸 1.5K POLED（2712×1220，144Hz）",
+    "chip": "骁龙8s Gen 3",
+    "camera": "后置 5000 万像素主摄（光圈 1.6，OIS）+ 5000 万像素超广角 + 6400 万像素潜望长焦（100 倍变焦）；前置 5000 万像素",
     "battery": "4500mAh",
-    "charging": "125W 有线 / 50W 无线",
+    "charging": "厂商未公布充电规格",
     "weight": "197g",
     "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
     "os": "Android",
-    "priceCN": null,
-    "priceText": "中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
-    "selling": "全能旗舰，2024 年 5 月上市；参数见详情，价格待补",
+    "priceCN": 3999,
+    "priceText": "官方发布稿售价（12GB+256GB 3999元；12GB+512GB 4299元；16GB+1TB 4699元），2024年5月24日现货开售，非当前售价",
+    "selling": "Moto X50 Ultra AI（骁龙8s Gen3 + 6.7 英寸 144Hz 1.5K 屏 + 5000 万潜望三摄 + 4500mAh）",
     "bestFor": [
-      "日常全能",
       "拍照视频",
-      "续航"
+      "性能游戏",
+      "日常全能"
     ],
-    "source": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1036965.html",
+    "sourceName": "联想商城 Moto X50 Ultra 商品页（基本参数）",
+    "verified": true,
     "launchMonth": "2024-05",
-    "launchDateDisplay": "2024年05月20日",
-    "priceType": "price_unavailable",
+    "launchDateDisplay": "2024年5月上市（联想商城商品页）；5月16日预售、5月24日开售（官方发布稿）",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -167143,111 +166087,48 @@
       "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-    "priceSourceName": "中关村在线参数页（未提供参考价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：联想官网《迪丽热巴出任联想及moto品牌代言人 AI PC元启版与AI手机齐发售》；界面按「官方发布稿价」展示。",
+    "announcementSource": "https://www.lenovo.com.cn/wiki/article-48397.html",
+    "priceSource": "https://www.lenovo.com.cn/wiki/article-48397.html",
+    "priceSourceName": "联想官网《迪丽热巴出任联想及moto品牌代言人 AI PC元启版与AI手机齐发售》",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
     "quoteTargetStorage": "12GB+256GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-29 新增机型：42 项参数（中关村在线，标题比对通过）",
       "该机上市于 2024 年 5 月，参数取自中关村在线参数页；参数站未提供电商报价，本站不臆造价格，价格列为「待补」。",
-      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失"
+      "价格口径说明：中关村在线未提供该机参考价，本站不臆造价格，标注为参考价缺失",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自官方发布稿：¥3,999（12GB+256GB），界面按「官方发布稿价」展示；档位 verified",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2024年5月）为官方依据，展示补充发布/开售节奏（2024年5月上市（联想商城商品页）；5月16日预售、5月24日开售（官方发布稿））"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 42,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1036965.html",
+    "specSourceName": "联想商城 Moto X50 Ultra 商品页（基本参数）",
+    "specFieldCount": 12,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年5月16日"
-          ],
-          [
-            "上市日期",
-            "2024年5月20日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "Moto X50 Ultra AI"
           ],
           [
-            "使用场景",
-            "游戏手机> ， 拍照手机> ， 智能手机> ， 5G手机> ， 新品手机> ， 热门手机>"
-          ],
-          [
-            "机身材质",
-            "空气纳米皮/峡湾生态木 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "柔和桃"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "161.09mm"
-          ],
-          [
-            "宽度",
-            "72.38mm"
-          ],
-          [
-            "厚度",
-            "8.59mm"
-          ],
-          [
-            "重量",
-            "197g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8S Gen3 更多高通 骁龙8S Gen3手机> ，"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "1TB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.0>"
-          ],
-          [
-            "出厂系统内核",
+            "操作系统",
             "Android"
+          ],
+          [
+            "首发参考价",
+            "¥3,999（12GB+256GB，官方发布稿）"
+          ],
+          [
+            "发布/开售",
+            "2024年5月上市（联想商城商品页）；5月16日预售、5月24日开售（官方发布稿）"
           ]
         ]
       },
@@ -167255,125 +166136,56 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "6.7英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 曲面屏>"
-          ],
-          [
-            "分辨率",
-            "2712x1220px"
-          ],
-          [
-            "屏幕材质",
-            "POLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "144Hz>"
+            "屏幕",
+            "6.7 英寸 1.5K POLED（2712×1220，144Hz）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "四摄像头（后三）>"
+            "处理器",
+            "骁龙8s Gen 3"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：主摄 后置摄像头2：超广角镜头 后置摄像头3：潜望式长焦镜头 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 后置摄像头3：6400万像素 前置摄像头1：5000万像素"
-          ],
-          [
-            "光圈",
-            "f/1.6"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 后置摄像头3：OIS光学防抖"
-          ],
-          [
-            "广角",
-            "122°"
-          ],
-          [
-            "变焦倍数",
-            "后置100倍潜望式变焦"
+            "容量组合",
+            "12GB+256GB / 12GB+512GB / 16GB+1TB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WiFi7>"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（光圈 1.6，OIS）+ 5000 万像素超广角 + 6400 万像素潜望长焦（100 倍变焦）；前置 5000 万像素"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸电池"
+            "电池",
+            "4500mAh"
           ],
           [
-            "电池容量",
-            "4500mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "125w"
-          ],
-          [
-            "无线充电",
-            "支持> ，50w"
+            "充电",
+            "厂商未公布充电规格"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP68级防尘抗水"
+            "机身尺寸",
+            "161.09 × 72.38 × 8.59mm"
           ],
           [
-            "感应器",
-            "指纹传感器"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "机头 ×1 用户膜(出厂贴好) ×1 保护壳 ×1 125W快充头 ×1 数据线 ×1 说明书 ×1 法律声明 ×1 取卡针 ×1"
+            "重量",
+            "197g"
           ]
         ]
       }
@@ -167381,77 +166193,96 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.7 英寸 · POLED · 144Hz",
-        "valueAtAudit": "6.7 英寸 · POLED · 144Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 6.7 英寸 · POLED · 144Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.7 英寸 1.5K POLED（2712×1220，144Hz）",
+        "valueAtAudit": "6.7 英寸 1.5K POLED（2712×1220，144Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1036965.html",
+        "evidenceText": "屏幕尺寸: 6.7英寸；分辨率: 1.5K 2712*1220；屏幕材质: POLED；屏幕刷新率: 144Hz（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙8S Gen3",
-        "valueAtAudit": "骁龙8S Gen3",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙8S Gen3",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "骁龙8s Gen 3",
+        "valueAtAudit": "骁龙8s Gen 3",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1036965.html",
+        "evidenceText": "CPU 型号: 8s Gen3（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素主摄 + 5000 万像素超广角 + 6400 万像素潜望式长焦；前置 5000 万像素",
-        "valueAtAudit": "5000 万像素主摄 + 5000 万像素超广角 + 6400 万像素潜望式长焦；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素主摄 + 5000 万像素超广角 + 6400 万像素潜望式长焦；前置 5000 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素主摄（光圈 1.6，OIS）+ 5000 万像素超广角 + 6400 万像素潜望长焦（100 倍变焦）；前置 5000 万像素",
+        "valueAtAudit": "后置 5000 万像素主摄（光圈 1.6，OIS）+ 5000 万像素超广角 + 6400 万像素潜望长焦（100 倍变焦）；前置 5000 万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1036965.html",
+        "evidenceText": "前摄主摄像素5000万像素；后摄主摄光圈1.6 后摄主摄像素：5000万 后摄2-超广角像素5000万像素 后摄3-tele像素6400万像素（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
         "value": "4500mAh",
         "valueAtAudit": "4500mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4500mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
-      },
-      {
-        "field": "充电",
-        "value": "125W 有线 / 50W 无线",
-        "valueAtAudit": "125W 有线 / 50W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-        "evidenceText": "参数表/官方页：充电 125W 有线 / 50W 无线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1036965.html",
+        "evidenceText": "电池容量: 4500mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "197g",
         "valueAtAudit": "197g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-        "evidenceText": "参数表/官方页：重量 197g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1036965.html",
+        "evidenceText": "重量: 197g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+1TB",
-        "valueAtAudit": "16GB+1TB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 16GB+1TB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1036965.html",
+        "evidenceText": "运行内存(RAM): 12GB/16GB；机身内存(ROM): 256GB/512GB/1TB（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年05月20日",
-        "valueAtAudit": "2024年05月20日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2010/2009867/param.shtml",
-        "evidenceText": "发布会/官网信息：2024年05月20日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2024年5月",
+        "valueAtAudit": "2024年5月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1036965.html",
+        "evidenceText": "上市时间: 2024年5月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "充电",
+        "value": "厂商商品页未列（按可豁免字段登记）",
+        "valueAtAudit": "未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1036965.html",
+        "evidenceText": "联想商城商品页「基本参数」无充电功率条目；发布稿亦未给出充电瓦数。",
+        "note": "官方未公布，按可豁免字段登记"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥3,999（12GB+256GB）",
+        "valueAtAudit": "¥3,999（12GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.lenovo.com.cn/wiki/article-48397.html",
+        "evidenceText": "联想官方稿（2024-05-16）：moto X50 Ultra AI手机于5月16日20:18开启预售，5月24日10:00现货开售；12GB+256GB版本为3999元；12GB+512GB版本为4299元；16GB+1TB版本为4699元。",
+        "note": "已核（联想官网发布稿原文）"
       }
-    ]
+    ],
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "联想商城商品页未列充电功率（仅标注“无线充电”，无有线瓦数）；发布稿亦未给出充电规格，无法由厂商侧确认瓦数。",
+        "decidedAt": "2026-12-28",
+        "decidedBy": "审计"
+      }
+    ],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "oppo-k12x",
@@ -192966,469 +191797,28 @@
     "year": 2026,
     "type": "中端全能",
     "market": "中国大陆正式销售",
-    "display": "6.78 英寸 · OLED · 165Hz",
+    "display": "6.78 英寸 OLED 微曲屏（1264×2780，165Hz）",
     "chip": "骁龙8 Gen5",
-    "camera": "5000 万像素超大底旗舰主摄 + 5000 万像素超广角微距 + 5000 万像素潜望长焦；前置 5000 万像素",
-    "battery": "5200mAh",
-    "charging": "90W 有线 / 50W 无线",
+    "camera": "后置 5000 万像素主摄（索尼 LYT-828，f/1.6，OIS）+ 5000 万像素超广角（f/2.0）+ 5000 万像素潜望长焦（索尼 LYT-600，3x，100x 混合变焦）；前置 5000 万像素（索尼 LYT-500，f/2.0）",
+    "battery": "5200mAh（典型值）",
+    "charging": "90W 有线快充 / 支持无线充电",
     "weight": "186g",
-    "storage": "16GB+512GB / 16GB+1TB",
-    "os": "Android（厂商规格页未列版本号）",
+    "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "os": "Android",
     "priceCN": 4499,
-    "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
-    "selling": "骁龙 8 Gen5 + 三颗 5000 万像素镜头，186g 轻薄机身",
+    "priceText": "发布会口径售价（12GB+256GB 4499元；16GB+512GB 4999元；16GB+1TB 5499元），2026年1月20日发布，非当前售价",
+    "selling": "Moto X70 Air Pro（骁龙8 Gen5 + 6.78 英寸 165Hz 微曲屏 + 全焦段 5000 万三摄 + 5200mAh + 90W）",
     "bestFor": [
       "拍照视频",
-      "小屏手感",
-      "日常全能"
+      "性能游戏",
+      "轻薄"
     ],
-    "source": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://item.lenovo.com.cn/product/1051918.html",
+    "sourceName": "联想商城 Moto X70 Air Pro 商品页（基本参数）+ 联想官网同型号规格页（影像光圈）",
+    "verified": true,
     "launchMonth": "2026-01",
-    "launchDateDisplay": "2026年01月20日",
-    "priceType": "third_party_reference",
-    "livePrice": null,
-    "livePriceStatus": "not_connected",
-    "livePriceCheckedAt": null,
-    "storageOptions": [
-      "16GB+512GB",
-      "16GB+1TB"
-    ],
-    "chinaOfficial": true,
-    "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-    "announcementSource": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2155/2155046/",
-    "priceSourceName": "中关村在线商品页（站内参考报价）",
-    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
-    "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
-    "auditNotes": [
-      "2026-10-31 新增机型：66 项参数（中关村在线，标题比对通过）",
-      "参数页系统栏只写 Android，不写版本，按原样记录不补猜测值。"
-    ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 66,
-    "specCollectedAt": "2026-10-31",
-    "specs": [
-      {
-        "group": "基本参数",
-        "items": [
-          [
-            "国内发布时间",
-            "2026年1月20日"
-          ],
-          [
-            "上市日期",
-            "2026年1月20日"
-          ],
-          [
-            "产品型号",
-            "Moto X70 Air Pro"
-          ],
-          [
-            "使用场景",
-            "游戏手机> ， 拍照手机> ， 智能手机> ， 5G手机> ， 新品手机> ， 热门手机> ， AI手机>"
-          ],
-          [
-            "机身材质",
-            "金属中框，山羊绒西服质感后壳 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "墨岚黑，梧桐金"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别（3D超声波指纹）>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "162.16mm"
-          ],
-          [
-            "宽度",
-            "76.44mm"
-          ],
-          [
-            "厚度",
-            "6.99mm"
-          ],
-          [
-            "重量",
-            "186g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8 Gen5 更多高通 骁龙8 Gen5手机> ，"
-          ],
-          [
-            "CPU频率",
-            "3.80GHz*2+3.32GHz*6"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X ULTRA>"
-          ],
-          [
-            "ROM容量",
-            "1TB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.1>"
-          ],
-          [
-            "出厂系统内核",
-            "Android"
-          ],
-          [
-            "散热",
-            "6002mm2超大散热面积,超薄液金3DVC均热板"
-          ],
-          [
-            "振动马达",
-            "X轴线性马达"
-          ],
-          [
-            "扬声器",
-            "全对称旗舰1511E双扬声器"
-          ],
-          [
-            "其他硬件参数",
-            "3个麦克风"
-          ]
-        ]
-      },
-      {
-        "group": "屏幕",
-        "items": [
-          [
-            "屏幕尺寸",
-            "6.78英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "2780x1264px"
-          ],
-          [
-            "屏幕材质",
-            "OLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "165Hz>"
-          ],
-          [
-            "屏幕厂商",
-            "京东方"
-          ],
-          [
-            "像素密度",
-            "455ppi"
-          ],
-          [
-            "屏占比",
-            "95.23%"
-          ],
-          [
-            "触控采样率",
-            "1500Hz瞬时采样"
-          ],
-          [
-            "屏幕色彩",
-            "10.7亿色,100%DCI-P3"
-          ],
-          [
-            "其他屏幕参数",
-            "高频PWM调光,类DC调光,圆振偏光2.0,SGS双认证"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "屏幕亮度",
-            "6200nits局部峰值亮度"
-          ],
-          [
-            "屏幕盖板",
-            "康宁大猩猩Victus2玻璃"
-          ]
-        ]
-      },
-      {
-        "group": "摄像头",
-        "items": [
-          [
-            "摄像头总数",
-            "四摄像头（后三）>"
-          ],
-          [
-            "摄像头名称",
-            "后置摄像头1：超大底旗舰主摄 后置摄像头2：超广角微距摄像头 后置摄像头3：潜望长焦 前置摄像头1：超清人像自拍"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 后置摄像头3：5000万像素 前置摄像头1：5000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.6 后置摄像头2：f/2.0 后置摄像头3：f/2.4 前置摄像头1：f/1.9"
-          ],
-          [
-            "传感器型号",
-            "后置摄像头1：索尼LYT-828 后置摄像头2：三星JNS 后置摄像头3：索尼LYT-600 前置摄像头1：索尼LYT-500"
-          ],
-          [
-            "传感器尺寸",
-            "后置摄像头1：1/1.28\" 后置摄像头3：1/1.9\""
-          ],
-          [
-            "对焦方式",
-            "后置摄像头1：全像素双核自动对焦 后置摄像头2：PDAF相位自动对焦 后置摄像头3：全像素自动对焦"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：3.5°云台级OIS光学防抖 后置摄像头3：OIS光学防抖"
-          ],
-          [
-            "广角",
-            "后置摄像头2：120° 前置摄像头1：85.7°"
-          ],
-          [
-            "微距",
-            "2.5cm"
-          ],
-          [
-            "焦距",
-            "15mm"
-          ],
-          [
-            "闪光灯",
-            "人像闪光灯>"
-          ],
-          [
-            "变焦倍数",
-            "后置100倍潜望式变焦"
-          ]
-        ]
-      },
-      {
-        "group": "网络与连接",
-        "items": [
-          [
-            "网络类型",
-            "5G> ， 4G> ， 3G> ，2G"
-          ],
-          [
-            "网络频段",
-            "5G频段：支持n1/n2/n3/n5/n7/n8/n20/n25/n26/n28/n38/n40/n41/n66/n70/n71/n75/n77/n78/n80/n81/n83/n84/n89/n94,4G频段：支持B1/B2/B3/B4/B5/B7/B8/B12/B13/B17/B18/B19/B20/B25/B26/B28/B32/B34/B38/B39/B40/B41/B42/B43/B48/B66/B71"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WiFi7>"
-          ],
-          [
-            "定位导航",
-            "北斗、GPS双定位"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
-          ]
-        ]
-      },
-      {
-        "group": "电池与续航",
-        "items": [
-          [
-            "电池类型",
-            "第三代星海刀锋电池"
-          ],
-          [
-            "电池容量",
-            "5200mAh 大电池"
-          ],
-          [
-            "有线充电",
-            "90w"
-          ],
-          [
-            "无线充电",
-            "50w"
-          ],
-          [
-            "无线反向充电",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "功能与服务",
-        "items": [
-          [
-            "三防功能",
-            "GJB150/IP68/IP69"
-          ],
-          [
-            "多媒体技术",
-            "BOSE联合调校"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机 x1 充电器 x1 Type-C数据线 x1 取卡针 x1 快速指南（说明书） x1 法律安全和监管信息（附三包凭证） x1"
-          ]
-        ]
-      }
-    ],
-    "fieldAudit": [
-      {
-        "field": "屏幕",
-        "value": "6.78 英寸 · OLED · 165Hz",
-        "valueAtAudit": "6.78 英寸 · OLED · 165Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 6.78 英寸 · OLED · 165Hz",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
-      },
-      {
-        "field": "处理器",
-        "value": "骁龙8 Gen5",
-        "valueAtAudit": "骁龙8 Gen5",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-        "evidenceText": "中关村在线参数页：处理器 骁龙8 Gen5",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
-      },
-      {
-        "field": "影像",
-        "value": "5000 万像素超大底旗舰主摄 + 5000 万像素超广角微距 + 5000 万像素潜望长焦；前置 5000 万像素",
-        "valueAtAudit": "5000 万像素超大底旗舰主摄 + 5000 万像素超广角微距 + 5000 万像素潜望长焦；前置 5000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-        "evidenceText": "中关村在线参数页：影像 5000 万像素超大底旗舰主摄 + 5000 万像素超广角微距 + 5000 万像素潜望长焦；前置 5000 万像素",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
-      },
-      {
-        "field": "电池",
-        "value": "5200mAh",
-        "valueAtAudit": "5200mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 5200mAh",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
-      },
-      {
-        "field": "充电",
-        "value": "90W 有线 / 50W 无线",
-        "valueAtAudit": "90W 有线 / 50W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 90W 有线 / 50W 无线",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
-      },
-      {
-        "field": "重量",
-        "value": "186g",
-        "valueAtAudit": "186g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 186g",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
-      },
-      {
-        "field": "容量组合",
-        "value": "16GB+1TB",
-        "valueAtAudit": "16GB+1TB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-        "evidenceText": "中关村在线参数页：容量组合 16GB+1TB",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
-      },
-      {
-        "field": "正式发布/开售日期",
-        "value": "2026年01月20日",
-        "valueAtAudit": "2026年01月20日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2155/2155046/param.shtml",
-        "evidenceText": "中关村在线参数页上市日期：2026年01月20日",
-        "note": "2026-10-31 新增机型时按参数页上市日期填写。"
-      }
-    ]
-  },
-  {
-    "id": "moto-razrfold",
-    "brand": "Motorola",
-    "name": "Moto Razr Fold",
-    "year": 2026,
-    "type": "折叠屏旗舰",
-    "market": "中国大陆正式销售",
-    "display": "主屏 8.09 英寸 + 副屏 6.56 英寸 · pOLED · 120Hz",
-    "chip": "骁龙8 Gen5",
-    "camera": "5000 万像素超大底旗舰主摄 + 5000 万像素超广角微距 + 5000 万像素长焦；前置 3200 万像素",
-    "battery": "6000mAh",
-    "charging": "80W 有线 / 50W 无线",
-    "weight": "243g",
-    "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
-    "os": "Android 16",
-    "priceCN": 10999,
-    "priceText": "中关村在线参考价（站内最低在售版本，非官方首发价）",
-    "selling": "8.09 英寸内屏 + 6.56 英寸外屏，三颗 5000 万像素镜头",
-    "bestFor": [
-      "大屏办公",
-      "拍照视频"
-    ],
-    "source": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
-    "launchMonth": "2026-05",
-    "launchDateDisplay": "2026年05月19日",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2026年1月上市（联想商城商品页）；1月20日发布（媒体口径）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -193438,134 +191828,47 @@
       "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数取自中关村在线参数页；价格若为参考价会在 priceText 里注明非首发价，缺价不做估算。",
-    "announcementSource": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2166/2166714/",
-    "priceSourceName": "中关村在线商品页（站内参考报价）",
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：中关村在线 / 快科技（口径一致：12GB+256GB 4499 元）；界面按「媒体价」展示。",
+    "announcementSource": "https://m.zol.com.cn/article/11214962.html",
+    "priceSource": "https://m.zol.com.cn/article/11214962.html",
+    "priceSourceName": "中关村在线 / 快科技（口径一致：12GB+256GB 4499 元）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以 ZOL 商品页在售版本为准",
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与指定大陆版容量组合；无法匹配就不显示价格。",
-    "auditStatus": "needs_parameter_price_audit",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
-      "2026-10-31 新增机型：53 项参数（中关村在线，标题比对通过）",
-      "参数页取的是 FIFA 世界杯联名版本标题页，硬件参数与标准版一致。"
+      "2026-10-31 新增机型：66 项参数（中关村在线，标题比对通过）",
+      "参数页系统栏只写 Android，不写版本，按原样记录不补猜测值。",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自发布会两家及以上媒体一致报道：¥4,499（12GB+256GB），界面按「媒体价」展示；档位 verified_press_price",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2026年1月）为官方依据，展示补充发布/开售节奏（2026年1月上市（联想商城商品页）；1月20日发布（媒体口径））"
     ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 53,
-    "specCollectedAt": "2026-10-31",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1051918.html",
+    "specSourceName": "联想商城 Moto X70 Air Pro 商品页（基本参数）+ 联想官网同型号规格页（影像光圈）",
+    "specFieldCount": 11,
+    "specCollectedAt": "2026-12-28",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2026年5月19日"
+            "产品名称",
+            "Moto X70 Air Pro"
           ],
           [
-            "电商报价",
-            "￥14999"
+            "操作系统",
+            "Android"
           ],
           [
-            "上市日期",
-            "2026年5月19日"
+            "首发参考价",
+            "¥4,499（12GB+256GB，媒体口径）"
           ],
           [
-            "产品型号",
-            "moto Razr Fold"
-          ],
-          [
-            "使用场景",
-            "拍照手机> ， 智能手机> ， 4G手机> ， 社交手机> ， 快充手机> ， 5G手机> ， 折叠屏手机> ， 3G手机> ， 新品手机> ， 热门手机>"
-          ],
-          [
-            "机身颜色",
-            "鎏金限定版"
-          ],
-          [
-            "指纹识别",
-            "侧面指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "产品尺寸：160.05mm 折叠尺寸：160.05mm"
-          ],
-          [
-            "宽度",
-            "产品尺寸：144.47mm 折叠尺寸：73.6mm"
-          ],
-          [
-            "厚度",
-            "产品尺寸：4.55mm 折叠尺寸：9.89mm"
-          ],
-          [
-            "重量",
-            "243g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8 Gen5 更多高通 骁龙8 Gen5手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频3.8GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X ULTRA>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.1>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
-          ],
-          [
-            "出厂系统内核",
-            "Android 16"
-          ],
-          [
-            "振动马达",
-            "X轴线性马达"
-          ],
-          [
-            "扬声器",
-            "立体声双扬声器"
-          ],
-          [
-            "其他硬件参数",
-            "天禧AI 4.0"
+            "发布/开售",
+            "2026年1月上市（联想商城商品页）；1月20日发布（媒体口径）"
           ]
         ]
       },
@@ -193573,140 +191876,52 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：8.09英寸 副：6.56英寸"
-          ],
-          [
-            "屏幕类型",
-            "主：全面屏（中置挖孔屏），折叠屏，直面屏 副：全面屏（中置挖孔屏），折叠屏，直面屏"
-          ],
-          [
-            "分辨率",
-            "主：2484x2232px 副：2520x1080px"
-          ],
-          [
-            "屏幕材质",
-            "主：POLED 副：POLED"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz（1-120）>"
-          ],
-          [
-            "屏幕比例",
-            "21:9"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "屏幕亮度",
-            "内屏局部亮度峰值可达6200nits 外屏局部亮度峰值可达5000nits"
+            "屏幕",
+            "6.78 英寸 OLED 微曲屏（1264×2780，165Hz）"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "五摄像头（后三前双）>"
+            "处理器",
+            "骁龙8 Gen5"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：超大底旗舰主摄 后置摄像头2：超广角微距镜头 后置摄像头3：长焦镜头 前置摄像头1：内屏镜头 前置摄像头2：外屏镜头"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 后置摄像头3：5000万像素 前置摄像头1：3200万像素 前置摄像头2：2000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.6 后置摄像头2：f/2.06 后置摄像头3：f/2.4 前置摄像头1：f/2.4 前置摄像头2：f/2.4"
-          ],
-          [
-            "广角",
-            "后置摄像头1：84.7° 后置摄像头2：122.1° 后置摄像头3：33.7° 前置摄像头1：88.5° 前置摄像头2：90°"
-          ],
-          [
-            "传感器型号",
-            "后置摄像头1：索尼LYT-828 后置摄像头2：三星JNS 后置摄像头3：索尼LYT-600"
-          ],
-          [
-            "传感器尺寸",
-            "后置摄像头1：1/1.28英寸 后置摄像头2：1/1.22英寸 后置摄像头3：1/1.9英寸"
-          ],
-          [
-            "微距",
-            "后置摄像头2：2.5cm 后置摄像头3：15cm"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖"
+            "容量组合",
+            "12GB+256GB / 16GB+512GB / 16GB+1TB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G> ，2G"
-          ],
-          [
-            "5G网络",
-            "移动5G（NR TDD），联通5G（NR TDD），电信5G（NR TDD） 更多5G手机＞"
-          ],
-          [
-            "WLAN功能",
-            "WiFi7> ，802.11 a/b/g/n/ac/ax/be"
-          ],
-          [
-            "定位导航",
-            "GPS，GLONASS，Galileo，QZSS，BeiDou，NavIC"
-          ],
-          [
-            "蓝牙",
-            "蓝牙6.0"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（索尼 LYT-828，f/1.6，OIS）+ 5000 万像素超广角（f/2.0）+ 5000 万像素潜望长焦（索尼 LYT-600，3x，100x 混合变焦）；前置 5000 万像素（索尼 LYT-500，f/2.0）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池容量",
-            "6000mAh 大电池"
+            "电池",
+            "5200mAh（典型值）"
           ],
           [
-            "有线充电",
-            "80w"
-          ],
-          [
-            "无线充电",
-            "50w"
-          ],
-          [
-            "无线反向充电",
-            "支持"
+            "充电",
+            "90W 有线快充 / 支持无线充电"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP46+IP48+IP49级防尘抗水"
+            "重量",
+            "186g"
           ]
         ]
       }
@@ -193714,77 +191929,320 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主屏 8.09 英寸 + 副屏 6.56 英寸 · pOLED · 120Hz",
-        "valueAtAudit": "主屏 8.09 英寸 + 副屏 6.56 英寸 · pOLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-        "evidenceText": "中关村在线参数页：屏幕 主屏 8.09 英寸 + 副屏 6.56 英寸 · pOLED · 120Hz",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "6.78 英寸 OLED 微曲屏（1264×2780，165Hz）",
+        "valueAtAudit": "6.78 英寸 OLED 微曲屏（1264×2780，165Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1051918.html",
+        "evidenceText": "屏幕尺寸: 6.78英寸；分辨率: 1264×2780；屏幕材质: OLED微曲屏；屏幕刷新率: 165Hz（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
         "value": "骁龙8 Gen5",
         "valueAtAudit": "骁龙8 Gen5",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-        "evidenceText": "中关村在线参数页：处理器 骁龙8 Gen5",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1051918.html",
+        "evidenceText": "CPU 型号: 骁龙8 Gen5（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素超大底旗舰主摄 + 5000 万像素超广角微距 + 5000 万像素长焦；前置 3200 万像素",
-        "valueAtAudit": "5000 万像素超大底旗舰主摄 + 5000 万像素超广角微距 + 5000 万像素长焦；前置 3200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-        "evidenceText": "中关村在线参数页：影像 5000 万像素超大底旗舰主摄 + 5000 万像素超广角微距 + 5000 万像素长焦；前置 3200 万像素",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "后置 5000 万像素主摄（索尼 LYT-828，f/1.6，OIS）+ 5000 万像素超广角（f/2.0）+ 5000 万像素潜望长焦（索尼 LYT-600，3x，100x 混合变焦）；前置 5000 万像素（索尼 LYT-500，f/2.0）",
+        "valueAtAudit": "后置 5000 万像素主摄（索尼 LYT-828，f/1.6，OIS）+ 5000 万像素超广角（f/2.0）+ 5000 万像素潜望长焦（索尼 LYT-600，3x，100x 混合变焦）；前置 5000 万像素（索尼 LYT-500，f/2.0）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1051918.html",
+        "evidenceText": "摄像头总数: 4；后置摄像头: 5000万像素；前置摄像头: 5000万像素；50MP Sony LYTIA™ 828 + 2.44 µm + f/1.6 + OIS；50MP Ultrawide + 1.28 µm + f/2.0；50MP Periscope Telephoto Sony LYTIA™ 600 + 1.6 µm + OIS；50MP Sony LYTIA™ 500 + 1.2μm Quad Pixel +f/2.0 aperture（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com/gb/en/p/phones/moto/motorola-signature/pmipmje43mf/pbab0000gb"
+      },
+      {
+        "field": "电池",
+        "value": "5200mAh（典型值）",
+        "valueAtAudit": "5200mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1051918.html",
+        "evidenceText": "电池容量: 5200mAh(typ)（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "充电",
+        "value": "90W 有线快充 / 支持无线充电",
+        "valueAtAudit": "90W 有线快充 / 支持无线充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1051918.html",
+        "evidenceText": "充电功率: 90W；无线充电: 支持（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "重量",
+        "value": "186g",
+        "valueAtAudit": "186g",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1051918.html",
+        "evidenceText": "重量: 186g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1051918.html",
+        "evidenceText": "运行内存(RAM): 12GB；机身内存(ROM): 256GB；运行内存(RAM): 16GB；机身内存(ROM): 512GB；机身内存(ROM): 1TB（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2026年1月",
+        "valueAtAudit": "2026年1月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1051918.html",
+        "evidenceText": "上市时间: 2026年1月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥4,499（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥4,499（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://m.zol.com.cn/article/11214962.html",
+        "sourceUrls": [
+          "https://m.zol.com.cn/article/11214962.html",
+          "https://www.163.com/dy/article/KJNA8SCG0511CPVM.html"
+        ],
+        "evidenceText": "中关村在线 2026-01-20 发布会汇总：联想moto X70 Air Pro 12+256G 4499元、16+512G 4999元、16+1T 5499元，2026年1月20日发布；快科技（网易转载）：X70 Air Pro 2026年1月20日发布，联想商城标价 4499/4999/5499 元。",
+        "note": "官网商品页不列首发价；两家及以上媒体一致报道，界面标注「媒体价」"
+      }
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
+  },
+  {
+    "id": "moto-razrfold",
+    "brand": "Motorola",
+    "name": "Moto Razr Fold",
+    "year": 2026,
+    "type": "折叠屏旗舰",
+    "market": "中国大陆正式销售",
+    "display": "主屏 8.09 英寸 2K（1-120Hz LTPO，6200nits 峰值）/ 副屏 6.56 英寸（165Hz，6000nits 峰值）· POLED",
+    "chip": "骁龙8 Gen5",
+    "camera": "后置 5000 万像素主摄（索尼 LYT-828，f/1.6，3.5° 云台级 OIS）+ 5000 万像素超广角微距（三星 JNS，f/2.06，122.1°）+ 5000 万像素潜望长焦（索尼 LYT-600，f/2.4，3x 光学/100x 混合变焦）；前置 3200 万像素（内屏）+ 3200 万像素（外屏，裁切到 2000 万）",
+    "battery": "6000mAh",
+    "charging": "80W 有线快充 / 支持无线充电",
+    "weight": "243g",
+    "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+    "os": "Android",
+    "priceCN": 9999,
+    "priceText": "发布会口径售价（12GB+256GB 9999元；16GB+512GB 10999元；16GB+1TB 14999元），2026年5月19日发布，非当前售价",
+    "selling": "Moto Razr Fold（骁龙8 Gen5 + 8.09 英寸 2K 120Hz 内屏/6.56 英寸 165Hz 外屏 + 6000mAh + 80W）",
+    "bestFor": [
+      "拍照视频",
+      "性能游戏",
+      "办公"
+    ],
+    "source": "https://item.lenovo.com.cn/product/1053465.html",
+    "sourceName": "联想商城 Moto Razr Fold 商品页（基本参数）+ 联想官网知识库商品页（屏幕/影像细节）",
+    "verified": true,
+    "launchMonth": "2026-05",
+    "launchDateDisplay": "2026年5月上市（联想商城商品页）；5月19日发布（媒体口径）",
+    "priceType": "press_reported_launch",
+    "livePrice": null,
+    "livePriceStatus": "not_connected",
+    "livePriceCheckedAt": null,
+    "storageOptions": [
+      "12GB+256GB",
+      "16GB+512GB",
+      "16GB+1TB"
+    ],
+    "chinaOfficial": true,
+    "dataNote": "2026-12-28 存量未过审转官方终审：硬件项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验）；影像光学参数（光圈/传感器）取自联想官网知识库商品页或联想官网同型号规格页；价格来源：PChome / 安卓中国（口径一致：12GB+256GB 9999 元）；界面按「媒体价」展示。",
+    "announcementSource": "https://article.pchome.net/info/13626.html",
+    "priceSource": "https://article.pchome.net/info/13626.html",
+    "priceSourceName": "PChome / 安卓中国（口径一致：12GB+256GB 9999 元）",
+    "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
+    "scoreMethod": "heuristic_preliminary",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
+    "auditStatus": "verified_press_price",
+    "auditNotes": [
+      "2026-10-31 新增机型：53 项参数（中关村在线，标题比对通过）",
+      "参数页取的是 FIFA 世界杯联名版本标题页，硬件参数与标准版一致。",
+      "2026-12-28 存量未过审转官方终审：屏幕/处理器/影像/电池/充电/重量/容量组合 7 项按联想商城商品页「基本参数」原文核验（快照落盘逐片段校验；光学参数取联想官网知识库/同型号规格页）",
+      "2026-12-28 价格取自发布会两家及以上媒体一致报道：¥9,999（12GB+256GB），界面按「媒体价」展示；档位 verified_press_price",
+      "2026-12-28 上市日期取联想商城商品页「上市时间」字段（2026年5月）为官方依据，展示补充发布/开售节奏（2026年5月上市（联想商城商品页）；5月19日发布（媒体口径））"
+    ],
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://item.lenovo.com.cn/product/1053465.html",
+    "specSourceName": "联想商城 Moto Razr Fold 商品页（基本参数）+ 联想官网知识库商品页（屏幕/影像细节）",
+    "specFieldCount": 11,
+    "specCollectedAt": "2026-12-28",
+    "specs": [
+      {
+        "group": "基本参数",
+        "items": [
+          [
+            "产品名称",
+            "Moto Razr Fold"
+          ],
+          [
+            "操作系统",
+            "Android"
+          ],
+          [
+            "首发参考价",
+            "¥9,999（12GB+256GB，媒体口径）"
+          ],
+          [
+            "发布/开售",
+            "2026年5月上市（联想商城商品页）；5月19日发布（媒体口径）"
+          ]
+        ]
+      },
+      {
+        "group": "屏幕",
+        "items": [
+          [
+            "屏幕",
+            "主屏 8.09 英寸 2K（1-120Hz LTPO，6200nits 峰值）/ 副屏 6.56 英寸（165Hz，6000nits 峰值）· POLED"
+          ]
+        ]
+      },
+      {
+        "group": "性能与存储",
+        "items": [
+          [
+            "处理器",
+            "骁龙8 Gen5"
+          ],
+          [
+            "容量组合",
+            "12GB+256GB / 16GB+512GB / 16GB+1TB"
+          ]
+        ]
+      },
+      {
+        "group": "影像",
+        "items": [
+          [
+            "后置/前置摄像头",
+            "后置 5000 万像素主摄（索尼 LYT-828，f/1.6，3.5° 云台级 OIS）+ 5000 万像素超广角微距（三星 JNS，f/2.06，122.1°）+ 5000 万像素潜望长焦（索尼 LYT-600，f/2.4，3x 光学/100x 混合变焦）；前置 3200 万像素（内屏）+ 3200 万像素（外屏，裁切到 2000 万）"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
+          [
+            "电池",
+            "6000mAh"
+          ],
+          [
+            "充电",
+            "80W 有线快充 / 支持无线充电"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "重量",
+            "243g"
+          ]
+        ]
+      }
+    ],
+    "fieldAudit": [
+      {
+        "field": "屏幕",
+        "value": "主屏 8.09 英寸 2K（1-120Hz LTPO，6200nits 峰值）/ 副屏 6.56 英寸（165Hz，6000nits 峰值）· POLED",
+        "valueAtAudit": "主屏 8.09 英寸 2K（1-120Hz LTPO，6200nits 峰值）/ 副屏 6.56 英寸（165Hz，6000nits 峰值）· POLED",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1053465.html",
+        "evidenceText": "屏幕尺寸: 主屏：8.09英寸副屏：6.56英寸；屏幕材质: 主屏:POLED 副屏:POLED；2K超清分辨率；1-120Hz LTPO；6200nits 局部峰值亮度；165Hz 超高刷新率；6000nits 局部峰值亮度（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com.cn/wiki/product-1053465.html"
+      },
+      {
+        "field": "处理器",
+        "value": "骁龙8 Gen5",
+        "valueAtAudit": "骁龙8 Gen5",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1053465.html",
+        "evidenceText": "CPU 型号: 骁龙8 Gen5（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "影像",
+        "value": "后置 5000 万像素主摄（索尼 LYT-828，f/1.6，3.5° 云台级 OIS）+ 5000 万像素超广角微距（三星 JNS，f/2.06，122.1°）+ 5000 万像素潜望长焦（索尼 LYT-600，f/2.4，3x 光学/100x 混合变焦）；前置 3200 万像素（内屏）+ 3200 万像素（外屏，裁切到 2000 万）",
+        "valueAtAudit": "后置 5000 万像素主摄（索尼 LYT-828，f/1.6，3.5° 云台级 OIS）+ 5000 万像素超广角微距（三星 JNS，f/2.06，122.1°）+ 5000 万像素潜望长焦（索尼 LYT-600，f/2.4，3x 光学/100x 混合变焦）；前置 3200 万像素（内屏）+ 3200 万像素（外屏，裁切到 2000 万）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1053465.html",
+        "evidenceText": "后置摄像头: 5000万像素；前置摄像头: 3200+3200(裁切到2000）万像素；索尼LYT-828超大底旗舰主摄；3.5°云台级OIS光学防抖；f/1.6超大光圈；三星JNS；f/2.06超大光圈；122.1°超大视野范围；索尼LYT-600；3x光学变焦；100x混合变焦；f/2.4大光圈；3200万超清前摄（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）；补充来源：https://www.lenovo.com.cn/wiki/product-1053465.html"
       },
       {
         "field": "电池",
         "value": "6000mAh",
         "valueAtAudit": "6000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-        "evidenceText": "中关村在线参数页：电池 6000mAh",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1053465.html",
+        "evidenceText": "电池容量: 6000mAh（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "80W 有线 / 50W 无线",
-        "valueAtAudit": "80W 有线 / 50W 无线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-        "evidenceText": "中关村在线参数页：充电 80W 有线 / 50W 无线",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "80W 有线快充 / 支持无线充电",
+        "valueAtAudit": "80W 有线快充 / 支持无线充电",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1053465.html",
+        "evidenceText": "充电功率: 80W；无线充电: 支持（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "243g",
         "valueAtAudit": "243g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-        "evidenceText": "中关村在线参数页：重量 243g",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1053465.html",
+        "evidenceText": "重量: 243g（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+512GB",
-        "valueAtAudit": "16GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-        "evidenceText": "中关村在线参数页：容量组合 16GB+512GB",
-        "note": "2026-10-31 新增机型时按参数页填写；参数页明显笔误处已按同页其他字段校正。"
+        "value": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "12GB+256GB / 16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1053465.html",
+        "evidenceText": "运行内存(RAM): 16GB；机身内存(ROM): 512GB；机身内存(ROM): 1TB；运行内存(RAM): 12GB；机身内存(ROM): 256GB（官网原文摘录）",
+        "note": "已核（厂商官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2026年05月19日",
-        "valueAtAudit": "2026年05月19日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2166/2166714/param.shtml",
-        "evidenceText": "中关村在线参数页上市日期：2026年05月19日",
-        "note": "2026-10-31 新增机型时按参数页上市日期填写。"
+        "value": "2026年5月",
+        "valueAtAudit": "2026年5月",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://item.lenovo.com.cn/product/1053465.html",
+        "evidenceText": "上市时间: 2026年5月（官网原文摘录）（联想商城商品页「上市时间」）",
+        "note": "已核（联想商城商品页「上市时间」字段）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥9,999（12GB+256GB，发布会口径）",
+        "valueAtAudit": "¥9,999（12GB+256GB，发布会口径）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://article.pchome.net/info/13626.html",
+        "sourceUrls": [
+          "https://article.pchome.net/info/13626.html",
+          "https://www.163.com/dy/article/KTCASAHA051184BI.html"
+        ],
+        "evidenceText": "PChome 2026-05-19：联想旗下摩托罗拉首款横向大折叠屏手机 moto razr fold 正式发布，12GB+256GB版本9999元、16GB+512GB版本10999元、16GB+1TB版本14999元；网易号（安卓中国）2026-05-20：12+256GB 9999元、16+512GB 10999元、16+1TB 14999元。",
+        "note": "官网商品页不列首发价；两家及以上媒体一致报道，界面标注「媒体价」"
       }
-    ]
+    ],
+    "fieldExemptions": [],
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true
   },
   {
     "id": "oppo-reno17",
