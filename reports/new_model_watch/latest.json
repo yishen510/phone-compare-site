@@ -1,10 +1,10 @@
 {
-  "runId": "20261226-201127-2dcf",
-  "startedAt": "2026-12-26T20:11:27+08:00",
-  "finishedAt": "2026-12-26T20:12:31+08:00",
-  "durationSec": 63.603,
+  "runId": "20261228-185152-a05d",
+  "startedAt": "2026-12-28T18:51:52+08:00",
+  "finishedAt": "2026-12-28T18:52:24+08:00",
+  "durationSec": 32.57,
   "dryRun": false,
-  "status": "ok",
+  "status": "partial_success",
   "config": "D:\\Codex\\_deploy_phone\\config\\new_model_watch.json",
   "schedule": {
     "intervalHours": 24,
@@ -15,15 +15,15 @@
   },
   "totals": {
     "sourcesEnabled": 14,
-    "sourcesOk": 14,
-    "sourcesFailed": 0,
-    "fetchedItems": 446,
-    "candidatesNew": 1,
-    "addedRecords": 1,
-    "writtenRecords": 1,
-    "duplicatesSkipped": 133,
-    "excludedBundle": 5,
-    "errors": 0
+    "sourcesOk": 13,
+    "sourcesFailed": 1,
+    "fetchedItems": 393,
+    "candidatesNew": 0,
+    "addedRecords": 0,
+    "writtenRecords": 0,
+    "duplicatesSkipped": 116,
+    "excludedBundle": 4,
+    "errors": 1
   },
   "sources": [
     {
@@ -34,7 +34,7 @@
       "candidates": 8,
       "duplicates": 23,
       "new": 0,
-      "durationMs": 8535
+      "durationMs": 1967
     },
     {
       "id": "zol-redmi",
@@ -44,7 +44,7 @@
       "candidates": 12,
       "duplicates": 44,
       "new": 0,
-      "durationMs": 1789,
+      "durationMs": 1049,
       "filtered": 3
     },
     {
@@ -55,7 +55,7 @@
       "candidates": 24,
       "duplicates": 63,
       "new": 0,
-      "durationMs": 1443,
+      "durationMs": 1786,
       "filtered": 7,
       "excludedBundle": 2
     },
@@ -67,20 +67,20 @@
       "candidates": 21,
       "duplicates": 66,
       "new": 0,
-      "durationMs": 1667,
+      "durationMs": 1396,
       "filtered": 5
     },
     {
       "id": "zol-oppo",
       "type": "zol_brand_year",
-      "status": "ok",
-      "fetched": 53,
-      "candidates": 18,
-      "duplicates": 50,
-      "new": 1,
-      "durationMs": 3439,
-      "filtered": 1,
-      "excludedBundle": 1
+      "status": "failed",
+      "fetched": 0,
+      "candidates": 0,
+      "duplicates": 0,
+      "new": 0,
+      "durationMs": 5414,
+      "error": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway",
+      "errorPhase": "fetch"
     },
     {
       "id": "zol-vivo",
@@ -90,7 +90,7 @@
       "candidates": 17,
       "duplicates": 51,
       "new": 0,
-      "durationMs": 1383,
+      "durationMs": 2236,
       "excludedBundle": 2
     },
     {
@@ -101,7 +101,7 @@
       "candidates": 9,
       "duplicates": 38,
       "new": 0,
-      "durationMs": 2663
+      "durationMs": 1402
     },
     {
       "id": "zol-oneplus",
@@ -111,7 +111,7 @@
       "candidates": 9,
       "duplicates": 36,
       "new": 0,
-      "durationMs": 1035
+      "durationMs": 2198
     },
     {
       "id": "zol-realme",
@@ -121,7 +121,7 @@
       "candidates": 1,
       "duplicates": 5,
       "new": 0,
-      "durationMs": 1047
+      "durationMs": 2120
     },
     {
       "id": "zol-samsung",
@@ -131,7 +131,7 @@
       "candidates": 1,
       "duplicates": 2,
       "new": 0,
-      "durationMs": 873
+      "durationMs": 853
     },
     {
       "id": "zol-nubia",
@@ -141,7 +141,7 @@
       "candidates": 4,
       "duplicates": 9,
       "new": 0,
-      "durationMs": 24643,
+      "durationMs": 893,
       "filtered": 3
     },
     {
@@ -152,7 +152,7 @@
       "candidates": 8,
       "duplicates": 6,
       "new": 0,
-      "durationMs": 12797,
+      "durationMs": 8419,
       "filteredOld": 4
     },
     {
@@ -163,7 +163,7 @@
       "candidates": 3,
       "duplicates": 7,
       "new": 0,
-      "durationMs": 1332,
+      "durationMs": 1793,
       "filtered": 3
     },
     {
@@ -174,7 +174,7 @@
       "candidates": 3,
       "duplicates": 10,
       "new": 0,
-      "durationMs": 834,
+      "durationMs": 971,
       "filtered": 4
     }
   ],
@@ -192,12 +192,6 @@
       "pattern": "防窥屏"
     },
     {
-      "sourceId": "zol-oppo",
-      "pid": "2164066",
-      "name": "OPPO Find X9 Ultra 卫星通信版 哈苏大师套装",
-      "pattern": "套装"
-    },
-    {
       "sourceId": "zol-vivo",
       "pid": "2161771",
       "name": "vivo X300 Ultra 摄影师套装",
@@ -210,17 +204,7 @@
       "pattern": "套装"
     }
   ],
-  "newCandidates": [
-    {
-      "name": "OPPO A7 Ultra",
-      "key": "oppo|a7ultra",
-      "sourceId": "zol-oppo",
-      "pid": "2186890",
-      "pageUrl": "https://detail.zol.com.cn/cell_phone/index2186890.shtml",
-      "launchMonth": "2026-12",
-      "recordId": "auto-oppo-2186890"
-    }
-  ],
+  "newCandidates": [],
   "duplicatesSample": [
     {
       "sourceId": "zol-xiaomi",
@@ -320,6 +304,14 @@
     },
     {
       "sourceId": "zol-redmi",
+      "pid": "2171667",
+      "name": "REDMI Note 17",
+      "key": "redmi|note17",
+      "reason": "existing_in_db",
+      "existingId": "xiaomi-note-17"
+    },
+    {
+      "sourceId": "zol-redmi",
       "pid": "2170296",
       "name": "REDMI K90 至尊版",
       "key": "redmi|k90至尊版",
@@ -328,11 +320,19 @@
     },
     {
       "sourceId": "zol-redmi",
-      "pid": "2171667",
-      "name": "REDMI Note 17",
-      "key": "redmi|note17",
+      "pid": "2186214",
+      "name": "REDMI Note 18 Pro Max",
+      "key": "redmi|note18promax",
       "reason": "existing_in_db",
-      "existingId": "xiaomi-note-17"
+      "existingId": "auto-redmi-2186214"
+    },
+    {
+      "sourceId": "zol-redmi",
+      "pid": "2186213",
+      "name": "REDMI Note 18 Pro",
+      "key": "redmi|note18pro",
+      "reason": "existing_in_db",
+      "existingId": "auto-redmi-2186213"
     },
     {
       "sourceId": "zol-redmi",
@@ -349,22 +349,6 @@
       "key": "redmi|k90max",
       "reason": "existing_in_db",
       "existingId": "xiaomi-k90-max"
-    },
-    {
-      "sourceId": "zol-redmi",
-      "pid": "2186213",
-      "name": "REDMI Note 18 Pro",
-      "key": "redmi|note18pro",
-      "reason": "existing_in_db",
-      "existingId": "auto-redmi-2186213"
-    },
-    {
-      "sourceId": "zol-redmi",
-      "pid": "2186214",
-      "name": "REDMI Note 18 Pro Max",
-      "key": "redmi|note18promax",
-      "reason": "existing_in_db",
-      "existingId": "auto-redmi-2186214"
     },
     {
       "sourceId": "zol-redmi",
@@ -463,39 +447,13 @@
       "existingId": "huawei-changxiang-100"
     }
   ],
-  "records": [
+  "records": [],
+  "errors": [
     {
-      "id": "auto-oppo-2186890",
-      "brand": "OPPO",
-      "name": "OPPO A7 Ultra",
-      "year": 2026,
-      "auditStatus": "needs_parameter_price_audit",
-      "priceCN": null,
-      "source": "https://detail.zol.com.cn/cell_phone/index2186890.shtml",
-      "specsGroup": [
-        {
-          "group": "自动发现",
-          "items": [
-            [
-              "状态",
-              "待人工核验（2026-12-26 自动监测发现，参数尚未抓取）"
-            ]
-          ]
-        }
-      ],
-      "fieldAuditStatuses": {
-        "屏幕": "unverified_missing_or_insufficient_official_evidence",
-        "处理器": "unverified_missing_or_insufficient_official_evidence",
-        "影像": "unverified_missing_or_insufficient_official_evidence",
-        "电池": "unverified_missing_or_insufficient_official_evidence",
-        "充电": "unverified_missing_or_insufficient_official_evidence",
-        "重量": "unverified_missing_or_insufficient_official_evidence",
-        "容量组合": "unverified_missing_or_insufficient_official_evidence",
-        "正式发布/开售日期": "unverified_missing_or_insufficient_official_evidence",
-        "官方首发起售价": "unverified_missing_or_insufficient_official_evidence"
-      }
+      "phase": "fetch",
+      "sourceId": "zol-oppo",
+      "message": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway"
     }
   ],
-  "errors": [],
   "stateUpdated": true
 }
