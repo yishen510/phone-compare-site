@@ -88561,40 +88561,47 @@
     "year": 2023,
     "type": "影像旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.8 英寸 · 120Hz",
-    "chip": "高通 骁龙8 Gen2",
-    "camera": "6400 万像素 35mm人文主摄 + 6400 万像素 85mm人像主摄 + 5000 万像素超广角超微距二合一；前置 1600 万像素",
-    "battery": "5000mAh",
-    "charging": "80W 有线",
-    "weight": "228g",
-    "storage": "8GB+256GB",
-    "os": "Android 13 / MyOS13",
-    "priceCN": 4799,
-    "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
-    "selling": "第三方参数页补录",
+    "display": "6.8 英寸 AMOLED 柔性直屏 · FHD+ 2480×1116 · 120Hz",
+    "chip": "高通第二代骁龙 8 移动平台（最高主频 3.2GHz）",
+    "camera": "后置 6400 万像素 35mm 焦距主摄（定制 IMX787）+ 6400 万像素 85mm 焦距主摄 + 5000 万像素超广角超微距二合一主摄；前置 1600 万像素",
+    "battery": "5000mAh（典型值）",
+    "charging": "80W 有线快充",
+    "weight": "228g（163.9×76.3×8.3mm）",
+    "storage": "8GB+256GB / 12GB+256GB / 12GB+512GB / 16GB+1TB",
+    "os": "MyOS 13.0（基于 Android 13）",
+    "priceCN": 3999,
+    "priceText": "官方首发起售价（8GB+256GB 3999 元；12GB+256GB 4299 元；12GB+512GB 4699 元；16GB+1TB 5999 元），非当前售价",
+    "selling": "努比亚 Z50 Ultra（第二代骁龙8、35mm+85mm 双定焦三主摄、第四代屏下摄像、80W+5000mAh）",
     "bestFor": [
-      "日常全能"
+      "拍照视频",
+      "长焦人像",
+      "屏下全面屏"
     ],
-    "source": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-    "sourceName": "中关村在线参数页（第三方）",
-    "verified": false,
+    "source": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+    "sourceName": "中兴终端官网 产品参数规格页",
+    "verified": true,
     "launchMonth": "2023-03",
-    "launchDateDisplay": "2023年3月",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2023年3月7日发布，3月14日全渠道开售",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "8GB+256GB",
+      "12GB+256GB",
+      "12GB+512GB",
+      "16GB+1TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
-    "announcementSource": null,
-    "priceSource": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-    "priceSourceName": "中关村在线商品页参考价",
+    "dataNote": "2026-12-29 官网转人工终审：九字段全部按中兴终端官网原文核验（规格页 + 官方新闻稿），无豁免、无媒体价。",
+    "announcementSource": "https://www.ztedevices.com/cn/news/nubia-z50-ultra/",
+    "priceSource": "https://www.ztedevices.com/cn/news/nubia-z50-ultra/",
+    "priceSourceName": "中兴终端官网 官方新闻稿",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": null,
-    "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "official_source_exhausted",
+    "quoteTargetStorage": "8GB+256GB",
+    "quoteTargetStorageReason": "官网新闻稿明确列出 8GB+256GB 售价 3999 元。",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-31 修正电池写法：5000 mAh → 5000mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 13 / MyOS13；来源 https://product.pconline.com.cn/mobile/nubia/1750587_detail.html",
@@ -88602,100 +88609,92 @@
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
       "2026-10-20 补录完整参数表：10 组 / 73 项（中关村在线参数页（第三方核验））",
-      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z50 Ultra：无官方文字参数页（商城页/长图体系）；状态置为 official_source_exhausted，不参与排名与推荐。"
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z50 Ultra：无官方文字参数页（商城页/长图体系）；状态置为 official_source_exhausted，不参与排名与推荐。",
+      "2026-12-29 提档复审：中兴终端官网找到「努比亚 Z50 Ultra」完整文字参数规格页与官方发布新闻稿，九字段（屏幕/处理器/影像含光学参数/电池/充电/重量/容量/日期/官方首发价）官网原文齐全，从 official_source_exhausted 改为 verified。"
     ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial_secondary_source",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.8 英寸 · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "第三方参数页列出：6.8 英寸 · 120Hz。",
-        "valueAtAudit": "6.8 英寸 · 120Hz",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+        "value": "6.8 英寸 AMOLED 柔性直屏 · FHD+ 2480×1116 · 120Hz",
+        "valueAtAudit": "6.8 英寸 AMOLED 柔性直屏 · FHD+ 2480×1116 · 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+        "evidenceText": "官网规格页「显示屏」：6.8英寸，AMOLED柔性直屏，FHD+（2480×1116），120Hz刷新率，UL低蓝光护眼认证。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "高通 骁龙8 Gen2",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "第三方参数页列出：高通 骁龙8 Gen2。",
-        "valueAtAudit": "高通 骁龙8 Gen2",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "充电",
-        "value": "80W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "第三方参数页列出：80W 有线。",
-        "valueAtAudit": "80W 有线",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "重量",
-        "value": "228g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "第三方参数页列出：228g。",
-        "valueAtAudit": "228g",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "正式发布/开售日期",
-        "value": "2023年03月14日",
-        "valueAtAudit": "2023年03月14日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2023年03月14日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "value": "高通第二代骁龙 8 移动平台（最高主频 3.2GHz）",
+        "valueAtAudit": "高通第二代骁龙 8 移动平台（最高主频 3.2GHz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+        "evidenceText": "官网规格页「处理器」：第二代骁龙8移动平台，最高主频3.2GHz。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "6400 万像素 35mm人文主摄 + 6400 万像素 85mm人像主摄 + 5000 万像素超广角超微距二合一；前置 1600 万像素",
-        "valueAtAudit": "6400 万像素 35mm人文主摄 + 6400 万像素 85mm人像主摄 + 5000 万像素超广角超微距二合一；前置 1600 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "中关村在线参数页：摄像头名称/像素 → 6400万像素35mm人文主摄 + 6400万像素85mm人像主摄 + 5000万像素超广角超微距二合一；前置 1600万像素",
-        "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-      },
-      {
-        "field": "官方首发起售价",
-        "value": 4799,
-        "valueAtAudit": 4799,
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "首发价来源：中关村在线商品页参考价",
-        "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-      },
-      {
-        "field": "操作系统",
-        "value": "Android 13 / MyOS13",
-        "valueAtAudit": "Android 13 / MyOS13",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://product.pconline.com.cn/mobile/nubia/1750587_detail.html",
-        "evidenceText": "太平洋电脑网参数页：操作系统 Android 13 / MyOS13",
-        "note": "2026-10-30 补录占位字段；第三方参数站，非厂商官方页。"
+        "value": "后置 6400 万像素 35mm 焦距主摄（定制 IMX787）+ 6400 万像素 85mm 焦距主摄 + 5000 万像素超广角超微距二合一主摄；前置 1600 万像素",
+        "valueAtAudit": "后置 6400 万像素 35mm 焦距主摄（定制 IMX787）+ 6400 万像素 85mm 焦距主摄 + 5000 万像素超广角超微距二合一主摄；前置 1600 万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+        "evidenceText": "官网规格页「相机」：后置三摄 6400万像素（35mm焦距主摄 定制IMX787）+ 6400万像素（85mm焦距主摄）+ 5000万像素（超广角超微距二合一主摄）；前置单摄 1600万像素。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "5000mAh",
-        "valueAtAudit": "5000mAh",
-        "status": "corrected",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 5000 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "value": "5000mAh（典型值）",
+        "valueAtAudit": "5000mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+        "evidenceText": "官网规格页「电池容量」：80W快充/5000mAh (典型值)。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
+      },
+      {
+        "field": "充电",
+        "value": "80W 有线快充",
+        "valueAtAudit": "80W 有线快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+        "evidenceText": "官网规格页「电池容量」：80W快充/5000mAh (典型值)。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
+      },
+      {
+        "field": "重量",
+        "value": "228g（163.9×76.3×8.3mm）",
+        "valueAtAudit": "228g（163.9×76.3×8.3mm）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+        "evidenceText": "官网规格页「尺寸」：163.9×76.3×8.3mm，228g。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "8GB+256GB",
-        "valueAtAudit": "8GB+256GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-        "evidenceText": "中关村在线参数页：RAM容量 8GB；ROM容量 256GB",
-        "note": "2026-10-31 按参数页的 RAM/ROM 重建容量组合；参数页只列 8GB+256GB 这一版本。原值「256GB>」。"
+        "value": "8GB+256GB / 12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "valueAtAudit": "8GB+256GB / 12GB+256GB / 12GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+        "evidenceText": "官网规格页「存储」：8GB RAM + 256GB ROM / 12GB RAM + 256GB ROM / 12GB RAM + 512GB ROM / 16GB RAM + 1TB ROM。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2023年3月7日发布，3月14日全渠道开售",
+        "valueAtAudit": "2023年3月7日发布，3月14日全渠道开售",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/news/nubia-z50-ultra/",
+        "evidenceText": "中兴官网新闻《更全面 更Ultra，努比亚Z50 Ultra正式发布》（2023-03-07）：3月7日正式发布，3月14日全渠道正式开售。",
+        "note": "已核（中兴终端官网 官方新闻稿原文）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥3,999（8GB+256GB）",
+        "valueAtAudit": "¥3,999（8GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/news/nubia-z50-ultra/",
+        "evidenceText": "中兴官网新闻：努比亚Z50 Ultra 8GB+256GB售价3999元，12GB+256GB售价4299元，12GB+512GB售价4699元，16GB+1TB售价5999元。",
+        "note": "已核（中兴终端官网 官方新闻稿原文）"
       }
     ],
     "specs": [
@@ -88703,57 +88702,33 @@
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2023年03月07日"
-          ],
-          [
-            "电商报价",
-            "￥2599"
-          ],
-          [
-            "上市日期",
-            "2023年03月14日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "努比亚 Z50 Ultra"
           ],
           [
-            "使用场景",
-            "游戏手机> ， 拍照手机> ， 智能手机> ， 快充手机> ， 5G手机>"
+            "发布时间",
+            "2023年3月7日"
           ],
           [
-            "机身材质",
-            "金属中框， 玻璃后壳> 查看外观图>"
+            "开售时间",
+            "2023年3月14日"
+          ],
+          [
+            "操作系统",
+            "MyOS 13.0（基于 Android 13）"
           ],
           [
             "机身颜色",
-            "夜海，敦煌，星空典藏版"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
+            "夜海 / 敦煌 / 星空典藏版 / 黑咖 / 卡其"
           ]
         ]
       },
       {
-        "group": "外形",
+        "group": "尺寸与重量",
         "items": [
           [
-            "长度",
-            "169.9mm"
-          ],
-          [
-            "宽度",
-            "76.3mm"
-          ],
-          [
-            "厚度",
-            "8.3mm"
+            "尺寸",
+            "163.9×76.3×8.3mm"
           ],
           [
             "重量",
@@ -88762,67 +88737,6 @@
         ]
       },
       {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8 Gen2 更多高通 骁龙8 Gen2手机> ，"
-          ],
-          [
-            "CPU频率",
-            "3.2GHz Cortex-X3*1+2.8GHz Cortex A715*2+2.8GHz Cortex A710*2+2.0GHz Cortex-A510*3"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno 740"
-          ],
-          [
-            "RAM容量",
-            "8GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "256GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.0>"
-          ],
-          [
-            "出厂系统内核",
-            "基于Android 13"
-          ],
-          [
-            "操作系统",
-            "MyOS 13.0（基于Android 13）"
-          ],
-          [
-            "散热",
-            "散热总面积41442平方毫米，电竞级仿生散热，十层高效能散热材料"
-          ],
-          [
-            "振动马达",
-            "X轴线性马达"
-          ],
-          [
-            "扬声器",
-            "立体声双扬声器"
-          ],
-          [
-            "其他硬件参数",
-            "UDC Pro+独显芯片"
-          ]
-        ]
-      },
-      {
         "group": "屏幕",
         "items": [
           [
@@ -88831,225 +88745,112 @@
           ],
           [
             "屏幕类型",
-            "全面屏（屏下式）， 直面屏>"
+            "AMOLED柔性直屏"
           ],
           [
-            "分辨率",
-            "2480x1116px"
+            "屏幕分辨率",
+            "FHD+（2480×1116）"
           ],
           [
-            "屏幕材质",
-            "AMOLED>"
+            "刷新率",
+            "120Hz"
           ],
           [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "屏幕厂商",
-            "京东方"
-          ],
-          [
-            "像素密度",
-            "400ppi"
-          ],
-          [
-            "触控采样率",
-            "960Hz"
-          ],
-          [
-            "屏幕色彩",
-            "100%DCI-P3,10bit,10.7亿色"
-          ],
-          [
-            "其他屏幕参数",
-            "UL低蓝光护眼认证，1440Hz PWM调光，DC调光"
-          ],
-          [
-            "屏幕亮度",
-            "1500nits峰值亮度"
+            "护眼认证",
+            "UL低蓝光护眼认证"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "处理器",
         "items": [
           [
-            "摄像头总数",
-            "四摄像头（前一后三）>"
+            "CPU 型号",
+            "第二代骁龙8移动平台"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：35mm人文主摄 后置摄像头2：85mm人像主摄 后置摄像头3：超广角超微距二合一镜头 前置摄像头1：自拍主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：6400万像素 后置摄像头2：6400万像素 后置摄像头3：5000万像素 前置摄像头1：1600万像素"
-          ],
-          [
-            "光圈",
-            "f/1.6"
-          ],
-          [
-            "传感器型号",
-            "索尼 IMX787"
-          ],
-          [
-            "焦距",
-            "后置摄像头1：35mm 后置摄像头3：14mm"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 后置摄像头2：OIS光学防抖"
-          ],
-          [
-            "镜头片数",
-            "7P"
-          ],
-          [
-            "传感器尺寸",
-            "1/2英寸"
-          ],
-          [
-            "对焦方式",
-            "AF"
-          ],
-          [
-            "微距",
-            "后置摄像头2：2cm 后置摄像头3：2cm"
-          ],
-          [
-            "摄像头特色",
-            "蓝玻璃旋涂IR"
-          ],
-          [
-            "广角",
-            "116°"
-          ],
-          [
-            "闪光灯",
-            "LED补光灯（4颗）>"
-          ],
-          [
-            "其他摄像头参数",
-            "全镜片16层光学镀膜,闪电抓拍3.0,定制2.24μm超大像素传感器"
+            "最高主频",
+            "3.2GHz"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "存储",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
+            "容量组合",
+            "8GB+256GB / 12GB+256GB / 12GB+512GB / 16GB+1TB"
           ],
           [
-            "5G网络",
-            "移动5G（NR TDD），联通5G（NR TDD），电信5G（NR TDD） 更多5G手机＞"
-          ],
-          [
-            "4G网络",
-            "全网通：移动TD-LTE，联通TD-LTE，联通FDD-LTE，电信TD-LTE，电信FDD-LTE"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "双频WiFi，WiFi7（IEEE 802.11 a/b/g/n/ac/ax/be ）"
-          ],
-          [
-            "定位导航",
-            "GPS导航> ， A-GPS技术> ， 北斗导航> ，伽利略导航，格罗纳斯导航(L1+L5+L2三频)"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.3"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "扩展",
+            "不支持"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "后置摄像头",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "主摄",
+            "6400万像素（35mm焦距主摄 定制IMX787）"
           ],
+          [
+            "长焦",
+            "6400万像素（85mm焦距主摄）"
+          ],
+          [
+            "超广角",
+            "5000万像素（超广角超微距二合一主摄）"
+          ]
+        ]
+      },
+      {
+        "group": "前置摄像头",
+        "items": [
+          [
+            "前置",
+            "单摄 1600万像素"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
           [
             "电池容量",
-            "5000mAh 大电池"
+            "5000mAh（典型值）"
           ],
           [
             "有线充电",
-            "80w"
+            "80W快充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "其他",
         "items": [
           [
-            "感应器",
-            "重力加速度、光线接近、地磁、陀螺仪"
+            "接口",
+            "Type-C 支持USB 3.1(GEN1)"
           ],
           [
-            "音频支持",
-            "支持，DTS:X Ultra"
+            "音频",
+            "DTS:X® Ultra / Hi-Fi / 双扬声器"
           ],
           [
-            "游戏功能",
-            "超级稳帧3.0，玩家级游戏空间"
-          ],
-          [
-            "其他功能",
-            "支持心率监测,自研灵犀省电技术"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机 x1 数据线 x1 充电头 x1 说明书 x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
-          ],
-          [
-            "质保时间",
-            "1年"
+            "其他",
+            "红外遥控、NFC（eSE）、X轴线性马达"
           ]
         ]
       }
     ],
-    "specSource": "https://detail.zol.com.cn/1465/1464807/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 73,
-    "specCollectedAt": "2026-10-20",
-    "blockedReason": "努比亚 Z50 Ultra：无官方文字参数页（商城页/长图体系）",
-    "blockedCheckedAt": "2026-12-28",
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "specSource": "https://www.ztedevices.com/cn/product/nubia-z50-ultra/",
+    "specSourceName": "中兴终端官网 产品参数规格页",
+    "specFieldCount": 25,
+    "specCollectedAt": "2026-12-29",
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": []
   },
   {
     "id": "nubia-z19611960082",
@@ -89058,40 +88859,47 @@
     "year": 2023,
     "type": "影像旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.8 英寸 · 120Hz",
-    "chip": "高通 骁龙8 Gen3",
-    "camera": "5000 万像素 35mm人文主摄 + 6400 万像素 85mm人像主摄 + 5000 万像素超广角超微距二合一；前置 1200 万像素",
-    "battery": "6000mAh",
-    "charging": "80W 有线",
-    "weight": "246g",
+    "display": "6.8 英寸 AMOLED 柔性直屏 · FHD+ 2480×1116 · 120Hz",
+    "chip": "高通第三代骁龙 8（最高主频 3.3GHz）",
+    "camera": "后置高定三主摄：5000 万像素（18mm 超广星空主摄）+ 5000 万像素（35mm 人文主摄）+ 6400 万像素（潜望长焦主摄）；前置 1200 万像素",
+    "battery": "6000mAh（典型值）",
+    "charging": "80W 有线快充",
+    "weight": "约 246g（163.98×76.35×8.78mm）",
     "storage": "12GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
-    "os": "Android 14 / MyOS 14",
+    "os": "MyOS 14.0（基于 Android 14）",
     "priceCN": 4299,
-    "priceText": "中关村在线参考价（非官方首发价，仅供比价参考）",
-    "selling": "第三方参数页补录",
+    "priceText": "官方首发起售价（12GB+256GB 4299 元；16GB+512GB 4699 元；16GB+1TB 5299 元；24GB+1TB 5999 元），非当前售价",
+    "selling": "努比亚 Z60 Ultra（第三代骁龙8、18mm/35mm/潜望三主摄、第五代屏下摄像、6000mAh+80W）",
     "bestFor": [
-      "日常全能"
+      "拍照视频",
+      "长焦人像",
+      "大电池续航"
     ],
-    "source": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-    "sourceName": "中关村在线参数页（第三方）",
-    "verified": false,
+    "source": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+    "sourceName": "中兴终端官网 产品参数规格页",
+    "verified": true,
     "launchMonth": "2023-12",
-    "launchDateDisplay": "2023年12月",
-    "priceType": "third_party_reference",
+    "launchDateDisplay": "2023年12月19日发布，12月26日全渠道开售",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
-    "storageOptions": [],
+    "storageOptions": [
+      "12GB+256GB",
+      "16GB+512GB",
+      "16GB+1TB",
+      "24GB+1TB"
+    ],
     "chinaOfficial": true,
-    "dataNote": "机型由中关村在线参数页补录，字段为第三方来源，未经厂商官方页核对。",
-    "announcementSource": null,
-    "priceSource": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-    "priceSourceName": "中关村在线商品页参考价",
+    "dataNote": "2026-12-29 官网转人工终审：九字段全部按中兴终端官网原文核验（规格页 + 官方新闻稿），无豁免、无媒体价。",
+    "announcementSource": "https://www.ztedevices.com/cn/news/nubia-z60-ultra/",
+    "priceSource": "https://www.ztedevices.com/cn/news/nubia-z60-ultra/",
+    "priceSourceName": "中兴终端官网 官方新闻稿",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": null,
-    "quoteTargetStorageReason": "未确认官方容量组合与型号写法，不触发报价检索。",
-    "auditStatus": "official_source_exhausted",
+    "quoteTargetStorage": "12GB+256GB",
+    "quoteTargetStorageReason": "官网新闻稿明确列出 12GB+256GB 售价 4299 元（3999 元为京东限时直减活动价，不采信）。",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-31 修正电池写法：6000 mAh → 6000mAh（统一电池单位写法（数值不变））",
       "2026-10-30 补参数（操作系统）：Android 14 / MyOS 14；来源 https://product.pconline.com.cn/mobile/nubia/2029609_detail.html",
@@ -89099,100 +88907,92 @@
       "参数与首发价未经厂商官方页核对",
       "整机准入保持关闭",
       "2026-10-20 补录完整参数表：10 组 / 72 项（中关村在线参数页（第三方核验））",
-      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z60 Ultra：无官方文字参数页（商城页/长图体系）；状态置为 official_source_exhausted，不参与排名与推荐。"
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z60 Ultra：无官方文字参数页（商城页/长图体系）；状态置为 official_source_exhausted，不参与排名与推荐。",
+      "2026-12-29 提档复审：中兴终端官网找到「努比亚 Z60 Ultra」完整文字参数规格页与官方发布新闻稿，九字段（屏幕/处理器/影像含光学参数/电池/充电/重量/容量/日期/官方首发价）官网原文齐全，从 official_source_exhausted 改为 verified。"
     ],
-    "priceAuditStatus": "secondary_source_reference",
-    "parameterAuditStatus": "partial_secondary_source",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.8 英寸 · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-        "evidenceText": "第三方参数页列出：6.8 英寸 · 120Hz。",
-        "valueAtAudit": "6.8 英寸 · 120Hz",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+        "value": "6.8 英寸 AMOLED 柔性直屏 · FHD+ 2480×1116 · 120Hz",
+        "valueAtAudit": "6.8 英寸 AMOLED 柔性直屏 · FHD+ 2480×1116 · 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+        "evidenceText": "官网规格页「显示屏」：6.8英寸，AMOLED柔性直屏，FHD+（2480×1116），120Hz刷新率，1200Hz瞬时采样率。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "高通 骁龙8 Gen3",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-        "evidenceText": "第三方参数页列出：高通 骁龙8 Gen3。",
-        "valueAtAudit": "高通 骁龙8 Gen3",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "充电",
-        "value": "80W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-        "evidenceText": "第三方参数页列出：80W 有线。",
-        "valueAtAudit": "80W 有线",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "重量",
-        "value": "246g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-        "evidenceText": "第三方参数页列出：246g。",
-        "valueAtAudit": "246g",
-        "note": "第三方参数站（中关村在线）核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "正式发布/开售日期",
-        "value": "2023年12月26日",
-        "valueAtAudit": "2023年12月26日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2023年12月26日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
+        "value": "高通第三代骁龙 8（最高主频 3.3GHz）",
+        "valueAtAudit": "高通第三代骁龙 8（最高主频 3.3GHz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+        "evidenceText": "官网规格页「处理器」：第三代骁龙8，最高主频3.3GHz。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素 35mm人文主摄 + 6400 万像素 85mm人像主摄 + 5000 万像素超广角超微距二合一；前置 1200 万像素",
-        "valueAtAudit": "5000 万像素 35mm人文主摄 + 6400 万像素 85mm人像主摄 + 5000 万像素超广角超微距二合一；前置 1200 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-        "evidenceText": "中关村在线参数页：摄像头名称/像素 → 5000万像素35mm人文主摄 + 6400万像素85mm人像主摄 + 5000万像素超广角超微距二合一；前置 1200万像素",
-        "note": "2026-10-24 由完整参数表重新生成摘要（修正上一版重复前缀与截断）。"
-      },
-      {
-        "field": "官方首发起售价",
-        "value": 4299,
-        "valueAtAudit": 4299,
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-        "evidenceText": "首发价来源：中关村在线商品页参考价",
-        "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
-      },
-      {
-        "field": "操作系统",
-        "value": "Android 14 / MyOS 14",
-        "valueAtAudit": "Android 14 / MyOS 14",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://product.pconline.com.cn/mobile/nubia/2029609_detail.html",
-        "evidenceText": "太平洋电脑网参数页：操作系统 Android 14 / MyOS 14",
-        "note": "2026-10-30 补录占位字段；第三方参数站，非厂商官方页。"
+        "value": "后置高定三主摄：5000 万像素（18mm 超广星空主摄）+ 5000 万像素（35mm 人文主摄）+ 6400 万像素（潜望长焦主摄）；前置 1200 万像素",
+        "valueAtAudit": "后置高定三主摄：5000 万像素（18mm 超广星空主摄）+ 5000 万像素（35mm 人文主摄）+ 6400 万像素（潜望长焦主摄）；前置 1200 万像素",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+        "evidenceText": "官网规格页「相机」：后置高定三主摄 5000万像素（18mm超广星空主摄）+ 5000万像素（35mm人文主摄）+ 6400万像素（潜望长焦主摄）；前置单摄 1200万像素。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "6000mAh",
-        "valueAtAudit": "6000mAh",
-        "status": "corrected",
-        "sourceUrl": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 6000 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "value": "6000mAh（典型值）",
+        "valueAtAudit": "6000mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+        "evidenceText": "官网规格页「电池容量」：80W快充/6000mAh（典型值）均为内置不可拆卸。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
+      },
+      {
+        "field": "充电",
+        "value": "80W 有线快充",
+        "valueAtAudit": "80W 有线快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+        "evidenceText": "官网规格页「电池容量」：80W快充/6000mAh（典型值）均为内置不可拆卸。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
+      },
+      {
+        "field": "重量",
+        "value": "约 246g（163.98×76.35×8.78mm）",
+        "valueAtAudit": "约 246g（163.98×76.35×8.78mm）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+        "evidenceText": "官网规格页「尺寸」：163.98×76.35×8.78mm，约246克。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "容量组合",
         "value": "12GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
         "valueAtAudit": "12GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1993/1993841/",
-        "evidenceText": "中关村在线机型页在售版本：16GB+512GB、24GB+1TB、16GB+1TB、12GB+256GB",
-        "note": "2026-10-31 用参数站机型页的在售版本列表重建容量组合；原值「256GB>」只有存储、无运存。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+        "evidenceText": "官网规格页「存储」：12GB RAM + 256GB ROM / 16GB RAM + 512GB ROM / 16GB RAM + 1TB ROM / 24GB RAM + 1TB ROM。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2023年12月19日发布，12月26日全渠道开售",
+        "valueAtAudit": "2023年12月19日发布，12月26日全渠道开售",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/news/nubia-z60-ultra/",
+        "evidenceText": "中兴官网新闻《全面全能，更懂影像，努比亚Z60 Ultra正式发布》（2023-12-19）：12月19日正式发布，12月26日正式开售。",
+        "note": "已核（中兴终端官网 官方新闻稿原文）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥4,299（12GB+256GB）",
+        "valueAtAudit": "¥4,299（12GB+256GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/news/nubia-z60-ultra/",
+        "evidenceText": "中兴官网新闻：努比亚Z60 Ultra 12GB+256GB版售价4299元（京东下单直减300元活动价3999元非官方标价）；16GB+512GB版4699元，16GB+1TB版5299元，24GB+1TB版5999元。",
+        "note": "已核（中兴终端官网 官方新闻稿原文）"
       }
     ],
     "specs": [
@@ -89200,114 +89000,37 @@
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2023年12月19日"
-          ],
-          [
-            "上市日期",
-            "2023年12月26日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "努比亚 Z60 Ultra"
           ],
           [
-            "使用场景",
-            "游戏手机> ， 拍照手机> ， 智能手机> ， 快充手机> ， 5G手机> ， 新品手机>"
+            "发布时间",
+            "2023年12月19日"
           ],
           [
-            "机身材质",
-            "金属中框， 玻璃后壳> 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "星曜，银河，星空典藏版"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "163.98mm"
-          ],
-          [
-            "宽度",
-            "76.3mm"
-          ],
-          [
-            "厚度",
-            "8.78mm"
-          ],
-          [
-            "重量",
-            "246g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8 Gen3 更多高通 骁龙8 Gen3手机> ，"
-          ],
-          [
-            "CPU频率",
-            "最高主频 3.3GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno 740"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "256GB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.0>"
-          ],
-          [
-            "出厂系统内核",
-            "基于Android 13"
+            "开售时间",
+            "2023年12月26日"
           ],
           [
             "操作系统",
-            "MyOS 14.0"
+            "MyOS 14.0（基于 Android 14）"
           ],
           [
-            "振动马达",
-            "X轴线性马达"
+            "机身颜色",
+            "星曜 / 银河 / 星空典藏版"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "尺寸",
+            "163.98×76.35×8.78mm"
           ],
           [
-            "扬声器",
-            "立体声双扬声器"
-          ],
-          [
-            "其他硬件参数",
-            "UDC Pro+独显芯片"
+            "重量",
+            "约246克"
           ]
         ]
       },
@@ -89320,229 +89043,116 @@
           ],
           [
             "屏幕类型",
-            "全面屏（屏下式）， 直面屏>"
+            "AMOLED柔性直屏"
           ],
           [
-            "分辨率",
-            "2480x1116px"
+            "屏幕分辨率",
+            "FHD+（2480×1116）"
           ],
           [
-            "屏幕材质",
-            "AMOLED>"
+            "刷新率",
+            "120Hz，1200Hz瞬时采样率"
           ],
           [
-            "屏幕刷新率",
-            "120Hz>"
+            "调光",
+            "2160Hz高频PWM调光"
           ],
           [
-            "屏幕厂商",
-            "京东方"
-          ],
-          [
-            "像素密度",
-            "400ppi"
-          ],
-          [
-            "触控采样率",
-            "960Hz"
-          ],
-          [
-            "屏幕色彩",
-            "100%DCI-P3,10bit,10.7亿色"
-          ],
-          [
-            "其他屏幕参数",
-            "UL低蓝光护眼认证，1440Hz PWM调光，DC调光"
-          ],
-          [
-            "屏幕亮度",
-            "1500nits峰值亮度"
+            "色彩",
+            "10.7亿色，DCI-P3广色域"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "处理器",
         "items": [
           [
-            "摄像头总数",
-            "四摄像头（前一后三）>"
+            "CPU 型号",
+            "第三代骁龙8"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：35mm人文主摄 后置摄像头2：85mm人像主摄 后置摄像头3：超广角超微距二合一镜头 前置摄像头1：自拍主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：6400万像素 后置摄像头3：5000万像素 前置摄像头1：1200万像素"
-          ],
-          [
-            "光圈",
-            "f/1.6"
-          ],
-          [
-            "传感器型号",
-            "索尼 IMX787"
-          ],
-          [
-            "焦距",
-            "后置摄像头1：35mm 后置摄像头3：14mm"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 后置摄像头2：OIS光学防抖"
-          ],
-          [
-            "镜头片数",
-            "7P"
-          ],
-          [
-            "传感器尺寸",
-            "1/2英寸"
-          ],
-          [
-            "对焦方式",
-            "AF"
-          ],
-          [
-            "微距",
-            "后置摄像头2：2cm 后置摄像头3：2cm"
-          ],
-          [
-            "摄像头特色",
-            "蓝玻璃旋涂IR"
-          ],
-          [
-            "广角",
-            "116°"
-          ],
-          [
-            "闪光灯",
-            "LED补光灯（4颗）>"
-          ],
-          [
-            "其他摄像头参数",
-            "全镜片16层光学镀膜,闪电抓拍3.0,定制2.24μm超大像素传感器"
+            "最高主频",
+            "3.3GHz"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "存储",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
+            "容量组合",
+            "12GB+256GB / 16GB+512GB / 16GB+1TB / 24GB+1TB"
           ],
           [
-            "5G网络",
-            "移动5G（NR TDD），联通5G（NR TDD），电信5G（NR TDD） 更多5G手机＞"
-          ],
-          [
-            "4G网络",
-            "全网通：移动TD-LTE，联通TD-LTE，联通FDD-LTE，电信TD-LTE，电信FDD-LTE"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "双频WiFi，WiFi7（IEEE 802.11 a/b/g/n/ac/ax/be ）"
-          ],
-          [
-            "定位导航",
-            "GPS导航> ， A-GPS技术> ， 北斗导航> ，伽利略导航，格罗纳斯导航(L1+L5+L2三频)"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.3"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "扩展",
+            "不支持"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "后置摄像头",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
+            "超广星空主摄",
+            "5000万像素（18mm）"
           ],
+          [
+            "人文主摄",
+            "5000万像素（35mm）"
+          ],
+          [
+            "潜望长焦主摄",
+            "6400万像素"
+          ]
+        ]
+      },
+      {
+        "group": "前置摄像头",
+        "items": [
+          [
+            "前置",
+            "单摄 1200万像素"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
           [
             "电池容量",
-            "6000mAh 大电池"
+            "6000mAh（典型值）"
           ],
           [
             "有线充电",
-            "80w"
+            "80W快充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "其他",
         "items": [
           [
-            "三防功能",
+            "接口",
+            "Type-C"
+          ],
+          [
+            "防护",
             "支持IP68级防水"
           ],
           [
-            "感应器",
-            "重力加速度、光线接近、地磁、陀螺仪"
-          ],
-          [
-            "音频支持",
-            "支持，DTS:X Ultra"
-          ],
-          [
-            "游戏功能",
-            "超级稳帧3.0，玩家级游戏空间"
-          ],
-          [
-            "其他功能",
-            "支持心率监测,自研灵犀省电技术"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机 x1 数据线 x1 充电头 x1 说明书 x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
-          ],
-          [
-            "质保时间",
-            "1年"
+            "其他",
+            "红外、NFC（eSE）、物理滑动键、X轴线性马达"
           ]
         ]
       }
     ],
-    "specSource": "https://detail.zol.com.cn/1961/1960082/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 72,
-    "specCollectedAt": "2026-10-20",
-    "blockedReason": "努比亚 Z60 Ultra：无官方文字参数页（商城页/长图体系）",
-    "blockedCheckedAt": "2026-12-28",
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "specSource": "https://www.ztedevices.com/cn/product/nubia-z60-ultra/",
+    "specSourceName": "中兴终端官网 产品参数规格页",
+    "specFieldCount": 26,
+    "specCollectedAt": "2026-12-29",
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": []
   },
   {
     "id": "nubia-z14341433615",
@@ -131704,164 +131314,96 @@
     "year": 2024,
     "type": "影像旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.78 英寸 · AMOLED · 120Hz",
-    "chip": "骁龙8 Gen2",
-    "camera": "5000 万像素 35mm高定光学主摄 + 5000 万像素超广角微距主摄 + 800 万像素 80mm长焦；前置 1600 万像素",
-    "battery": "5100mAh",
-    "charging": "80W 有线",
-    "weight": "220g",
-    "storage": "16GB+1TB",
+    "display": "6.78 英寸 1.5K 柔性直屏 OLED · 1260×2800 · 120Hz",
+    "chip": "高通第二代骁龙 8 移动平台",
+    "camera": "后置 50MP 35mm 索尼 IMX906 OIS（F/1.59，AF）+ 50MP 13mm 广角微距（2.5cm 微距，AF）+ 8MP 80mm；前置 16MP FF",
+    "battery": "5100mAh（典型值）",
+    "charging": "80W 有线快充",
+    "weight": "约 220g（163.63×75.98×8.7mm）",
+    "storage": "8GB+256GB / 12GB+256GB / 16GB+512GB / 16GB+1TB",
     "os": "MyOS 14.5",
-    "priceCN": null,
-    "priceText": "厂商与参数站均未公布参考价，价格待核；以在售版本为准 版本待补",
-    "selling": "中端价位机型，参数与参考报价见详情",
+    "priceCN": 2999,
+    "priceText": "官方首发起售价 2999 元起（官方新闻稿仅公布起售价，未列各容量档位对应价），非当前售价",
+    "selling": "努比亚 Z60S Pro（第二代骁龙8、35mm IMX906 OIS 三摄、卫星通话、5100mAh+80W）",
     "bestFor": [
       "拍照视频",
+      "户外通信",
       "日常全能"
     ],
-    "source": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+    "sourceName": "中兴终端官网 产品参数规格页",
+    "verified": true,
     "launchMonth": "2024-07",
-    "launchDateDisplay": "2024年07月26日",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2024年7月23日发布，7月26日全渠道开售",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "以在售版本为准"
+      "8GB+256GB",
+      "12GB+256GB",
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-    "priceSourceName": "中关村在线商品页（未提供参考价）",
+    "dataNote": "2026-12-29 官网转人工终审：九字段全部按中兴终端官网原文核验（规格页 + 官方新闻稿），无豁免、无媒体价。",
+    "announcementSource": "https://www.ztedevices.com/cn/news/2024-ai-dual-flagship-new-product-launch-event/",
+    "priceSource": "https://www.ztedevices.com/cn/news/2024-ai-dual-flagship-new-product-launch-event/",
+    "priceSourceName": "中兴终端官网 官方新闻稿",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以在售版本为准",
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "official_source_exhausted",
+    "quoteTargetStorage": null,
+    "quoteTargetStorageReason": "官方发布稿只写「售价2999元起」，未公布起售价对应的容量档位，报价检索暂不触发。",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-29 新增机型：69 项参数（中关村在线，标题比对通过）",
       "2024 年 7 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z60S Pro：官方参数仅长图，文字参数页不存在；状态置为 official_source_exhausted，不参与排名与推荐。"
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：努比亚 Z60S Pro：官方参数仅长图，文字参数页不存在；状态置为 official_source_exhausted，不参与排名与推荐。",
+      "2026-12-29 提档复审：中兴终端官网找到「努比亚 Z60S Pro」完整文字参数规格页与官方发布新闻稿，九字段（屏幕/处理器/影像含光学参数/电池/充电/重量/容量/日期/官方首发价）官网原文齐全，从 official_source_exhausted 改为 verified。"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 69,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+    "specSourceName": "中兴终端官网 产品参数规格页",
+    "specFieldCount": 23,
+    "specCollectedAt": "2026-12-29",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年7月23日"
-          ],
-          [
-            "上市日期",
-            "2024年7月26日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "努比亚 Z60S Pro"
           ],
           [
-            "使用场景",
-            "游戏手机> ， 时尚手机> ， 拍照手机> ， 智能手机> ， 5G手机> ， 新品手机> ， 热门手机>"
+            "发布时间",
+            "2024年7月23日"
           ],
           [
-            "机身材质",
-            "金属中框，玻璃后盖 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "玄武黑，碧海青，白月光"
-          ],
-          [
-            "指纹识别",
-            "屏幕指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "163.6mm"
-          ],
-          [
-            "宽度",
-            "75.9mm"
-          ],
-          [
-            "厚度",
-            "8.7mm"
-          ],
-          [
-            "重量",
-            "220g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8 Gen2 更多高通 骁龙8 Gen2手机> ，"
-          ],
-          [
-            "CPU频率",
-            "3.19GHz*1+2.8GHz*4+2.02GHz*3"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno 740"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "RAM存储类型",
-            "LPDDR5X>"
-          ],
-          [
-            "ROM容量",
-            "1TB>"
-          ],
-          [
-            "ROM存储类型",
-            "UFS 4.0>"
-          ],
-          [
-            "出厂系统内核",
-            "Android 14"
+            "开售时间",
+            "2024年7月26日"
           ],
           [
             "操作系统",
             "MyOS 14.5"
           ],
           [
-            "振动马达",
-            "X轴线性马达"
+            "机身颜色",
+            "玄武黑 / 碧海青 / 白月光"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "尺寸",
+            "163.63×75.98×8.7mm"
           ],
           [
-            "扬声器",
-            "立体声双扬声器"
+            "重量",
+            "约220g"
           ]
         ]
       },
@@ -131874,199 +131416,93 @@
           ],
           [
             "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
+            "1.5K柔性直屏OLED"
           ],
           [
-            "分辨率",
-            "2800x1260px"
+            "屏幕分辨率",
+            "1260×2800"
           ],
           [
-            "屏幕材质",
-            "AMOLED>"
+            "刷新率",
+            "120Hz"
           ],
           [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "屏幕厂商",
-            "京东方"
-          ],
-          [
-            "像素密度",
-            "452ppi"
-          ],
-          [
-            "触控采样率",
-            "瞬间峰值采样率1000Hz"
-          ],
-          [
-            "屏幕色彩",
-            "100% DCI-P3色域，10.7亿色"
-          ],
-          [
-            "其他屏幕参数",
-            "2160Hz高频PWN调光"
-          ],
-          [
-            "对比度",
-            "8000000:1"
-          ],
-          [
-            "屏幕亮度",
-            "1200nits"
-          ],
-          [
-            "屏幕盖板",
-            "龙犀玻璃"
-          ],
-          [
-            "屏幕技术",
-            "SGS低蓝光护眼认证>"
+            "护眼认证",
+            "SGS低蓝光认证"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "处理器",
         "items": [
           [
-            "摄像头总数",
-            "四摄像头（后三）>"
-          ],
-          [
-            "摄像头名称",
-            "后置摄像头1：35mm高定光学主摄 后置摄像头2：超广角微距主摄 后置摄像头3：80mm长焦镜头 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 后置摄像头3：800万像素 前置摄像头1：1600万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.59 后置摄像头2：f/2.0 后置摄像头3：f/2.4"
-          ],
-          [
-            "传感器型号",
-            "后置摄像头1：索尼IMX906 后置摄像头2：豪威OV50D40 后置摄像头3：海力士Hi847 前置摄像头1：豪威OV16AQ"
-          ],
-          [
-            "传感器尺寸",
-            "后置摄像头1：1/1.56\" 后置摄像头3：1/4.4\""
-          ],
-          [
-            "对焦方式",
-            "后置摄像头1：AF自动对焦 后置摄像头2： AF自动对焦 后置摄像头3：AF自动对焦"
-          ],
-          [
-            "防抖功能",
-            "后置摄像头1：OIS光学防抖 后置摄像头2：OIS光学防抖 后置摄像头3：OIS光学防抖"
-          ],
-          [
-            "镜头片数",
-            "1G+6P"
-          ],
-          [
-            "摄像头特色",
-            "蓝玻璃旋涂IR"
-          ],
-          [
-            "广角",
-            "125°"
-          ],
-          [
-            "其他摄像头参数",
-            "Neovision泰山AI影像2.0,多光谱色温传感器"
+            "CPU 型号",
+            "第二代骁龙8移动平台"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "存储",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G> ，2G"
-          ],
-          [
-            "5G网络",
-            "移动5G（NR），联通5G（NR），电信5G（NR），广电5G（NR） 更多5G手机＞"
-          ],
-          [
-            "4G网络",
-            "TD-LTE，FDD-LTE"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "Wi-Fi6"
-          ],
-          [
-            "定位导航",
-            "双向卫星"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.3"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "红外功能",
-            "红外遥控"
-          ],
-          [
-            "连接与共享",
-            "WLAN热点"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
-          ],
-          [
-            "其他网络参数",
-            "全网通 5.0"
+            "容量组合",
+            "8GB+256GB / 12GB+256GB / 16GB+512GB / 16GB+1TB"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "后置摄像头",
         "items": [
           [
-            "电池类型",
-            "不可拆卸电池"
+            "主摄",
+            "50MP，35mm 索尼 IMX906 OIS，F/1.59 + AF"
           ],
+          [
+            "广角微距",
+            "50MP，13mm，2.5cm微距 + AF"
+          ],
+          [
+            "长焦",
+            "8MP，80mm"
+          ]
+        ]
+      },
+      {
+        "group": "前置摄像头",
+        "items": [
+          [
+            "前置",
+            "16MP FF"
+          ]
+        ]
+      },
+      {
+        "group": "电池与充电",
+        "items": [
           [
             "电池容量",
-            "5100mAh 大电池"
-          ],
-          [
-            "续航时间",
-            "可打卫星电话8.5小时"
+            "5100mAh（典型值）"
           ],
           [
             "有线充电",
-            "80W闪充"
-          ],
-          [
-            "无线反向充电",
-            "OTG反向充电"
+            "80W快充"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "其他",
         "items": [
           [
-            "三防功能",
-            "IP68"
+            "接口",
+            "USB Type-C 3.1（GEN1）"
           ],
           [
-            "游戏功能",
-            "AI灵犀性能引擎"
+            "卫星通信",
+            "卫星通话"
+          ],
+          [
+            "其他",
+            "自定义滑动键、全功能NFC（eSE）、X轴线性马达、红外"
           ]
         ]
       }
@@ -132074,81 +131510,89 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.78 英寸 · AMOLED · 120Hz",
-        "valueAtAudit": "6.78 英寸 · AMOLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 6.78 英寸 · AMOLED · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "6.78 英寸 1.5K 柔性直屏 OLED · 1260×2800 · 120Hz",
+        "valueAtAudit": "6.78 英寸 1.5K 柔性直屏 OLED · 1260×2800 · 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+        "evidenceText": "官网规格页「显示屏」：6.78英寸，1.5K柔性直屏OLED，120Hz刷新率，1260×2800，SGS低蓝光认证。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙8 Gen2",
-        "valueAtAudit": "骁龙8 Gen2",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙8 Gen2",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "高通第二代骁龙 8 移动平台",
+        "valueAtAudit": "高通第二代骁龙 8 移动平台",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+        "evidenceText": "官网规格页「处理器」：第二代骁龙8移动平台。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素 35mm高定光学主摄 + 5000 万像素超广角微距主摄 + 800 万像素 80mm长焦；前置 1600 万像素",
-        "valueAtAudit": "5000 万像素 35mm高定光学主摄 + 5000 万像素超广角微距主摄 + 800 万像素 80mm长焦；前置 1600 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素 35mm高定光学主摄 + 5000 万像素超广角微距主摄 + 800 万像素 80mm长焦；前置 1600 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 50MP 35mm 索尼 IMX906 OIS（F/1.59，AF）+ 50MP 13mm 广角微距（2.5cm 微距，AF）+ 8MP 80mm；前置 16MP FF",
+        "valueAtAudit": "后置 50MP 35mm 索尼 IMX906 OIS（F/1.59，AF）+ 50MP 13mm 广角微距（2.5cm 微距，AF）+ 8MP 80mm；前置 16MP FF",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+        "evidenceText": "官网规格页「相机」：后置 50MP，35mm索尼IMX906 OIS，F/1.59 + AF；50MP广角微距镜头13mm，2.5cm微距 + AF；8MP，80mm；前置 16MP FF。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "5100mAh",
-        "valueAtAudit": "5100mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-        "evidenceText": "参数表/官方页：电池 5100mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "5100mAh（典型值）",
+        "valueAtAudit": "5100mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+        "evidenceText": "官网规格页「电池容量」：5100mAh（典型值）/80W快充。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "充电",
-        "value": "80W 有线",
-        "valueAtAudit": "80W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-        "evidenceText": "参数表/官方页：充电 80W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "80W 有线快充",
+        "valueAtAudit": "80W 有线快充",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+        "evidenceText": "官网规格页「电池容量」：5100mAh（典型值）/80W快充。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "重量",
-        "value": "220g",
-        "valueAtAudit": "220g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-        "evidenceText": "参数表/官方页：重量 220g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "约 220g（163.63×75.98×8.7mm）",
+        "valueAtAudit": "约 220g（163.63×75.98×8.7mm）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+        "evidenceText": "官网规格页「尺寸」：163.63×75.98×8.7mm，约220g。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+1TB",
-        "valueAtAudit": "16GB+1TB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 16GB+1TB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "8GB+256GB / 12GB+256GB / 16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "8GB+256GB / 12GB+256GB / 16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/product/nubia-z60s-pro/",
+        "evidenceText": "官网规格页「存储」：8GB + 256GB / 12GB + 256GB / 16GB + 512GB / 16GB + 1TGB（官网原文如此，即 1TB）。",
+        "note": "已核（中兴终端官网 产品参数规格页原文；快照逐片段校验）"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年07月26日",
-        "valueAtAudit": "2024年07月26日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2100/2099521/param.shtml",
-        "evidenceText": "发布会/官网信息：2024年07月26日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2024年7月23日发布，7月26日全渠道开售",
+        "valueAtAudit": "2024年7月23日发布，7月26日全渠道开售",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/news/2024-ai-dual-flagship-new-product-launch-event/",
+        "evidenceText": "中兴官网新闻《AI星物种 全面超大升 努比亚AI+双旗舰新品正式发布》（2024-07-23）：7月23日发布，7月26日全渠道正式开售。",
+        "note": "已核（中兴终端官网 官方新闻稿原文）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥2,999 起（官方发布稿未公布各容量档位对应价）",
+        "valueAtAudit": "¥2,999 起（官方发布稿未公布各容量档位对应价）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.ztedevices.com/cn/news/2024-ai-dual-flagship-new-product-launch-event/",
+        "evidenceText": "中兴官网新闻：努比亚Z60S Pro提供玄武黑、碧海青、白月光三款自然配色，售价2999元起（未公布各容量档位对应价格）。",
+        "note": "已核（中兴终端官网 官方新闻稿原文）"
       }
     ],
-    "blockedReason": "努比亚 Z60S Pro：官方参数仅长图，文字参数页不存在",
-    "blockedCheckedAt": "2026-12-28",
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": []
   },
   {
     "id": "nubia-1994765",
