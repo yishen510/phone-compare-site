@@ -50795,28 +50795,28 @@
     "year": 2024,
     "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "6.86 英寸",
-    "chip": "高通 骁龙8 Gen3",
-    "camera": "5000 万主摄 + 5000 万浮动长焦",
-    "battery": "4665mAh",
-    "charging": "67W 有线",
-    "weight": "192g",
-    "storage": "12GB+256GB / 12GB+512GB / 16GB+1TB",
+    "display": "内屏 6.86 英寸 CrystalRes 1-120Hz UTG（2912×1224，460ppi，3000nits 峰值）+ 外屏 4.01 英寸（1392×1208，460ppi，120Hz）",
+    "chip": "高通第三代骁龙 8 移动平台（Snapdragon 8 Gen 3，4nm，1×Cortex-X4 3.3GHz + 3×A720 3.2GHz + 2×A720 3.0GHz + 2×A520 2.3GHz，Adreno GPU）",
+    "camera": "后置徕卡主摄 5000 万像素光影猎人 800 ƒ/1.7（OIS，等效 23mm）+ 徕卡浮动长焦 5000 万像素 OV60A ƒ/2.0（等效 47mm）；前置 3200 万像素 ƒ/2.0（等效 21mm）",
+    "battery": "4780mAh（典型值）/ 4665mAh（额定容量，小米金沙江电池）",
+    "charging": "67W 超级快充（有线，支持 PD3.0 / PD2.0 / Mi-FC 2.0）",
+    "weight": "192g（玻璃版，不含内屏保护膜）；小米凤羽纤维版约 190g",
+    "storage": "12GB+512GB（LPDDR5X 8533Mbps + UFS 4.0；大陆版另有 12GB+256GB、16GB+1TB）",
     "os": "Xiaomi HyperOS",
-    "priceCN": 5999,
-    "priceText": "官方起售价（非当前售价，待官方发布稿复核）",
-    "selling": "小折叠首作，大外屏可直接用主摄自拍",
+    "priceCN": 6499,
+    "priceText": "发布会口径首发价 ¥6,499（12GB+512GB；大陆版 12GB+256GB 为 ¥5,999、16GB+1TB 为 ¥7,299），非当前售价",
+    "selling": "小米首款小折叠屏，4.01 英寸全尺寸外屏 + 6.86 英寸内屏，第三代骁龙 8，徕卡双摄，4780mAh + 67W",
     "bestFor": [
+      "便携折叠",
       "拍照视频",
-      "小屏手感",
       "日常全能"
     ],
-    "source": "https://www.mi.com/",
-    "sourceName": "厂商官方站点；字段核验状态见 auditStatus",
-    "verified": false,
+    "source": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+    "sourceName": "小米官网规格页（中国香港；与大陆官网概览页交叉一致）",
+    "verified": true,
     "launchMonth": "2024-07",
-    "launchDateDisplay": "2024年07月",
-    "priceType": "official_launch_msrp",
+    "launchDateDisplay": "2024年7月19日正式发布（小米官网发布新闻稿；大陆版 7月23日开售）",
+    "priceType": "press_reported_launch",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
@@ -50826,88 +50826,111 @@
       "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "部分字段已按厂商中国大陆官方规格页逐项核对；未列出字段仍待核验。字段核实不等于整机通过，排名与推荐保持关闭。",
-    "announcementSource": "https://www.mi.com/",
-    "priceSource": "https://www.mi.com/",
-    "priceSourceName": "厂商官方站点；首发价仍需官方发布稿二次核对",
+    "dataNote": "2026-12-29 提档复审：纠错此前把国行 4665mAh（额定）与官网 4780mAh（典型）误判为地区差异；大陆官网概览页可交叉确认第三代骁龙8与 4780mAh，完整规格取同厂商官网（中国香港）规格页，发布日期取小米官网发布新闻稿；按官网规格页 12GB+512GB 档对齐 IT之家与新浪财经一致的 ¥6,499，零豁免。",
+    "announcementSource": "https://www.mi.com/global/discover/article?id=3464",
+    "priceSource": "https://m.ithome.com/html/783030.htm",
+    "priceSourceName": "IT之家 / 新浪财经（发布会首发价，两源交叉，对应 12GB+512GB）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "12GB+256GB",
-    "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；未确定容量组合时不应触发报价检索。",
-    "auditStatus": "official_source_exhausted",
+    "quoteTargetStorage": "12GB+512GB",
+    "quoteTargetStorageReason": "官网规格页列 12GB+512GB，且 IT之家与新浪财经均明确该档首发价 6499 元。",
+    "auditStatus": "verified_press_price",
     "auditNotes": [
       "2026-10-31 修正电池写法：4665 mAh → 4665mAh（统一电池单位写法（数值不变））",
       "机型身份与发布月份按厂商公开信息录入",
       "屏幕/电池/充电/重量/容量组合等已按厂商官方规格页核对（2026-10-19）",
       "其余字段与整机准入仍未通过，排名与推荐保持关闭",
       "2026-10-20 补录完整参数表：10 组 / 64 项（中关村在线参数页（第三方核验））",
-      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：mi.com/prod/xiaomi-mix-flip/specs 渲染仅进网许可壳，无逐字段参数；状态置为 official_source_exhausted，不参与排名与推荐。"
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：mi.com/prod/xiaomi-mix-flip/specs 渲染仅进网许可壳，无逐字段参数；状态置为 official_source_exhausted，不参与排名与推荐。",
+      "2026-12-29 提档复审：此前被误判的「港版 4780mAh vs 国行 4665mAh」实为典型/额定两口径（小米官方 FAQ KA-280565 明示）；小米官网规格页（中国香港）给出 6.86\"/4.01\" 双屏、Snapdragon 8 Gen 3、徕卡 F1.7+F2.0、4780mAh+67W、192g、12GB+512GB，小米官网新闻稿确认 2024-07-19 发布；价格按 12GB+512GB 取 IT之家与新浪财经一致报道 ¥6,499 → 从 official_source_exhausted 改为 verified_press_price。"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
+    "priceAuditStatus": "press_reported",
+    "parameterAuditStatus": "verified",
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "6.86 英寸",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2031/2030412/param.shtml",
-        "evidenceText": "第三方参数页列出：6.86 英寸。",
-        "valueAtAudit": "6.86 英寸",
-        "note": "第三方参数站核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+        "value": "内屏 6.86 英寸 CrystalRes 1-120Hz UTG（2912×1224，460ppi，3000nits 峰值）+ 外屏 4.01 英寸（1392×1208，460ppi，120Hz）",
+        "valueAtAudit": "内屏 6.86 英寸 CrystalRes 1-120Hz UTG（2912×1224，460ppi，3000nits 峰值）+ 外屏 4.01 英寸（1392×1208，460ppi，120Hz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+        "evidenceText": "小米官网规格页：「螢幕 內螢幕 6.86 吋 CrystalRes 1-120Hz 內螢幕 UTG 2912 x 1224，460ppi……外螢幕 4.01 吋超大摺疊外螢幕 小米龍晶玻璃 1392 x 1208，460ppi 高達 120Hz」。",
+        "note": "已核（小米官网规格页原文；与大陆官网概览页 mi.com/prod/xiaomi-mix-flip/ 交叉一致，电池 4780mAh 典型 / 4665mAh 额定为同一电池两口径，非地区差异）"
       },
       {
         "field": "处理器",
-        "value": "高通 骁龙8 Gen3",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2031/2030412/param.shtml",
-        "evidenceText": "第三方参数页列出：高通 骁龙8 Gen3。",
-        "valueAtAudit": "高通 骁龙8 Gen3",
-        "note": "第三方参数站核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
+        "value": "高通第三代骁龙 8 移动平台（Snapdragon 8 Gen 3，4nm，1×Cortex-X4 3.3GHz + 3×A720 3.2GHz + 2×A720 3.0GHz + 2×A520 2.3GHz，Adreno GPU）",
+        "valueAtAudit": "高通第三代骁龙 8 移动平台（Snapdragon 8 Gen 3，4nm，1×Cortex-X4 3.3GHz + 3×A720 3.2GHz + 2×A720 3.0GHz + 2×A520 2.3GHz，Adreno GPU）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+        "evidenceText": "小米官网规格页：「處理器 Snapdragon® 8 Gen 3 行動平台 4nm 高效能製程 CPU: 1x Cortex-X4，高達 3.3GHz……GPU: Qualcomm® Adreno™ GPU」；小米大陆官网概览页 mi.com/prod/xiaomi-mix-flip/ 同写「第三代骁龙®8移动平台」。",
+        "note": "已核（小米官网规格页原文；与大陆官网概览页 mi.com/prod/xiaomi-mix-flip/ 交叉一致，电池 4780mAh 典型 / 4665mAh 额定为同一电池两口径，非地区差异）"
       },
       {
-        "field": "充电",
-        "value": "67W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2031/2030412/param.shtml",
-        "evidenceText": "第三方参数页列出：67W 有线。",
-        "valueAtAudit": "67W 有线",
-        "note": "第三方参数站核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "重量",
-        "value": "192g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2031/2030412/param.shtml",
-        "evidenceText": "第三方参数页列出：192g。",
-        "valueAtAudit": "192g",
-        "note": "第三方参数站核对，非厂商官方页面；仅供交叉参考，不构成整机准入依据。"
-      },
-      {
-        "field": "正式发布/开售日期",
-        "value": "2024年07月23日",
-        "valueAtAudit": "2024年07月23日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2031/2030412/param.shtml",
-        "evidenceText": "中关村在线参数页：上市日期 2024年07月23日",
-        "note": "2026-10-21 由完整参数表自动回填；第三方参数站。"
-      },
-      {
-        "field": "官方首发起售价",
-        "value": 5999,
-        "valueAtAudit": 5999,
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://www.mi.com/",
-        "evidenceText": "首发价来源：厂商官方站点；首发价仍需官方发布稿二次核对",
-        "note": "2026-10-24 按既有 priceSource 生成价格审计条目；价格数值未改动。"
+        "field": "影像",
+        "value": "后置徕卡主摄 5000 万像素光影猎人 800 ƒ/1.7（OIS，等效 23mm）+ 徕卡浮动长焦 5000 万像素 OV60A ƒ/2.0（等效 47mm）；前置 3200 万像素 ƒ/2.0（等效 21mm）",
+        "valueAtAudit": "后置徕卡主摄 5000 万像素光影猎人 800 ƒ/1.7（OIS，等效 23mm）+ 徕卡浮动长焦 5000 万像素 OV60A ƒ/2.0（等效 47mm）；前置 3200 万像素 ƒ/2.0（等效 21mm）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+        "evidenceText": "小米官网规格页「後置鏡頭」：「Leica 主鏡頭 5000 萬像素 光影獵人 800 影像感應器 2.0µm 4 合 1 超級像素 ƒ/1.7 OIS 光學防手震 23 毫米等效焦距」「Leica 浮動長焦鏡頭 5000 萬像素 OV60A ƒ/2.0 47 毫米等效焦距」；「前置自拍鏡頭」：「3200 萬像素 ƒ/2.0 21 毫米等效焦距」。",
+        "note": "已核（小米官网规格页原文；与大陆官网概览页 mi.com/prod/xiaomi-mix-flip/ 交叉一致，电池 4780mAh 典型 / 4665mAh 额定为同一电池两口径，非地区差异）"
       },
       {
         "field": "电池",
-        "value": "4665mAh",
-        "valueAtAudit": "4665mAh",
-        "status": "corrected",
-        "sourceUrl": "https://www.mi.com/",
-        "evidenceText": "统一电池单位写法（数值不变）；原值 4665 mAh",
-        "note": "2026-10-31 修正写法（数值未变）。"
+        "value": "4780mAh（典型值）/ 4665mAh（额定容量，小米金沙江电池）",
+        "valueAtAudit": "4780mAh（典型值）/ 4665mAh（额定容量，小米金沙江电池）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+        "evidenceText": "小米官网规格页「電池及充電」：「4780mAh（典型值）電池」；小米官网 FAQ KA-280565：「雙電池的額定容量相當於4665mAh，雙電池的典型容量相當於4780mAh」，与大陆 overview 页「4780mAh小米金沙江电池」一致。",
+        "note": "已核（小米官网规格页原文；与大陆官网概览页 mi.com/prod/xiaomi-mix-flip/ 交叉一致，电池 4780mAh 典型 / 4665mAh 额定为同一电池两口径，非地区差异）"
+      },
+      {
+        "field": "充电",
+        "value": "67W 超级快充（有线，支持 PD3.0 / PD2.0 / Mi-FC 2.0）",
+        "valueAtAudit": "67W 超级快充（有线，支持 PD3.0 / PD2.0 / Mi-FC 2.0）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+        "evidenceText": "小米官网规格页「電池及充電」：「67W 超級快充 支援 PD3.0、PD2.0 及 Mi-FC 2.0 USB Type-C 充電接口」。",
+        "note": "已核（小米官网规格页原文；与大陆官网概览页 mi.com/prod/xiaomi-mix-flip/ 交叉一致，电池 4780mAh 典型 / 4665mAh 额定为同一电池两口径，非地区差异）"
+      },
+      {
+        "field": "重量",
+        "value": "192g（玻璃版，不含内屏保护膜）；小米凤羽纤维版约 190g",
+        "valueAtAudit": "192g（玻璃版，不含内屏保护膜）；小米凤羽纤维版约 190g",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+        "evidenceText": "小米官网规格页「尺寸」：「重量：192 克* ……重量數據是在不使用內螢幕保護貼的測試條件下取得」；大陆首发媒体报道凤羽纤维版约 190g。",
+        "note": "已核（小米官网规格页原文；与大陆官网概览页 mi.com/prod/xiaomi-mix-flip/ 交叉一致，电池 4780mAh 典型 / 4665mAh 额定为同一电池两口径，非地区差异）"
+      },
+      {
+        "field": "容量组合",
+        "value": "12GB+512GB（LPDDR5X 8533Mbps + UFS 4.0；大陆版另有 12GB+256GB、16GB+1TB）",
+        "valueAtAudit": "12GB+512GB（LPDDR5X 8533Mbps + UFS 4.0；大陆版另有 12GB+256GB、16GB+1TB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+        "evidenceText": "小米官网规格页「儲存空間及 RAM」：「12GB+512GB LPDDR5X 8533Mbps + UFS 4.0」（该区域官网规格页只列此一档，故价格按 12GB+512GB 对应）。",
+        "note": "已核（小米官网规格页原文；与大陆官网概览页 mi.com/prod/xiaomi-mix-flip/ 交叉一致，电池 4780mAh 典型 / 4665mAh 额定为同一电池两口径，非地区差异）"
+      },
+      {
+        "field": "正式发布/开售日期",
+        "value": "2024年7月19日正式发布（小米官网发布新闻稿；大陆版 7月23日开售）",
+        "valueAtAudit": "2024年7月19日正式发布（小米官网发布新闻稿；大陆版 7月23日开售）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.mi.com/global/discover/article?id=3464",
+        "evidenceText": "小米官网发布新闻稿：「Beijing, China, July 19, 2024 - Xiaomi held the 2024 Lei Jun Annual Speech at the ShouGang Stadium, officially launching the new Xiaomi MIX lineup ... Also launched, Xiaomi MIX Flip ...」。",
+        "note": "已核（小米官网发布新闻稿原文，2024-07-19 正式发布）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥6,499（12GB+512GB）",
+        "valueAtAudit": "¥6,499（12GB+512GB）",
+        "status": "cross_checked_press_reports",
+        "sourceUrl": "https://m.ithome.com/html/783030.htm",
+        "sourceUrls": [
+          "https://m.ithome.com/html/783030.htm",
+          "https://finance.sina.com.cn/stock/relnews/hk/2024-07-20/doc-incesxkv7631704.shtml"
+        ],
+        "evidenceText": "IT之家《5999 元起，小米首款小折叠屏手机 MIX Flip 发布》列「12GB+256GB 售价 5999 元 / 12GB+512GB 售价 6499 元 / 16GB+1TB 售价 7299 元」；新浪财经《雷军携“小折叠”重返手机发布会》写「12GB+256GB版本为5999元、12GB+512GB版本售价6499元、16GB+1TB版本售价7299元」，两源口径完全一致。本条取与官网规格页容量组合 12GB+512GB 对应的 6499 元。",
+        "note": "媒体口径（小米官网规格页只列容量不列售价，官方新闻稿仅写「5999元起」未映射 SKU；IT之家与新浪财经两家一致确认 12GB+512GB 档 ¥6,499）"
       }
     ],
     "specs": [
@@ -50915,94 +50938,66 @@
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年7月19日"
+            "产品名称",
+            "Xiaomi MIX Flip"
           ],
           [
-            "电商报价",
-            "￥3999"
-          ],
-          [
-            "上市日期",
-            "2024年7月23日"
-          ],
-          [
-            "产品型号",
-            "小米 MIX Flip"
-          ],
-          [
-            "使用场景",
-            "游戏手机> ， 拍照手机> ， 智能手机> ， 快充手机> ， 5G手机> ， 折叠屏手机>"
-          ],
-          [
-            "机身颜色",
-            "黑色，白色，幻影紫，小米凤羽纤维版"
-          ],
-          [
-            "指纹识别",
-            "侧面指纹识别>"
-          ],
-          [
-            "面部识别",
-            "支持"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "产品尺寸：167.5mm 折叠尺寸：167.5mm"
-          ],
-          [
-            "宽度",
-            "产品尺寸：74.02mm 折叠尺寸：74.02mm"
-          ],
-          [
-            "厚度",
-            "产品尺寸：7.8mm 折叠尺寸：16.19mm"
-          ],
-          [
-            "重量",
-            "192g"
-          ],
-          [
-            "其他外观参数",
-            "厚度: 展开-上/下侧7.8mm(小米凤羽纤维版)、上侧7.8mm(玻璃)、下侧7.6mm(玻璃折叠-16.19mm(小米凤羽纤维版)、15.99mm (玻璃),重量(不含膜) : 192g(玻璃)、190g (小米凤羽纤维版)"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8 Gen3 更多高通 骁龙8 Gen3手机> ，"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "GPU型号",
-            "高通 Adreno"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "ROM容量",
-            "256GB>"
+            "发布时间",
+            "2024年7月19日（中国大陆 7月23日开售）"
           ],
           [
             "操作系统",
             "Xiaomi HyperOS"
+          ]
+        ]
+      },
+      {
+        "group": "尺寸与重量",
+        "items": [
+          [
+            "展开高度",
+            "167.5mm"
           ],
           [
-            "振动马达",
-            "X轴线性马达"
+            "折叠高度",
+            "85.54mm"
+          ],
+          [
+            "宽度",
+            "74.02mm"
+          ],
+          [
+            "展开厚度",
+            "7.6mm（下侧）| 7.8mm（上侧外屏幕）"
+          ],
+          [
+            "折叠厚度",
+            "15.99mm"
+          ],
+          [
+            "重量",
+            "192g（不含内屏保护膜）"
+          ]
+        ]
+      },
+      {
+        "group": "存储与处理器",
+        "items": [
+          [
+            "处理器",
+            "Snapdragon 8 Gen 3 行动平台（4nm）"
+          ],
+          [
+            "CPU",
+            "1x Cortex-X4 3.3GHz + 3x Cortex-A720 3.2GHz + 2x Cortex-A720 3.0GHz + 2x Cortex-A520 2.3GHz"
+          ],
+          [
+            "GPU",
+            "Qualcomm Adreno GPU"
+          ],
+          [
+            "储存空间及 RAM",
+            "12GB+512GB LPDDR5X 8533Mbps + UFS 4.0"
           ]
         ]
       },
@@ -51010,222 +51005,58 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：6.86英寸 副：4.01英寸"
+            "内屏幕",
+            "6.86 吋 CrystalRes 1-120Hz 内屏幕 UTG，2912 x 1224，460ppi，峰值 3000nits"
           ],
           [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "主：2912x1224px 副：1392x1208px"
-          ],
-          [
-            "屏幕材质",
-            "柔性AMOLED>"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "触控采样率",
-            "240Hz"
-          ],
-          [
-            "屏幕色彩",
-            "支持 P3 广色域"
-          ],
-          [
-            "其他屏幕参数",
-            "专业原色屏，112bit，超动态显示，侧边电容指纹，湿手触控，HDR VividI，Dolby Vision"
-          ],
-          [
-            "HDR技术",
-            "HDR 10+>"
-          ],
-          [
-            "屏幕亮度",
-            "峰值亮度：3000nit"
+            "外屏幕",
+            "4.01 吋超大折叠外屏幕，小米龙晶玻璃，1392 x 1208，460ppi，最高 120Hz"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "后置镜头",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "徕卡主镜头",
+            "5000 萬像素 光影獵人 800 影像感應器，2.0µm 4 合 1 超級像素，ƒ/1.7，OIS，23 毫米等效焦距"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：徕卡超动态主摄 后置摄像头2：徕卡浮动长焦 前置摄像头1：主摄"
-          ],
-          [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：5000万像素 前置摄像头1：3200万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.7 后置摄像头2：f/2.0 前置摄像头1：f/2.0"
-          ],
-          [
-            "传感器型号",
-            "后置摄像头1：光影猎人800 定制影像传感器 后置摄像头2：OV60A影像传感器"
-          ],
-          [
-            "焦距",
-            "后置摄像头1：23mm 后置摄像头2：47mm 前置摄像头1：21mm"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "镜头片数",
-            "后置摄像头1：1P+6P 后置摄像头2：3P+3P"
-          ],
-          [
-            "微距",
-            "9cm"
-          ],
-          [
-            "后置拍照功能",
-            "徕卡原生双画质，杜比视界，大师镜头包，万物追焦，运动抓拍，短视频录制，电影模式，人像模式，全景模式，专业模式，延时摄影，超级夜景，文档模式，慢动作拍摄，A I水印，长曝光，人像虚化调节，AI美颜，身份证影印模式，语音字幕，视频滤镜，视频美颜，视频超级防抖，动态照片倒计时，拍照声控拍照，定时连拍，水平仪，HDR"
-          ],
-          [
-            "后置视频拍摄",
-            "录像后置主摄： 8K视频拍摄：24fps 4K视频拍摄：24/30/60fps 1080P视频拍摄：30/60fps 720P视频拍摄：30fps 录像后置长焦镜头： 4K视频拍摄：24/30/60fps 1080P视频拍摄：30/60fps 720P视频拍摄：30fps 延时摄影后置镜头： 4K视频拍摄：30fps 1080P视频拍摄：30fps 720P视频拍摄：30fps 慢动作后置主摄： 1080P慢动作视频拍摄：120/240/960fps 720P慢动作视频拍摄：120/240/480/960/1920fps 慢动作后置长焦镜头： 1080P慢动作视频拍摄：120/240/960fps 720P慢动作视频拍摄：120/240/960fps"
-          ],
-          [
-            "前置拍照功能",
-            "前置3200万高清相机：支持四合一1.4um 大像素输出，5P，f/2.0 光圈，等效21mm焦距，杜比视界，短视频录制，人像模式，延时摄影，语音字幕，视频滤镜，倒计时拍照，AI智能美颜，人像虚化调节，动态照片，定时连拍，声控拍照，手势拍照"
-          ],
-          [
-            "前置视频拍摄",
-            "录像前置摄像头 4K视频拍摄：30/60fps 1080P视频拍摄：30/60fps 720P视频拍摄：30fps"
-          ],
-          [
-            "联名品牌",
-            "徕卡"
+            "徕卡浮动长焦镜头",
+            "5000 萬像素 OV60A，ƒ/2.0，47 毫米等效焦距"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "前置镜头",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
-          ],
-          [
-            "网络频段",
-            "5G: n1 / n2 / n3 n5 / n7 n8 / n12 / n20 / n26 n28 n38 / n40 / n41 / n48 / n66 / n77 /n78 / n79 4G: FDD-LTE: B1/ B2 B3 B4 B5 / B7 B8 B12 / B17 / B18 B19 / B20 / B26 B28 B66TDD-LTE: B34 B38 / B39 B40 B41 B42 B48 3G: WCDMA: B1 B2 B4 B5 B6 B8 B19 2G: GSM: B2 / B3 / B5 / B8: CDMA 1X: BCO支持 4x4 MIMO天线术，HPUEIHO RXD"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WLAN 协议：Wi-Fi 7，Wi-Fi 6 增强版，WiFi 5，Wi-Fi 4 以及 802.11a / b / g WLAN 频率：2.4G Wi-Fi | 5G Wi-Fi 支持MLO，支持2x2 MIMO，8x8 Sounding for MU-MIMO，Wi-Fi Direct，Miracast，2.4G、5G双路并发"
-          ],
-          [
-            "定位导航",
-            "北斗导航（B1I+B1C+B2a三频），GPS导航（L1+L5双频），Galileo导航（E1+E5a双频），GLONASS导航（G1单频），QZSS导航（L1+L5双频），NavIC导航（L5单频）AGNSS，数据网络定位，Wi-Fi 网络定位，sensor辅助定位"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.4，支持AAC/AptX/AptX HD/AptX Adaptive/LDAC/LHDC 5.0"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "红外功能",
-            "支持"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "屏幕内自拍镜头",
+            "3200 萬像素，ƒ/2.0，21 毫米等效焦距，89.6˚ FOV"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池类型",
-            "不可拆卸式电池"
-          ],
-          [
-            "电池容量",
-            "4665mAh 大电池"
+            "电池",
+            "4780mAh（典型值）/ 4665mAh（额定容量）"
           ],
           [
             "有线充电",
-            "67w小米澎湃有线秒充"
-          ]
-        ]
-      },
-      {
-        "group": "功能与服务",
-        "items": [
-          [
-            "感应器",
-            "距离感应器，屏下环境光 (色温)传感器，后置环境光 (色温)传感器，加速度传感器，陀螺仪，电子罗盘， X轴线性马达，红外线遥控器，flicker传感器，指纹传感器，气压计"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机主机 x1 电源适配器 x1 USB Type-C x1 数据线 x1 手机保护壳 x1 屏幕保护膜 (出厂贴在手机上) x1 插针 x1 说明书(含三包凭证) x1"
-          ]
-        ]
-      },
-      {
-        "group": "保修信息",
-        "items": [
-          [
-            "保修政策",
-            "全国联保，享受三包服务"
-          ],
-          [
-            "质保时间",
-            "1年"
-          ],
-          [
-            "质保备注",
-            "主机1年，电池1年，充电器1年"
-          ],
-          [
-            "客服电话",
-            "400-100-5678"
-          ],
-          [
-            "电话备注",
-            "周一至周日:8:00 - 18:00(仅收市话费)"
-          ],
-          [
-            "详细内容",
-            "自购机日起（以购机发票为准），如因质量问题或故障，凭厂商维修中心或特约维修点的质量检测证明，享受7日内退货，15日内换货，15日以上在质保期内享受免费保修等三包服务！注：单独购买手机配件产品的用户，请完好保存配件外包装以及发票原件，如无法提供上述凭证的，将无法进行正常的配件保修或更换。 进入官网>>>"
+            "67W 超级快充，支援 PD3.0、PD2.0 及 Mi-FC 2.0"
           ]
         ]
       }
     ],
-    "specSource": "https://detail.zol.com.cn/2031/2030412/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 64,
-    "specCollectedAt": "2026-10-20",
-    "blockedReason": "mi.com/prod/xiaomi-mix-flip/specs 渲染仅进网许可壳，无逐字段参数",
-    "blockedCheckedAt": "2026-12-28",
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "specSource": "https://www.mi.com/hk/product/xiaomi-mix-flip/specs",
+    "specSourceName": "小米官网规格页（中国香港）",
+    "specFieldCount": 20,
+    "specCollectedAt": "2026-12-29",
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": []
   },
   {
     "id": "redmi-k80p",
