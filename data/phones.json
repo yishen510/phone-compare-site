@@ -126787,141 +126787,78 @@
     "year": 2025,
     "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "主 8 英寸 + 副 6.5 英寸 · 第二代动态AMOLED · 120Hz",
-    "chip": "骁龙 8 Elite for Galaxy",
-    "camera": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 1000 万像素",
-    "battery": "4400mAh",
-    "charging": "25W 有线",
+    "display": "主屏 8.0 英寸（直角）2184 × 1968 + 外屏 6.5 英寸（直角）2520 × 1080 · 第二代动态 AMOLED · 最高 120Hz",
+    "chip": "骁龙8至尊版移动平台（for Galaxy，八核，CPU 主频 4.47GHz / 3.5GHz）",
+    "camera": "后置 2 亿像素（F1.7）+ 1200 万像素（F2.2）+ 1000 万像素（F2.4，3 倍光学变焦）；前置 1000 万像素（F2.2）+ 外屏前置 1000 万像素（F2.2）",
+    "battery": "4400mAh（典型值）/ 4272mAh（额定容量，最小）",
+    "charging": "官方未列（三星中国规格页与概述页均不含充电功率）",
     "weight": "215g",
-    "storage": "16GB+1TB",
+    "storage": "16GB+512GB / 16GB+1TB",
     "os": "One UI 8",
-    "priceCN": null,
-    "priceText": "厂商与参数站均未公布参考价，价格待核；以在售版本为准 版本待补",
-    "selling": "中端价位机型，参数与参考报价见详情",
+    "priceCN": 16999,
+    "priceText": "官方建议零售价（16GB+512GB ¥16,999；16GB+1TB ¥18,999），非当前售价",
+    "selling": "心系天下 W26（骁龙8至尊版 for Galaxy、2亿像素主摄、4400mAh、215g 轻薄折叠）",
     "bestFor": [
       "大屏办公",
       "拍照视频",
-      "日常全能"
+      "商务旗舰"
     ],
-    "source": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.samsung.com.cn/smartphones/samsung-w26/specs/",
+    "sourceName": "三星中国官网 三星 W26 规格页",
+    "verified": true,
     "launchMonth": "2025-10",
-    "launchDateDisplay": "2025年10月11日",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2025年10月11日发布并开启预约，10月17日正式开售",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "以在售版本为准"
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-    "priceSourceName": "中关村在线商品页（未提供参考价）",
+    "dataNote": "2026-12-29 三星存量转官方终审：屏幕/处理器/影像/电池/重量/容量组合按三星中国官网规格页、概述页与商城购买页原文逐项核验；上市日期按三星中国官网支持站「心系天下三星 W26 预约开启」官方预购页原文核验；价格为官网商城在售价（与发布会建议零售价一致）；充电官网不列，登记豁免。",
+    "announcementSource": "https://support-cn.samsung.com.cn/campaign/event/psg/2025/preorder/w26/index.html",
+    "priceSource": "https://www.samsung.com.cn/smartphones/samsung-w26/buy/",
+    "priceSourceName": "三星中国官网三星商城购买页（在售价）",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以在售版本为准",
+    "quoteTargetStorage": "16GB+512GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "official_source_exhausted",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-29 新增机型：54 项参数（中关村在线，标题比对通过）",
       "2025 年 10 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
-      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。",
+      "2026-12-29 三星存量补核：日期按三星中国官网支持站 W26 预约页原文核验（2025年10月11日17:00 预约，10月17日正式上市）",
+      "2026-12-29 档位 verified（屏幕/处理器/影像/电池/重量/容量组合/日期/官方价 8 项已核 + 充电 1 项豁免），可参与排名与推荐"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 54,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.samsung.com.cn/smartphones/samsung-w26/specs/",
+    "specSourceName": "三星中国官网 三星 W26 规格页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-29",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2025年10月11日"
-          ],
-          [
-            "上市日期",
-            "2025年10月11日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "三星 W26"
-          ],
-          [
-            "使用场景",
-            "商务手机> ， 拍照手机> ， 5G手机> ， 折叠屏手机> ， 新品手机>"
-          ],
-          [
-            "机身材质",
-            "金属中框，陶瓷后壳 查看外观图>"
-          ],
-          [
-            "机身颜色",
-            "玄曜黑，丹曦红"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "产品尺寸：158.4mm 折叠尺寸：158.4mm"
-          ],
-          [
-            "宽度",
-            "产品尺寸：143.2mm 折叠尺寸：72.8mm"
-          ],
-          [
-            "厚度",
-            "产品尺寸：4.2mm 折叠尺寸：8.9mm"
-          ],
-          [
-            "重量",
-            "215g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙 8 Elite for Galaxy 更多高通 骁龙 8 Elite for Galaxy手机> ，"
-          ],
-          [
-            "CPU频率",
-            "4.47GHz，3.5GHz"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "ROM容量",
-            "1TB>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
-          ],
-          [
-            "出厂系统内核",
-            "Android 16"
           ],
           [
             "操作系统",
             "One UI 8"
+          ],
+          [
+            "首发参考价",
+            "¥16,999（16GB+512GB，官方商城价）"
+          ],
+          [
+            "发布/开售",
+            "2025年10月11日发布并开启预约，10月17日正式开售"
           ]
         ]
       },
@@ -126929,173 +126866,60 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：8英寸 副：6.5英寸"
-          ],
-          [
-            "屏幕类型",
-            "主：全面屏（右上挖孔屏），折叠屏 副：全面屏（中置挖孔屏），直面屏"
-          ],
-          [
-            "分辨率",
-            "主：2184x1968px 副：2520x1080px"
-          ],
-          [
-            "屏幕材质",
-            "主：第二代动态AMOLED 副：第二代动态AMOLED"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "屏幕厂商",
-            "三星"
-          ],
-          [
-            "屏幕色彩",
-            "主：1600万色 副：1600万色"
-          ],
-          [
-            "屏幕比例",
-            "21:9"
-          ],
-          [
-            "其他屏幕参数",
-            "120Hz刷新率"
-          ],
-          [
-            "屏幕亮度",
-            "峰值亮度2600nits"
-          ],
-          [
-            "屏幕盖板",
-            "康宁大猩猩玻璃陶瓷2"
+            "屏幕",
+            "主屏 8.0 英寸（直角）2184 × 1968 + 外屏 6.5 英寸（直角）2520 × 1080 · 第二代动态 AMOLED · 最高 120Hz"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "五摄像头（后三前双）>"
+            "处理器",
+            "骁龙8至尊版移动平台（for Galaxy，八核，CPU 主频 4.47GHz / 3.5GHz）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：广角摄像头 后置摄像头2：超广角镜头 后置摄像头3：长焦摄像头 前置摄像头1：内屏前置摄像头 前置摄像头2：外屏前置摄像头"
-          ],
-          [
-            "像素",
-            "后置摄像头1：2亿像素 后置摄像头2：1200万像素 后置摄像头3：1000万像素 前置摄像头1：1000万像素 前置摄像头2：1000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.7 后置摄像头2：f/2.2 后置摄像头3：f/2.4 前置摄像头1：f/2.2 前置摄像头2：f/2.2"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "闪光灯",
-            "LED闪光灯"
-          ],
-          [
-            "变焦倍数",
-            "后置摄像头支持光学变焦3倍，光学品质变焦2倍 (通过自适应像素传感器实现)，数码变焦高达30倍"
+            "容量组合",
+            "16GB+512GB / 16GB+1TB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G> ，2G"
+            "后置摄像头",
+            "2 亿像素（F1.7）+ 1200 万像素（F2.2）+ 1000 万像素（F2.4，3 倍光学变焦）"
           ],
           [
-            "5G网络",
-            "移动5G（NR），联通5G（NR），电信5G（NR），广电5G（NR） 更多5G手机＞"
-          ],
-          [
-            "网络频段",
-            "5G FDD Sub6：N1(2100), N2(1900), N3(1800), N5(850), N7(2600), N8(900), N12(700), N20(800), N25(1900), N28(700), N66(AWS-3),5G TDD Sub6：N38(2600), N40(2300), N41(2500), N77(3700), N78(3500), N79(4500) ,4G FDD LTE：B1(2100), B2(1900), B3(1800), B4(AWS), B5(850), B7(2600), B8(900), B12(700), B13(700), B18(800), B19(800), B20(800), B25(1900), B26(850), B28(700), B66(AWS-3),4G TDD LTE：B34(2010), B38(2600), B39(1900), B40(2300), B41(2500),3G UMTS：B1(2100), B2(1900), B5(850), B8(900),2G GSM：GSM850, GSM900, DCS1800, PCS1900"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WiFi7（IEEE 802.11 a/b/g/n/ac/ax/be），2.4GHz+5GHz，EHT160，MIMO，4096-QAM"
-          ],
-          [
-            "定位导航",
-            "GPS，Glonass，Beidou，Galileo，QZSS"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.4"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "连接与共享",
-            "WLAN热点"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
-          ],
-          [
-            "其他网络参数",
-            "支持UWB超宽带"
+            "前置摄像头",
+            "1000 万像素（F2.2）+ 外屏前置 1000 万像素（F2.2）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池容量",
-            "4400mAh 大电池"
+            "电池",
+            "4400mAh（典型值）/ 4272mAh（额定容量，最小）"
           ],
           [
-            "有线充电",
-            "25w"
+            "充电",
+            "官方未列（三星中国规格页与概述页均不含充电功率）"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP48等级"
+            "机身尺寸",
+            "折叠 158.4 × 72.8 × 8.9mm / 展开 158.4 × 143.2 × 4.2mm"
           ],
           [
-            "感应器",
-            "加速感应器，气压传感器，指纹识别器，陀螺仪传感器，地磁传感器，霍尔传感器，光线传感器，近距传感器"
-          ],
-          [
-            "音频支持",
-            "MP3，M4A，3GA，AAC，OGG，OGA，WAV，AMR，AWB，FLAC，MID，MIDI，XMF，MXMF，IMY，RTTTL，RTX，OTA，DFF，DSF，APE"
-          ],
-          [
-            "视频支持",
-            "MP4，M4V，3GP，3G2，AVI，FLV，MKV，WEBM"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "手机 x1 数据线 x1 SIM卡针 x1 充电头 x1 凯夫拉保护壳 x1 价值1000元中国电信卫星通信卡 x1"
+            "重量",
+            "215g"
           ]
         ]
       }
@@ -127103,81 +126927,96 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主 8 英寸 + 副 6.5 英寸 · 第二代动态AMOLED · 120Hz",
-        "valueAtAudit": "主 8 英寸 + 副 6.5 英寸 · 第二代动态AMOLED · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 主 8 英寸 + 副 6.5 英寸 · 第二代动态AMOLED · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "主屏 8.0 英寸（直角）2184 × 1968 + 外屏 6.5 英寸（直角）2520 × 1080 · 第二代动态 AMOLED · 最高 120Hz",
+        "valueAtAudit": "主屏 8.0 英寸（直角）2184 × 1968 + 外屏 6.5 英寸（直角）2520 × 1080 · 第二代动态 AMOLED · 最高 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w26/specs/",
+        "evidenceText": "尺寸 8.0英寸(直角)/8.0英寸(圆角)；分辨率 2184 x 1968 (QXGA+)；类型 第二代动态AMOLED；最高刷新率 120 Hz；尺寸 (外屏) 6.5英寸(直角)/6.5英寸(圆角)；分辨率 (外屏) 2520 x 1080 (FHD+)（三星中国官网原文摘录）",
+        "note": "已核（三星中国官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "处理器",
-        "value": "骁龙 8 Elite for Galaxy",
-        "valueAtAudit": "骁龙 8 Elite for Galaxy",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙 8 Elite for Galaxy",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "骁龙8至尊版移动平台（for Galaxy，八核，CPU 主频 4.47GHz / 3.5GHz）",
+        "valueAtAudit": "骁龙8至尊版移动平台（for Galaxy，八核，CPU 主频 4.47GHz / 3.5GHz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w26/",
+        "evidenceText": "三星 W26搭载骁龙8至尊版移动平台（for Galaxy）（三星中国官网原文摘录）",
+        "note": "已核（三星中国官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "影像",
-        "value": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 1000 万像素",
-        "valueAtAudit": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 1000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-        "evidenceText": "参数表/官方页：影像 2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 1000 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 2 亿像素（F1.7）+ 1200 万像素（F2.2）+ 1000 万像素（F2.4，3 倍光学变焦）；前置 1000 万像素（F2.2）+ 外屏前置 1000 万像素（F2.2）",
+        "valueAtAudit": "后置 2 亿像素（F1.7）+ 1200 万像素（F2.2）+ 1000 万像素（F2.4，3 倍光学变焦）；前置 1000 万像素（F2.2）+ 外屏前置 1000 万像素（F2.2）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w26/specs/",
+        "evidenceText": "后置摄像头 - 分辨率 (多重) 2亿像素+1200万像素+1000万像素；后置摄像头 - 光圈 (多重) F1.7 , F2.2 , F2.4；前置摄像头 - 分辨率 1000万像素；外部前置自拍摄像头 - 分辨率 1000万像素（三星中国官网原文摘录）",
+        "note": "已核（三星中国官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "电池",
-        "value": "4400mAh",
-        "valueAtAudit": "4400mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4400mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
-      },
-      {
-        "field": "充电",
-        "value": "25W 有线",
-        "valueAtAudit": "25W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-        "evidenceText": "参数表/官方页：充电 25W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "4400mAh（典型值）/ 4272mAh（额定容量，最小）",
+        "valueAtAudit": "4400mAh（典型值）/ 4272mAh（额定容量，最小）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w26/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值) 4400；额定容量（最小）为4272毫安时（三星中国官网原文摘录）",
+        "note": "已核（三星中国官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "重量",
         "value": "215g",
         "valueAtAudit": "215g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-        "evidenceText": "参数表/官方页：重量 215g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w26/specs/",
+        "evidenceText": "重量 (g) 215（三星中国官网原文摘录）",
+        "note": "已核（三星中国官网原文；快照落盘逐片段校验）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+1TB",
-        "valueAtAudit": "16GB+1TB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 16GB+1TB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w26/specs/",
+        "evidenceText": "三星 W26（ 16GB+1TB）；三星 W26（ 16GB+512GB）（三星中国官网原文摘录）",
+        "note": "已核（三星中国官网原文；快照落盘逐片段校验）"
+      },
+      {
+        "field": "充电",
+        "value": "官方未列（三星中国规格页与概述页均不含充电功率）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w26/specs/",
+        "evidenceText": "三星中国官网规格页与概述页均无「充电/快充」条目，仅标注电池容量。",
+        "note": "官方未列，按可豁免字段处理"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2025年10月11日",
-        "valueAtAudit": "2025年10月11日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2145/2144223/param.shtml",
-        "evidenceText": "发布会/官网信息：2025年10月11日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2025年10月11日17:00 开启预约，10月17日正式上市（三星官方预购页原文）",
+        "valueAtAudit": "2025年10月11日17:00 开启预约，10月17日正式上市（三星官方预购页原文）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://support-cn.samsung.com.cn/campaign/event/psg/2025/preorder/w26/index.html",
+        "evidenceText": "2025年10月11日17:00~2025年10月16日24:00；取机时间：2025年10月17日起；10月17日正式上市后（三星中国官网原文摘录）",
+        "note": "已核（三星中国官网支持站「心系天下三星 W26 预约开启」官方预购页原文）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥16,999（16GB+512GB）",
+        "valueAtAudit": "¥16,999（16GB+512GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w26/buy/",
+        "evidenceText": "三星商城购买页（samsung.com.cn）：512GB | 16GB；1TB | 16GB；¥16,999.00；¥18,999.00（三星中国官网原文摘录）",
+        "note": "已核（三星中国官网商城购买页在售价，与发布会建议零售价一致）"
       }
     ],
-    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
-    "blockedCheckedAt": "2026-12-28",
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网 W26 规格页与概述页均不公布有线/无线充电功率（无「充电/快充」条目），该数值无法由厂商页面确认，按可豁免字段登记。",
+        "decidedAt": "2026-12-29",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "samsung-galaxy-z-flip7-fe",
