@@ -131335,7 +131335,7 @@
     "verified": true,
     "launchMonth": "2024-07",
     "launchDateDisplay": "2024年7月23日发布，7月26日全渠道开售",
-    "priceType": "official_launch_msrp",
+    "priceType": "official_starting_price",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
