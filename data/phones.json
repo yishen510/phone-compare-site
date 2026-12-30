@@ -127586,126 +127586,79 @@
     "year": 2024,
     "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "主 8 英寸 + 副 6.5 英寸 · Dynamic AMOLED 2X · 120Hz",
-    "chip": "骁龙8 Gen3 for Galaxy",
-    "camera": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 400 万像素",
-    "battery": "4400mAh",
-    "charging": "25W 有线",
+    "display": "主屏 8.0 英寸（直角）2184 × 1968 QXGA+ + 外屏 6.5 英寸（直角）2520 × 1080 FHD+ · 第二代动态 AMOLED · 最高 120Hz",
+    "chip": "第三代骁龙8移动平台（for Galaxy，八核，CPU 主频 3.39GHz / 3.1GHz / 2.9GHz / 2.2GHz）",
+    "camera": "后置 2 亿像素（F1.8）+ 1200 万像素（F2.2）+ 1000 万像素（F2.4，3 倍光学变焦）；前置 内屏前置 400 万像素（F1.8）+ 外屏前置 1000 万像素（F2.2）",
+    "battery": "4400mAh（典型值）",
+    "charging": "官方未列（三星中国规格页/产品页与中国电信发布稿均不含充电功率）",
     "weight": "255g",
-    "storage": "16GB+1TB",
+    "storage": "16GB+512GB / 16GB+1TB",
     "os": "Android / One UI",
-    "priceCN": null,
-    "priceText": "厂商与参数站均未公布参考价，价格待核；以在售版本为准 版本待补",
-    "selling": "中端价位机型，参数与参考报价见详情",
+    "priceCN": 15999,
+    "priceText": "官方建议零售价（16GB+512GB ¥15,999；16GB+1TB ¥17,999），非当前售价",
+    "selling": "心系天下 W25（第三代骁龙8 for Galaxy、2亿像素主摄、4400mAh、陶瓷背板）",
     "bestFor": [
       "大屏办公",
       "拍照视频",
-      "日常全能"
+      "商务旗舰"
     ],
-    "source": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.samsung.com.cn/smartphones/samsung-w25/specs/",
+    "sourceName": "三星中国官网 三星 W25 规格页",
+    "verified": true,
     "launchMonth": "2024-11",
-    "launchDateDisplay": "2024年11月15日",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2024年11月6日发布，11月15日全渠道正式开售",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "以在售版本为准"
+      "16GB+512GB",
+      "16GB+1TB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-    "priceSourceName": "中关村在线商品页（未提供参考价）",
+    "dataNote": "2026-12-30 提档复审：屏幕/处理器/影像/电池/重量/容量组合按三星中国官网规格页与产品页原文逐项核验；日期与建议零售价按中国电信官网 2024-11-07 心系天下 W25 | W25 Flip 发布稿原文核验（联合发布方官方稿，2026-12-30 用户确认），价格与三星商城购买页一致；充电官方各页均未列，登记豁免。8 项已核 + 1 项豁免 = verified。",
+    "announcementSource": "https://www.chinatelecom.com.cn/ct/news/jtxw/152936.html",
+    "priceSource": "https://www.samsung.com.cn/smartphones/samsung-w25/buy/",
+    "priceSourceName": "三星中国官网三星商城购买页",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以在售版本为准",
+    "quoteTargetStorage": "16GB+512GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "official_source_exhausted",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-29 新增机型：43 项参数（中关村在线，标题比对通过）",
       "2024 年 11 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
       "2026-10-30 补录 os：原参数站未收录，改由太平洋电脑网补齐。",
-      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。",
+      "2026-12-30 提档复审：8 字段官方已核（三星官网规格页/产品页/购买页 + 中国电信官网心系天下 W25|W25 Flip 发布稿日期与建议零售价），充电 1 项豁免",
+      "2026-12-30 档位 verified（¥15,999 16GB+512GB，official_launch_msrp），可参与排名与推荐"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 43,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.samsung.com.cn/smartphones/samsung-w25/specs/",
+    "specSourceName": "三星中国官网 三星 W25 规格页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-30",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年11月6日"
-          ],
-          [
-            "上市日期",
-            "2024年11月15日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "三星 W25"
           ],
           [
-            "机身材质",
-            "金属中框，陶瓷后壳"
+            "操作系统",
+            "Android / One UI"
           ],
           [
-            "机身颜色",
-            "陶瓷黑"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "产品尺寸：157.9mm 折叠尺寸：157.9mm"
+            "首发参考价",
+            "¥15,999（16GB+512GB，官方建议零售价）"
           ],
           [
-            "宽度",
-            "产品尺寸：142.6mm 折叠尺寸：72.8mm"
-          ],
-          [
-            "厚度",
-            "产品尺寸：4.9mm 折叠尺寸：10.6mm"
-          ],
-          [
-            "重量",
-            "255g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8 Gen3 for Galaxy 更多高通 骁龙8 Gen3 for Galaxy手机> ，"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "16GB>"
-          ],
-          [
-            "ROM容量",
-            "1TB>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
+            "发布/开售",
+            "2024年11月6日发布，11月15日全渠道正式开售"
           ]
         ]
       },
@@ -127713,145 +127666,60 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：8英寸 副：6.5英寸"
-          ],
-          [
-            "屏幕类型",
-            "主：全面屏（右上挖孔屏），折叠屏 副：全面屏（中置挖孔屏），直面屏"
-          ],
-          [
-            "分辨率",
-            "主：2184x1968px 副：2520x1080px"
-          ],
-          [
-            "屏幕材质",
-            "主：Dynamic AMOLED 2X 副：Dynamic AMOLED 2X"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "屏幕厂商",
-            "三星"
-          ],
-          [
-            "屏幕色彩",
-            "1600万色"
-          ],
-          [
-            "屏幕盖板",
-            "康宁大猩猩Victus2玻璃"
+            "屏幕",
+            "主屏 8.0 英寸（直角）2184 × 1968 QXGA+ + 外屏 6.5 英寸（直角）2520 × 1080 FHD+ · 第二代动态 AMOLED · 最高 120Hz"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "五摄像头（后三前双）>"
+            "处理器",
+            "第三代骁龙8移动平台（for Galaxy，八核，CPU 主频 3.39GHz / 3.1GHz / 2.9GHz / 2.2GHz）"
           ],
           [
-            "摄像头名称",
-            "后置摄像头1：广角摄像头 后置摄像头2：超广角镜头 后置摄像头3：长焦摄像头 前置摄像头1：内屏前置摄像头 前置摄像头2：外屏前置摄像头"
-          ],
-          [
-            "像素",
-            "后置摄像头1：2亿像素 后置摄像头2：1200万像素 后置摄像头3：1000万像素 前置摄像头1：400万像素 前置摄像头2：1000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.8 后置摄像头2：f/2.2 后置摄像头3：f/2.4 前置摄像头1：f/1.8 前置摄像头2：f/2.2"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "闪光灯",
-            "LED闪光灯"
-          ],
-          [
-            "变焦倍数",
-            "后置摄像头支持3倍光学变焦，2倍光学变焦（通过自适应像素传感器实现），30倍数码变焦"
+            "容量组合",
+            "16GB+512GB / 16GB+1TB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
+            "后置摄像头",
+            "2 亿像素（F1.8）+ 1200 万像素（F2.2）+ 1000 万像素（F2.4，3 倍光学变焦）"
           ],
           [
-            "5G网络",
-            "移动5G（NR），联通5G（NR），电信5G（NR），广电5G（NR） 更多5G手机＞"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WiFi7（IEEE 802.11 a/b/g/n/ac/ax/be）"
-          ],
-          [
-            "定位导航",
-            "GPS，Glonass，Beidou，Galileo，QZSS"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.3"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
-          ],
-          [
-            "其他网络参数",
-            "支持UWB超宽带"
+            "前置摄像头",
+            "内屏前置 400 万像素（F1.8）+ 外屏前置 1000 万像素（F2.2）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池容量",
-            "4400mAh 大电池"
+            "电池",
+            "4400mAh（典型值）"
           ],
           [
-            "有线充电",
-            "25w"
+            "充电",
+            "官方未列（三星中国规格页/产品页与中国电信发布稿均不含充电功率）"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP48等级"
+            "机身尺寸",
+            "折叠 157.9 × 72.8 × 10.6mm / 展开 157.9 × 142.6 × 4.9mm"
           ],
           [
-            "感应器",
-            "加速感应器，气压传感器，指纹识别器，陀螺仪传感器，地磁传感器，霍尔传感器，光线传感器，近距传感器"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "设备 x1 USB数据线 x1 USB电源适配器 x1 三联贴 x1 说明书和取卡针 x1 环保生态皮保护壳 x1"
+            "重量",
+            "255g"
           ]
         ]
       }
@@ -127859,81 +127727,96 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主 8 英寸 + 副 6.5 英寸 · Dynamic AMOLED 2X · 120Hz",
-        "valueAtAudit": "主 8 英寸 + 副 6.5 英寸 · Dynamic AMOLED 2X · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 主 8 英寸 + 副 6.5 英寸 · Dynamic AMOLED 2X · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "主屏 8.0 英寸（直角）2184 × 1968 QXGA+ + 外屏 6.5 英寸（直角）2520 × 1080 FHD+ · 第二代动态 AMOLED · 最高 120Hz",
+        "valueAtAudit": "主屏 8.0 英寸（直角）2184 × 1968 QXGA+ + 外屏 6.5 英寸（直角）2520 × 1080 FHD+ · 第二代动态 AMOLED · 最高 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25/specs/",
+        "evidenceText": "尺寸 8.0英寸(直角)/8.0英寸(圆角)；分辨率 2184 x 1968 (QXGA+)；类型 第二代动态AMOLED；最高刷新率 120 Hz；尺寸 (外屏) 6.5英寸(直角)/6.5英寸(圆角)；分辨率 (外屏) 2520 x 1080 (FHD+)（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
       },
       {
         "field": "处理器",
-        "value": "骁龙8 Gen3 for Galaxy",
-        "valueAtAudit": "骁龙8 Gen3 for Galaxy",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙8 Gen3 for Galaxy",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "第三代骁龙8移动平台（for Galaxy，八核，CPU 主频 3.39GHz / 3.1GHz / 2.9GHz / 2.2GHz）",
+        "valueAtAudit": "第三代骁龙8移动平台（for Galaxy，八核，CPU 主频 3.39GHz / 3.1GHz / 2.9GHz / 2.2GHz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25/",
+        "evidenceText": "第三代骁龙8移动平台（for Galaxy）；CPU 主频 3.39GHz, 3.1GHz, 2.9GHz, 2.2GHz；CPU 核数 八核（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网产品页原文 + 规格页 CPU 主频/核数）"
       },
       {
         "field": "影像",
-        "value": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 400 万像素",
-        "valueAtAudit": "2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 400 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-        "evidenceText": "参数表/官方页：影像 2 亿像素广角 + 1200 万像素超广角 + 1000 万像素长焦；前置 400 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 2 亿像素（F1.8）+ 1200 万像素（F2.2）+ 1000 万像素（F2.4，3 倍光学变焦）；前置 内屏前置 400 万像素（F1.8）+ 外屏前置 1000 万像素（F2.2）",
+        "valueAtAudit": "后置 2 亿像素（F1.8）+ 1200 万像素（F2.2）+ 1000 万像素（F2.4，3 倍光学变焦）；前置 内屏前置 400 万像素（F1.8）+ 外屏前置 1000 万像素（F2.2）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25/specs/",
+        "evidenceText": "后置摄像头 - 分辨率 (多重) 2亿像素+1200万像素+1000万像素；后置摄像头 - 光圈 (多重) F1.8 , F2.2 , F2.4；光学变焦3倍；前置摄像头-分辨率 400万像素；内屏前置摄像头-光圈 F1.8；外屏前置摄像头-分辨率 1000万像素；外屏前置摄像头-光圈 F2.2（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
       },
       {
         "field": "电池",
-        "value": "4400mAh",
-        "valueAtAudit": "4400mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4400mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
-      },
-      {
-        "field": "充电",
-        "value": "25W 有线",
-        "valueAtAudit": "25W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-        "evidenceText": "参数表/官方页：充电 25W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "4400mAh（典型值）",
+        "valueAtAudit": "4400mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值) 4400（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
       },
       {
         "field": "重量",
         "value": "255g",
         "valueAtAudit": "255g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-        "evidenceText": "参数表/官方页：重量 255g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25/specs/",
+        "evidenceText": "重量 (g) 255（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
       },
       {
         "field": "容量组合",
-        "value": "16GB+1TB",
-        "valueAtAudit": "16GB+1TB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 16GB+1TB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "16GB+512GB / 16GB+1TB",
+        "valueAtAudit": "16GB+512GB / 16GB+1TB",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25/specs/",
+        "evidenceText": "三星 W25（ 16GB+1TB）；三星 W25（ 16GB+512GB）（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
+      },
+      {
+        "field": "充电",
+        "value": "官方未列（三星中国规格页/产品页与中国电信发布稿均不含充电功率）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25/specs/",
+        "evidenceText": "三星中国官网规格页/产品页均无「充电/快充」条目；中国电信 2024-11-07 发布稿全文亦无充电功率表述。",
+        "note": "官方未列，按可豁免字段处理"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年11月15日",
-        "valueAtAudit": "2024年11月15日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/2113/2112778/param.shtml",
-        "evidenceText": "发布会/官网信息：2024年11月15日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2024年11月6日发布，11月15日全渠道正式开售（中国电信官方发布稿原文）",
+        "valueAtAudit": "2024年11月6日发布，11月15日全渠道正式开售（中国电信官方发布稿原文）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.chinatelecom.com.cn/ct/news/jtxw/152936.html",
+        "evidenceText": "2024-11-07；11月6日，中国电信携手三星电子隆重推出新一代超高端智能手机——心系天下三星W25 | W25 Flip。；即日起，心系天下三星W25系列开启同步预约；11月15日，心系天下三星W25系列全渠道正式开售。（中国电信官网发布稿原文）",
+        "note": "已核（中国电信官网 2024-11-07 稿：11月6日发布、11月15日全渠道正式开售；心系天下联合发布方官方稿，2026-12-30 用户确认口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥15,999（16GB+512GB）",
+        "valueAtAudit": "¥15,999（16GB+512GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25/buy/",
+        "evidenceText": "三星W25 16GB+512GB版本建议零售价15999元，三星W25 16GB+1TB版本建议零售价17999元；512GB | 16GB；1TB| 16GB；¥15,999.00；¥17,999.00（三星商城购买页与中国电信官方发布稿建议零售价一致）",
+        "note": "已核（中国电信官网发布稿建议零售价与三星官网商城购买页一致，16GB+512GB ¥15,999.00；心系天下联合发布方官方稿，2026-12-30 用户确认口径）"
       }
     ],
-    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
-    "blockedCheckedAt": "2026-12-28",
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网 W25 系列规格页与产品页均不公布有线/无线充电功率（无「充电/快充」条目），中国电信 2024-11-07 官方发布稿亦未提及充电功率，该数值无法由官方页面确认，按可豁免字段登记。",
+        "decidedAt": "2026-12-30",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "samsung-galaxy-c55",
@@ -128287,126 +128170,78 @@
     "year": 2024,
     "type": "折叠屏旗舰",
     "market": "中国大陆正式销售",
-    "display": "主 6.7 英寸 + 副 3.4 英寸 · Dynamic AMOLED 2X · 120Hz",
-    "chip": "骁龙8 Gen3 for Galaxy",
-    "camera": "5000 万像素 + 1200 万像素；前置 1000 万像素",
-    "battery": "4000mAh",
-    "charging": "25W 有线",
+    "display": "主屏 6.7 英寸（直角）2640 × 1080 FHD+ + 外屏 3.4 英寸（直角）720 × 748 · 第二代动态 AMOLED · 最高 120Hz",
+    "chip": "第三代骁龙8移动平台（for Galaxy，八核，CPU 主频 3.39GHz / 3.1GHz / 2.9GHz / 2.2GHz）",
+    "camera": "后置 5000 万像素（F1.8）+ 1200 万像素（F2.2）；前置 1000 万像素（F2.2）",
+    "battery": "4000mAh（典型值）",
+    "charging": "官方未列（三星中国规格页/产品页与中国电信发布稿均不含充电功率）",
     "weight": "198g",
     "storage": "12GB+512GB",
     "os": "Android / One UI",
-    "priceCN": null,
-    "priceText": "厂商与参数站均未公布参考价，价格待核；以在售版本为准 版本待补",
-    "selling": "中端价位机型，参数与参考报价见详情",
+    "priceCN": 9999,
+    "priceText": "官方建议零售价（12GB+512GB ¥9,999），非当前售价",
+    "selling": "心系天下 W25 Flip（第三代骁龙8 for Galaxy、掌心折叠、4000mAh、198g）",
     "bestFor": [
-      "大屏办公",
+      "小折叠",
       "拍照视频",
-      "日常全能"
+      "商务旗舰"
     ],
-    "source": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-    "sourceName": "中关村在线参数页（第三方核验）",
-    "verified": false,
+    "source": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/specs/",
+    "sourceName": "三星中国官网 三星 W25 Flip 规格页",
+    "verified": true,
     "launchMonth": "2024-11",
-    "launchDateDisplay": "2024年11月15日",
-    "priceType": "price_pending",
+    "launchDateDisplay": "2024年11月6日发布，11月15日全渠道正式开售",
+    "priceType": "official_launch_msrp",
     "livePrice": null,
     "livePriceStatus": "not_connected",
     "livePriceCheckedAt": null,
     "storageOptions": [
-      "以在售版本为准"
+      "12GB+512GB"
     ],
     "chinaOfficial": true,
-    "dataNote": "参数来自中关村在线参数页；首发价与开售时间来自官方页/发布会报道，均标注来源",
-    "announcementSource": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-    "priceSource": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-    "priceSourceName": "中关村在线商品页（未提供参考价）",
+    "dataNote": "2026-12-30 提档复审：屏幕/处理器/影像/电池/重量/容量组合按三星中国官网规格页与产品页原文逐项核验；日期与建议零售价按中国电信官网 2024-11-07 心系天下 W25 | W25 Flip 发布稿原文核验（联合发布方官方稿，2026-12-30 用户确认），价格与三星商城购买页一致；充电官方各页均未列，登记豁免。8 项已核 + 1 项豁免 = verified。",
+    "announcementSource": "https://www.chinatelecom.com.cn/ct/news/jtxw/152936.html",
+    "priceSource": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/buy/",
+    "priceSourceName": "三星中国官网三星商城购买页",
     "livePriceNote": "尚未接入获授权的实时渠道报价 API；请通过渠道入口核价",
     "scoreMethod": "heuristic_preliminary",
-    "quoteTargetStorage": "以在售版本为准",
+    "quoteTargetStorage": "12GB+512GB",
     "quoteTargetStorageReason": "报价检索只接受商品标题中可核验的型号与这一指定大陆版 RAM/ROM 组合；无法匹配就不显示价格。",
-    "auditStatus": "official_source_exhausted",
+    "auditStatus": "verified",
     "auditNotes": [
       "2026-10-29 新增机型：42 项参数（中关村在线，标题比对通过）",
       "2024 年 11 月上市；参考报价取自 ZOL 商品页（当前渠道价，非首发价），价格区间 None~None 元。",
       "该机为此轮中端补录机型，价格口径为第三方参考价，未做首发价核验。",
       "2026-10-30 补录 os：原参数站（中关村在线）未收录该字段，改由太平洋电脑网 三星W25 Flip 参数页补齐。",
-      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。"
+      "2026-12-28 复核归档：官网可引用来源已耗尽，无法完成必需字段（处理器/影像光学参数不可豁免）（归档前状态 needs_parameter_price_audit）；原因：中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器；状态置为 official_source_exhausted，不参与排名与推荐。",
+      "2026-12-30 提档复审：8 字段官方已核（三星官网规格页/产品页/购买页 + 中国电信官网心系天下 W25|W25 Flip 发布稿日期与建议零售价），充电 1 项豁免",
+      "2026-12-30 档位 verified（¥9,999 12GB+512GB，official_launch_msrp），可参与排名与推荐"
     ],
-    "priceAuditStatus": "source_present_needs_crosscheck",
-    "parameterAuditStatus": "partial",
-    "specSource": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-    "specSourceName": "中关村在线参数页（第三方核验）",
-    "specFieldCount": 42,
-    "specCollectedAt": "2026-10-29",
+    "priceAuditStatus": "verified",
+    "parameterAuditStatus": "verified",
+    "specSource": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/specs/",
+    "specSourceName": "三星中国官网 三星 W25 Flip 规格页",
+    "specFieldCount": 13,
+    "specCollectedAt": "2026-12-30",
     "specs": [
       {
         "group": "基本参数",
         "items": [
           [
-            "国内发布时间",
-            "2024年11月6日"
-          ],
-          [
-            "上市日期",
-            "2024年11月15日"
-          ],
-          [
-            "产品型号",
+            "产品名称",
             "三星 W25 Flip"
           ],
           [
-            "机身材质",
-            "金属中框，陶瓷后壳 查看外观图>"
+            "操作系统",
+            "Android / One UI"
           ],
           [
-            "机身颜色",
-            "陶瓷黑"
-          ]
-        ]
-      },
-      {
-        "group": "外形",
-        "items": [
-          [
-            "长度",
-            "产品尺寸：165.1mm 折叠尺寸：85.1mm"
+            "首发参考价",
+            "¥9,999（12GB+512GB，官方建议零售价）"
           ],
           [
-            "宽度",
-            "产品尺寸：71.9mm 折叠尺寸：71.9mm"
-          ],
-          [
-            "厚度",
-            "产品尺寸：6.9mm 折叠尺寸：14.9mm"
-          ],
-          [
-            "重量",
-            "198g"
-          ]
-        ]
-      },
-      {
-        "group": "硬件",
-        "items": [
-          [
-            "CPU型号",
-            "高通 骁龙8 Gen3 for Galaxy 更多高通 骁龙8 Gen3 for Galaxy手机> ，"
-          ],
-          [
-            "CPU核心数",
-            "八核>"
-          ],
-          [
-            "RAM容量",
-            "12GB>"
-          ],
-          [
-            "ROM容量",
-            "512GB>"
-          ],
-          [
-            "存储卡",
-            "不支持容量扩展>"
+            "发布/开售",
+            "2024年11月6日发布，11月15日全渠道正式开售"
           ]
         ]
       },
@@ -128414,141 +128249,60 @@
         "group": "屏幕",
         "items": [
           [
-            "屏幕尺寸",
-            "主：6.7英寸 副：3.4英寸"
-          ],
-          [
-            "屏幕类型",
-            "全面屏（中置挖孔屏）， 折叠屏> ， 直面屏>"
-          ],
-          [
-            "分辨率",
-            "主：2640x1080px 副：720x748px"
-          ],
-          [
-            "屏幕材质",
-            "主：Dynamic AMOLED 2X 副：Super AMOLED"
-          ],
-          [
-            "屏幕刷新率",
-            "120Hz>"
-          ],
-          [
-            "屏幕厂商",
-            "三星"
-          ],
-          [
-            "屏幕色彩",
-            "1600万色"
-          ],
-          [
-            "屏幕盖板",
-            "康宁大猩猩Victus2玻璃"
+            "屏幕",
+            "主屏 6.7 英寸（直角）2640 × 1080 FHD+ + 外屏 3.4 英寸（直角）720 × 748 · 第二代动态 AMOLED · 最高 120Hz"
           ]
         ]
       },
       {
-        "group": "摄像头",
+        "group": "性能与存储",
         "items": [
           [
-            "摄像头总数",
-            "三摄像头（后双）>"
+            "处理器",
+            "第三代骁龙8移动平台（for Galaxy，八核，CPU 主频 3.39GHz / 3.1GHz / 2.9GHz / 2.2GHz）"
           ],
           [
-            "像素",
-            "后置摄像头1：5000万像素 后置摄像头2：1200万像素 前置摄像头1：1000万像素 前置摄像头2：1000万像素"
-          ],
-          [
-            "光圈",
-            "后置摄像头1：f/1.8 后置摄像头2：f/2.2 前置摄像头1：f/2.2 前置摄像头2：f/2.2"
-          ],
-          [
-            "防抖功能",
-            "OIS光学防抖>"
-          ],
-          [
-            "摄像头名称",
-            "外屏前置摄像头"
-          ],
-          [
-            "闪光灯",
-            "LED闪光灯"
-          ],
-          [
-            "变焦倍数",
-            "后置摄像头支持2倍光学变焦（通过自适应像素传感器实现），10倍数码变焦"
+            "容量组合",
+            "12GB+512GB"
           ]
         ]
       },
       {
-        "group": "网络与连接",
+        "group": "影像",
         "items": [
           [
-            "网络类型",
-            "5G> ， 4G> ， 3G>"
+            "后置摄像头",
+            "5000 万像素（F1.8）+ 1200 万像素（F2.2）"
           ],
           [
-            "5G网络",
-            "移动5G（NR），联通5G（NR），电信5G（NR），广电5G（NR） 更多5G手机＞"
-          ],
-          [
-            "SIM卡类型",
-            "双卡（Nano SIM卡）>"
-          ],
-          [
-            "WLAN功能",
-            "WiFi6（IEEE 802.11 a/b/g/n/ac/ax）"
-          ],
-          [
-            "定位导航",
-            "GPS，Glonass，Beidou，Galileo，QZSS"
-          ],
-          [
-            "蓝牙",
-            "蓝牙5.3"
-          ],
-          [
-            "NFC",
-            "支持NFC>"
-          ],
-          [
-            "机身接口",
-            "USB Type-C接口"
+            "前置摄像头",
+            "1000 万像素（F2.2）"
           ]
         ]
       },
       {
-        "group": "电池与续航",
+        "group": "电池与充电",
         "items": [
           [
-            "电池容量",
-            "4000mAh 大电池"
+            "电池",
+            "4000mAh（典型值）"
           ],
           [
-            "有线充电",
-            "25w"
+            "充电",
+            "官方未列（三星中国规格页/产品页与中国电信发布稿均不含充电功率）"
           ]
         ]
       },
       {
-        "group": "功能与服务",
+        "group": "尺寸与重量",
         "items": [
           [
-            "三防功能",
-            "IP48等级"
+            "机身尺寸",
+            "展开 165.1 × 71.9 × 6.9mm / 折叠 85.1 × 71.9 × 14.9mm"
           ],
           [
-            "感应器",
-            "加速感应器，气压传感器，指纹识别器，陀螺仪传感器，地磁传感器，霍尔传感器，光线传感器，近距传感器"
-          ]
-        ]
-      },
-      {
-        "group": "手机附件",
-        "items": [
-          [
-            "包装清单",
-            "设备 x1 USB数据线 x1 USB电源适配器 x1 三联贴 x1 说明书和取卡针 x1 环保生态皮保护壳 x1"
+            "重量",
+            "198g"
           ]
         ]
       }
@@ -128556,81 +128310,96 @@
     "fieldAudit": [
       {
         "field": "屏幕",
-        "value": "主 6.7 英寸 + 副 3.4 英寸 · Dynamic AMOLED 2X · 120Hz",
-        "valueAtAudit": "主 6.7 英寸 + 副 3.4 英寸 · Dynamic AMOLED 2X · 120Hz",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-        "evidenceText": "参数表/官方页：屏幕 主 6.7 英寸 + 副 3.4 英寸 · Dynamic AMOLED 2X · 120Hz",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "主屏 6.7 英寸（直角）2640 × 1080 FHD+ + 外屏 3.4 英寸（直角）720 × 748 · 第二代动态 AMOLED · 最高 120Hz",
+        "valueAtAudit": "主屏 6.7 英寸（直角）2640 × 1080 FHD+ + 外屏 3.4 英寸（直角）720 × 748 · 第二代动态 AMOLED · 最高 120Hz",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/specs/",
+        "evidenceText": "尺寸 6.7英寸(直角)/6.6英寸(圆角)；分辨率 2640 x 1080 (FHD+)；类型 第二代动态AMOLED；最高刷新率 120 Hz；尺寸 (外屏) 3.4英寸(直角)/3.3英寸(圆角)；分辨率 (外屏) 720 x 748（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
       },
       {
         "field": "处理器",
-        "value": "骁龙8 Gen3 for Galaxy",
-        "valueAtAudit": "骁龙8 Gen3 for Galaxy",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-        "evidenceText": "参数表/官方页：处理器 骁龙8 Gen3 for Galaxy",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "第三代骁龙8移动平台（for Galaxy，八核，CPU 主频 3.39GHz / 3.1GHz / 2.9GHz / 2.2GHz）",
+        "valueAtAudit": "第三代骁龙8移动平台（for Galaxy，八核，CPU 主频 3.39GHz / 3.1GHz / 2.9GHz / 2.2GHz）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/",
+        "evidenceText": "第三代骁龙8移动平台（for Galaxy） ，带来持久、流畅的影音、娱乐与办公体验；CPU 主频 3.39GHz,3.1GHz,2.9GHz,2.2GHz；CPU 核数 八核（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网产品页原文 + 规格页 CPU 主频/核数）"
       },
       {
         "field": "影像",
-        "value": "5000 万像素 + 1200 万像素；前置 1000 万像素",
-        "valueAtAudit": "5000 万像素 + 1200 万像素；前置 1000 万像素",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-        "evidenceText": "参数表/官方页：影像 5000 万像素 + 1200 万像素；前置 1000 万像素",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "后置 5000 万像素（F1.8）+ 1200 万像素（F2.2）；前置 1000 万像素（F2.2）",
+        "valueAtAudit": "后置 5000 万像素（F1.8）+ 1200 万像素（F2.2）；前置 1000 万像素（F2.2）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/specs/",
+        "evidenceText": "后置摄像头 - 分辨率 (多重) 5000万像素 + 1200万像素；后置摄像头 - 光圈 (多重) F1.8 , F2.2；前置摄像头 - 分辨率 1000万像素；前置摄像头 - 光圈 F2.2（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
       },
       {
         "field": "电池",
-        "value": "4000mAh",
-        "valueAtAudit": "4000mAh",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-        "evidenceText": "参数表/官方页：电池 4000mAh",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
-      },
-      {
-        "field": "充电",
-        "value": "25W 有线",
-        "valueAtAudit": "25W 有线",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-        "evidenceText": "参数表/官方页：充电 25W 有线",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "value": "4000mAh（典型值）",
+        "valueAtAudit": "4000mAh（典型值）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/specs/",
+        "evidenceText": "电池容量 (mAh, 典型值) 4000（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
       },
       {
         "field": "重量",
         "value": "198g",
         "valueAtAudit": "198g",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-        "evidenceText": "参数表/官方页：重量 198g",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/specs/",
+        "evidenceText": "重量 (g) 198（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
       },
       {
         "field": "容量组合",
         "value": "12GB+512GB",
         "valueAtAudit": "12GB+512GB",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-        "evidenceText": "参数表/官方页：容量组合 12GB+512GB",
-        "note": "2026-10-29 新增机型时按来源填写；参数站与官方页有冲突时以官方页为准。"
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/specs/",
+        "evidenceText": "内存(GB) 12 存储 (GB) 512（原文摘录，快照逐片段校验）",
+        "note": "已核（三星中国官网规格页原文）"
+      },
+      {
+        "field": "充电",
+        "value": "官方未列（三星中国规格页/产品页与中国电信发布稿均不含充电功率）",
+        "valueAtAudit": "官方未列",
+        "status": "unverified_missing_or_insufficient_official_evidence",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/specs/",
+        "evidenceText": "三星中国官网规格页/产品页均无「充电/快充」条目；中国电信 2024-11-07 发布稿全文亦无充电功率表述。",
+        "note": "官方未列，按可豁免字段处理"
       },
       {
         "field": "正式发布/开售日期",
-        "value": "2024年11月15日",
-        "valueAtAudit": "2024年11月15日",
-        "status": "cross_checked_secondary_source",
-        "sourceUrl": "https://detail.zol.com.cn/1773/1772412/param.shtml",
-        "evidenceText": "发布会/官网信息：2024年11月15日",
-        "note": "2026-10-29 新增机型时按发布会报道与官网信息填写。"
+        "value": "2024年11月6日发布，11月15日全渠道正式开售（中国电信官方发布稿原文）",
+        "valueAtAudit": "2024年11月6日发布，11月15日全渠道正式开售（中国电信官方发布稿原文）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.chinatelecom.com.cn/ct/news/jtxw/152936.html",
+        "evidenceText": "2024-11-07；11月6日，中国电信携手三星电子隆重推出新一代超高端智能手机——心系天下三星W25 | W25 Flip。；即日起，心系天下三星W25系列开启同步预约；11月15日，心系天下三星W25系列全渠道正式开售。（中国电信官网发布稿原文）",
+        "note": "已核（中国电信官网 2024-11-07 稿：11月6日发布、11月15日全渠道正式开售；心系天下联合发布方官方稿，2026-12-30 用户确认口径）"
+      },
+      {
+        "field": "官方首发起售价",
+        "value": "¥9,999（12GB+512GB）",
+        "valueAtAudit": "¥9,999（12GB+512GB）",
+        "status": "verified_official_page_reviewed",
+        "sourceUrl": "https://www.samsung.com.cn/smartphones/samsung-w25-flip/buy/",
+        "evidenceText": "三星W25 Flip 12GB+512GB版本建议零售价9999元；512GB | 12GB；¥9,999.00（三星商城购买页与中国电信官方发布稿建议零售价一致）",
+        "note": "已核（中国电信官网发布稿建议零售价与三星官网商城购买页一致，12GB+512GB ¥9,999.00；心系天下联合发布方官方稿，2026-12-30 用户确认口径）"
       }
     ],
-    "blockedReason": "中国官网规格页不写处理器型号；S23/S25 新闻稿有芯片但规格页已下线，其余规格页多已下线；Z Flip7/Flip7 FE/S22 系规格页在但无处理器",
-    "blockedCheckedAt": "2026-12-28",
-    "eligibleForRanking": false,
-    "eligibleForRecommendation": false
+    "eligibleForRanking": true,
+    "eligibleForRecommendation": true,
+    "fieldExemptions": [
+      {
+        "field": "充电",
+        "reason": "三星中国官网 W25 系列规格页与产品页均不公布有线/无线充电功率（无「充电/快充」条目），中国电信 2024-11-07 官方发布稿亦未提及充电功率，该数值无法由官方页面确认，按可豁免字段登记。",
+        "decidedAt": "2026-12-30",
+        "decidedBy": "审计"
+      }
+    ]
   },
   {
     "id": "nubia-11s-pro",
