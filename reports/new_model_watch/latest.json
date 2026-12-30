@@ -1,8 +1,8 @@
 {
-  "runId": "20261228-185152-a05d",
-  "startedAt": "2026-12-28T18:51:52+08:00",
-  "finishedAt": "2026-12-28T18:52:24+08:00",
-  "durationSec": 32.57,
+  "runId": "20261230-095853-2c73",
+  "startedAt": "2026-12-30T09:58:53+08:00",
+  "finishedAt": "2026-12-30T09:59:23+08:00",
+  "durationSec": 29.737,
   "dryRun": false,
   "status": "partial_success",
   "config": "D:\\Codex\\_deploy_phone\\config\\new_model_watch.json",
@@ -17,7 +17,7 @@
     "sourcesEnabled": 14,
     "sourcesOk": 13,
     "sourcesFailed": 1,
-    "fetchedItems": 393,
+    "fetchedItems": 392,
     "candidatesNew": 0,
     "addedRecords": 0,
     "writtenRecords": 0,
@@ -34,7 +34,7 @@
       "candidates": 8,
       "duplicates": 23,
       "new": 0,
-      "durationMs": 1967
+      "durationMs": 1846
     },
     {
       "id": "zol-redmi",
@@ -44,19 +44,19 @@
       "candidates": 12,
       "duplicates": 44,
       "new": 0,
-      "durationMs": 1049,
+      "durationMs": 986,
       "filtered": 3
     },
     {
       "id": "zol-huawei",
       "type": "zol_brand_year",
       "status": "ok",
-      "fetched": 72,
+      "fetched": 71,
       "candidates": 24,
       "duplicates": 63,
       "new": 0,
-      "durationMs": 1786,
-      "filtered": 7,
+      "durationMs": 1420,
+      "filtered": 6,
       "excludedBundle": 2
     },
     {
@@ -67,7 +67,7 @@
       "candidates": 21,
       "duplicates": 66,
       "new": 0,
-      "durationMs": 1396,
+      "durationMs": 1892,
       "filtered": 5
     },
     {
@@ -78,7 +78,7 @@
       "candidates": 0,
       "duplicates": 0,
       "new": 0,
-      "durationMs": 5414,
+      "durationMs": 6646,
       "error": "请求失败（重试 2 次后仍失败）：HTTP Error 502: Bad Gateway",
       "errorPhase": "fetch"
     },
@@ -90,7 +90,7 @@
       "candidates": 17,
       "duplicates": 51,
       "new": 0,
-      "durationMs": 2236,
+      "durationMs": 3023,
       "excludedBundle": 2
     },
     {
@@ -101,7 +101,7 @@
       "candidates": 9,
       "duplicates": 38,
       "new": 0,
-      "durationMs": 1402
+      "durationMs": 1425
     },
     {
       "id": "zol-oneplus",
@@ -111,7 +111,7 @@
       "candidates": 9,
       "duplicates": 36,
       "new": 0,
-      "durationMs": 2198
+      "durationMs": 943
     },
     {
       "id": "zol-realme",
@@ -121,7 +121,7 @@
       "candidates": 1,
       "duplicates": 5,
       "new": 0,
-      "durationMs": 2120
+      "durationMs": 583
     },
     {
       "id": "zol-samsung",
@@ -131,7 +131,7 @@
       "candidates": 1,
       "duplicates": 2,
       "new": 0,
-      "durationMs": 853
+      "durationMs": 911
     },
     {
       "id": "zol-nubia",
@@ -141,7 +141,7 @@
       "candidates": 4,
       "duplicates": 9,
       "new": 0,
-      "durationMs": 893,
+      "durationMs": 1413,
       "filtered": 3
     },
     {
@@ -152,7 +152,7 @@
       "candidates": 8,
       "duplicates": 6,
       "new": 0,
-      "durationMs": 8419,
+      "durationMs": 6250,
       "filteredOld": 4
     },
     {
@@ -163,7 +163,7 @@
       "candidates": 3,
       "duplicates": 7,
       "new": 0,
-      "durationMs": 1793,
+      "durationMs": 1135,
       "filtered": 3
     },
     {
@@ -174,7 +174,7 @@
       "candidates": 3,
       "duplicates": 10,
       "new": 0,
-      "durationMs": 971,
+      "durationMs": 1197,
       "filtered": 4
     }
   ],
@@ -304,11 +304,11 @@
     },
     {
       "sourceId": "zol-redmi",
-      "pid": "2171667",
-      "name": "REDMI Note 17",
-      "key": "redmi|note17",
+      "pid": "2186214",
+      "name": "REDMI Note 18 Pro Max",
+      "key": "redmi|note18promax",
       "reason": "existing_in_db",
-      "existingId": "xiaomi-note-17"
+      "existingId": "auto-redmi-2186214"
     },
     {
       "sourceId": "zol-redmi",
@@ -320,11 +320,11 @@
     },
     {
       "sourceId": "zol-redmi",
-      "pid": "2186214",
-      "name": "REDMI Note 18 Pro Max",
-      "key": "redmi|note18promax",
+      "pid": "2171667",
+      "name": "REDMI Note 17",
+      "key": "redmi|note17",
       "reason": "existing_in_db",
-      "existingId": "auto-redmi-2186214"
+      "existingId": "xiaomi-note-17"
     },
     {
       "sourceId": "zol-redmi",
@@ -440,11 +440,11 @@
     },
     {
       "sourceId": "zol-huawei",
-      "pid": "2181810",
-      "name": "HUAWEI 畅享 100",
-      "key": "huawei|畅享100",
+      "pid": "2176798",
+      "name": "HUAWEI Mate XT 2 非凡大师",
+      "key": "huawei|matext2非凡大师",
       "reason": "existing_in_db",
-      "existingId": "huawei-changxiang-100"
+      "existingId": "hua-matext2"
     }
   ],
   "records": [],

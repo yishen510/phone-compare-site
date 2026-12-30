@@ -48,6 +48,7 @@ OFFICIAL_HOSTS = (
     "honor.com", "hihonor.com", "huawei.com", "huawei.com.cn", "vmall.com",
     "oppo.com", "vivo.com.cn", "vivo.com", "mi.com",
     "apple.com.cn", "apple.com", "samsung.com.cn",
+    "chinatelecom.com.cn",  # 心系天下 W 系：中国电信为联合发布方，官方发布稿可作日期/充电来源（2026-12-30 用户确认）
     "oneplus.com", "realme.com", "iqoo.com", "meizu.com",
     "zte.com.cn", "ztedevices.com", "motorola.com.cn",
     "redmagic.gg", "redmagic.com", "nubia.com", "nubia.cn",

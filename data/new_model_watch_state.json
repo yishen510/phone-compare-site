@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRunAt": "2026-12-28T18:52:24+08:00",
+  "lastRunAt": "2026-12-30T09:59:23+08:00",
   "lastSuccessAt": "2026-12-26T20:12:31+08:00",
   "lastStatus": "partial_success",
   "discovered": {
@@ -181,7 +181,7 @@
     }
   },
   "lastSummary": {
-    "runId": "20261228-185152-a05d",
+    "runId": "20261230-095853-2c73",
     "added": 0,
     "written": 0,
     "candidates": 0,
